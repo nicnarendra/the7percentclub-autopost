@@ -25,5 +25,20 @@
     "privacy": "public",
     "playlist": "money-mistakes"
   },
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "BqnUYXPTCLE",
+      "url": "https://youtube.com/watch?v=BqnUYXPTCLE",
+      "privacy": "public",
+      "thumbnail": "set",
+      "posted_at": "2026-11-29T01:39:32.428338+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes",
+        "comment": true
+      }
+    }
+  }
 }

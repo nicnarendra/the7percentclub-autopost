@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T02:32:38.728008+00:00",
+ "generated_at": "2026-11-28T20:09:35.657832+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,18 +7,33 @@
    "2026-11-28"
   ],
   "channel": {
-   "viewCount": "580",
+   "viewCount": "911",
    "subscriberCount": "2",
    "hiddenSubscriberCount": false,
-   "videoCount": "5"
+   "videoCount": "6"
   },
   "videos": [
    {
+    "video": "Z7XTPkqhdO8",
+    "views": 322,
+    "estimatedMinutesWatched": 64,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 70.48,
+    "subscribersGained": 0,
+    "likes": 6,
+    "comments": 2,
+    "shares": 0,
+    "title": "Are You Actually Behind? What the Typical American Has #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-11-26T19:00:00-05:00"
+   },
+   {
     "video": "YH2SlorNmJY",
-    "views": 233,
-    "estimatedMinutesWatched": 36,
+    "views": 252,
+    "estimatedMinutesWatched": 39,
     "averageViewDuration": 18,
-    "averageViewPercentage": 47.91,
+    "averageViewPercentage": 46.87,
     "subscribersGained": 0,
     "likes": 4,
     "comments": 1,
@@ -42,16 +57,35 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-11-25T15:00:00-05:00"
+   },
+   {
+    "video": "JVgEUH2Jd70",
+    "views": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "You're Not Behind: What the Average American Actually Has (2025 Fed Data)",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-11-26T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    218
+    543
    ],
    [
     "YT_OTHER_PAGE",
-    11
+    24
+   ],
+   [
+    "YT_SEARCH",
+    4
    ],
    [
     "YT_CHANNEL",
@@ -60,10 +94,6 @@
    [
     "RELATED_VIDEO",
     2
-   ],
-   [
-    "YT_SEARCH",
-    1
    ],
    [
     "PLAYLIST",
@@ -142,7 +172,7 @@
    "format": "long",
    "title": "The #1 Wealth Killer No One Talks About: Lifestyle Creep",
    "publish_at": "2026-11-28T15:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "BqnUYXPTCLE",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
@@ -196,6 +226,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-01-1500-credit-card-companies",
+   "format": "long",
+   "title": "How Credit Card Companies Make Money Off You",
+   "publish_at": "2026-12-01T15:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
+  },
+  {
+   "dir": "2026-12-01-1900-short-credit-card-minimum",
+   "format": "short",
+   "title": "Paying the Minimum on a $5,000 Card Takes 19 Years #Shorts",
+   "publish_at": "2026-12-01T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
   }
  ]
 }
