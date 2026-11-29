@@ -13,7 +13,7 @@ LOG="status/${CHANNEL}-last-run.txt"
     *) python scripts/post.py; S=$?
        # Nothing was due: skip SEO/analytics so frequent retry runs stay quiet
        if [ "$S" = "3" ]; then exit 3; fi
-       python scripts/seo.py --videos || true; python scripts/analytics.py || true; exit $S ;;
+       python scripts/seo.py --channel --videos || true; python scripts/analytics.py || true; exit $S ;;
   esac
 } 2>&1 | tee "$LOG.tmp"
 S=${PIPESTATUS[0]}
