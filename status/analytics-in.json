@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:57:56.406348+00:00",
+ "generated_at": "2026-11-29T13:35:34.648665+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-11-29"
   ],
   "channel": {
-   "viewCount": "212",
-   "subscriberCount": "1",
+   "viewCount": "299",
+   "subscriberCount": "2",
    "hiddenSubscriberCount": false,
-   "videoCount": "8"
+   "videoCount": "10"
   },
   "videos": [
    {
@@ -202,8 +202,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-11-26T16:40:40+0000",
     "insights": {
-     "reach": 138,
-     "views": 153,
+     "reach": 139,
+     "views": 155,
      "saved": 0,
      "shares": 1
     }
@@ -292,8 +292,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-11-28T14:26:45+0000",
     "insights": {
-     "reach": 142,
-     "views": 148,
+     "reach": 143,
+     "views": 149,
      "saved": 0,
      "shares": 0
     }
@@ -307,8 +307,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-11-29T04:11:35+0000",
     "insights": {
-     "reach": 111,
-     "views": 126,
+     "reach": 112,
+     "views": 127,
      "saved": 1,
      "shares": 0
     }
@@ -327,13 +327,28 @@
      "saved": 0,
      "shares": 0
     }
+   },
+   {
+    "dir": "2026-11-29-1900-zero-tax",
+    "title": "₹12.75 Lakh Salary, ₹0 Tax? Asli Hisaab #Shorts",
+    "id": "18103003241638509",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-11-29T13:35:24+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0
+    }
    }
   ],
   "notes": [],
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 0,
-   "media_count": 14
+   "media_count": 15
   }
  },
  "queue": [
@@ -478,24 +493,14 @@
    "playlist": null
   },
   {
-   "dir": "2026-11-29-1930-two-loans",
+   "dir": "2026-11-29-1900-zero-tax",
    "format": "short",
-   "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
-   "publish_at": "2026-11-29T19:30:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
-   "playlist": "money-traps"
-  },
-  {
-   "dir": "2026-11-30-0830-intraday-sebi",
-   "format": "short",
-   "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
-   "publish_at": "2026-11-30T08:30:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
-   "playlist": "trading-psychology"
+   "title": "₹12.75 Lakh Salary, ₹0 Tax? Asli Hisaab #Shorts",
+   "publish_at": "2026-11-29T19:00:00+05:30",
+   "youtube_id": "LGuXwMTNeqA",
+   "instagram_id": "18103003241638509",
+   "facebook_id": "1177971154780664",
+   "playlist": null
   },
   {
    "dir": "2026-11-30-1300-carousel-two-loans",
@@ -508,14 +513,24 @@
    "playlist": null
   },
   {
-   "dir": "2026-11-30-1930-sip-for-child",
+   "dir": "2026-11-30-1900-sip-for-child",
    "format": "short",
    "title": "Bacche Ke Liye ₹10,000 SIP: 18 Saal Baad Kitna Milega? #Shorts",
-   "publish_at": "2026-11-30T19:30:00+05:30",
+   "publish_at": "2026-11-30T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "investing-india"
+  },
+  {
+   "dir": "2026-11-30-1900-two-loans",
+   "format": "short",
+   "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
+   "publish_at": "2026-11-30T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-traps"
   },
   {
    "dir": "2026-12-01-0830-stop-loss",
@@ -538,20 +553,60 @@
    "playlist": null
   },
   {
-   "dir": "2026-12-01-1930-rule-of-72",
+   "dir": "2026-12-01-1900-intraday-sebi",
+   "format": "short",
+   "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
+   "publish_at": "2026-12-01T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-psychology"
+  },
+  {
+   "dir": "2026-12-01-1900-rule-of-72",
    "format": "short",
    "title": "Rule of 72: Aapka Paisa Kitne Saal Mein Double Hoga? #Shorts",
-   "publish_at": "2026-12-01T19:30:00+05:30",
+   "publish_at": "2026-12-01T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "investing-india"
   },
   {
+   "dir": "2026-12-02-0830-fake-profit-screenshot",
+   "format": "short",
+   "title": "₹5 Lakh Profit Ek Din Mein? Fake Screenshot Aise Pakdo #Shorts",
+   "publish_at": "2026-12-02T08:30:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "scams"
+  },
+  {
    "dir": "2026-12-02-1300-carousel-rule-of-72",
    "format": "carousel",
    "title": "Aapka paisa kitne saal mein double hoga? 72 se pata karo. ⏱️\n\nRule of 72: 72 / r",
    "publish_at": "2026-12-02T13:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2026-12-02-1900-genz-cant-save",
+   "format": "short",
+   "title": "Gen Z Paisa Kyun Nahi Bacha Paata? Simple Fix #Shorts",
+   "publish_at": "2026-12-02T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-traps"
+  },
+  {
+   "dir": "2026-12-03-1300-carousel-fake-profit-screenshot",
+   "format": "carousel",
+   "title": "₹5 lakh profit ek din mein? Pehle yeh 6 slides dekho. 🔍\n\n• Screenshot edit karne",
+   "publish_at": "2026-12-03T13:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
