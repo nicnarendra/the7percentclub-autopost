@@ -20,6 +20,9 @@ on:
     - cron: "*/10 20-21 * * *"
     # US 7 PM ET Short (00:00 UTC)
     - cron: "*/10 0-1 * * *"
+    # The Fileroom: long episode 20:30 IST (15:00 UTC, already covered by the 14-15 UTC retries above)
+    # and the daily Short 21:30 IST (16:00 UTC)
+    - cron: "*/10 16-17 * * *"
     # Safety sweep every 3 hours for anything still missed
     - cron: "45 */3 * * *"
   workflow_dispatch:
@@ -32,8 +35,8 @@ on:
       channel:
         description: "Which channel"
         type: choice
-        options: [both, in, us]
-        default: both
+        options: [all, in, us, fr]
+        default: all
 
 permissions:
   contents: write
@@ -53,7 +56,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Post - The 7% Club (India)
-        if: ${{ github.event.inputs.channel != 'us' }}
+        if: ${{ github.event_name == 'schedule' || contains(fromJSON('["all","both","in"]'), github.event.inputs.channel) }}
         env:
           CHANNEL: in
           WAIT_FOR_SLOT_MIN: ${{ github.event_name == 'schedule' && '155' || '0' }}
@@ -65,12 +68,21 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: bash scripts/run.sh "${{ github.event.inputs.mode || 'post' }}"
       - name: Post - The Boring Rich Club (US)
-        if: ${{ always() && github.event.inputs.channel != 'in' }}
+        if: ${{ always() && (github.event_name == 'schedule' || contains(fromJSON('["all","both","us"]'), github.event.inputs.channel)) }}
         env:
           CHANNEL: us
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_US: ${{ secrets.YT_REFRESH_TOKEN_US }}
+        run: bash scripts/run.sh "${{ github.event.inputs.mode || 'post' }}"
+      - name: Post - The Fileroom (true crime)
+        if: ${{ always() && (github.event_name == 'schedule' || contains(fromJSON('["all","both","fr"]'), github.event.inputs.channel)) }}
+        env:
+          CHANNEL: fr
+          WAIT_FOR_SLOT_MIN: ${{ github.event_name == 'schedule' && '70' || '0' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_FR: ${{ secrets.YT_REFRESH_TOKEN_FR }}
         run: bash scripts/run.sh "${{ github.event.inputs.mode || 'post' }}"
       - name: Save results
         if: always()

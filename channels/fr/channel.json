@@ -1,0 +1,37 @@
+{
+  "name": "The Fileroom",
+  "handle": "@fileroomdocs",
+  "manage_channel": false,
+  "description": "Set by hand in YouTube Studio (manage_channel is false), so the robot leaves the channel profile alone.",
+  "keywords": [],
+  "country": "IN",
+  "defaultLanguage": "en",
+  "videoLanguage": "en",
+  "playlists": {
+    "unsolved": {
+      "title": "Unsolved: Still Open",
+      "description": "Cases with no answer yet."
+    },
+    "heists": {
+      "title": "The Greatest Heists",
+      "description": "Robberies and vault jobs."
+    },
+    "cons": {
+      "title": "Cons and Frauds",
+      "description": "Scams and con artists."
+    },
+    "cracked": {
+      "title": "Cracked After Decades",
+      "description": "Old cases finally solved."
+    },
+    "escapes": {
+      "title": "Escapes and Disappearances",
+      "description": "Escapes and people who vanished."
+    },
+    "shorts": {
+      "title": "Case Files in 60 Seconds",
+      "description": "Every Fileroom Short."
+    }
+  },
+  "require_approval": true
+}

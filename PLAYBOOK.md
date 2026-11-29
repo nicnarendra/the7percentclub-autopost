@@ -5,6 +5,7 @@ This repo makes and posts faceless, hand-drawn stickman finance videos for two Y
 | Channel key | Channel | Audience | Daily output | Queue folder | Plan |
 |---|---|---|---|---|---|
 | `in` | The 7% Club (@the.7percentclub) | India, English | 2 Shorts: 08:30 and 19:30 IST | `queue/` | `plans/india.csv` |
+| `fr` | The Fileroom (@fileroomdocs) | Global, English true crime | Long-form Tue + Sat 20:30 IST, 1 Short daily 21:30 IST | `channels/fr/queue/` | Setup pack doc |
 | `us` | The Boring Rich Club (@boringrichclub) | USA | 1 long-form at 3 PM ET + 1 Short at 7 PM ET | `channels/us/queue/` | `plans/us.csv` |
 
 The posting robot (`.github/workflows/post.yml`) runs on GitHub's servers four times a day and uploads every queue item
@@ -144,3 +145,15 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
 - Touch `.github/workflows`, `scripts/` or secrets unless a run is broken and the fix is obvious. Then say exactly what changed.
 - Upload to YouTube or Meta directly, or change channel settings by hand.
 - Overwrite a queue item that has already been posted (`enqueue.py` refuses).
+
+## The Fileroom (`fr`)
+
+- Made with the documentary pipeline (not the stickman studio) and the documentary-retention-editing skill.
+- Every item needs the owner's approval (`require_approval`): set `"approved": true` in post.json only after he says yes.
+- Shorts: commit `video.mp4` in the queue folder as usual (under 100 MB).
+- Long episodes are over GitHub's 100 MB file limit: upload the mp4 as a release asset
+  (`gh release create fr-<slug> video.mp4 -R nicnarendra/the7percentclub-autopost`) and put its download URL in
+  post.json as `"video_url"`. Keep `thumbnail.png` and `captions.srt` in the folder.
+- post.json youtube block: `categoryId` "27", `playlist` one of unsolved/heists/cons/cracked/escapes/shorts,
+  `"synthetic": false` (illustrations, not realistic AI people).
+- Related video on Shorts has no API: set it in Studio by hand.

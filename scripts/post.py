@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Auto-poster for The 7% Club (CHANNEL=in) and The Boring Rich Club (CHANNEL=us).
+"""Auto-poster for The 7% Club (CHANNEL=in), The Boring Rich Club (CHANNEL=us) and The Fileroom (CHANNEL=fr).
 
 Posts every queue item whose publish_at has passed to YouTube (Shorts),
 Facebook (Reel) and Instagram (Reel). Each platform's result is written back
@@ -25,6 +25,9 @@ CHANNELS = {
     "us": {"name": "The Boring Rich Club", "queue": "channels/us/queue", "config": "channels/us/channel.json",
            "playlists": "channels/us/playlists.json", "token_env": "YT_REFRESH_TOKEN_US",
            "handle": "@boringrichclub", "channel_id": "UCsWQ7_HX6iB1s2cHB2RD-sA"},
+    "fr": {"name": "The Fileroom", "queue": "channels/fr/queue", "config": "channels/fr/channel.json",
+           "playlists": "channels/fr/playlists.json", "token_env": "YT_REFRESH_TOKEN_FR",
+           "handle": "@fileroomdocs", "channel_id": "UCw0qaVuxQqs5WBroO-HN1Aw"},
 }
 CH_KEY = os.environ.get("CHANNEL", "in").strip().lower() or "in"
 CH = CHANNELS[CH_KEY]
@@ -90,8 +93,10 @@ def post_youtube(item, video):
     meta = {
         "snippet": {"title": yt["title"][:100], "description": yt["description"],
                     "tags": yt.get("tags", []), "categoryId": yt.get("categoryId", "27")},
-        "status": {"privacyStatus": yt.get("privacy", "public"), "selfDeclaredMadeForKids": False},
+        "status": {"privacyStatus": yt.get("privacy", "public"), "selfDeclaredMadeForKids": False,
+                   "containsSyntheticMedia": bool(yt.get("synthetic", False))},
     }
+    video = fetch_video(item, video)
     size = video.stat().st_size
     r = requests.post(
         "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
@@ -115,6 +120,23 @@ def post_youtube(item, video):
     if thumb.exists():
         out["thumbnail"] = set_thumbnail(tok, vid, thumb)
     return out
+
+
+def fetch_video(item, video):
+    """Long videos are too big for git (100 MB limit), so they live as GitHub release assets.
+    post.json then has "video_url"; download it next to post.json before uploading."""
+    if video.exists() or not item.get("video_url"):
+        return video
+    video = video.with_name("video.download.mp4")  # git-ignored, so the results commit never includes it
+    if video.exists():
+        return video
+    log(f"   downloading {item['video_url']}")
+    with requests.get(item["video_url"], stream=True, timeout=600) as r:
+        r.raise_for_status()
+        with open(video, "wb") as f:
+            for chunk in r.iter_content(1 << 20):
+                f.write(chunk)
+    return video
 
 
 def set_thumbnail(tok, vid, path):

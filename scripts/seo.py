@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""YouTube SEO upkeep (CHANNEL=in: The 7% Club, CHANNEL=us: The Boring Rich Club).
+"""YouTube SEO upkeep (CHANNEL=in: The 7% Club, CHANNEL=us: The Boring Rich Club, CHANNEL=fr: The Fileroom).
 
 - Applies the channel description, keywords, country and language from config/channel.json
 - Creates the playlists in config/channel.json if they don't exist (ids saved to config/playlists.json)
@@ -33,6 +33,8 @@ def scopes(tok):
 
 
 def apply_channel(tok):
+    if CFG.get("manage_channel") is False:
+        log("Channel profile is managed by hand in Studio; skipped"); return
     ch = call("GET", "channels", tok, params={"part": "brandingSettings", "mine": "true"})["items"][0]
     b = ch["brandingSettings"]
     b.setdefault("channel", {})
