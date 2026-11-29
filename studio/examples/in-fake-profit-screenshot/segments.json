@@ -1,52 +1,62 @@
 [
  {
-  "text": "Ek din mein ₹5 lakh profit? Ye screenshot dhyan se dekho.",
+  "text": "Ek din mein ₹5 lakh profit? Ye screenshot fake bhi ho sakta hai.",
   "start": 0.0,
-  "end": 3.839
+  "end": 4.38
  },
  {
-  "text": "Group mein roz aise photos aate hain, aur neeche 100 log likhte hain, sir ji, thank you!",
-  "start": 4.059,
-  "end": 9.473
+  "text": "Group mein roz aisi photos aati hain. Neeche 100 log likhte hain, thank you sir!",
+  "start": 4.6,
+  "end": 9.445
  },
  {
-  "text": "Par screenshot edit karne mein bas 10 seconds lagte hain.",
-  "start": 9.693,
-  "end": 12.89
+  "text": "Par ye number badalne mein, sirf 10 second lagte hain.",
+  "start": 9.665,
+  "end": 13.31
  },
  {
-  "text": "SEBI ne October 2026 mein warning di: kai WhatsApp groups mein members khud operators ke saath milke fake profit claims daalte hain.",
-  "start": 13.11,
-  "end": 22.072
+  "text": "SEBI ne bhi is par warning di hai.",
+  "start": 13.53,
+  "end": 15.665
  },
  {
-  "text": "Ise astroturfing kehte hain: nakli bheed, taaki aapko bharosa ho jaaye.",
-  "start": 22.291,
-  "end": 26.715
+  "text": "Aise groups mein kai log, khud group walon ke aadmi hote hain. Wahi fake profit post karte hain.",
+  "start": 15.885,
+  "end": 23.156
  },
  {
-  "text": "Phir aata hai paid group, ya koi naya trading app, jahan paise transfer karne ko bola jaata hai.",
-  "start": 26.935,
-  "end": 32.533
+  "text": "Plan simple hai: nakli bheed dikhao, aur aapka bharosa jeeto.",
+  "start": 23.376,
+  "end": 27.066
  },
  {
-  "text": "Red flags yaad rakho: guaranteed return, sirf profit wale screenshots, aur jaldi karo ka pressure.",
-  "start": 32.753,
-  "end": 38.953
+  "text": "Phir bolenge: paid group join karo, ya naye app mein paise daalo.",
+  "start": 27.286,
+  "end": 32.13
  },
  {
-  "text": "SEBI ki website pe registration check karo, aur paise bhejne se pehle SEBI Check pe UPI ID verify karo.",
-  "start": 39.173,
-  "end": 46.063
+  "text": "Guaranteed return, sirf profit, aur jaldi karo ka pressure. Ye teeno red flags hain.",
+  "start": 32.35,
+  "end": 38.809
  },
  {
-  "text": "Jo sirf profit dikhaye, us pe sabse pehle shak karo.",
-  "start": 46.283,
-  "end": 49.487
+  "text": "Paise bhejne se pehle, SEBI ki website par registration check karo.",
+  "start": 39.029,
+  "end": 43.481
+ },
+ {
+  "text": "Aur UPI ID mein @valid likha hai ya nahi, ye SEBI Check par dekho.",
+  "start": 43.701,
+  "end": 49.021
+ },
+ {
+  "text": "Jo sirf profit dikhaye, usse sabse pehle bacho.",
+  "start": 49.241,
+  "end": 52.281
  },
  {
   "text": "Follow karo The 7% Club!",
-  "start": 49.707,
-  "end": 52.408
+  "start": 52.501,
+  "end": 54.701
  }
 ]
