@@ -1,0 +1,37 @@
+[
+ {
+  "text": "₹12.75 lakh salary, aur tax? Zero. Haan, zero.",
+  "start": 0.0,
+  "end": 5.171
+ },
+ {
+  "text": "Pehle ₹75,000 standard deduction. Taxable bacha ₹12 lakh.",
+  "start": 5.391,
+  "end": 9.423
+ },
+ {
+  "text": "Slab se tax banta hai ₹60,000.",
+  "start": 9.643,
+  "end": 12.459
+ },
+ {
+  "text": "Ab Section 87A ka ₹60,000 rebate. Tax khatam.",
+  "start": 12.679,
+  "end": 16.165
+ },
+ {
+  "text": "Par yeh sirf new regime mein. Old regime mein yeh rebate itna bada nahi.",
+  "start": 16.385,
+  "end": 22.483
+ },
+ {
+  "text": "Aap kaunse regime mein ho? New ya old? Comment karo.",
+  "start": 22.703,
+  "end": 25.957
+ },
+ {
+  "text": "Aur haan, ₹12.75 lakh salary pe tax... phir se zero.",
+  "start": 26.177,
+  "end": 30.742
+ }
+]

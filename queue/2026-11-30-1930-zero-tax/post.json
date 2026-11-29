@@ -1,0 +1,29 @@
+{
+  "day": 0,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-11-30T19:30:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹12.75 Lakh Salary, ₹0 Tax? Asli Hisaab #Shorts",
+    "description": "₹12.75 lakh salary pe tax ZERO? Haan, new tax regime mein (FY 2025-26). Pura hisaab 30 second mein: standard deduction, slab tax, aur Section 87A rebate.\n\nIs video ka hisaab (new regime, FY 2025-26, salaried):\n• Salary ₹12,75,000 − standard deduction ₹75,000 = taxable ₹12,00,000\n• Slab: ₹0–4 lakh 0%, ₹4–8 lakh 5% (₹20,000), ₹8–12 lakh 10% (₹40,000) = ₹60,000\n• Section 87A rebate ₹60,000 → tax ₹0\n• Old regime mein 87A rebate sirf ₹12,500 tak (₹5 lakh income tak)\nSources: ClearTax (new tax regime FAQ), Business Standard (zero tax up to ₹12 lakh)\n\nAap kaunse regime mein ho: new ya old? 👇\n\n📌 Sirf educational content. Tax advice nahi. Apni situation ke liye CA se baat karo.\n\n#incometax #newtaxregime #taxsaving #salary #personalfinance",
+    "tags": [
+      "income tax",
+      "new tax regime",
+      "12 lakh tax free",
+      "87A rebate",
+      "tax saving",
+      "salary"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": null
+  },
+  "caption": "₹12.75 lakh salary. Tax? ₹0. 🤯\n\nHisaab (new regime, FY 2025-26):\n• ₹12,75,000 − ₹75,000 standard deduction = ₹12,00,000\n• Slab tax = ₹60,000\n• Section 87A rebate = −₹60,000\n• Final tax = ₹0\n\nOld regime mein yeh rebate sirf ₹12,500 tak.\n\nAap kaunse regime mein ho: NEW ya OLD? 👇\n\n📌 Sirf educational content. Tax advice nahi.\n\n#incometax #newtaxregime #taxsaving #salary #personalfinance #the7percentclub",
+  "voice": "sarvam bulbul:v3 kabir",
+  "theme": "chalkboard"
+}

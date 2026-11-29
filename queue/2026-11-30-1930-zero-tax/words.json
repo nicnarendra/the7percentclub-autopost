@@ -1,0 +1,322 @@
+[
+{
+"text": "₹12.75",
+"start": 0.0,
+"end": 0.602
+},
+{
+"text": "lakh",
+"start": 0.655,
+"end": 1.257
+},
+{
+"text": "salary,",
+"start": 1.31,
+"end": 2.113
+},
+{
+"text": "aur",
+"start": 2.183,
+"end": 2.613
+},
+{
+"text": "tax?",
+"start": 2.65,
+"end": 3.08
+},
+{
+"text": "Zero.",
+"start": 3.117,
+"end": 3.817
+},
+{
+"text": "Haan,",
+"start": 3.878,
+"end": 4.441
+},
+{
+"text": "zero.",
+"start": 4.49,
+"end": 5.117
+},
+{
+"text": "Pehle",
+"start": 5.391,
+"end": 5.824
+},
+{
+"text": "₹75,000",
+"start": 5.862,
+"end": 6.295
+},
+{
+"text": "standard",
+"start": 6.333,
+"end": 6.952
+},
+{
+"text": "deduction.",
+"start": 7.006,
+"end": 7.687
+},
+{
+"text": "Taxable",
+"start": 7.746,
+"end": 8.28
+},
+{
+"text": "bacha",
+"start": 8.327,
+"end": 8.742
+},
+{
+"text": "₹12",
+"start": 8.778,
+"end": 9.015
+},
+{
+"text": "lakh.",
+"start": 9.036,
+"end": 9.392
+},
+{
+"text": "Slab",
+"start": 9.643,
+"end": 10.1
+},
+{
+"text": "se",
+"start": 10.14,
+"end": 10.445
+},
+{
+"text": "tax",
+"start": 10.471,
+"end": 10.852
+},
+{
+"text": "banta",
+"start": 10.885,
+"end": 11.419
+},
+{
+"text": "hai",
+"start": 11.465,
+"end": 11.846
+},
+{
+"text": "₹60,000.",
+"start": 11.879,
+"end": 12.413
+},
+{
+"text": "Ab",
+"start": 12.679,
+"end": 12.939
+},
+{
+"text": "Section",
+"start": 12.962,
+"end": 13.547
+},
+{
+"text": "87A",
+"start": 13.598,
+"end": 13.923
+},
+{
+"text": "ka",
+"start": 13.952,
+"end": 14.212
+},
+{
+"text": "₹60,000",
+"start": 14.235,
+"end": 14.69
+},
+{
+"text": "rebate.",
+"start": 14.73,
+"end": 15.25
+},
+{
+"text": "Tax",
+"start": 15.295,
+"end": 15.603
+},
+{
+"text": "khatam.",
+"start": 15.63,
+"end": 16.122
+},
+{
+"text": "Par",
+"start": 16.385,
+"end": 16.676
+},
+{
+"text": "yeh",
+"start": 16.702,
+"end": 16.993
+},
+{
+"text": "sirf",
+"start": 17.019,
+"end": 17.368
+},
+{
+"text": "new",
+"start": 17.399,
+"end": 17.69
+},
+{
+"text": "regime",
+"start": 17.715,
+"end": 18.182
+},
+{
+"text": "mein.",
+"start": 18.222,
+"end": 18.572
+},
+{
+"text": "Old",
+"start": 18.602,
+"end": 18.959
+},
+{
+"text": "regime",
+"start": 18.99,
+"end": 19.562
+},
+{
+"text": "mein",
+"start": 19.611,
+"end": 20.04
+},
+{
+"text": "yeh",
+"start": 20.077,
+"end": 20.434
+},
+{
+"text": "rebate",
+"start": 20.465,
+"end": 21.036
+},
+{
+"text": "itna",
+"start": 21.086,
+"end": 21.514
+},
+{
+"text": "bada",
+"start": 21.552,
+"end": 21.98
+},
+{
+"text": "nahi.",
+"start": 22.017,
+"end": 22.446
+},
+{
+"text": "Aap",
+"start": 22.703,
+"end": 22.914
+},
+{
+"text": "kaunse",
+"start": 22.933,
+"end": 23.271
+},
+{
+"text": "regime",
+"start": 23.3,
+"end": 23.638
+},
+{
+"text": "mein",
+"start": 23.667,
+"end": 23.921
+},
+{
+"text": "ho?",
+"start": 23.943,
+"end": 24.112
+},
+{
+"text": "New",
+"start": 24.127,
+"end": 24.448
+},
+{
+"text": "ya",
+"start": 24.476,
+"end": 24.734
+},
+{
+"text": "old?",
+"start": 24.756,
+"end": 25.078
+},
+{
+"text": "Comment",
+"start": 25.106,
+"end": 25.576
+},
+{
+"text": "karo.",
+"start": 25.617,
+"end": 25.93
+},
+{
+"text": "Aur",
+"start": 26.177,
+"end": 26.408
+},
+{
+"text": "haan,",
+"start": 26.428,
+"end": 26.704
+},
+{
+"text": "₹12.75",
+"start": 26.728,
+"end": 27.308
+},
+{
+"text": "lakh",
+"start": 27.358,
+"end": 27.938
+},
+{
+"text": "salary",
+"start": 27.988,
+"end": 28.761
+},
+{
+"text": "pe",
+"start": 28.828,
+"end": 29.214
+},
+{
+"text": "tax...",
+"start": 29.248,
+"end": 29.73
+},
+{
+"text": "phir",
+"start": 29.772,
+"end": 30.107
+},
+{
+"text": "se",
+"start": 30.136,
+"end": 30.359
+},
+{
+"text": "zero.",
+"start": 30.378,
+"end": 30.713
+}
+]

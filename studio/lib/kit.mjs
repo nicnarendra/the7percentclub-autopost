@@ -8,7 +8,8 @@ import { createRequire } from 'module';
 import { spawn } from 'child_process';
 import fs from 'fs';
 
-export async function kit(sceneUrl, { lead = 0.3, tail = 1.8 } = {}) {
+// opts.bg(ctx, R): custom background (themes); opts.cap: caption style {c, num, stroke, y, size}
+export async function kit(sceneUrl, { lead = 0.3, tail = 1.8, bg = null, cap = {} } = {}) {
   const require = createRequire(new URL('../package.json', import.meta.url));
   const { createCanvas } = require('@napi-rs/canvas');
   const R = await import('./draw.mjs');
@@ -22,7 +23,7 @@ export async function kit(sceneUrl, { lead = 0.3, tail = 1.8 } = {}) {
   const END = SEG[SEG.length - 1].end + tail;
   const CUES = (() => { const cues = []; let cur = [];
     const flush = () => { if (cur.length) { cues.push({ start: cur[0].start, end: cur[cur.length - 1].end, text: cur.map(w => w.text).join(' ') }); cur = []; } };
-    for (const w of WORDS) { cur.push(w); const tt = cur.map(x => x.text).join(' '); if (/[.?!:,]$/.test(w.text) || tt.length > 22) flush(); }
+    for (const w of WORDS) { cur.push(w); const tt = cur.map(x => x.text).join(' '); if (/[.?!:,]$/.test(w.text) || cur.length >= 3 || tt.length > 20) flush(); }
     flush(); cues.forEach((c, i) => { const nx = cues[i + 1]; c.end = Math.min(nx ? nx.start - 0.02 : c.end + 0.8, c.end + 0.6); }); return cues; })();
   const dir = new URL('./', sceneUrl).pathname;
 
@@ -30,7 +31,7 @@ export async function kit(sceneUrl, { lead = 0.3, tail = 1.8 } = {}) {
     const { text, paper, pop, ramp, ss, lerp, clamp } = R;
     const last = SEG.length - 1, GREEN = '#2f9a5a', GREY = '#9aa0a6';
     function drawFrame(ctx, t) {
-      paper(ctx);
+      if (bg) bg(ctx, R, t); else paper(ctx);
       let idx = 0; for (let i = 0; i < SCENES.length; i++) if (t >= SCENES[i][0]) idx = i;
       const [t0, fn] = SCENES[idx]; const k = idx ? ss((t - t0) / 0.18) : 1;
       ctx.save(); ctx.globalAlpha = k; ctx.translate(0, (1 - k) * 30); fn(ctx, t); ctx.restore();
@@ -38,7 +39,21 @@ export async function kit(sceneUrl, { lead = 0.3, tail = 1.8 } = {}) {
       if (end && t > E(last) - 1.2) { const kk = pop(t, E(last) - 1.2, 0.4); text(ctx, end, 540, 1420, { size: 70, c: GREEN, alpha: clamp(kk * 2), scale: lerp(0.7, 1, kk) }); }
       if (disclaimer && t > E(last) + 0.3) text(ctx, disclaimer, 540, 1490, { size: 40, c: GREY, weight: 'normal', alpha: ramp(t, E(last) + 0.3, 0.3) });
       const c = CUES.find(c => t >= c.start - 0.05 && t <= c.end);
-      if (c) text(ctx, c.text, 540, 1565, { size: 76, c: '#2b2b2b', weight: 'bold' });
+      if (c) { // 3-word captions, quick pop, numbers in gold
+        const C = { c: '#2b2b2b', num: '#d99a00', stroke: null, y: 1565, size: 78, ...cap };
+        const kp = Math.min(1, (t - c.start + 0.05) / 0.12), sc = 0.85 + 0.15 * ss(Math.max(0, kp));
+        const ws = c.text.split(' '), gap = R.textWidth(ctx, ' ', C.size), wd = ws.map(w => R.textWidth(ctx, w, C.size));
+        const tot = wd.reduce((a, b) => a + b, 0) + gap * (ws.length - 1);
+        ctx.save(); ctx.translate(540, C.y); ctx.scale(sc, sc);
+        let x = -tot / 2;
+        for (let i = 0; i < ws.length; i++) {
+          const isNum = /[0-9₹%]/.test(ws[i]);
+          if (C.stroke) { ctx.font = `bold ${C.size}px Hand`; ctx.lineWidth = 10; ctx.lineJoin = 'round'; ctx.strokeStyle = C.stroke; ctx.textAlign = 'left'; ctx.strokeText(ws[i], x, 0); }
+          text(ctx, ws[i], x, 0, { size: C.size, c: isNum ? C.num : C.c, align: 'left' });
+          x += wd[i] + gap;
+        }
+        ctx.restore();
+      }
     }
     const canvas = createCanvas(W, H); const ctx = canvas.getContext('2d');
     const args = process.argv.slice(2);
