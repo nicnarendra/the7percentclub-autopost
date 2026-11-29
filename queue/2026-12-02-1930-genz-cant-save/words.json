@@ -1,0 +1,587 @@
+[
+{
+"text": "Mummy",
+"start": 0.0,
+"end": 0.35
+},
+{
+"text": "papa",
+"start": 0.38,
+"end": 0.681
+},
+{
+"text": "se",
+"start": 0.707,
+"end": 0.907
+},
+{
+"text": "zyada",
+"start": 0.924,
+"end": 1.274
+},
+{
+"text": "kamaate",
+"start": 1.305,
+"end": 1.755
+},
+{
+"text": "ho,",
+"start": 1.794,
+"end": 1.994
+},
+{
+"text": "phir",
+"start": 2.011,
+"end": 2.388
+},
+{
+"text": "bhi",
+"start": 2.421,
+"end": 2.735
+},
+{
+"text": "month",
+"start": 2.762,
+"end": 3.202
+},
+{
+"text": "end",
+"start": 3.24,
+"end": 3.555
+},
+{
+"text": "pe",
+"start": 3.582,
+"end": 3.833
+},
+{
+"text": "account",
+"start": 3.855,
+"end": 4.421
+},
+{
+"text": "zero?",
+"start": 4.47,
+"end": 4.847
+},
+{
+"text": "Tum",
+"start": 4.879,
+"end": 5.109
+},
+{
+"text": "akele",
+"start": 5.129,
+"end": 5.451
+},
+{
+"text": "nahi",
+"start": 5.479,
+"end": 5.754
+},
+{
+"text": "ho.",
+"start": 5.778,
+"end": 5.962
+},
+{
+"text": "Problem",
+"start": 6.198,
+"end": 6.608
+},
+{
+"text": "salary",
+"start": 6.644,
+"end": 7.009
+},
+{
+"text": "nahi",
+"start": 7.04,
+"end": 7.314
+},
+{
+"text": "hai.",
+"start": 7.338,
+"end": 7.566
+},
+{
+"text": "Problem",
+"start": 7.586,
+"end": 8.007
+},
+{
+"text": "hai",
+"start": 8.044,
+"end": 8.278
+},
+{
+"text": "10",
+"start": 8.299,
+"end": 8.486
+},
+{
+"text": "minute",
+"start": 8.502,
+"end": 8.877
+},
+{
+"text": "delivery.",
+"start": 8.91,
+"end": 9.378
+},
+{
+"text": "UPI",
+"start": 9.639,
+"end": 9.972
+},
+{
+"text": "pe",
+"start": 10.001,
+"end": 10.267
+},
+{
+"text": "tap,",
+"start": 10.29,
+"end": 10.623
+},
+{
+"text": "tap,",
+"start": 10.652,
+"end": 11.041
+},
+{
+"text": "tap:",
+"start": 11.075,
+"end": 11.57
+},
+{
+"text": "paisa",
+"start": 11.613,
+"end": 12.021
+},
+{
+"text": "jaata",
+"start": 12.056,
+"end": 12.465
+},
+{
+"text": "dikhta",
+"start": 12.5,
+"end": 12.967
+},
+{
+"text": "hi",
+"start": 13.007,
+"end": 13.24
+},
+{
+"text": "nahi.",
+"start": 13.261,
+"end": 13.611
+},
+{
+"text": "Ek",
+"start": 13.861,
+"end": 14.128
+},
+{
+"text": "coffee,",
+"start": 14.151,
+"end": 14.685
+},
+{
+"text": "ek",
+"start": 14.732,
+"end": 15.067
+},
+{
+"text": "delivery,",
+"start": 15.096,
+"end": 15.934
+},
+{
+"text": "ek",
+"start": 16.007,
+"end": 16.287
+},
+{
+"text": "chhota",
+"start": 16.312,
+"end": 16.874
+},
+{
+"text": "sa",
+"start": 16.923,
+"end": 17.203
+},
+{
+"text": "order.",
+"start": 17.228,
+"end": 17.719
+},
+{
+"text": "Roz",
+"start": 17.762,
+"end": 18.214
+},
+{
+"text": "ke",
+"start": 18.253,
+"end": 18.615
+},
+{
+"text": "bas",
+"start": 18.646,
+"end": 19.098
+},
+{
+"text": "₹200.",
+"start": 19.137,
+"end": 19.589
+},
+{
+"text": "Mahine",
+"start": 19.848,
+"end": 20.403
+},
+{
+"text": "ke",
+"start": 20.452,
+"end": 20.729
+},
+{
+"text": "₹6,000,",
+"start": 20.754,
+"end": 21.17
+},
+{
+"text": "saal",
+"start": 21.206,
+"end": 21.734
+},
+{
+"text": "ke",
+"start": 21.78,
+"end": 22.131
+},
+{
+"text": "₹72,000.",
+"start": 22.162,
+"end": 22.777
+},
+{
+"text": "Yahi",
+"start": 23.051,
+"end": 23.406
+},
+{
+"text": "₹6,000",
+"start": 23.437,
+"end": 23.792
+},
+{
+"text": "ka",
+"start": 23.823,
+"end": 24.06
+},
+{
+"text": "monthly",
+"start": 24.08,
+"end": 24.613
+},
+{
+"text": "SIP,",
+"start": 24.66,
+"end": 24.956
+},
+{
+"text": "12%",
+"start": 24.981,
+"end": 25.232
+},
+{
+"text": "per",
+"start": 25.254,
+"end": 25.567
+},
+{
+"text": "year",
+"start": 25.594,
+"end": 25.97
+},
+{
+"text": "maan",
+"start": 26.003,
+"end": 26.379
+},
+{
+"text": "ke,",
+"start": 26.412,
+"end": 26.662
+},
+{
+"text": "10",
+"start": 26.684,
+"end": 26.865
+},
+{
+"text": "saal",
+"start": 26.88,
+"end": 27.151
+},
+{
+"text": "mein",
+"start": 27.175,
+"end": 27.446
+},
+{
+"text": "kareeb",
+"start": 27.469,
+"end": 27.831
+},
+{
+"text": "₹14",
+"start": 27.862,
+"end": 28.043
+},
+{
+"text": "lakh",
+"start": 28.058,
+"end": 28.329
+},
+{
+"text": "ban",
+"start": 28.353,
+"end": 28.578
+},
+{
+"text": "sakta",
+"start": 28.598,
+"end": 28.914
+},
+{
+"text": "hai.",
+"start": 28.942,
+"end": 29.167
+},
+{
+"text": "Aur",
+"start": 29.407,
+"end": 29.655
+},
+{
+"text": "upar",
+"start": 29.677,
+"end": 29.974
+},
+{
+"text": "se",
+"start": 30.0,
+"end": 30.198
+},
+{
+"text": "lifestyle",
+"start": 30.216,
+"end": 30.761
+},
+{
+"text": "inflation:",
+"start": 30.809,
+"end": 31.354
+},
+{
+"text": "salary",
+"start": 31.402,
+"end": 32.015
+},
+{
+"text": "badhi,",
+"start": 32.068,
+"end": 32.605
+},
+{
+"text": "toh",
+"start": 32.652,
+"end": 32.831
+},
+{
+"text": "kharche",
+"start": 32.846,
+"end": 33.169
+},
+{
+"text": "bhi",
+"start": 33.197,
+"end": 33.376
+},
+{
+"text": "utne",
+"start": 33.392,
+"end": 33.607
+},
+{
+"text": "hi",
+"start": 33.626,
+"end": 33.769
+},
+{
+"text": "badh",
+"start": 33.781,
+"end": 33.997
+},
+{
+"text": "gaye.",
+"start": 34.015,
+"end": 34.23
+},
+{
+"text": "Fix",
+"start": 34.469,
+"end": 34.74
+},
+{
+"text": "simple",
+"start": 34.764,
+"end": 35.198
+},
+{
+"text": "hai:",
+"start": 35.236,
+"end": 35.508
+},
+{
+"text": "salary",
+"start": 35.531,
+"end": 36.153
+},
+{
+"text": "aate",
+"start": 36.207,
+"end": 36.673
+},
+{
+"text": "hi",
+"start": 36.713,
+"end": 37.024
+},
+{
+"text": "pehle",
+"start": 37.051,
+"end": 37.595
+},
+{
+"text": "SIP,",
+"start": 37.642,
+"end": 38.031
+},
+{
+"text": "auto",
+"start": 38.064,
+"end": 38.334
+},
+{
+"text": "debit",
+"start": 38.358,
+"end": 38.673
+},
+{
+"text": "pe.",
+"start": 38.7,
+"end": 38.88
+},
+{
+"text": "Jo",
+"start": 38.896,
+"end": 39.292
+},
+{
+"text": "bache,",
+"start": 39.327,
+"end": 40.02
+},
+{
+"text": "wo",
+"start": 40.081,
+"end": 40.257
+},
+{
+"text": "kharch",
+"start": 40.272,
+"end": 40.624
+},
+{
+"text": "karo.",
+"start": 40.654,
+"end": 40.918
+},
+{
+"text": "Pay",
+"start": 41.161,
+"end": 41.385
+},
+{
+"text": "yourself",
+"start": 41.405,
+"end": 41.853
+},
+{
+"text": "first.",
+"start": 41.892,
+"end": 42.206
+},
+{
+"text": "Sabse",
+"start": 42.233,
+"end": 42.629
+},
+{
+"text": "pehle",
+"start": 42.664,
+"end": 43.06
+},
+{
+"text": "khud",
+"start": 43.094,
+"end": 43.433
+},
+{
+"text": "ko",
+"start": 43.463,
+"end": 43.689
+},
+{
+"text": "pay",
+"start": 43.709,
+"end": 43.992
+},
+{
+"text": "karo.",
+"start": 44.016,
+"end": 44.355
+},
+{
+"text": "Follow",
+"start": 44.605,
+"end": 45.225
+},
+{
+"text": "karo",
+"start": 45.278,
+"end": 45.743
+},
+{
+"text": "The",
+"start": 45.784,
+"end": 46.171
+},
+{
+"text": "7%",
+"start": 46.204,
+"end": 46.437
+},
+{
+"text": "Club!",
+"start": 46.457,
+"end": 46.922
+}
+]

@@ -1,0 +1,30 @@
+{
+  "day": 8,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-02T19:30:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Gen Z Paisa Kyun Nahi Bacha Paata? Simple Fix #Shorts",
+    "description": "Gen Z zyada kamata hai, phir bhi saving zero kyun? 10 minute delivery, UPI pe invisible kharcha aur lifestyle inflation, aur iska simple fix: pay yourself first, salary aate hi pehle SIP.\n\nIs video ke numbers (illustration, apne kharche se calculate karo):\n• ₹200 roz = ₹6,000 mahina = ₹72,000 saal\n• ₹6,000 monthly SIP, 12%/saal MAAN KE (guaranteed nahi), 10 saal: ~₹13.9 lakh (jama kiye ₹7.2 lakh; monthly compounding, month ke shuru mein investment)\n• Market returns upar-neeche hote hain; 12% sirf example hai.\nSource: compounding maths (standard SIP future value formula)\n\nAapka sabse bada \"chhota kharcha\" kaunsa hai? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#genz #savingmoney #sip #personalfinancehindi #moneytips",
+    "tags": [
+      "gen z saving",
+      "paise kaise bachaye",
+      "pay yourself first",
+      "sip kaise shuru kare",
+      "lifestyle inflation",
+      "money tips hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-traps"
+  },
+  "caption": "Mummy papa se zyada kamaate ho, phir bhi month end pe account zero? 😅\n\n• 10 minute delivery + UPI tap tap tap = paisa jaata dikhta hi nahi\n• ₹200 roz = ₹6,000 mahina = ₹72,000 saal\n• Wahi ₹6,000 ka SIP, 12%/saal maan ke (guaranteed nahi), 10 saal mein ~₹14 lakh\n• Fix: salary aate hi pehle SIP (auto debit), jo bache wo kharch karo\n\nPay yourself first. Aapka sabse bada chhota kharcha kaunsa hai? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#genz #savings #sip #personalfinance #moneytips #investingindia #the7percentclub",
+  "language": "hi",
+  "voice": "sarvam bulbul:v3 kabir"
+}
