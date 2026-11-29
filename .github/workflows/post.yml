@@ -10,7 +10,8 @@ on:
     # India 13:00 IST Instagram carousel (07:30 UTC)
     - cron: "30,40,50 7 * * *"
     - cron: "*/10 8 * * *"
-    # India 19:30 IST Short (14:00 UTC)
+    # India 19:00 IST Short (13:30 UTC): every 10 min 19:00-21:20 IST
+    - cron: "30,40,50 13 * * *"
     - cron: "*/10 14-15 * * *"
     # US 3 PM ET long-form (20:00 UTC)
     - cron: "*/10 20-21 * * *"
