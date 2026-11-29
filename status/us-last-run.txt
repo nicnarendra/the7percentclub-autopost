@@ -1,10 +1,10 @@
-mode=post channel=us at 2026-11-28T20:09:28Z
+mode=post channel=us at 2026-11-29T00:03:31Z
 Channel: The Boring Rich Club (us)
-== 2026-11-28-1500-lifestyle-creep: due 2026-11-28T15:00:00-05:00, posting to youtube
-   youtube: OK https://youtube.com/watch?v=BqnUYXPTCLE
-2026-11-28-1500-lifestyle-creep: title/description/tags updated
-2026-11-28-1500-lifestyle-creep: English captions uploaded
-2026-11-28-1500-lifestyle-creep: added to playlist 'Money Mistakes That Keep You Broke'
-2026-11-28-1500-lifestyle-creep: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 2, videos 6, views 911
+== 2026-11-28-1900-short-lifestyle-creep: due 2026-11-28T19:00:00-05:00, posting to youtube
+   youtube: OK https://youtube.com/shorts/VvToIG0KthA
+2026-11-28-1900-short-lifestyle-creep: title/description/tags updated
+2026-11-28-1900-short-lifestyle-creep: English captions uploaded
+2026-11-28-1900-short-lifestyle-creep: added to playlist 'Money Mistakes That Keep You Broke'
+2026-11-28-1900-short-lifestyle-creep: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 2, videos 7, views 911
 Analytics saved to status/analytics-us.json: 4 videos with data

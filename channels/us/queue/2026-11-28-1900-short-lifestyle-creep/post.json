@@ -20,5 +20,19 @@
     "privacy": "public",
     "playlist": "money-mistakes"
   },
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "VvToIG0KthA",
+      "url": "https://youtube.com/shorts/VvToIG0KthA",
+      "privacy": "public",
+      "posted_at": "2026-11-29T05:33:33.385203+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes",
+        "comment": true
+      }
+    }
+  }
 }
