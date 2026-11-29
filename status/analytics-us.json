@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:03:37.022935+00:00",
+ "generated_at": "2026-11-29T21:25:59.180744+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,20 +7,20 @@
    "2026-11-29"
   ],
   "channel": {
-   "viewCount": "911",
-   "subscriberCount": "2",
+   "viewCount": "2274",
+   "subscriberCount": "4",
    "hiddenSubscriberCount": false,
-   "videoCount": "7"
+   "videoCount": "8"
   },
   "videos": [
    {
     "video": "Z7XTPkqhdO8",
-    "views": 322,
-    "estimatedMinutesWatched": 64,
+    "views": 369,
+    "estimatedMinutesWatched": 74,
     "averageViewDuration": 26,
-    "averageViewPercentage": 70.48,
+    "averageViewPercentage": 70.86,
     "subscribersGained": 0,
-    "likes": 6,
+    "likes": 7,
     "comments": 2,
     "shares": 0,
     "title": "Are You Actually Behind? What the Typical American Has #Shorts",
@@ -29,9 +29,24 @@
     "publish_at": "2026-11-26T19:00:00-05:00"
    },
    {
+    "video": "0IvmkH6LG2E",
+    "views": 276,
+    "estimatedMinutesWatched": 44,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 45.97,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0,
+    "title": "How Much House Can You Really Afford? #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-27T19:00:00-05:00"
+   },
+   {
     "video": "YH2SlorNmJY",
-    "views": 252,
-    "estimatedMinutesWatched": 39,
+    "views": 258,
+    "estimatedMinutesWatched": 40,
     "averageViewDuration": 18,
     "averageViewPercentage": 46.87,
     "subscribersGained": 0,
@@ -45,10 +60,10 @@
    },
    {
     "video": "9t64sSYmMOg",
-    "views": 3,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 130,
-    "averageViewPercentage": 37.45,
+    "views": 5,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 91,
+    "averageViewPercentage": 26.150000000000002,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -59,11 +74,26 @@
     "publish_at": "2026-11-25T15:00:00-05:00"
    },
    {
+    "video": "Q5nNQ5tdafo",
+    "views": 3,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 41,
+    "averageViewPercentage": 10.88,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "How Much House Can You Really Afford? ($60K, $100K, $150K)",
+    "format": "long",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
     "video": "JVgEUH2Jd70",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
+    "views": 2,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 107,
+    "averageViewPercentage": 30.659999999999997,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -77,26 +107,26 @@
   "traffic_sources": [
    [
     "SHORTS",
-    543
+    864
    ],
    [
     "YT_OTHER_PAGE",
-    24
-   ],
-   [
-    "YT_SEARCH",
-    4
-   ],
-   [
-    "YT_CHANNEL",
-    3
+    30
    ],
    [
     "RELATED_VIDEO",
-    2
+    7
    ],
    [
-    "PLAYLIST",
+    "YT_SEARCH",
+    5
+   ],
+   [
+    "SUBSCRIBER",
+    1
+   ],
+   [
+    "YT_CHANNEL",
     1
    ],
    [
@@ -192,7 +222,7 @@
    "format": "long",
    "title": "Roth IRA vs 401(k): Which Should You Fund First?",
    "publish_at": "2026-11-29T15:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "Zdw4nS8B1sI",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "retirement"
@@ -246,6 +276,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "debt"
+  },
+  {
+   "dir": "2026-12-02-1500-fix-finances-90-days",
+   "format": "long",
+   "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
+   "publish_at": "2026-12-02T15:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "start-here"
+  },
+  {
+   "dir": "2026-12-02-1900-short-90-days",
+   "format": "short",
+   "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
+   "publish_at": "2026-12-02T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "start-here"
   }
  ]
 }

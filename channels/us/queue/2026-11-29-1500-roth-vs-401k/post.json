@@ -26,5 +26,20 @@
     "privacy": "public",
     "playlist": "retirement"
   },
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "Zdw4nS8B1sI",
+      "url": "https://youtube.com/watch?v=Zdw4nS8B1sI",
+      "privacy": "public",
+      "thumbnail": "set",
+      "posted_at": "2026-11-30T02:55:56.142412+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "retirement",
+        "comment": true
+      }
+    }
+  }
 }
