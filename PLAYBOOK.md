@@ -40,6 +40,12 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
     - Prefer the everyday word over formal Hindi: "करीब" not "लगभग", "परसेंट" not "प्रतिशत", "जज करो" not "आँकिए".
     - Speak numbers as words.
     - Run `python studio/tts.py <dir> --lang hi --speed 1.12 --gap 0.28` (voice hm_omega).
+  - **Kabir voice (Sarvam, current India voice, see `studio/kabir_voice.py`):** owner feedback 29 Nov 2026, the voice must be easy to follow:
+    - Short sentences: one idea each, about 12 words max. Split long lines instead of packing facts in.
+    - Everyday Hindi over rare English jargon ("नकली भीड़" not "astroturfing", "group वालों के आदमी" not "operators", "post" not "claims"). Keep English only for words people really say (profit, SIP, loss, group, app, screenshot).
+    - Don't speak long dates or fiddly numbers; put them on screen ("SEBI ने भी warning दी है" + "22 Oct 2026" as text).
+    - Pace 1.05 (kabir_voice.py default). A Short may run up to ~57 s if clarity needs it.
+    - After the voice arrives, run `python studio/kabir_voice.py check <work-dir> <slug>` and read every line's "heard" text. Rewrite any line flagged UNCLEAR or where a key word (Hindi or English) is garbled, delete voice-jobs/<slug>/voice.wav and timing.json, and request again before building scenes.
   - **Captions (`display.json`):** one entry per line of lines.json, the same sentence in **Roman Hinglish** with digits and ₹ ("₹5,000 ka monthly SIP, ₹50 lakh ban sakta hai."). tts.py takes caption words and timings from it, so `at(i, 'word')` cues use the Roman words.
   - **On-screen text and carousels:** Roman Hinglish only, **no Devanagari** ("GROWTH LATE DIKHTI HAI", "12% per year maan kar"). Render normally (no STUDIO_LANG), so the Caveat hand font is used.
   - **Examples:** `studio/examples/in-hi-sip/` (lines, display, scene, carousel.json) and `studio/examples/in-hi-revenge/`.

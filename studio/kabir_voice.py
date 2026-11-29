@@ -4,11 +4,18 @@ Step 1:  python studio/kabir_voice.py request <work-dir> <slug>
          -> writes voice-jobs/<slug>/lines.json from <work-dir>/voice_lines.json. Commit + push it; the
             "Hinglish voice (Sarvam Kabir)" GitHub workflow voices it in ~1-2 min and pushes voice.wav + timing.json.
 Step 2:  git pull until voice-jobs/<slug>/voice.wav exists (poll every 30 s, give up after 15 min).
-Step 3:  python studio/kabir_voice.py apply <work-dir> <slug>
+Step 3:  python studio/kabir_voice.py check <work-dir> <slug>
+         -> speech-recognition check (faster-whisper small): prints what each line actually sounds like and flags
+            unclear lines. Rewrite flagged lines in simpler words, delete voice-jobs/<slug>/voice.wav + timing.json,
+            and request again before rendering.
+Step 4:  python studio/kabir_voice.py apply <work-dir> <slug>
          -> copies voice.wav into <work-dir>, writes segments.json + words.json from display.json (captions),
             snapping caption phrases to the pauses in the voice.
 voice_lines.json: one sentence per line, Devanagari Hindi with English words in English letters, numbers written as
 spoken ("three point seven five percent", "एक लाख रुपये"), last line "Follow करो The Seven Percent Club!".
+Script rules (owner feedback, 29 Nov 2026): short sentences (one idea, max ~12 words; split long ones), everyday Hindi
+instead of rare English jargon ("नकली भीड़" not "astroturfing", "group वालों के आदमी" not "operators"), avoid long
+dates/numbers in the voice (say "SEBI ने भी warning दी है", put the date on screen), only common English words.
 display.json: same sentences in Roman Hinglish with digits and ₹ (what the captions show). Same number of lines."""
 import json, os, re, shutil, sys
 import numpy as np, soundfile as sf
@@ -18,8 +25,28 @@ if mode == "request":
     lines = json.load(open(f"{W}/voice_lines.json", encoding="utf-8")); disp = json.load(open(f"{W}/display.json", encoding="utf-8"))
     assert len(lines) == len(disp), "voice_lines.json and display.json need the same number of lines"
     os.makedirs(J, exist_ok=True)
-    json.dump({"speaker": "kabir", "pace": 1.1, "lines": lines}, open(f"{J}/lines.json", "w"), ensure_ascii=False, indent=1)
+    json.dump({"speaker": "kabir", "pace": 1.05, "lines": lines}, open(f"{J}/lines.json", "w"), ensure_ascii=False, indent=1)
     print("wrote", J + "/lines.json  -> git add -f, commit, push, then poll for voice.wav"); sys.exit(0)
+if mode == "check":
+    import difflib, unicodedata
+    from math import gcd
+    from scipy.signal import resample_poly
+    from faster_whisper import WhisperModel
+    lines = json.load(open(f"{J}/lines.json", encoding="utf-8"))["lines"]; tim = json.load(open(f"{J}/timing.json"))
+    x, sr = sf.read(f"{J}/voice.wav"); x = x.mean(1) if x.ndim > 1 else x
+    g = gcd(sr, 16000); x = resample_poly(x, 16000 // g, sr // g).astype(np.float32)
+    m = WhisperModel("small", device="cpu", compute_type="int8")
+    deva = lambda s: "".join(c for c in unicodedata.normalize("NFC", s) if "\u0900" <= c <= "\u097f" and c not in "\u093c\u0901\u0902")
+    bad = []
+    for k, (ln, t) in enumerate(zip(lines, tim)):
+        seg = x[int(t["start"] * 16000): int(t["end"] * 16000) + 1600]
+        heard = "".join(z.text for z in m.transcribe(seg, language="hi")[0]).strip()
+        sw = [deva(w) for w in re.split(r"[\s,.?!:।]+", ln) if deva(w)]; hw = [deva(w) for w in heard.split() if deva(w)]
+        hit = sum(1 for w in sw if any(difflib.SequenceMatcher(None, w, h).ratio() >= 0.6 for h in hw))
+        r = hit / len(sw) if len(sw) >= 3 else 1.0  # share of the Hindi words that came through
+        flag = r < 0.7; bad += [k] if flag else []
+        print(f"{'UNCLEAR' if flag else 'ok     '} {k:2d} {r:.2f}\n   script: {ln}\n   heard:  {heard}")
+    print("unclear lines:", bad or "none", "(English words come back in Devanagari; judge by ear-sense, not exact spelling)"); sys.exit(0)
 tim = json.load(open(f"{J}/timing.json")); disp = json.load(open(f"{W}/display.json", encoding="utf-8"))
 assert len(tim) == len(disp)
 shutil.copy(f"{J}/voice.wav", f"{W}/voice.wav"); x, sr = sf.read(f"{W}/voice.wav")
