@@ -265,6 +265,23 @@ def main():
     log(f"Channel: {CH['name']} ({CH_KEY})")
     if not QUEUE.exists():
         log("Queue folder empty"); return
+    # Early-start mode: GitHub often starts scheduled runs late, so runs start early and wait here
+    # until the next approved post is due, then post on the minute.
+    wait_min = int(os.environ.get("WAIT_FOR_SLOT_MIN", "0") or 0)
+    if wait_min and not dry:
+        soon = []
+        for d in QUEUE.iterdir():
+            pj = d / "post.json"
+            if not pj.exists(): continue
+            it = json.loads(pj.read_text()); due = dt.datetime.fromisoformat(it["publish_at"])
+            res = it.get("results", {})
+            if it.get("hold") or (CFG_APPROVAL and not it.get("approved")): continue
+            if not [p for p in it.get("platforms", PLATFORMS) if not res.get(p, {}).get("id")]: continue
+            if now < due <= now + dt.timedelta(minutes=wait_min): soon.append(due)
+        if soon:
+            target = min(soon); secs = (target - now).total_seconds() - 5
+            log(f"Early start: waiting {secs/60:.1f} min to post at {target.isoformat()}")
+            time.sleep(max(0, secs)); now = dt.datetime.now(IST)
     for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
         pj = d / "post.json"
         if not pj.exists():
