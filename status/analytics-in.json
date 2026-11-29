@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-11-28T14:26:54.913340+00:00",
+ "generated_at": "2026-11-29T04:11:45.787379+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-10-31",
-   "2026-11-28"
+   "2026-11-01",
+   "2026-11-29"
   ],
   "channel": {
-   "viewCount": "205",
+   "viewCount": "299",
    "subscriberCount": "1",
    "hiddenSubscriberCount": false,
-   "videoCount": "8"
+   "videoCount": "9"
   },
   "videos": [
    {
     "video": "MySh2kVoCZM",
-    "views": 19,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 61.03000000000001,
+    "views": 112,
+    "estimatedMinutesWatched": 17,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 50.66,
     "subscribersGained": 1,
-    "likes": 1,
+    "likes": 3,
     "comments": 1,
     "shares": 0,
     "title": "93% of F&O Traders Lose Money: SEBI Study Explained #Shorts",
@@ -30,10 +30,10 @@
    },
    {
     "video": "jE_brQQ6bo8",
-    "views": 10,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 30.81,
+    "views": 52,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 43.1,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -45,10 +45,10 @@
    },
    {
     "video": "O_-YWOlgSxU",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
+    "views": 21,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 54.59,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -57,23 +57,57 @@
     "format": "short",
     "playlist": "options-basics",
     "publish_at": "2026-11-26T08:30:00+05:30"
+   },
+   {
+    "video": "pTaT5miPq5k",
+    "views": 5,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 78.58,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹500 SIP se Crorepati? Sach Jaano (Step-up Trick) #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-11-26T19:30:00+05:30"
+   },
+   {
+    "video": "o_2GKI1PA9k",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Loss Ke Baad Bada Trade? Revenge Trading Account Kha Jaata Hai #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-27T09:14:18+05:30"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    21
+    166
    ],
    [
     "YT_SEARCH",
-    3
+    11
    ],
    [
     "YT_CHANNEL",
-    2
+    8
    ],
    [
     "YT_OTHER_PAGE",
+    4
+   ],
+   [
+    "EXT_URL",
     2
    ],
    [
@@ -258,6 +292,21 @@
     "media_product_type": "REELS",
     "timestamp": "2026-11-28T14:26:45+0000",
     "insights": {
+     "reach": 142,
+     "views": 148,
+     "saved": 0,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-11-29-0830-candlesticks",
+    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
+    "id": "17894861046458176",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-11-29T04:11:35+0000",
+    "insights": {
      "reach": 0,
      "views": 0,
      "saved": 0,
@@ -269,7 +318,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 0,
-   "media_count": 12
+   "media_count": 13
   }
  },
  "queue": [
@@ -398,9 +447,9 @@
    "format": "short",
    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
    "publish_at": "2026-11-29T08:30:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "NQ3SbPlTn8g",
+   "instagram_id": "17894861046458176",
+   "facebook_id": "1856157552085634",
    "playlist": "trading-psychology"
   },
   {
