@@ -1,12 +1,6 @@
-mode=post channel=in at 2026-11-29T04:10:41Z
+mode=post channel=in at 2026-11-29T07:57:19Z
 Channel: The 7% Club (in)
-== 2026-11-29-0830-candlesticks: due 2026-11-29T08:30:00+05:30, posting to youtube, facebook, instagram (LATE by 71 min)
-   youtube: OK https://youtube.com/shorts/NQ3SbPlTn8g
-   facebook: OK https://www.facebook.com/reel/1856157552085634
-   instagram: OK https://www.instagram.com/reel/DgT8NBuqDlg/
-2026-11-29-0830-candlesticks: title/description/tags updated
-2026-11-29-0830-candlesticks: English captions uploaded
-2026-11-29-0830-candlesticks: added to playlist 'Trading Psychology: Why 93% Lose'
-2026-11-29-0830-candlesticks: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/in-avatar.jpg; subscribers 1, videos 9, views 299
+== 2026-11-29-1300-carousel-telegram-tips: due 2026-11-29T13:00:00+05:30, posting to instagram_carousel (LATE by 27 min)
+   instagram_carousel: OK https://www.instagram.com/p/DgUWJzgjVgD/
+Profile picture saved to status/in-avatar.jpg; subscribers 2, videos 9, views 299
 Analytics saved to status/analytics-in.json: 5 videos with data
