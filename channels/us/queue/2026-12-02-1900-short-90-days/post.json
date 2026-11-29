@@ -1,0 +1,24 @@
+{
+  "day": 8,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-02T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
+    "description": "3 money moves to make this week: find the leaks in your spending, start a $1,000 emergency cushion, and automate your savings and bills. Week one of a simple 90-day plan to fix your finances.\n\n• 63% of U.S. adults would cover a surprise $400 expense with cash or its equivalent (Federal Reserve, Economic Well-Being of U.S. Households in 2025, May 2026)\n• Subscription amounts on screen are examples.\n\nFull guide on the channel: \"Fix Your Finances in 90 Days: A Step-by-Step Plan\".\n\n📌 Educational content only, not financial advice.\n\n#personalfinance #moneytips #budgeting",
+    "tags": [
+      "personal finance",
+      "emergency fund",
+      "budgeting",
+      "money tips",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "start-here"
+  },
+  "question": "Which step are you starting today: leaks, cushion, debt, or the 401(k) match?"
+}
