@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-11-29T13:35:34.648665+00:00",
+ "generated_at": "2026-11-30T07:56:53.049960+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-01",
-   "2026-11-29"
+   "2026-11-02",
+   "2026-11-30"
   ],
   "channel": {
-   "viewCount": "299",
-   "subscriberCount": "2",
+   "viewCount": "656",
+   "subscriberCount": "5",
    "hiddenSubscriberCount": false,
    "videoCount": "10"
   },
   "videos": [
    {
     "video": "MySh2kVoCZM",
-    "views": 112,
+    "views": 113,
     "estimatedMinutesWatched": 17,
     "averageViewDuration": 22,
-    "averageViewPercentage": 50.66,
+    "averageViewPercentage": 50.62,
     "subscribersGained": 1,
     "likes": 3,
     "comments": 1,
@@ -30,10 +30,10 @@
    },
    {
     "video": "jE_brQQ6bo8",
-    "views": 52,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 43.1,
+    "views": 62,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 45.84,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -45,10 +45,10 @@
    },
    {
     "video": "O_-YWOlgSxU",
-    "views": 21,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 54.59,
+    "views": 28,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 57.9,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -60,10 +60,10 @@
    },
    {
     "video": "pTaT5miPq5k",
-    "views": 5,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 36,
-    "averageViewPercentage": 78.58,
+    "views": 7,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 59.93999999999999,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -75,40 +75,70 @@
    },
    {
     "video": "o_2GKI1PA9k",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
+    "views": 5,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 63.519999999999996,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "title": "Loss Ke Baad Bada Trade? Revenge Trading Account Kha Jaata Hai #Shorts",
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-11-27T09:14:18+05:30"
+   },
+   {
+    "video": "dnXtKPymzTw",
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 53,
+    "averageViewPercentage": 96.36,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
+    "format": "short",
+    "playlist": "scams",
+    "publish_at": "2026-11-28T08:30:00+05:30"
+   },
+   {
+    "video": "nKWz_rqt6Pw",
+    "views": 2,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 50,
+    "averageViewPercentage": 95.08,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Credit Card Ka 'Minimum Due': Sabse Mehenga Button #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-11-27T19:30:00+05:30"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    166
+    180
    ],
    [
     "YT_SEARCH",
-    11
-   ],
-   [
-    "YT_CHANNEL",
-    8
+    23
    ],
    [
     "YT_OTHER_PAGE",
     4
    ],
    [
-    "EXT_URL",
+    "YT_CHANNEL",
     2
+   ],
+   [
+    "EXT_URL",
+    1
    ],
    [
     "NO_LINK_OTHER",
@@ -337,6 +367,21 @@
     "media_product_type": "REELS",
     "timestamp": "2026-11-29T13:35:24+0000",
     "insights": {
+     "reach": 111,
+     "views": 118,
+     "saved": 0,
+     "shares": 2
+    }
+   },
+   {
+    "dir": "2026-11-30-1300-carousel-two-loans",
+    "title": "2 loan. ₹1 lakh extra. Pehle kaun sa chukayein? 🤔\n\nCredit card: kai issuers ~3.7",
+    "id": "18112609126915854",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "FEED",
+    "timestamp": "2026-11-30T07:56:45+0000",
+    "insights": {
      "reach": 0,
      "views": 0,
      "saved": 0,
@@ -348,7 +393,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 0,
-   "media_count": 15
+   "media_count": 21
   }
  },
  "queue": [
@@ -508,7 +553,7 @@
    "title": "2 loan. ₹1 lakh extra. Pehle kaun sa chukayein? 🤔\n\nCredit card: kai issuers ~3.7",
    "publish_at": "2026-11-30T13:00:00+05:30",
    "youtube_id": null,
-   "instagram_id": null,
+   "instagram_id": "18112609126915854",
    "facebook_id": null,
    "playlist": null
   },
