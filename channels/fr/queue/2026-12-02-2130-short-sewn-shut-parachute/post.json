@@ -1,0 +1,28 @@
+{
+  "day": 2,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-02T21:30:00+05:30",
+  "platforms": [
+    "youtube"
+  ],
+  "approved": false,
+  "youtube": {
+    "title": "D.B. Cooper's parachute could never open #shorts",
+    "description": "In 1971, D.B. Cooper demanded four parachutes. One of them was a training dummy, sewn shut, and he jumped with it. Here's why the FBI thinks that matters.\n\nFull documentary: https://youtu.be/eud_W7ovaYo\n\nSource: FBI, \"D.B. Cooper Redux\" (2007) and the FBI's D.B. Cooper case files.\nSome scenes are illustrations.\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#shorts #DBCooper #TrueCrime #TheFileroom",
+    "tags": [
+      "db cooper",
+      "d.b. cooper",
+      "db cooper parachute",
+      "unsolved mystery",
+      "true crime",
+      "fbi cold case",
+      "the fileroom"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "shorts",
+    "synthetic": false
+  },
+  "comment": "Case file question: Cooper jumped with a reserve that could never open. Did he survive? 🪂 Full documentary: https://youtu.be/eud_W7ovaYo"
+}
