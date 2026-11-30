@@ -1,0 +1,31 @@
+{
+  "day": 9,
+  "slot": "long",
+  "format": "long",
+  "publish_at": "2026-12-03T15:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
+    "description": "How much do Americans actually have saved for retirement at your age? Using the Federal Reserve's newest data (2025 Survey of Consumer Finances), here are median retirement savings by age, median vs average, who has an account at all, Fidelity's savings target by age, and how to catch up with the 2026 401(k) and IRA limits.\n\nChapters\n0:00 Intro\n0:24 The real number\n0:44 Who has one\n1:22 Median by age\n2:06 Average vs median\n2:40 The target\n3:30 How to catch up\n4:33 What it can grow to\n5:01 Where you stand\n5:28 Recap\n\nNumbers in this video\n• Median retirement account balance, families with an account: about $106,000 (Federal Reserve, 2025 Survey of Consumer Finances)\n• Families with any retirement account: 54.9% (under 35: 48.8% · 35–44: 59.6% · 45–54: 63.0% · 55–64: 63.1% · 65–74: 49.0% · 75+: 44.6%)\n• Median balance by age (families with an account): under 35 ≈ $21,000 · 35–44 ≈ $61,200 · 45–54 ≈ $133,000 · 55–64 ≈ $239,000 · 65–74 ≈ $257,000 · 75+ ≈ $257,000\n• Average (mean) balance: under 35 ≈ $48,400 · 55–64 ≈ $670,200\n• Savings target rule of thumb (Fidelity): 1x salary by 30, 3x by 40, 6x by 50, 8x by 60, 10x by 67 (assumes saving 15% of pay from age 25 and retiring at 67)\n• 2026 IRS limits: 401(k) $24,500 · age 50+ catch-up $8,000 · ages 60–63 catch-up $11,250 · IRA $7,500\n• The growth illustration ($500 or $1,000 a month from 40 to 67) assumes 7% a year and is not guaranteed.\n\nWatch next: If I Had to Start Investing From $0 in 2026.\n\nAre you ahead of the median for your age, or catching up? Tell me in the comments.\n\n📌 Educational content only, not financial advice.\n\n#retirement #401k #personalfinance",
+    "tags": [
+      "retirement savings by age",
+      "am i behind on retirement",
+      "average 401k balance by age",
+      "median retirement savings",
+      "how much should i have saved for retirement",
+      "survey of consumer finances",
+      "federal reserve data",
+      "401k catch up contributions",
+      "2026 401k limit",
+      "fidelity retirement savings by age",
+      "personal finance",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "retirement"
+  },
+  "question": "Are you ahead of the median for your age, or catching up?"
+}

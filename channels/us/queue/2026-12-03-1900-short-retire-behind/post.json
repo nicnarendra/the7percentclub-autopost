@@ -1,0 +1,25 @@
+{
+  "day": 9,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-03T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
+    "description": "Are you behind on retirement? Median retirement savings by age for American families with a retirement account, from the Federal Reserve's 2025 Survey of Consumer Finances.\n\n• Under 35 ≈ $21,000 · 35–44 ≈ $61,200 · 45–54 ≈ $133,000 · 55–64 ≈ $239,000 (median, families with an account)\n• About 45% of families have no retirement account at all (Federal Reserve, 2025 SCF)\n\nFull breakdown by age, plus how to catch up, on the channel: \"Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)\".\n\n📌 Educational content only, not financial advice.\n\n#retirement #401k #personalfinance",
+    "tags": [
+      "retirement savings by age",
+      "am i behind on retirement",
+      "401k by age",
+      "median retirement savings",
+      "personal finance",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "retirement"
+  },
+  "question": "What's your age group, and are you above or below the median?"
+}
