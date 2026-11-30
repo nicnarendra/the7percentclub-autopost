@@ -1,0 +1,402 @@
+[
+{
+"text": "₹12",
+"start": 0.0,
+"end": 0.379
+},
+{
+"text": "lakh",
+"start": 0.411,
+"end": 0.979
+},
+{
+"text": "CTC.",
+"start": 1.029,
+"end": 1.503
+},
+{
+"text": "Matlab",
+"start": 1.544,
+"end": 2.074
+},
+{
+"text": "har",
+"start": 2.12,
+"end": 2.451
+},
+{
+"text": "mahine",
+"start": 2.48,
+"end": 3.01
+},
+{
+"text": "₹1",
+"start": 3.056,
+"end": 3.255
+},
+{
+"text": "lakh?",
+"start": 3.272,
+"end": 3.669
+},
+{
+"text": "Bilkul",
+"start": 3.704,
+"end": 4.284
+},
+{
+"text": "nahi!",
+"start": 4.335,
+"end": 4.77
+},
+{
+"text": "Naye",
+"start": 5.013,
+"end": 5.309
+},
+{
+"text": "labour",
+"start": 5.335,
+"end": 5.73
+},
+{
+"text": "code",
+"start": 5.764,
+"end": 6.06
+},
+{
+"text": "mein",
+"start": 6.086,
+"end": 6.381
+},
+{
+"text": "basic",
+"start": 6.407,
+"end": 6.753
+},
+{
+"text": "kam",
+"start": 6.783,
+"end": 7.03
+},
+{
+"text": "se",
+"start": 7.051,
+"end": 7.249
+},
+{
+"text": "kam",
+"start": 7.265,
+"end": 7.512
+},
+{
+"text": "aadha.",
+"start": 7.534,
+"end": 7.879
+},
+{
+"text": "Yaani",
+"start": 7.909,
+"end": 8.48
+},
+{
+"text": "₹50,000.",
+"start": 8.53,
+"end": 9.102
+},
+{
+"text": "Company",
+"start": 9.357,
+"end": 9.882
+},
+{
+"text": "ka",
+"start": 9.928,
+"end": 10.162
+},
+{
+"text": "PF,",
+"start": 10.182,
+"end": 10.416
+},
+{
+"text": "₹6,000.",
+"start": 10.436,
+"end": 11.283
+},
+{
+"text": "Yeh",
+"start": 11.357,
+"end": 11.611
+},
+{
+"text": "CTC",
+"start": 11.634,
+"end": 11.888
+},
+{
+"text": "ke",
+"start": 11.91,
+"end": 12.114
+},
+{
+"text": "andar",
+"start": 12.132,
+"end": 12.487
+},
+{
+"text": "hi",
+"start": 12.519,
+"end": 12.721
+},
+{
+"text": "hai.",
+"start": 12.739,
+"end": 12.993
+},
+{
+"text": "Gratuity,",
+"start": 13.221,
+"end": 13.924
+},
+{
+"text": "kareeb",
+"start": 13.986,
+"end": 14.626
+},
+{
+"text": "₹2,400.",
+"start": 14.682,
+"end": 15.163
+},
+{
+"text": "Yeh",
+"start": 15.205,
+"end": 15.473
+},
+{
+"text": "milegi",
+"start": 15.496,
+"end": 15.926
+},
+{
+"text": "5",
+"start": 15.964,
+"end": 16.125
+},
+{
+"text": "saal",
+"start": 16.138,
+"end": 16.461
+},
+{
+"text": "baad.",
+"start": 16.489,
+"end": 16.811
+},
+{
+"text": "Phir",
+"start": 17.045,
+"end": 17.356
+},
+{
+"text": "aapka",
+"start": 17.383,
+"end": 17.747
+},
+{
+"text": "apna",
+"start": 17.779,
+"end": 18.09
+},
+{
+"text": "PF,",
+"start": 18.117,
+"end": 18.324
+},
+{
+"text": "aur",
+"start": 18.343,
+"end": 18.815
+},
+{
+"text": "₹6,000.",
+"start": 18.856,
+"end": 19.422
+},
+{
+"text": "Professional",
+"start": 19.678,
+"end": 20.469
+},
+{
+"text": "tax,",
+"start": 20.538,
+"end": 20.821
+},
+{
+"text": "₹200.",
+"start": 20.846,
+"end": 21.294
+},
+{
+"text": "Income",
+"start": 21.334,
+"end": 21.916
+},
+{
+"text": "tax?",
+"start": 21.966,
+"end": 22.33
+},
+{
+"text": "New",
+"start": 22.361,
+"end": 22.654
+},
+{
+"text": "regime",
+"start": 22.68,
+"end": 23.15
+},
+{
+"text": "mein",
+"start": 23.191,
+"end": 23.543
+},
+{
+"text": "zero.",
+"start": 23.573,
+"end": 23.925
+},
+{
+"text": "Haath",
+"start": 24.162,
+"end": 24.611
+},
+{
+"text": "mein",
+"start": 24.65,
+"end": 25.035
+},
+{
+"text": "aaye",
+"start": 25.068,
+"end": 25.453
+},
+{
+"text": "kareeb",
+"start": 25.487,
+"end": 26.0
+},
+{
+"text": "₹85,400.",
+"start": 26.045,
+"end": 26.493
+},
+{
+"text": "Par",
+"start": 26.738,
+"end": 26.959
+},
+{
+"text": "ghabrao",
+"start": 26.979,
+"end": 27.375
+},
+{
+"text": "mat.",
+"start": 27.409,
+"end": 27.63
+},
+{
+"text": "₹12,000",
+"start": 27.65,
+"end": 28.12
+},
+{
+"text": "toh",
+"start": 28.161,
+"end": 28.496
+},
+{
+"text": "aapke",
+"start": 28.526,
+"end": 28.996
+},
+{
+"text": "hi",
+"start": 29.037,
+"end": 29.307
+},
+{
+"text": "PF",
+"start": 29.33,
+"end": 29.598
+},
+{
+"text": "mein",
+"start": 29.621,
+"end": 30.025
+},
+{
+"text": "jama",
+"start": 30.06,
+"end": 30.464
+},
+{
+"text": "hue.",
+"start": 30.498,
+"end": 30.835
+},
+{
+"text": "Aapki",
+"start": 31.069,
+"end": 31.436
+},
+{
+"text": "CTC",
+"start": 31.468,
+"end": 31.731
+},
+{
+"text": "aur",
+"start": 31.753,
+"end": 32.015
+},
+{
+"text": "in-hand",
+"start": 32.038,
+"end": 32.458
+},
+{
+"text": "mein",
+"start": 32.494,
+"end": 32.809
+},
+{
+"text": "kitna",
+"start": 32.836,
+"end": 33.204
+},
+{
+"text": "gap",
+"start": 33.236,
+"end": 33.497
+},
+{
+"text": "hai?",
+"start": 33.521,
+"end": 33.782
+},
+{
+"text": "Comment",
+"start": 33.806,
+"end": 34.224
+},
+{
+"text": "karo.",
+"start": 34.26,
+"end": 34.539
+}
+]

@@ -1,0 +1,18 @@
+₹12 lakh CTC matlab ₹1 lakh mahina? Nahi! Naye labour code ke baad salary slip ka pura hisaab: company PF, gratuity, aapka PF, professional tax aur in-hand salary.
+
+Is video ka hisaab (example, ₹1,00,000/mahina CTC):
+• Naye labour codes: basic (wages) kam se kam 50% of CTC → basic ₹50,000
+• Company ka PF 12% of basic = ₹6,000 (CTC ke andar)
+• Gratuity = basic × 15/26 ÷ 12 ≈ ₹2,404/mahina (4.81% of basic; 5 saal service ke baad milti hai)
+• Aapka PF 12% of basic = ₹6,000
+• Professional tax ≈ ₹200 (state ke hisaab se, max ₹2,500/saal)
+• Income tax: new regime FY 2026-27 mein ₹0 (taxable income ₹12 lakh tak 87A rebate + ₹75,000 standard deduction)
+• In-hand ≈ ₹85,400. ₹12,000/mahina aapke PF account mein jama.
+Assumption: PF poori basic pe kat raha hai. Kai companies PF wage ceiling pe kaatti hain, tab in-hand zyada hoga. Har company ka structure alag hota hai.
+Sources: EPFO (contribution rates), Business Today (new labour codes salary breakdown, Apr 2026; Budget 2026 tax slabs), Payment of Gratuity formula (15/26)
+
+Aapki CTC aur in-hand mein kitna gap hai? 👇
+
+📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.
+
+#salary #ctc #inhandsalary #labourcode #personalfinancehindi

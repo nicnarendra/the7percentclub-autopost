@@ -1,0 +1,30 @@
+{
+  "day": 8,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-02T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
+    "description": "₹12 lakh CTC matlab ₹1 lakh mahina? Nahi! Naye labour code ke baad salary slip ka pura hisaab: company PF, gratuity, aapka PF, professional tax aur in-hand salary.\n\nIs video ka hisaab (example, ₹1,00,000/mahina CTC):\n• Naye labour codes: basic (wages) kam se kam 50% of CTC → basic ₹50,000\n• Company ka PF 12% of basic = ₹6,000 (CTC ke andar)\n• Gratuity = basic × 15/26 ÷ 12 ≈ ₹2,404/mahina (4.81% of basic; 5 saal service ke baad milti hai)\n• Aapka PF 12% of basic = ₹6,000\n• Professional tax ≈ ₹200 (state ke hisaab se, max ₹2,500/saal)\n• Income tax: new regime FY 2026-27 mein ₹0 (taxable income ₹12 lakh tak 87A rebate + ₹75,000 standard deduction)\n• In-hand ≈ ₹85,400. ₹12,000/mahina aapke PF account mein jama.\nAssumption: PF poori basic pe kat raha hai. Kai companies PF wage ceiling pe kaatti hain, tab in-hand zyada hoga. Har company ka structure alag hota hai.\nSources: EPFO (contribution rates), Business Today (new labour codes salary breakdown, Apr 2026; Budget 2026 tax slabs), Payment of Gratuity formula (15/26)\n\nAapki CTC aur in-hand mein kitna gap hai? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#salary #ctc #inhandsalary #labourcode #personalfinancehindi",
+    "tags": [
+      "ctc vs in hand salary",
+      "in hand salary calculation",
+      "new labour code salary",
+      "pf gratuity salary",
+      "salary slip hindi",
+      "personal finance hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-traps"
+  },
+  "caption": "₹12 lakh CTC = ₹1 lakh mahina? Bilkul nahi 😅\n\n• Basic ab kam se kam 50% CTC: ₹50,000\n• Company PF ₹6,000 + gratuity ~₹2,400 (CTC ke andar)\n• Aapka PF ₹6,000 + professional tax ₹200\n• Income tax: new regime mein ₹0\n• In-hand ≈ ₹85,400 (example, PF poori basic pe)\n\nGhabrao mat: ₹12,000 har mahine aapke hi PF mein jaata hai. Aapki CTC aur in-hand mein kitna gap hai? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#salary #ctc #inhandsalary #labourcode #pf #personalfinance #the7percentclub",
+  "language": "hi",
+  "voice": "sarvam bulbul:v3 kabir"
+}
