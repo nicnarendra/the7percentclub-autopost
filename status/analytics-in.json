@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:56:53.049960+00:00",
+ "generated_at": "2026-11-30T14:14:01.747208+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "656",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "10"
+   "videoCount": "11"
   },
   "videos": [
    {
@@ -367,8 +367,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-11-29T13:35:24+0000",
     "insights": {
-     "reach": 111,
-     "views": 118,
+     "reach": 112,
+     "views": 120,
      "saved": 0,
      "shares": 2
     }
@@ -387,13 +387,28 @@
      "saved": 0,
      "shares": 0
     }
+   },
+   {
+    "dir": "2026-11-30-1900-two-loans",
+    "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
+    "id": "18182328865452863",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-11-30T14:13:45+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0
+    }
    }
   ],
   "notes": [],
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 0,
-   "media_count": 21
+   "media_count": 23
   }
  },
  "queue": [
@@ -572,9 +587,9 @@
    "format": "short",
    "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
    "publish_at": "2026-11-30T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "_owPjELZqVU",
+   "instagram_id": "18182328865452863",
+   "facebook_id": "1118267890979837",
    "playlist": "money-traps"
   },
   {
@@ -638,6 +653,16 @@
    "playlist": null
   },
   {
+   "dir": "2026-12-02-1900-ctc-in-hand",
+   "format": "short",
+   "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
+   "publish_at": "2026-12-02T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-traps"
+  },
+  {
    "dir": "2026-12-02-1900-genz-cant-save",
    "format": "short",
    "title": "Gen Z Paisa Kyun Nahi Bacha Paata? Simple Fix #Shorts",
@@ -656,6 +681,16 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": null
+  },
+  {
+   "dir": "2026-12-03-1900-room-rent-trap",
+   "format": "short",
+   "title": "₹5 Lakh Insurance, Phir Bhi ₹70,000 Jeb Se? Room Rent Trap #Shorts",
+   "publish_at": "2026-12-03T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-traps"
   }
  ]
 }

@@ -1,7 +1,14 @@
-mode=post channel=in at 2026-11-30T07:56:12Z
+mode=post channel=in at 2026-11-30T14:12:48Z
 Channel: The 7% Club (in)
-== 2026-11-30-1300-carousel-two-loans: due 2026-11-30T13:00:00+05:30, posting to instagram_carousel (LATE by 26 min)
-   instagram_carousel: OK https://www.instagram.com/p/DgW60sRjStR/
+== 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
+== 2026-11-30-1900-two-loans: due 2026-11-30T19:00:00+05:30, posting to youtube, facebook, instagram (LATE by 43 min)
+   youtube: OK https://youtube.com/shorts/_owPjELZqVU
+   facebook: OK https://www.facebook.com/reel/1118267890979837
+   instagram: OK https://www.instagram.com/reel/DgXl5sVujcT/
 Channel description, keywords, country and language updated
-Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 10, views 656
+2026-11-30-1900-two-loans: title/description/tags updated
+2026-11-30-1900-two-loans: English captions uploaded
+2026-11-30-1900-two-loans: added to playlist 'Money Traps: Credit Cards, EMIs & BNPL'
+2026-11-30-1900-two-loans: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 11, views 656
 Analytics saved to status/analytics-in.json: 7 videos with data
