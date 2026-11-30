@@ -33,5 +33,6 @@
       "description": "Every Fileroom Short."
     }
   },
-  "require_approval": true
+  "require_approval": true,
+  "schedule_ahead": true
 }

@@ -32,7 +32,13 @@ CHANNELS = {
 CH_KEY = os.environ.get("CHANNEL", "in").strip().lower() or "in"
 CH = CHANNELS[CH_KEY]
 QUEUE = ROOT / CH["queue"]
-CFG_APPROVAL = json.loads((ROOT / CH["config"]).read_text()).get("require_approval", False)
+_CFG = json.loads((ROOT / CH["config"]).read_text())
+CFG_APPROVAL = _CFG.get("require_approval", False)
+# Schedule-ahead channels upload as soon as a video is approved and let YouTube itself publish it
+# at publish_at (status.publishAt), so GitHub delays can never make a post late. The video is also
+# fully processed in HD by the time it goes live.
+SCHEDULE_AHEAD = _CFG.get("schedule_ahead", False)
+SCHEDULE_MIN_LEAD = dt.timedelta(minutes=20)
 GRAPH = "https://graph.facebook.com/" + os.environ.get("META_API_VERSION", "v22.0")
 RUPLOAD = "https://rupload.facebook.com"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -96,6 +102,10 @@ def post_youtube(item, video):
         "status": {"privacyStatus": yt.get("privacy", "public"), "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": bool(yt.get("synthetic", False))},
     }
+    sched = item.get("_schedule_at")
+    if sched:
+        meta["status"]["privacyStatus"] = "private"
+        meta["status"]["publishAt"] = sched
     video = fetch_video(item, video)
     size = video.stat().st_size
     r = requests.post(
@@ -116,6 +126,8 @@ def post_youtube(item, video):
     privacy = body.get("status", {}).get("privacyStatus")
     short = item.get("format", "short") == "short"
     out = {"id": vid, "url": f"https://youtube.com/{'shorts/' + vid if short else 'watch?v=' + vid}", "privacy": privacy}
+    if sched:
+        out["scheduled_for"] = item["publish_at"]
     thumb = video.parent / "thumbnail.png"
     if thumb.exists():
         out["thumbnail"] = set_thumbnail(tok, vid, thumb)
@@ -123,20 +135,28 @@ def post_youtube(item, video):
 
 
 def fetch_video(item, video):
-    """Long videos are too big for git (100 MB limit), so they live as GitHub release assets.
-    post.json then has "video_url"; download it next to post.json before uploading."""
-    if video.exists() or not item.get("video_url"):
+    """Long videos are over GitHub's 100 MB file limit, so production pushes them in parts to a side
+    branch (post.json: "video_branch" and "video_parts"). Download and join the parts before uploading.
+    The joined file is git-ignored; the side branch is deleted once the video is posted."""
+    if video.exists() or not item.get("video_branch"):
         return video
-    video = video.with_name("video.download.mp4")  # git-ignored, so the results commit never includes it
-    if video.exists():
-        return video
-    log(f"   downloading {item['video_url']}")
-    with requests.get(item["video_url"], stream=True, timeout=600) as r:
-        r.raise_for_status()
-        with open(video, "wb") as f:
-            for chunk in r.iter_content(1 << 20):
-                f.write(chunk)
-    return video
+    out = video.with_name("video.download.mp4")
+    if out.exists():
+        return out
+    repo = os.environ.get("GITHUB_REPOSITORY", "nicnarendra/the7percentclub-autopost")
+    tmp = out.with_suffix(".part")
+    with open(tmp, "wb") as f:
+        for part in item["video_parts"]:
+            url = f"https://raw.githubusercontent.com/{repo}/{item['video_branch']}/{part}"
+            log(f"   downloading {url}")
+            with requests.get(url, stream=True, timeout=600) as r:
+                r.raise_for_status()
+                for chunk in r.iter_content(1 << 20):
+                    f.write(chunk)
+    if item.get("video_bytes") and tmp.stat().st_size != item["video_bytes"]:
+        raise RuntimeError(f"joined video is {tmp.stat().st_size} bytes, expected {item['video_bytes']}")
+    tmp.rename(out)
+    return out
 
 
 def set_thumbnail(tok, vid, path):
@@ -258,6 +278,52 @@ def post_ig_carousel(item, video):
 PLATFORMS = {"youtube": post_youtube, "facebook": post_facebook, "instagram": post_instagram, "instagram_carousel": post_ig_carousel}
 
 
+def verify_live(now, dry):
+    """Safety net for schedule-ahead uploads: a few minutes after publish_at, confirm YouTube made
+    the video public. If it did not, make it public now. Returns how many videos needed action."""
+    acted = 0
+    tok = None
+    for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
+        pj = d / "post.json"
+        if not pj.exists(): continue
+        item = json.loads(pj.read_text())
+        yt = item.get("results", {}).get("youtube", {})
+        if not yt.get("id") or not yt.get("scheduled_for") or yt.get("live_confirmed"): continue
+        due = dt.datetime.fromisoformat(yt["scheduled_for"])
+        if now < due + dt.timedelta(minutes=2): continue
+        acted += 1
+        if dry:
+            log(f"== {d.name}: would confirm it went live"); continue
+        try:
+            tok = tok or yt_token()
+            r = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status", "id": yt["id"]},
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+            items = r.json().get("items", []) if r.status_code == 200 else []
+            if not items:
+                raise RuntimeError(f"video not found: {r.status_code} {r.text[:200]}")
+            st = items[0]["status"]
+            if st.get("privacyStatus") == "public":
+                yt["live_confirmed"] = dt.datetime.now(IST).isoformat(); yt["privacy"] = "public"
+                log(f"== {d.name}: live on time (YouTube scheduled publish worked)")
+            else:
+                body = {"id": yt["id"], "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                                                   "embeddable": st.get("embeddable", True),
+                                                   "publicStatsViewable": st.get("publicStatsViewable", True)}}
+                r2 = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},
+                                  headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=30)
+                if r2.status_code >= 300:
+                    raise RuntimeError(f"could not make it public: {r2.status_code} {r2.text[:300]}")
+                yt["live_confirmed"] = dt.datetime.now(IST).isoformat(); yt["privacy"] = "public"
+                yt["forced_public"] = True
+                log(f"== {d.name}: was still {st.get('privacyStatus')} after its time, made public now")
+            yt.pop("live_error", None)
+        except Exception as e:
+            yt["live_error"] = str(e)[:300]
+            log(f"== {d.name}: LIVE CHECK FAILED {e}")
+        pj.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
+    return acted
+
+
 def check():
     ok = True
     try:
@@ -299,6 +365,7 @@ def main():
             res = it.get("results", {})
             if it.get("hold") or (CFG_APPROVAL and not it.get("approved")): continue
             if not [p for p in it.get("platforms", PLATFORMS) if not res.get(p, {}).get("id")]: continue
+            if SCHEDULE_AHEAD and res.get("youtube", {}).get("id") is None and due - now >= SCHEDULE_MIN_LEAD: continue
             if now < due <= now + dt.timedelta(minutes=wait_min): soon.append(due)
         if soon:
             target = min(soon); secs = (target - now).total_seconds() - 5
@@ -312,14 +379,23 @@ def main():
         due = dt.datetime.fromisoformat(item["publish_at"])
         results = item.setdefault("results", {})
         todo = [p for p in item.get("platforms", PLATFORMS) if not results.get(p, {}).get("id")]
-        if due > now or not todo:
+        item.pop("_schedule_at", None)
+        if not todo:
             continue
+        if due > now:
+            # Schedule-ahead: upload now (once approved) and let YouTube publish at the exact minute.
+            if not (SCHEDULE_AHEAD and todo == ["youtube"] and due - now >= SCHEDULE_MIN_LEAD):
+                continue
+            item["_schedule_at"] = due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         if item.get("hold") or (CFG_APPROVAL and not item.get("approved")):
             log(f"== {d.name}: waiting for owner approval, skipped")
             continue
         attempted += 1
         late = (now - due).total_seconds() / 60
-        log(f"== {d.name}: due {due.isoformat()}, posting to {', '.join(todo)}" + (f" (LATE by {late:.0f} min)" if late > 20 else ""))
+        if item.get("_schedule_at"):
+            log(f"== {d.name}: uploading now, YouTube will publish it at {due.isoformat()}")
+        else:
+            log(f"== {d.name}: due {due.isoformat()}, posting to {', '.join(todo)}" + (f" (LATE by {late:.0f} min)" if late > 20 else ""))
         if dry:
             continue
         for p in todo:
@@ -330,7 +406,9 @@ def main():
                 failures += 1
                 results[p] = {"error": str(e)[:500], "failed_at": dt.datetime.now(IST).isoformat()}
                 log(f"   {p}: FAILED {e}")
-            pj.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
+            pj.write_text(json.dumps({k: v for k, v in item.items() if k != "_schedule_at"}, indent=2, ensure_ascii=False) + "\n")
+    if SCHEDULE_AHEAD:
+        attempted += verify_live(dt.datetime.now(IST), dry)
     if not attempted and not dry:
         sys.exit(3)  # nothing due (run.sh treats this as a quiet success)
     sys.exit(1 if failures else 0)

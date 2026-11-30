@@ -41,14 +41,13 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: autopost
-  cancel-in-progress: false
-
 jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 200
+    concurrency:
+      group: autopost
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -75,8 +74,33 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_US: ${{ secrets.YT_REFRESH_TOKEN_US }}
         run: bash scripts/run.sh "${{ github.event.inputs.mode || 'post' }}"
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "7club-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue config channels status
+          git diff --cached --quiet && exit 0
+          git commit -m "Record posting results"
+          # Another posting job may have pushed meanwhile: rebase and retry
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; sleep $((i*5)); done
+          exit 1
+
+  # The Fileroom runs as its own job so a long wait in the finance job can never hold it up.
+  post-fr:
+    if: ${{ github.event_name == 'schedule' || contains(fromJSON('["all","both","fr"]'), github.event.inputs.channel) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency:
+      group: autopost-fr
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
       - name: Post - The Fileroom (true crime)
-        if: ${{ always() && (github.event_name == 'schedule' || contains(fromJSON('["all","both","fr"]'), github.event.inputs.channel)) }}
         env:
           CHANNEL: fr
           WAIT_FOR_SLOT_MIN: ${{ github.event_name == 'schedule' && '70' || '0' }}
@@ -89,5 +113,17 @@ jobs:
         run: |
           git config user.name "7club-autopost"
           git config user.email "actions@users.noreply.github.com"
-          git add queue config channels status
-          git diff --cached --quiet || (git commit -m "Record posting results" && git push)
+          # Delete the side branches of long videos that are already on YouTube
+          python3 - <<'PY' | while read b; do git push -q origin --delete "$b" || true; done
+          import json, glob
+          for f in glob.glob("channels/fr/queue/*/post.json"):
+              it = json.load(open(f))
+              if it.get("video_branch") and it.get("results", {}).get("youtube", {}).get("id"):
+                  print(it["video_branch"])
+          PY
+          git ls-remote --heads origin 'media/test*' | awk '{print $2}' | sed 's#refs/heads/##' | while read b; do git push -q origin --delete "$b" || true; done
+          git add channels/fr status
+          git diff --cached --quiet && exit 0
+          git commit -m "Record posting results (The Fileroom)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; sleep $((i*5)); done
+          exit 1

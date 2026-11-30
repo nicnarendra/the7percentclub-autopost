@@ -149,11 +149,18 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
 ## The Fileroom (`fr`)
 
 - Made with the documentary pipeline (not the stickman studio) and the documentary-retention-editing skill.
-- Every item needs the owner's approval (`require_approval`): set `"approved": true` in post.json only after he says yes.
+- Every item needs the owner's approval (`require_approval`): set `"approved": true` in post.json only after he says yes,
+  push, then start the robot at once (REST: POST /repos/nicnarendra/the7percentclub-autopost/actions/workflows/post.yml/dispatches
+  with ref=main, inputs mode=post, channel=fr).
+- **Schedule-ahead** (`schedule_ahead` in channels/fr/channel.json): once approved, the robot uploads straight away as a
+  scheduled video and YouTube publishes it at `publish_at` to the minute, so GitHub delays can't make it late. A few minutes
+  after the slot the robot confirms it is public (`live_confirmed`) and makes it public itself if YouTube didn't.
+  Approve at least 20 minutes before the slot; later than that it posts publicly at the slot instead.
 - Shorts: commit `video.mp4` in the queue folder as usual (under 100 MB).
-- Long episodes are over GitHub's 100 MB file limit: upload the mp4 as a release asset
-  (`gh release create fr-<slug> video.mp4 -R nicnarendra/the7percentclub-autopost`) and put its download URL in
-  post.json as `"video_url"`. Keep `thumbnail.png` and `captions.srt` in the folder.
+- Long episodes are over GitHub's 100 MB file limit: split the mp4 with `split -b 95m -d video.mp4 part` and push the parts
+  to an orphan branch `media/fr-<folder>` (it is deleted automatically after posting). In post.json set
+  `"video_branch": "media/fr-<folder>"`, `"video_parts": ["part00", "part01", ...]` and `"video_bytes": <size>`.
+  Keep `thumbnail.png` and `captions.srt` in the queue folder.
 - post.json youtube block: `categoryId` "27", `playlist` one of unsolved/heists/cons/cracked/escapes/shorts,
-  `"synthetic": false` (illustrations, not realistic AI people).
-- Related video on Shorts has no API: set it in Studio by hand.
+  `"synthetic": false` (illustrations, not realistic AI people). Put the first comment in post.json `"comment"`.
+- Related video on Shorts and end screens have no API: set them in Studio by hand.

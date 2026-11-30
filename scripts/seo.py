@@ -114,7 +114,7 @@ def fix_videos(tok, playlists):
                 call("POST", "playlistItems", tok, params={"part": "snippet"}, json={"snippet": {
                     "playlistId": playlists[key], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
                 done["playlist"] = key; log(f"{d.name}: added to playlist '{CFG['playlists'][key]['title']}'")
-            if not done.get("comment"):
+            if not done.get("comment") and not (yt.get("scheduled_for") and not yt.get("live_confirmed")):
                 txt = comment_text(d, item, playlists)
                 if txt:
                     call("POST", "commentThreads", tok, params={"part": "snippet"}, json={"snippet": {
