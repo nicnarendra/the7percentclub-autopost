@@ -21,5 +21,19 @@
     "privacy": "public",
     "playlist": "retirement"
   },
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "48dZwfxvAFY",
+      "url": "https://youtube.com/shorts/48dZwfxvAFY",
+      "privacy": "public",
+      "posted_at": "2026-11-30T06:17:11.607284+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "retirement",
+        "comment": true
+      }
+    }
+  }
 }
