@@ -1,0 +1,947 @@
+1
+00:00:00,400 --> 00:00:02,389
+Most professional fund managers
+
+2
+00:00:02,409 --> 00:00:04,118
+lose to a fund that does
+
+3
+00:00:04,138 --> 00:00:05,020
+nothing.
+
+4
+00:00:05,040 --> 00:00:06,115
+Not some of them.
+
+5
+00:00:06,135 --> 00:00:07,209
+Over twenty years,
+
+6
+00:00:07,229 --> 00:00:09,276
+more than nine out of ten.
+
+7
+00:00:09,296 --> 00:00:11,375
+These are people with research
+
+8
+00:00:11,395 --> 00:00:11,783
+teams,
+
+9
+00:00:11,803 --> 00:00:12,715
+fancy degrees,
+
+10
+00:00:12,735 --> 00:00:14,281
+and big salaries.
+
+11
+00:00:14,301 --> 00:00:15,861
+And the thing that beats
+
+12
+00:00:15,881 --> 00:00:17,125
+them has no manager,
+
+13
+00:00:17,145 --> 00:00:18,388
+makes no predictions,
+
+14
+00:00:18,408 --> 00:00:20,315
+and costs almost nothing.
+
+15
+00:00:20,335 --> 00:00:21,955
+It's called an index fund.
+
+16
+00:00:21,975 --> 00:00:23,650
+By the end of this video,
+
+17
+00:00:23,670 --> 00:00:25,126
+you'll know what it is,
+
+18
+00:00:25,146 --> 00:00:25,946
+why it wins,
+
+19
+00:00:25,966 --> 00:00:27,658
+and how to own one.
+
+20
+00:00:27,678 --> 00:00:29,671
+So what is an index fund?
+
+21
+00:00:29,691 --> 00:00:31,728
+An index is just a list.
+
+22
+00:00:31,748 --> 00:00:33,854
+The S&P 500 is a list of
+
+23
+00:00:33,874 --> 00:00:35,980
+about five hundred of the
+
+24
+00:00:36,000 --> 00:00:38,643
+biggest companies in America.
+
+25
+00:00:38,663 --> 00:00:40,368
+An index fund simply buys
+
+26
+00:00:40,388 --> 00:00:41,871
+everything on the list,
+
+27
+00:00:41,891 --> 00:00:43,429
+in the same proportions,
+
+28
+00:00:43,449 --> 00:00:44,719
+and holds it.
+
+29
+00:00:44,739 --> 00:00:46,094
+No picking winners.
+
+30
+00:00:46,114 --> 00:00:46,969
+No guessing.
+
+31
+00:00:46,989 --> 00:00:48,469
+If the list changes,
+
+32
+00:00:48,489 --> 00:00:49,719
+the fund changes.
+
+33
+00:00:49,739 --> 00:00:51,618
+That's the whole job.
+
+34
+00:00:51,638 --> 00:00:53,739
+So when you buy one share
+
+35
+00:00:53,759 --> 00:00:55,726
+of an S&P 500 index fund,
+
+36
+00:00:55,746 --> 00:00:57,714
+you own a tiny slice of
+
+37
+00:00:57,734 --> 00:00:59,635
+hundreds of companies at
+
+38
+00:00:59,655 --> 00:01:00,432
+once.
+
+39
+00:01:00,452 --> 00:01:01,421
+One purchase,
+
+40
+00:01:01,441 --> 00:01:03,134
+instant diversification.
+
+41
+00:01:03,154 --> 00:01:04,914
+If one company crashes,
+
+42
+00:01:04,934 --> 00:01:06,759
+it's only a small slice
+
+43
+00:01:06,779 --> 00:01:08,082
+of the pie.
+
+44
+00:01:08,102 --> 00:01:08,347
+Now,
+
+45
+00:01:08,367 --> 00:01:09,650
+the scoreboard.
+
+46
+00:01:09,670 --> 00:01:11,007
+Every six months,
+
+47
+00:01:11,027 --> 00:01:13,449
+S&P Dow Jones Indices publishes
+
+48
+00:01:13,469 --> 00:01:14,805
+the SPIVA report.
+
+49
+00:01:14,825 --> 00:01:16,773
+It compares active funds
+
+50
+00:01:16,793 --> 00:01:18,740
+against the index they're
+
+51
+00:01:18,760 --> 00:01:20,361
+trying to beat.
+
+52
+00:01:20,381 --> 00:01:21,364
+The newest one,
+
+53
+00:01:21,384 --> 00:01:23,315
+with data through June twenty
+
+54
+00:01:23,335 --> 00:01:23,928
+twenty-six,
+
+55
+00:01:23,948 --> 00:01:24,997
+is brutal.
+
+56
+00:01:25,017 --> 00:01:26,227
+Over one year,
+
+57
+00:01:26,247 --> 00:01:28,324
+about seventy-nine percent
+
+58
+00:01:28,344 --> 00:01:30,494
+of large-company funds did
+
+59
+00:01:30,514 --> 00:01:32,846
+worse than the S&P 500.
+
+60
+00:01:32,866 --> 00:01:33,842
+Over ten years,
+
+61
+00:01:33,862 --> 00:01:35,458
+eighty-three percent.
+
+62
+00:01:35,478 --> 00:01:36,721
+Over fifteen years,
+
+63
+00:01:36,741 --> 00:01:37,696
+ninety percent.
+
+64
+00:01:37,716 --> 00:01:39,189
+And over twenty years,
+
+65
+00:01:39,209 --> 00:01:40,852
+ninety-three percent.
+
+66
+00:01:40,872 --> 00:01:42,113
+The longer you wait,
+
+67
+00:01:42,133 --> 00:01:43,638
+the worse the pros look.
+
+68
+00:01:43,658 --> 00:01:45,320
+That's the opposite of what
+
+69
+00:01:45,340 --> 00:01:46,719
+skill should do.
+
+70
+00:01:46,739 --> 00:01:48,284
+So why does this happen?
+
+71
+00:01:48,304 --> 00:01:50,194
+These people aren't dumb.
+
+72
+00:01:50,214 --> 00:01:51,680
+Here's the simple math.
+
+73
+00:01:51,700 --> 00:01:53,451
+The market's return is the
+
+74
+00:01:53,471 --> 00:01:55,222
+average return of everyone
+
+75
+00:01:55,242 --> 00:01:56,651
+invested in it.
+
+76
+00:01:56,671 --> 00:01:57,730
+So before costs,
+
+77
+00:01:57,750 --> 00:01:59,433
+the average active dollar
+
+78
+00:01:59,453 --> 00:02:01,136
+earns roughly the market's
+
+79
+00:02:01,156 --> 00:02:01,590
+return.
+
+80
+00:02:01,610 --> 00:02:02,726
+For every winner,
+
+81
+00:02:02,746 --> 00:02:04,599
+there's someone on the other
+
+82
+00:02:04,619 --> 00:02:06,248
+side of the trade.
+
+83
+00:02:06,268 --> 00:02:08,003
+But active funds don't work
+
+84
+00:02:08,023 --> 00:02:08,606
+for free.
+
+85
+00:02:08,626 --> 00:02:09,758
+They pay analysts,
+
+86
+00:02:09,778 --> 00:02:10,909
+they trade a lot,
+
+87
+00:02:10,929 --> 00:02:12,499
+and they charge you for
+
+88
+00:02:12,519 --> 00:02:13,119
+it.
+
+89
+00:02:13,139 --> 00:02:14,198
+So after costs,
+
+90
+00:02:14,218 --> 00:02:16,116
+the average active investor
+
+91
+00:02:16,136 --> 00:02:17,855
+has to trail the market.
+
+92
+00:02:17,875 --> 00:02:19,474
+Not because they're bad,
+
+93
+00:02:19,494 --> 00:02:21,673
+but because of arithmetic.
+
+94
+00:02:21,693 --> 00:02:23,456
+And the few who win one
+
+95
+00:02:23,476 --> 00:02:25,179
+year rarely keep winning.
+
+96
+00:02:25,199 --> 00:02:26,962
+Picking next decade's star
+
+97
+00:02:26,982 --> 00:02:29,102
+manager is as hard as picking
+
+98
+00:02:29,122 --> 00:02:31,166
+next decade's star stock.
+
+99
+00:02:31,186 --> 00:02:32,770
+The index fund skips that
+
+100
+00:02:32,790 --> 00:02:33,080
+game,
+
+101
+00:02:33,100 --> 00:02:34,840
+and skips most of the costs
+
+102
+00:02:34,860 --> 00:02:35,498
+too.
+
+103
+00:02:35,518 --> 00:02:36,865
+And there's a twist most
+
+104
+00:02:36,885 --> 00:02:38,585
+people never hear about.
+
+105
+00:02:38,605 --> 00:02:40,393
+Of the large-company funds
+
+106
+00:02:40,413 --> 00:02:42,201
+that existed twenty years
+
+107
+00:02:42,221 --> 00:02:42,502
+ago,
+
+108
+00:02:42,522 --> 00:02:44,069
+only about thirty-seven
+
+109
+00:02:44,089 --> 00:02:46,216
+percent are still around.
+
+110
+00:02:46,236 --> 00:02:47,967
+The rest were closed or
+
+111
+00:02:47,987 --> 00:02:49,658
+merged into other funds,
+
+112
+00:02:49,678 --> 00:02:51,227
+often after bad years.
+
+113
+00:02:51,247 --> 00:02:53,159
+Their track records quietly
+
+114
+00:02:53,179 --> 00:02:54,223
+disappear.
+
+115
+00:02:54,243 --> 00:02:56,386
+So the funds you see advertised
+
+116
+00:02:56,406 --> 00:02:57,980
+today are the survivors.
+
+117
+00:02:58,000 --> 00:02:59,688
+The losers are no longer
+
+118
+00:02:59,708 --> 00:03:00,999
+on the shelf.
+
+119
+00:03:01,019 --> 00:03:01,314
+Now,
+
+120
+00:03:01,334 --> 00:03:03,521
+the part you actually control:
+
+121
+00:03:03,541 --> 00:03:04,299
+fees.
+
+122
+00:03:04,319 --> 00:03:06,301
+Every fund charges a yearly
+
+123
+00:03:06,321 --> 00:03:08,364
+fee called the expense ratio.
+
+124
+00:03:08,384 --> 00:03:10,245
+It comes out automatically,
+
+125
+00:03:10,265 --> 00:03:12,465
+so you never see a bill.
+
+126
+00:03:12,485 --> 00:03:14,210
+According to Morningstar,
+
+127
+00:03:14,230 --> 00:03:16,266
+the average actively managed
+
+128
+00:03:16,286 --> 00:03:18,011
+fund charged about zero
+
+129
+00:03:18,031 --> 00:03:19,818
+point five seven percent
+
+130
+00:03:19,838 --> 00:03:21,313
+in twenty twenty-five,
+
+131
+00:03:21,333 --> 00:03:23,084
+weighted by assets.
+
+132
+00:03:23,104 --> 00:03:24,876
+Broad index funds averaged
+
+133
+00:03:24,896 --> 00:03:26,726
+about zero point zero nine
+
+134
+00:03:26,746 --> 00:03:27,646
+percent.
+
+135
+00:03:27,666 --> 00:03:29,297
+Half a percent sounds like
+
+136
+00:03:29,317 --> 00:03:29,761
+nothing.
+
+137
+00:03:29,781 --> 00:03:31,657
+So let's run the numbers.
+
+138
+00:03:31,677 --> 00:03:33,466
+Say you invest five hundred
+
+139
+00:03:33,486 --> 00:03:35,220
+dollars a month for thirty
+
+140
+00:03:35,240 --> 00:03:35,604
+years,
+
+141
+00:03:35,624 --> 00:03:37,358
+and the market earns seven
+
+142
+00:03:37,378 --> 00:03:38,345
+percent a year.
+
+143
+00:03:38,365 --> 00:03:39,606
+That's an assumption,
+
+144
+00:03:39,626 --> 00:03:40,937
+not a promise.
+
+145
+00:03:40,957 --> 00:03:42,828
+With the index fund's fee,
+
+146
+00:03:42,848 --> 00:03:45,034
+you'd end up near six hundred
+
+147
+00:03:45,054 --> 00:03:46,231
+thousand dollars.
+
+148
+00:03:46,251 --> 00:03:47,996
+With the average active
+
+149
+00:03:48,016 --> 00:03:48,311
+fee,
+
+150
+00:03:48,331 --> 00:03:50,327
+about five hundred forty-six
+
+151
+00:03:50,347 --> 00:03:51,358
+thousand.
+
+152
+00:03:51,378 --> 00:03:52,825
+That's around fifty-four
+
+153
+00:03:52,845 --> 00:03:54,236
+thousand dollars gone,
+
+154
+00:03:54,256 --> 00:03:55,534
+in the same market.
+
+155
+00:03:55,554 --> 00:03:57,284
+And the active fund still
+
+156
+00:03:57,304 --> 00:03:59,033
+has to beat the index on
+
+157
+00:03:59,053 --> 00:04:00,280
+top of that.
+
+158
+00:04:00,300 --> 00:04:01,886
+So how do you actually own
+
+159
+00:04:01,906 --> 00:04:03,114
+an index fund?
+
+160
+00:04:03,134 --> 00:04:03,651
+First,
+
+161
+00:04:03,671 --> 00:04:04,648
+pick where.
+
+162
+00:04:04,668 --> 00:04:07,104
+Your 401(k) at work probably
+
+163
+00:04:07,124 --> 00:04:08,101
+offers one.
+
+164
+00:04:08,121 --> 00:04:10,480
+Look for words like index,
+
+165
+00:04:10,500 --> 00:04:11,170
+S&P 500,
+
+166
+00:04:11,190 --> 00:04:13,779
+or total market in the fund
+
+167
+00:04:13,799 --> 00:04:14,639
+name.
+
+168
+00:04:14,659 --> 00:04:15,896
+Outside of work,
+
+169
+00:04:15,916 --> 00:04:17,882
+you can open a Roth IRA
+
+170
+00:04:17,902 --> 00:04:20,264
+or a regular brokerage account
+
+171
+00:04:20,284 --> 00:04:21,588
+at a big broker,
+
+172
+00:04:21,608 --> 00:04:23,639
+and buy an index fund or
+
+173
+00:04:23,659 --> 00:04:25,562
+an index ETF there.
+
+174
+00:04:25,582 --> 00:04:26,102
+Second,
+
+175
+00:04:26,122 --> 00:04:27,992
+check the expense ratio.
+
+176
+00:04:28,012 --> 00:04:30,017
+Broad index funds average
+
+177
+00:04:30,037 --> 00:04:32,379
+around zero point one percent.
+
+178
+00:04:32,399 --> 00:04:34,674
+If a fund charges ten times
+
+179
+00:04:34,694 --> 00:04:35,079
+that,
+
+180
+00:04:35,099 --> 00:04:36,154
+ask why.
+
+181
+00:04:36,174 --> 00:04:36,658
+Third,
+
+182
+00:04:36,678 --> 00:04:37,882
+keep it broad.
+
+183
+00:04:37,902 --> 00:04:40,258
+An S&P 500 fund or a total
+
+184
+00:04:40,278 --> 00:04:42,561
+market fund covers hundreds
+
+185
+00:04:42,581 --> 00:04:45,121
+or thousands of companies.
+
+186
+00:04:45,141 --> 00:04:45,597
+Fourth,
+
+187
+00:04:45,617 --> 00:04:46,430
+automate it.
+
+188
+00:04:46,450 --> 00:04:48,215
+Set a monthly amount and
+
+189
+00:04:48,235 --> 00:04:49,882
+let it buy on its own,
+
+190
+00:04:49,902 --> 00:04:52,007
+in good markets and bad.
+
+191
+00:04:52,027 --> 00:04:52,671
+That's it.
+
+192
+00:04:52,691 --> 00:04:53,877
+No stock picking.
+
+193
+00:04:53,897 --> 00:04:55,484
+No market timing.
+
+194
+00:04:55,504 --> 00:04:56,687
+Now the hard part,
+
+195
+00:04:56,707 --> 00:04:58,509
+and it's not the math.
+
+196
+00:04:58,529 --> 00:05:00,166
+Index funds go down when
+
+197
+00:05:00,186 --> 00:05:01,547
+the market goes down.
+
+198
+00:05:01,567 --> 00:05:02,596
+Sometimes a lot.
+
+199
+00:05:02,616 --> 00:05:04,253
+There will be years when
+
+200
+00:05:04,273 --> 00:05:06,021
+your balance drops and the
+
+201
+00:05:06,041 --> 00:05:07,580
+news is screaming.
+
+202
+00:05:07,600 --> 00:05:09,038
+That's when people sell,
+
+203
+00:05:09,058 --> 00:05:10,442
+and lock in the loss.
+
+204
+00:05:10,462 --> 00:05:12,062
+The fund didn't fail them.
+
+205
+00:05:12,082 --> 00:05:13,542
+Their nerves did.
+
+206
+00:05:13,562 --> 00:05:15,233
+An index fund's superpower
+
+207
+00:05:15,253 --> 00:05:16,304
+is being boring.
+
+208
+00:05:16,324 --> 00:05:18,052
+Your job is to be boring
+
+209
+00:05:18,072 --> 00:05:19,016
+with it.
+
+210
+00:05:19,036 --> 00:05:19,795
+Keep buying.
+
+211
+00:05:19,815 --> 00:05:21,409
+Don't check it every day.
+
+212
+00:05:21,429 --> 00:05:23,357
+Let the decades do the heavy
+
+213
+00:05:23,377 --> 00:05:24,258
+lifting.
+
+214
+00:05:24,278 --> 00:05:25,769
+Boring beats brilliant,
+
+215
+00:05:25,789 --> 00:05:27,803
+because brilliant is expensive,
+
+216
+00:05:27,823 --> 00:05:29,714
+and boring is patient.
+
+217
+00:05:29,734 --> 00:05:30,999
+Quick recap.
+
+218
+00:05:31,019 --> 00:05:32,700
+An index fund buys the whole
+
+219
+00:05:32,720 --> 00:05:34,169
+list and holds it.
+
+220
+00:05:34,189 --> 00:05:35,791
+Over twenty years,
+
+221
+00:05:35,811 --> 00:05:38,570
+about nine in ten large-company
+
+222
+00:05:38,590 --> 00:05:41,286
+funds trailed the S&P 500.
+
+223
+00:05:41,306 --> 00:05:42,550
+Fees compound too.
+
+224
+00:05:42,570 --> 00:05:44,476
+Half a percent a year can
+
+225
+00:05:44,496 --> 00:05:46,502
+cost tens of thousands.
+
+226
+00:05:46,522 --> 00:05:47,198
+Buy broad,
+
+227
+00:05:47,218 --> 00:05:48,185
+keep fees low,
+
+228
+00:05:48,205 --> 00:05:48,766
+automate,
+
+229
+00:05:48,786 --> 00:05:50,268
+and stay boring.
+
+230
+00:05:50,288 --> 00:05:51,783
+If you're starting from
+
+231
+00:05:51,803 --> 00:05:52,120
+zero,
+
+232
+00:05:52,140 --> 00:05:53,915
+watch our video on exactly
+
+233
+00:05:53,935 --> 00:05:54,925
+where to begin.
+
+234
+00:05:54,945 --> 00:05:56,615
+It's on the channel.
+
+235
+00:05:56,635 --> 00:05:57,918
+This is education,
+
+236
+00:05:57,938 --> 00:05:59,407
+not financial advice.
+
+237
+00:05:59,427 --> 00:06:02,064
+See you in the next one.

@@ -1,0 +1,502 @@
+[
+{
+"text": "Most",
+"start": 0.0,
+"end": 0.288
+},
+{
+"text": "professional",
+"start": 0.313,
+"end": 0.984
+},
+{
+"text": "fund",
+"start": 1.042,
+"end": 1.33
+},
+{
+"text": "managers",
+"start": 1.355,
+"end": 1.834
+},
+{
+"text": "lose",
+"start": 1.876,
+"end": 2.164
+},
+{
+"text": "to",
+"start": 2.189,
+"end": 2.381
+},
+{
+"text": "a",
+"start": 2.397,
+"end": 2.541
+},
+{
+"text": "fund",
+"start": 2.554,
+"end": 2.841
+},
+{
+"text": "that",
+"start": 2.866,
+"end": 3.154
+},
+{
+"text": "does",
+"start": 3.179,
+"end": 3.467
+},
+{
+"text": "nothing.",
+"start": 3.492,
+"end": 3.923
+},
+{
+"text": "Over",
+"start": 4.261,
+"end": 4.622
+},
+{
+"text": "twenty",
+"start": 4.654,
+"end": 5.136
+},
+{
+"text": "years,",
+"start": 5.178,
+"end": 5.6
+},
+{
+"text": "about",
+"start": 5.637,
+"end": 6.059
+},
+{
+"text": "ninety-three",
+"start": 6.096,
+"end": 6.879
+},
+{
+"text": "percent",
+"start": 6.948,
+"end": 7.49
+},
+{
+"text": "of",
+"start": 7.537,
+"end": 7.779
+},
+{
+"text": "large-company",
+"start": 7.8,
+"end": 8.644
+},
+{
+"text": "funds",
+"start": 8.717,
+"end": 9.139
+},
+{
+"text": "did",
+"start": 9.176,
+"end": 9.477
+},
+{
+"text": "worse",
+"start": 9.504,
+"end": 9.926
+},
+{
+"text": "than",
+"start": 9.962,
+"end": 10.324
+},
+{
+"text": "the",
+"start": 10.356,
+"end": 10.657
+},
+{
+"text": "S&P",
+"start": 10.683,
+"end": 10.924
+},
+{
+"text": "500.",
+"start": 10.945,
+"end": 11.247
+},
+{
+"text": "That's",
+"start": 11.573,
+"end": 11.984
+},
+{
+"text": "S&P's",
+"start": 12.02,
+"end": 12.314
+},
+{
+"text": "own",
+"start": 12.34,
+"end": 12.634
+},
+{
+"text": "data,",
+"start": 12.659,
+"end": 13.012
+},
+{
+"text": "through",
+"start": 13.042,
+"end": 13.571
+},
+{
+"text": "June",
+"start": 13.617,
+"end": 13.97
+},
+{
+"text": "twenty",
+"start": 14.001,
+"end": 14.471
+},
+{
+"text": "twenty-six.",
+"start": 14.512,
+"end": 15.158
+},
+{
+"text": "The",
+"start": 15.514,
+"end": 15.794
+},
+{
+"text": "winner?",
+"start": 15.819,
+"end": 16.267
+},
+{
+"text": "An",
+"start": 16.306,
+"end": 16.53
+},
+{
+"text": "index",
+"start": 16.549,
+"end": 16.941
+},
+{
+"text": "fund.",
+"start": 16.975,
+"end": 17.311
+},
+{
+"text": "No",
+"start": 17.34,
+"end": 17.564
+},
+{
+"text": "manager,",
+"start": 17.584,
+"end": 18.088
+},
+{
+"text": "no",
+"start": 18.131,
+"end": 18.355
+},
+{
+"text": "predictions.",
+"start": 18.375,
+"end": 19.103
+},
+{
+"text": "It",
+"start": 19.166,
+"end": 19.39
+},
+{
+"text": "just",
+"start": 19.409,
+"end": 19.745
+},
+{
+"text": "buys",
+"start": 19.775,
+"end": 20.11
+},
+{
+"text": "all",
+"start": 20.14,
+"end": 20.42
+},
+{
+"text": "five",
+"start": 20.444,
+"end": 20.78
+},
+{
+"text": "hundred",
+"start": 20.809,
+"end": 21.313
+},
+{
+"text": "companies",
+"start": 21.357,
+"end": 21.973
+},
+{
+"text": "and",
+"start": 22.026,
+"end": 22.306
+},
+{
+"text": "holds.",
+"start": 22.331,
+"end": 22.723
+},
+{
+"text": "And",
+"start": 23.057,
+"end": 23.345
+},
+{
+"text": "it's",
+"start": 23.37,
+"end": 23.659
+},
+{
+"text": "cheap.",
+"start": 23.684,
+"end": 24.088
+},
+{
+"text": "Broad",
+"start": 24.123,
+"end": 24.527
+},
+{
+"text": "index",
+"start": 24.563,
+"end": 24.967
+},
+{
+"text": "funds",
+"start": 25.002,
+"end": 25.406
+},
+{
+"text": "charged",
+"start": 25.441,
+"end": 25.961
+},
+{
+"text": "about",
+"start": 26.006,
+"end": 26.41
+},
+{
+"text": "zero",
+"start": 26.445,
+"end": 26.791
+},
+{
+"text": "point",
+"start": 26.821,
+"end": 27.226
+},
+{
+"text": "zero",
+"start": 27.261,
+"end": 27.607
+},
+{
+"text": "nine",
+"start": 27.637,
+"end": 27.984
+},
+{
+"text": "percent",
+"start": 28.014,
+"end": 28.533
+},
+{
+"text": "a",
+"start": 28.578,
+"end": 28.752
+},
+{
+"text": "year.",
+"start": 28.767,
+"end": 29.113
+},
+{
+"text": "Active",
+"start": 29.143,
+"end": 29.605
+},
+{
+"text": "funds,",
+"start": 29.645,
+"end": 30.049
+},
+{
+"text": "over",
+"start": 30.084,
+"end": 30.431
+},
+{
+"text": "six",
+"start": 30.461,
+"end": 30.749
+},
+{
+"text": "times",
+"start": 30.775,
+"end": 31.179
+},
+{
+"text": "more.",
+"start": 31.214,
+"end": 31.56
+},
+{
+"text": "So",
+"start": 31.89,
+"end": 32.087
+},
+{
+"text": "why",
+"start": 32.104,
+"end": 32.35
+},
+{
+"text": "pay",
+"start": 32.371,
+"end": 32.617
+},
+{
+"text": "extra",
+"start": 32.638,
+"end": 32.982
+},
+{
+"text": "for",
+"start": 33.012,
+"end": 33.258
+},
+{
+"text": "a",
+"start": 33.279,
+"end": 33.427
+},
+{
+"text": "picker",
+"start": 33.439,
+"end": 33.833
+},
+{
+"text": "who",
+"start": 33.867,
+"end": 34.112
+},
+{
+"text": "usually",
+"start": 34.134,
+"end": 34.576
+},
+{
+"text": "loses?",
+"start": 34.615,
+"end": 34.959
+},
+{
+"text": "How",
+"start": 35.288,
+"end": 35.535
+},
+{
+"text": "index",
+"start": 35.557,
+"end": 35.902
+},
+{
+"text": "funds",
+"start": 35.932,
+"end": 36.277
+},
+{
+"text": "work,",
+"start": 36.307,
+"end": 36.603
+},
+{
+"text": "and",
+"start": 36.629,
+"end": 36.875
+},
+{
+"text": "how",
+"start": 36.897,
+"end": 37.143
+},
+{
+"text": "to",
+"start": 37.165,
+"end": 37.362
+},
+{
+"text": "own",
+"start": 37.379,
+"end": 37.626
+},
+{
+"text": "one,",
+"start": 37.647,
+"end": 37.894
+},
+{
+"text": "is",
+"start": 37.915,
+"end": 38.113
+},
+{
+"text": "in",
+"start": 38.13,
+"end": 38.327
+},
+{
+"text": "today's",
+"start": 38.344,
+"end": 38.739
+},
+{
+"text": "full",
+"start": 38.773,
+"end": 39.069
+},
+{
+"text": "video",
+"start": 39.095,
+"end": 39.44
+},
+{
+"text": "on",
+"start": 39.47,
+"end": 39.667
+},
+{
+"text": "our",
+"start": 39.684,
+"end": 39.931
+},
+{
+"text": "channel.",
+"start": 39.952,
+"end": 40.396
+}
+]
