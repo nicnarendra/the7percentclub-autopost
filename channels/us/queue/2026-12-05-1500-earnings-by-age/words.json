@@ -1,0 +1,4497 @@
+[
+{
+"text": "Social",
+"start": 0.0,
+"end": 0.421
+},
+{
+"text": "media",
+"start": 0.457,
+"end": 0.825
+},
+{
+"text": "says",
+"start": 0.857,
+"end": 1.173
+},
+{
+"text": "everyone",
+"start": 1.2,
+"end": 1.726
+},
+{
+"text": "makes",
+"start": 1.772,
+"end": 2.14
+},
+{
+"text": "six",
+"start": 2.172,
+"end": 2.435
+},
+{
+"text": "figures.",
+"start": 2.457,
+"end": 2.931
+},
+{
+"text": "Here's",
+"start": 2.972,
+"end": 3.34
+},
+{
+"text": "what",
+"start": 3.372,
+"end": 3.687
+},
+{
+"text": "people",
+"start": 3.715,
+"end": 4.135
+},
+{
+"text": "your",
+"start": 4.172,
+"end": 4.487
+},
+{
+"text": "age",
+"start": 4.515,
+"end": 4.778
+},
+{
+"text": "really",
+"start": 4.8,
+"end": 5.221
+},
+{
+"text": "earn.",
+"start": 5.258,
+"end": 5.573
+},
+{
+"text": "This",
+"start": 6.001,
+"end": 6.319
+},
+{
+"text": "is",
+"start": 6.347,
+"end": 6.56
+},
+{
+"text": "the",
+"start": 6.578,
+"end": 6.844
+},
+{
+"text": "newest",
+"start": 6.867,
+"end": 7.292
+},
+{
+"text": "data",
+"start": 7.329,
+"end": 7.648
+},
+{
+"text": "from",
+"start": 7.676,
+"end": 7.994
+},
+{
+"text": "the",
+"start": 8.022,
+"end": 8.288
+},
+{
+"text": "Bureau",
+"start": 8.311,
+"end": 8.736
+},
+{
+"text": "of",
+"start": 8.773,
+"end": 8.986
+},
+{
+"text": "Labor",
+"start": 9.004,
+"end": 9.376
+},
+{
+"text": "Statistics,",
+"start": 9.408,
+"end": 10.046
+},
+{
+"text": "released",
+"start": 10.101,
+"end": 10.633
+},
+{
+"text": "in",
+"start": 10.679,
+"end": 10.892
+},
+{
+"text": "October.",
+"start": 10.91,
+"end": 11.388
+},
+{
+"text": "By",
+"start": 11.83,
+"end": 12.012
+},
+{
+"text": "the",
+"start": 12.028,
+"end": 12.256
+},
+{
+"text": "end,",
+"start": 12.275,
+"end": 12.503
+},
+{
+"text": "you'll",
+"start": 12.523,
+"end": 12.842
+},
+{
+"text": "know",
+"start": 12.869,
+"end": 13.143
+},
+{
+"text": "exactly",
+"start": 13.166,
+"end": 13.576
+},
+{
+"text": "where",
+"start": 13.612,
+"end": 13.931
+},
+{
+"text": "you",
+"start": 13.958,
+"end": 14.186
+},
+{
+"text": "stand,",
+"start": 14.206,
+"end": 14.525
+},
+{
+"text": "and",
+"start": 14.552,
+"end": 14.78
+},
+{
+"text": "what",
+"start": 14.8,
+"end": 15.073
+},
+{
+"text": "to",
+"start": 15.097,
+"end": 15.279
+},
+{
+"text": "do",
+"start": 15.295,
+"end": 15.477
+},
+{
+"text": "about",
+"start": 15.493,
+"end": 15.812
+},
+{
+"text": "it.",
+"start": 15.839,
+"end": 16.022
+},
+{
+"text": "And",
+"start": 16.437,
+"end": 16.694
+},
+{
+"text": "spoiler:",
+"start": 16.716,
+"end": 17.177
+},
+{
+"text": "six",
+"start": 17.217,
+"end": 17.473
+},
+{
+"text": "figures",
+"start": 17.495,
+"end": 17.956
+},
+{
+"text": "is",
+"start": 17.997,
+"end": 18.201
+},
+{
+"text": "a",
+"start": 18.219,
+"end": 18.373
+},
+{
+"text": "lot",
+"start": 18.386,
+"end": 18.642
+},
+{
+"text": "rarer",
+"start": 18.665,
+"end": 19.023
+},
+{
+"text": "than",
+"start": 19.055,
+"end": 19.362
+},
+{
+"text": "your",
+"start": 19.389,
+"end": 19.696
+},
+{
+"text": "feed",
+"start": 19.723,
+"end": 20.03
+},
+{
+"text": "makes",
+"start": 20.057,
+"end": 20.415
+},
+{
+"text": "it",
+"start": 20.447,
+"end": 20.651
+},
+{
+"text": "look.",
+"start": 20.669,
+"end": 20.977
+},
+{
+"text": "Let's",
+"start": 21.403,
+"end": 21.653
+},
+{
+"text": "start",
+"start": 21.675,
+"end": 21.966
+},
+{
+"text": "with",
+"start": 21.992,
+"end": 22.241
+},
+{
+"text": "the",
+"start": 22.263,
+"end": 22.471
+},
+{
+"text": "one",
+"start": 22.489,
+"end": 22.697
+},
+{
+"text": "number",
+"start": 22.716,
+"end": 23.049
+},
+{
+"text": "that",
+"start": 23.078,
+"end": 23.327
+},
+{
+"text": "matters.",
+"start": 23.349,
+"end": 23.724
+},
+{
+"text": "The",
+"start": 24.156,
+"end": 24.423
+},
+{
+"text": "typical",
+"start": 24.446,
+"end": 24.926
+},
+{
+"text": "full-time",
+"start": 24.968,
+"end": 25.501
+},
+{
+"text": "worker",
+"start": 25.547,
+"end": 25.974
+},
+{
+"text": "in",
+"start": 26.011,
+"end": 26.224
+},
+{
+"text": "America",
+"start": 26.243,
+"end": 26.722
+},
+{
+"text": "earns",
+"start": 26.764,
+"end": 27.137
+},
+{
+"text": "twelve",
+"start": 27.17,
+"end": 27.596
+},
+{
+"text": "hundred",
+"start": 27.634,
+"end": 28.113
+},
+{
+"text": "thirty-two",
+"start": 28.155,
+"end": 28.742
+},
+{
+"text": "dollars",
+"start": 28.793,
+"end": 29.272
+},
+{
+"text": "a",
+"start": 29.314,
+"end": 29.474
+},
+{
+"text": "week.",
+"start": 29.488,
+"end": 29.808
+},
+{
+"text": "That's",
+"start": 30.236,
+"end": 30.623
+},
+{
+"text": "about",
+"start": 30.657,
+"end": 31.045
+},
+{
+"text": "sixty-four",
+"start": 31.079,
+"end": 31.688
+},
+{
+"text": "thousand",
+"start": 31.741,
+"end": 32.294
+},
+{
+"text": "dollars",
+"start": 32.343,
+"end": 32.841
+},
+{
+"text": "a",
+"start": 32.884,
+"end": 33.051
+},
+{
+"text": "year,",
+"start": 33.065,
+"end": 33.397
+},
+{
+"text": "before",
+"start": 33.426,
+"end": 33.869
+},
+{
+"text": "taxes.",
+"start": 33.908,
+"end": 34.295
+},
+{
+"text": "Per",
+"start": 34.729,
+"end": 34.998
+},
+{
+"text": "month,",
+"start": 35.021,
+"end": 35.397
+},
+{
+"text": "that's",
+"start": 35.43,
+"end": 35.805
+},
+{
+"text": "roughly",
+"start": 35.838,
+"end": 36.321
+},
+{
+"text": "fifty-three",
+"start": 36.363,
+"end": 37.008
+},
+{
+"text": "hundred",
+"start": 37.064,
+"end": 37.547
+},
+{
+"text": "dollars,",
+"start": 37.589,
+"end": 38.073
+},
+{
+"text": "before",
+"start": 38.115,
+"end": 38.544
+},
+{
+"text": "taxes.",
+"start": 38.582,
+"end": 38.958
+},
+{
+"text": "And",
+"start": 39.39,
+"end": 39.607
+},
+{
+"text": "that's",
+"start": 39.626,
+"end": 39.931
+},
+{
+"text": "the",
+"start": 39.957,
+"end": 40.174
+},
+{
+"text": "median.",
+"start": 40.193,
+"end": 40.541
+},
+{
+"text": "The",
+"start": 40.571,
+"end": 40.788
+},
+{
+"text": "person",
+"start": 40.807,
+"end": 41.155
+},
+{
+"text": "right",
+"start": 41.185,
+"end": 41.489
+},
+{
+"text": "in",
+"start": 41.516,
+"end": 41.69
+},
+{
+"text": "the",
+"start": 41.705,
+"end": 41.922
+},
+{
+"text": "middle.",
+"start": 41.941,
+"end": 42.288
+},
+{
+"text": "Half",
+"start": 42.719,
+"end": 43.018
+},
+{
+"text": "of",
+"start": 43.044,
+"end": 43.244
+},
+{
+"text": "the",
+"start": 43.262,
+"end": 43.511
+},
+{
+"text": "hundred",
+"start": 43.533,
+"end": 43.983
+},
+{
+"text": "and",
+"start": 44.022,
+"end": 44.271
+},
+{
+"text": "twenty-two",
+"start": 44.293,
+"end": 44.843
+},
+{
+"text": "million",
+"start": 44.89,
+"end": 45.34
+},
+{
+"text": "full-time",
+"start": 45.379,
+"end": 45.878
+},
+{
+"text": "workers",
+"start": 45.922,
+"end": 46.371
+},
+{
+"text": "earn",
+"start": 46.41,
+"end": 46.71
+},
+{
+"text": "more.",
+"start": 46.736,
+"end": 47.036
+},
+{
+"text": "Half",
+"start": 47.062,
+"end": 47.362
+},
+{
+"text": "earn",
+"start": 47.388,
+"end": 47.687
+},
+{
+"text": "less.",
+"start": 47.713,
+"end": 48.013
+},
+{
+"text": "It's",
+"start": 48.439,
+"end": 48.701
+},
+{
+"text": "not",
+"start": 48.723,
+"end": 48.985
+},
+{
+"text": "the",
+"start": 49.008,
+"end": 49.269
+},
+{
+"text": "average,",
+"start": 49.292,
+"end": 49.763
+},
+{
+"text": "which",
+"start": 49.804,
+"end": 50.17
+},
+{
+"text": "a",
+"start": 50.202,
+"end": 50.359
+},
+{
+"text": "few",
+"start": 50.372,
+"end": 50.634
+},
+{
+"text": "huge",
+"start": 50.656,
+"end": 50.97
+},
+{
+"text": "salaries",
+"start": 50.998,
+"end": 51.521
+},
+{
+"text": "drag",
+"start": 51.566,
+"end": 51.88
+},
+{
+"text": "up.",
+"start": 51.907,
+"end": 52.116
+},
+{
+"text": "One",
+"start": 52.535,
+"end": 52.822
+},
+{
+"text": "CEO",
+"start": 52.847,
+"end": 53.134
+},
+{
+"text": "walks",
+"start": 53.159,
+"end": 53.561
+},
+{
+"text": "into",
+"start": 53.596,
+"end": 53.941
+},
+{
+"text": "the",
+"start": 53.971,
+"end": 54.258
+},
+{
+"text": "room,",
+"start": 54.283,
+"end": 54.627
+},
+{
+"text": "and",
+"start": 54.657,
+"end": 54.945
+},
+{
+"text": "the",
+"start": 54.97,
+"end": 55.257
+},
+{
+"text": "average",
+"start": 55.282,
+"end": 55.799
+},
+{
+"text": "jumps.",
+"start": 55.844,
+"end": 56.246
+},
+{
+"text": "The",
+"start": 56.281,
+"end": 56.568
+},
+{
+"text": "median",
+"start": 56.593,
+"end": 57.052
+},
+{
+"text": "barely",
+"start": 57.092,
+"end": 57.552
+},
+{
+"text": "moves.",
+"start": 57.592,
+"end": 57.994
+},
+{
+"text": "So",
+"start": 58.429,
+"end": 58.629
+},
+{
+"text": "if",
+"start": 58.646,
+"end": 58.846
+},
+{
+"text": "you",
+"start": 58.863,
+"end": 59.113
+},
+{
+"text": "earn",
+"start": 59.135,
+"end": 59.434
+},
+{
+"text": "around",
+"start": 59.46,
+"end": 59.86
+},
+{
+"text": "sixty-four",
+"start": 59.895,
+"end": 60.444
+},
+{
+"text": "thousand,",
+"start": 60.492,
+"end": 60.992
+},
+{
+"text": "you're",
+"start": 61.035,
+"end": 61.385
+},
+{
+"text": "not",
+"start": 61.415,
+"end": 61.665
+},
+{
+"text": "behind.",
+"start": 61.687,
+"end": 62.086
+},
+{
+"text": "You're",
+"start": 62.121,
+"end": 62.471
+},
+{
+"text": "right",
+"start": 62.501,
+"end": 62.851
+},
+{
+"text": "in",
+"start": 62.881,
+"end": 63.081
+},
+{
+"text": "the",
+"start": 63.098,
+"end": 63.348
+},
+{
+"text": "middle",
+"start": 63.37,
+"end": 63.769
+},
+{
+"text": "of",
+"start": 63.804,
+"end": 64.004
+},
+{
+"text": "the",
+"start": 64.021,
+"end": 64.271
+},
+{
+"text": "country.",
+"start": 64.293,
+"end": 64.742
+},
+{
+"text": "Now",
+"start": 65.181,
+"end": 65.458
+},
+{
+"text": "let's",
+"start": 65.482,
+"end": 65.814
+},
+{
+"text": "break",
+"start": 65.843,
+"end": 66.23
+},
+{
+"text": "it",
+"start": 66.264,
+"end": 66.485
+},
+{
+"text": "down",
+"start": 66.505,
+"end": 66.837
+},
+{
+"text": "by",
+"start": 66.865,
+"end": 67.087
+},
+{
+"text": "age,",
+"start": 67.106,
+"end": 67.383
+},
+{
+"text": "because",
+"start": 67.407,
+"end": 67.905
+},
+{
+"text": "comparing",
+"start": 67.948,
+"end": 68.557
+},
+{
+"text": "a",
+"start": 68.61,
+"end": 68.776
+},
+{
+"text": "twenty-two-year-old",
+"start": 68.79,
+"end": 69.786
+},
+{
+"text": "to",
+"start": 69.873,
+"end": 70.094
+},
+{
+"text": "a",
+"start": 70.113,
+"end": 70.279
+},
+{
+"text": "fifty-year-old",
+"start": 70.294,
+"end": 71.068
+},
+{
+"text": "makes",
+"start": 71.136,
+"end": 71.523
+},
+{
+"text": "no",
+"start": 71.557,
+"end": 71.778
+},
+{
+"text": "sense.",
+"start": 71.797,
+"end": 72.184
+},
+{
+"text": "Ages",
+"start": 72.618,
+"end": 72.96
+},
+{
+"text": "twenty",
+"start": 72.99,
+"end": 73.445
+},
+{
+"text": "to",
+"start": 73.485,
+"end": 73.713
+},
+{
+"text": "twenty-four:",
+"start": 73.733,
+"end": 74.416
+},
+{
+"text": "about",
+"start": 74.475,
+"end": 74.874
+},
+{
+"text": "eight",
+"start": 74.909,
+"end": 75.307
+},
+{
+"text": "hundred",
+"start": 75.342,
+"end": 75.855
+},
+{
+"text": "dollars",
+"start": 75.899,
+"end": 76.412
+},
+{
+"text": "a",
+"start": 76.456,
+"end": 76.627
+},
+{
+"text": "week.",
+"start": 76.642,
+"end": 76.984
+},
+{
+"text": "Roughly",
+"start": 77.014,
+"end": 77.526
+},
+{
+"text": "forty-two",
+"start": 77.571,
+"end": 78.14
+},
+{
+"text": "thousand",
+"start": 78.19,
+"end": 78.759
+},
+{
+"text": "a",
+"start": 78.809,
+"end": 78.98
+},
+{
+"text": "year.",
+"start": 78.995,
+"end": 79.336
+},
+{
+"text": "Ages",
+"start": 79.766,
+"end": 80.121
+},
+{
+"text": "twenty-five",
+"start": 80.152,
+"end": 80.862
+},
+{
+"text": "to",
+"start": 80.924,
+"end": 81.161
+},
+{
+"text": "thirty-four:",
+"start": 81.181,
+"end": 81.892
+},
+{
+"text": "about",
+"start": 81.953,
+"end": 82.368
+},
+{
+"text": "sixty-one",
+"start": 82.404,
+"end": 82.995
+},
+{
+"text": "thousand",
+"start": 83.047,
+"end": 83.639
+},
+{
+"text": "a",
+"start": 83.69,
+"end": 83.868
+},
+{
+"text": "year.",
+"start": 83.883,
+"end": 84.238
+},
+{
+"text": "Ages",
+"start": 84.669,
+"end": 85.016
+},
+{
+"text": "thirty-five",
+"start": 85.046,
+"end": 85.739
+},
+{
+"text": "to",
+"start": 85.799,
+"end": 86.031
+},
+{
+"text": "forty-four:",
+"start": 86.051,
+"end": 86.686
+},
+{
+"text": "about",
+"start": 86.742,
+"end": 87.146
+},
+{
+"text": "seventy-three",
+"start": 87.181,
+"end": 87.99
+},
+{
+"text": "and",
+"start": 88.06,
+"end": 88.349
+},
+{
+"text": "a",
+"start": 88.374,
+"end": 88.548
+},
+{
+"text": "half",
+"start": 88.563,
+"end": 88.91
+},
+{
+"text": "thousand.",
+"start": 88.94,
+"end": 89.518
+},
+{
+"text": "Forty-five",
+"start": 89.968,
+"end": 90.646
+},
+{
+"text": "to",
+"start": 90.705,
+"end": 90.951
+},
+{
+"text": "fifty-four:",
+"start": 90.972,
+"end": 91.65
+},
+{
+"text": "almost",
+"start": 91.709,
+"end": 92.202
+},
+{
+"text": "the",
+"start": 92.245,
+"end": 92.553
+},
+{
+"text": "same,",
+"start": 92.58,
+"end": 92.95
+},
+{
+"text": "about",
+"start": 92.982,
+"end": 93.413
+},
+{
+"text": "seventy-three",
+"start": 93.451,
+"end": 94.313
+},
+{
+"text": "thousand.",
+"start": 94.388,
+"end": 95.005
+},
+{
+"text": "Fifty-five",
+"start": 95.458,
+"end": 96.1
+},
+{
+"text": "to",
+"start": 96.156,
+"end": 96.389
+},
+{
+"text": "sixty-four:",
+"start": 96.41,
+"end": 97.051
+},
+{
+"text": "about",
+"start": 97.107,
+"end": 97.516
+},
+{
+"text": "seventy-one",
+"start": 97.551,
+"end": 98.251
+},
+{
+"text": "and",
+"start": 98.312,
+"end": 98.604
+},
+{
+"text": "a",
+"start": 98.629,
+"end": 98.804
+},
+{
+"text": "half",
+"start": 98.82,
+"end": 99.17
+},
+{
+"text": "thousand.",
+"start": 99.2,
+"end": 99.784
+},
+{
+"text": "And",
+"start": 100.234,
+"end": 100.517
+},
+{
+"text": "sixty-five",
+"start": 100.542,
+"end": 101.164
+},
+{
+"text": "and",
+"start": 101.218,
+"end": 101.501
+},
+{
+"text": "over,",
+"start": 101.526,
+"end": 101.865
+},
+{
+"text": "still",
+"start": 101.895,
+"end": 102.29
+},
+{
+"text": "working",
+"start": 102.325,
+"end": 102.834
+},
+{
+"text": "full",
+"start": 102.878,
+"end": 103.218
+},
+{
+"text": "time:",
+"start": 103.247,
+"end": 103.587
+},
+{
+"text": "about",
+"start": 103.616,
+"end": 104.012
+},
+{
+"text": "sixty-one",
+"start": 104.046,
+"end": 104.612
+},
+{
+"text": "thousand.",
+"start": 104.661,
+"end": 105.227
+},
+{
+"text": "One",
+"start": 105.676,
+"end": 105.966
+},
+{
+"text": "note:",
+"start": 105.991,
+"end": 106.339
+},
+{
+"text": "these",
+"start": 106.369,
+"end": 106.774
+},
+{
+"text": "numbers",
+"start": 106.81,
+"end": 107.331
+},
+{
+"text": "only",
+"start": 107.377,
+"end": 107.724
+},
+{
+"text": "count",
+"start": 107.754,
+"end": 108.16
+},
+{
+"text": "full-time",
+"start": 108.195,
+"end": 108.775
+},
+{
+"text": "workers.",
+"start": 108.825,
+"end": 109.347
+},
+{
+"text": "Part-time",
+"start": 109.392,
+"end": 109.971
+},
+{
+"text": "jobs",
+"start": 110.022,
+"end": 110.37
+},
+{
+"text": "aren't",
+"start": 110.4,
+"end": 110.805
+},
+{
+"text": "included.",
+"start": 110.841,
+"end": 111.42
+},
+{
+"text": "And",
+"start": 111.87,
+"end": 112.111
+},
+{
+"text": "each",
+"start": 112.132,
+"end": 112.421
+},
+{
+"text": "bar",
+"start": 112.446,
+"end": 112.687
+},
+{
+"text": "is",
+"start": 112.708,
+"end": 112.9
+},
+{
+"text": "a",
+"start": 112.917,
+"end": 113.062
+},
+{
+"text": "different",
+"start": 113.074,
+"end": 113.604
+},
+{
+"text": "group",
+"start": 113.65,
+"end": 113.987
+},
+{
+"text": "of",
+"start": 114.016,
+"end": 114.209
+},
+{
+"text": "people",
+"start": 114.225,
+"end": 114.611
+},
+{
+"text": "today,",
+"start": 114.644,
+"end": 114.981
+},
+{
+"text": "not",
+"start": 115.01,
+"end": 115.251
+},
+{
+"text": "one",
+"start": 115.272,
+"end": 115.513
+},
+{
+"text": "person's",
+"start": 115.534,
+"end": 115.967
+},
+{
+"text": "career.",
+"start": 116.005,
+"end": 116.39
+},
+{
+"text": "Notice",
+"start": 116.823,
+"end": 117.207
+},
+{
+"text": "the",
+"start": 117.24,
+"end": 117.48
+},
+{
+"text": "shape.",
+"start": 117.501,
+"end": 117.837
+},
+{
+"text": "A",
+"start": 117.866,
+"end": 118.01
+},
+{
+"text": "steep",
+"start": 118.022,
+"end": 118.358
+},
+{
+"text": "climb",
+"start": 118.387,
+"end": 118.723
+},
+{
+"text": "through",
+"start": 118.752,
+"end": 119.184
+},
+{
+"text": "your",
+"start": 119.222,
+"end": 119.509
+},
+{
+"text": "twenties",
+"start": 119.534,
+"end": 120.014
+},
+{
+"text": "and",
+"start": 120.056,
+"end": 120.296
+},
+{
+"text": "early",
+"start": 120.316,
+"end": 120.652
+},
+{
+"text": "thirties.",
+"start": 120.681,
+"end": 121.161
+},
+{
+"text": "Then",
+"start": 121.603,
+"end": 121.91
+},
+{
+"text": "a",
+"start": 121.937,
+"end": 122.09
+},
+{
+"text": "long,",
+"start": 122.104,
+"end": 122.411
+},
+{
+"text": "flat",
+"start": 122.437,
+"end": 122.745
+},
+{
+"text": "plateau",
+"start": 122.771,
+"end": 123.232
+},
+{
+"text": "from",
+"start": 123.272,
+"end": 123.579
+},
+{
+"text": "about",
+"start": 123.606,
+"end": 123.964
+},
+{
+"text": "thirty-five",
+"start": 123.996,
+"end": 124.61
+},
+{
+"text": "to",
+"start": 124.663,
+"end": 124.868
+},
+{
+"text": "sixty-four.",
+"start": 124.886,
+"end": 125.449
+},
+{
+"text": "For",
+"start": 125.898,
+"end": 126.147
+},
+{
+"text": "most",
+"start": 126.169,
+"end": 126.468
+},
+{
+"text": "people,",
+"start": 126.494,
+"end": 126.893
+},
+{
+"text": "the",
+"start": 126.928,
+"end": 127.177
+},
+{
+"text": "biggest",
+"start": 127.199,
+"end": 127.647
+},
+{
+"text": "pay",
+"start": 127.686,
+"end": 127.935
+},
+{
+"text": "jumps",
+"start": 127.957,
+"end": 128.306
+},
+{
+"text": "happen",
+"start": 128.336,
+"end": 128.735
+},
+{
+"text": "early.",
+"start": 128.77,
+"end": 129.119
+},
+{
+"text": "Look",
+"start": 129.549,
+"end": 129.824
+},
+{
+"text": "at",
+"start": 129.848,
+"end": 130.031
+},
+{
+"text": "the",
+"start": 130.047,
+"end": 130.275
+},
+{
+"text": "jump",
+"start": 130.295,
+"end": 130.57
+},
+{
+"text": "from",
+"start": 130.594,
+"end": 130.868
+},
+{
+"text": "your",
+"start": 130.892,
+"end": 131.166
+},
+{
+"text": "early",
+"start": 131.19,
+"end": 131.511
+},
+{
+"text": "twenties",
+"start": 131.539,
+"end": 131.996
+},
+{
+"text": "to",
+"start": 132.036,
+"end": 132.219
+},
+{
+"text": "your",
+"start": 132.235,
+"end": 132.509
+},
+{
+"text": "late",
+"start": 132.533,
+"end": 132.808
+},
+{
+"text": "twenties",
+"start": 132.832,
+"end": 133.289
+},
+{
+"text": "and",
+"start": 133.329,
+"end": 133.558
+},
+{
+"text": "early",
+"start": 133.578,
+"end": 133.898
+},
+{
+"text": "thirties.",
+"start": 133.926,
+"end": 134.383
+},
+{
+"text": "About",
+"start": 134.823,
+"end": 135.24
+},
+{
+"text": "forty-two",
+"start": 135.276,
+"end": 135.871
+},
+{
+"text": "thousand",
+"start": 135.923,
+"end": 136.518
+},
+{
+"text": "becomes",
+"start": 136.569,
+"end": 137.105
+},
+{
+"text": "about",
+"start": 137.152,
+"end": 137.568
+},
+{
+"text": "sixty-one",
+"start": 137.604,
+"end": 138.199
+},
+{
+"text": "thousand.",
+"start": 138.251,
+"end": 138.846
+},
+{
+"text": "That's",
+"start": 138.898,
+"end": 139.314
+},
+{
+"text": "a",
+"start": 139.351,
+"end": 139.529
+},
+{
+"text": "forty-six",
+"start": 139.545,
+"end": 140.14
+},
+{
+"text": "percent",
+"start": 140.192,
+"end": 140.727
+},
+{
+"text": "jump.",
+"start": 140.774,
+"end": 141.131
+},
+{
+"text": "That's",
+"start": 141.562,
+"end": 141.911
+},
+{
+"text": "when",
+"start": 141.941,
+"end": 142.24
+},
+{
+"text": "people",
+"start": 142.266,
+"end": 142.665
+},
+{
+"text": "switch",
+"start": 142.699,
+"end": 143.098
+},
+{
+"text": "jobs,",
+"start": 143.132,
+"end": 143.431
+},
+{
+"text": "get",
+"start": 143.457,
+"end": 143.707
+},
+{
+"text": "promoted,",
+"start": 143.728,
+"end": 144.227
+},
+{
+"text": "and",
+"start": 144.27,
+"end": 144.519
+},
+{
+"text": "pick",
+"start": 144.541,
+"end": 144.84
+},
+{
+"text": "up",
+"start": 144.866,
+"end": 145.065
+},
+{
+"text": "skills",
+"start": 145.082,
+"end": 145.481
+},
+{
+"text": "that",
+"start": 145.516,
+"end": 145.815
+},
+{
+"text": "pay.",
+"start": 145.841,
+"end": 146.09
+},
+{
+"text": "From",
+"start": 146.511,
+"end": 146.841
+},
+{
+"text": "thirty-five",
+"start": 146.87,
+"end": 147.53
+},
+{
+"text": "on,",
+"start": 147.587,
+"end": 147.807
+},
+{
+"text": "the",
+"start": 147.826,
+"end": 148.101
+},
+{
+"text": "median",
+"start": 148.125,
+"end": 148.564
+},
+{
+"text": "for",
+"start": 148.603,
+"end": 148.878
+},
+{
+"text": "each",
+"start": 148.901,
+"end": 149.231
+},
+{
+"text": "age",
+"start": 149.26,
+"end": 149.535
+},
+{
+"text": "group",
+"start": 149.559,
+"end": 149.943
+},
+{
+"text": "barely",
+"start": 149.977,
+"end": 150.417
+},
+{
+"text": "moves.",
+"start": 150.455,
+"end": 150.84
+},
+{
+"text": "So",
+"start": 151.273,
+"end": 151.471
+},
+{
+"text": "if",
+"start": 151.489,
+"end": 151.687
+},
+{
+"text": "you're",
+"start": 151.704,
+"end": 152.051
+},
+{
+"text": "in",
+"start": 152.081,
+"end": 152.279
+},
+{
+"text": "your",
+"start": 152.297,
+"end": 152.594
+},
+{
+"text": "twenties",
+"start": 152.62,
+"end": 153.116
+},
+{
+"text": "and",
+"start": 153.159,
+"end": 153.406
+},
+{
+"text": "feel",
+"start": 153.428,
+"end": 153.725
+},
+{
+"text": "underpaid,",
+"start": 153.751,
+"end": 154.296
+},
+{
+"text": "that's",
+"start": 154.344,
+"end": 154.691
+},
+{
+"text": "normal.",
+"start": 154.721,
+"end": 155.117
+},
+{
+"text": "This",
+"start": 155.152,
+"end": 155.449
+},
+{
+"text": "is",
+"start": 155.475,
+"end": 155.673
+},
+{
+"text": "the",
+"start": 155.69,
+"end": 155.938
+},
+{
+"text": "decade",
+"start": 155.96,
+"end": 156.356
+},
+{
+"text": "to",
+"start": 156.391,
+"end": 156.589
+},
+{
+"text": "push.",
+"start": 156.606,
+"end": 156.904
+},
+{
+"text": "Every",
+"start": 157.33,
+"end": 157.672
+},
+{
+"text": "raise",
+"start": 157.702,
+"end": 158.045
+},
+{
+"text": "you",
+"start": 158.075,
+"end": 158.32
+},
+{
+"text": "get",
+"start": 158.341,
+"end": 158.586
+},
+{
+"text": "now",
+"start": 158.607,
+"end": 158.852
+},
+{
+"text": "becomes",
+"start": 158.873,
+"end": 159.314
+},
+{
+"text": "the",
+"start": 159.353,
+"end": 159.598
+},
+{
+"text": "starting",
+"start": 159.619,
+"end": 160.109
+},
+{
+"text": "point",
+"start": 160.151,
+"end": 160.494
+},
+{
+"text": "for",
+"start": 160.524,
+"end": 160.769
+},
+{
+"text": "every",
+"start": 160.79,
+"end": 161.133
+},
+{
+"text": "raise",
+"start": 161.163,
+"end": 161.506
+},
+{
+"text": "after",
+"start": 161.535,
+"end": 161.878
+},
+{
+"text": "it.",
+"start": 161.908,
+"end": 162.104
+},
+{
+"text": "Now,",
+"start": 162.521,
+"end": 162.755
+},
+{
+"text": "what",
+"start": 162.775,
+"end": 163.056
+},
+{
+"text": "about",
+"start": 163.081,
+"end": 163.408
+},
+{
+"text": "all",
+"start": 163.437,
+"end": 163.671
+},
+{
+"text": "those",
+"start": 163.691,
+"end": 164.019
+},
+{
+"text": "six-figure",
+"start": 164.047,
+"end": 164.562
+},
+{
+"text": "salaries",
+"start": 164.607,
+"end": 165.075
+},
+{
+"text": "online?",
+"start": 165.116,
+"end": 165.49
+},
+{
+"text": "Here's",
+"start": 165.923,
+"end": 166.252
+},
+{
+"text": "the",
+"start": 166.281,
+"end": 166.516
+},
+{
+"text": "real",
+"start": 166.537,
+"end": 166.819
+},
+{
+"text": "ladder",
+"start": 166.844,
+"end": 167.22
+},
+{
+"text": "for",
+"start": 167.253,
+"end": 167.488
+},
+{
+"text": "full-time",
+"start": 167.509,
+"end": 167.979
+},
+{
+"text": "workers.",
+"start": 168.02,
+"end": 168.444
+},
+{
+"text": "The",
+"start": 168.881,
+"end": 169.123
+},
+{
+"text": "bottom",
+"start": 169.144,
+"end": 169.531
+},
+{
+"text": "quarter",
+"start": 169.565,
+"end": 170.0
+},
+{
+"text": "earns",
+"start": 170.038,
+"end": 170.377
+},
+{
+"text": "under",
+"start": 170.406,
+"end": 170.745
+},
+{
+"text": "about",
+"start": 170.774,
+"end": 171.113
+},
+{
+"text": "forty-four",
+"start": 171.142,
+"end": 171.675
+},
+{
+"text": "thousand",
+"start": 171.721,
+"end": 172.205
+},
+{
+"text": "a",
+"start": 172.247,
+"end": 172.392
+},
+{
+"text": "year.",
+"start": 172.405,
+"end": 172.695
+},
+{
+"text": "The",
+"start": 173.12,
+"end": 173.39
+},
+{
+"text": "top",
+"start": 173.413,
+"end": 173.682
+},
+{
+"text": "quarter",
+"start": 173.706,
+"end": 174.191
+},
+{
+"text": "starts",
+"start": 174.233,
+"end": 174.664
+},
+{
+"text": "at",
+"start": 174.701,
+"end": 174.917
+},
+{
+"text": "about",
+"start": 174.935,
+"end": 175.312
+},
+{
+"text": "ninety-nine",
+"start": 175.345,
+"end": 175.991
+},
+{
+"text": "thousand.",
+"start": 176.048,
+"end": 176.586
+},
+{
+"text": "So",
+"start": 177.033,
+"end": 177.237
+},
+{
+"text": "the",
+"start": 177.255,
+"end": 177.509
+},
+{
+"text": "middle",
+"start": 177.531,
+"end": 177.939
+},
+{
+"text": "half",
+"start": 177.974,
+"end": 178.28
+},
+{
+"text": "of",
+"start": 178.306,
+"end": 178.51
+},
+{
+"text": "the",
+"start": 178.528,
+"end": 178.782
+},
+{
+"text": "country",
+"start": 178.805,
+"end": 179.263
+},
+{
+"text": "earns",
+"start": 179.303,
+"end": 179.659
+},
+{
+"text": "between",
+"start": 179.69,
+"end": 180.149
+},
+{
+"text": "about",
+"start": 180.189,
+"end": 180.545
+},
+{
+"text": "forty-four",
+"start": 180.576,
+"end": 181.136
+},
+{
+"text": "and",
+"start": 181.185,
+"end": 181.44
+},
+{
+"text": "ninety-nine",
+"start": 181.462,
+"end": 182.073
+},
+{
+"text": "thousand.",
+"start": 182.126,
+"end": 182.636
+},
+{
+"text": "So",
+"start": 183.08,
+"end": 183.278
+},
+{
+"text": "a",
+"start": 183.296,
+"end": 183.445
+},
+{
+"text": "hundred",
+"start": 183.458,
+"end": 183.904
+},
+{
+"text": "thousand",
+"start": 183.943,
+"end": 184.439
+},
+{
+"text": "dollars",
+"start": 184.482,
+"end": 184.929
+},
+{
+"text": "a",
+"start": 184.968,
+"end": 185.117
+},
+{
+"text": "year",
+"start": 185.13,
+"end": 185.428
+},
+{
+"text": "puts",
+"start": 185.454,
+"end": 185.751
+},
+{
+"text": "you",
+"start": 185.777,
+"end": 186.025
+},
+{
+"text": "in",
+"start": 186.047,
+"end": 186.245
+},
+{
+"text": "roughly",
+"start": 186.263,
+"end": 186.709
+},
+{
+"text": "the",
+"start": 186.748,
+"end": 186.996
+},
+{
+"text": "top",
+"start": 187.018,
+"end": 187.266
+},
+{
+"text": "quarter",
+"start": 187.288,
+"end": 187.734
+},
+{
+"text": "of",
+"start": 187.773,
+"end": 187.972
+},
+{
+"text": "full-time",
+"start": 187.989,
+"end": 188.485
+},
+{
+"text": "workers",
+"start": 188.528,
+"end": 188.975
+},
+{
+"text": "in",
+"start": 189.014,
+"end": 189.212
+},
+{
+"text": "America.",
+"start": 189.23,
+"end": 189.676
+},
+{
+"text": "And",
+"start": 190.115,
+"end": 190.355
+},
+{
+"text": "the",
+"start": 190.376,
+"end": 190.615
+},
+{
+"text": "top",
+"start": 190.636,
+"end": 190.876
+},
+{
+"text": "ten",
+"start": 190.896,
+"end": 191.136
+},
+{
+"text": "percent",
+"start": 191.157,
+"end": 191.588
+},
+{
+"text": "starts",
+"start": 191.626,
+"end": 192.009
+},
+{
+"text": "at",
+"start": 192.042,
+"end": 192.234
+},
+{
+"text": "about",
+"start": 192.251,
+"end": 192.586
+},
+{
+"text": "a",
+"start": 192.615,
+"end": 192.759
+},
+{
+"text": "hundred",
+"start": 192.771,
+"end": 193.203
+},
+{
+"text": "and",
+"start": 193.24,
+"end": 193.48
+},
+{
+"text": "fifty-two",
+"start": 193.501,
+"end": 193.98
+},
+{
+"text": "thousand.",
+"start": 194.021,
+"end": 194.501
+},
+{
+"text": "Six",
+"start": 194.942,
+"end": 195.221
+},
+{
+"text": "figures",
+"start": 195.246,
+"end": 195.748
+},
+{
+"text": "is",
+"start": 195.791,
+"end": 196.015
+},
+{
+"text": "real,",
+"start": 196.034,
+"end": 196.369
+},
+{
+"text": "and",
+"start": 196.398,
+"end": 196.677
+},
+{
+"text": "it's",
+"start": 196.701,
+"end": 196.98
+},
+{
+"text": "great.",
+"start": 197.004,
+"end": 197.395
+},
+{
+"text": "But",
+"start": 197.429,
+"end": 197.708
+},
+{
+"text": "it's",
+"start": 197.732,
+"end": 198.011
+},
+{
+"text": "not",
+"start": 198.036,
+"end": 198.315
+},
+{
+"text": "normal.",
+"start": 198.339,
+"end": 198.785
+},
+{
+"text": "About",
+"start": 198.824,
+"end": 199.215
+},
+{
+"text": "three",
+"start": 199.249,
+"end": 199.639
+},
+{
+"text": "out",
+"start": 199.673,
+"end": 199.952
+},
+{
+"text": "of",
+"start": 199.976,
+"end": 200.2
+},
+{
+"text": "four",
+"start": 200.219,
+"end": 200.554
+},
+{
+"text": "full-time",
+"start": 200.583,
+"end": 201.141
+},
+{
+"text": "workers",
+"start": 201.19,
+"end": 201.692
+},
+{
+"text": "earn",
+"start": 201.735,
+"end": 202.07
+},
+{
+"text": "less.",
+"start": 202.099,
+"end": 202.434
+},
+{
+"text": "So",
+"start": 202.863,
+"end": 203.04
+},
+{
+"text": "if",
+"start": 203.056,
+"end": 203.233
+},
+{
+"text": "you're",
+"start": 203.248,
+"end": 203.558
+},
+{
+"text": "not",
+"start": 203.585,
+"end": 203.806
+},
+{
+"text": "there",
+"start": 203.825,
+"end": 204.135
+},
+{
+"text": "yet,",
+"start": 204.162,
+"end": 204.383
+},
+{
+"text": "you're",
+"start": 204.403,
+"end": 204.712
+},
+{
+"text": "in",
+"start": 204.739,
+"end": 204.916
+},
+{
+"text": "very",
+"start": 204.932,
+"end": 205.197
+},
+{
+"text": "good",
+"start": 205.22,
+"end": 205.486
+},
+{
+"text": "company.",
+"start": 205.509,
+"end": 205.907
+},
+{
+"text": "So",
+"start": 206.342,
+"end": 206.503
+},
+{
+"text": "what",
+"start": 206.517,
+"end": 206.76
+},
+{
+"text": "moves",
+"start": 206.781,
+"end": 207.064
+},
+{
+"text": "your",
+"start": 207.088,
+"end": 207.331
+},
+{
+"text": "number",
+"start": 207.352,
+"end": 207.675
+},
+{
+"text": "the",
+"start": 207.703,
+"end": 207.905
+},
+{
+"text": "most?",
+"start": 207.923,
+"end": 208.165
+},
+{
+"text": "Education",
+"start": 208.586,
+"end": 209.229
+},
+{
+"text": "is",
+"start": 209.285,
+"end": 209.519
+},
+{
+"text": "a",
+"start": 209.539,
+"end": 209.714
+},
+{
+"text": "big",
+"start": 209.729,
+"end": 210.021
+},
+{
+"text": "one.",
+"start": 210.047,
+"end": 210.339
+},
+{
+"text": "For",
+"start": 210.364,
+"end": 210.656
+},
+{
+"text": "workers",
+"start": 210.682,
+"end": 211.208
+},
+{
+"text": "twenty-five",
+"start": 211.253,
+"end": 211.954
+},
+{
+"text": "and",
+"start": 212.015,
+"end": 212.307
+},
+{
+"text": "older,",
+"start": 212.333,
+"end": 212.742
+},
+{
+"text": "a",
+"start": 212.777,
+"end": 212.953
+},
+{
+"text": "high",
+"start": 212.968,
+"end": 213.318
+},
+{
+"text": "school",
+"start": 213.349,
+"end": 213.816
+},
+{
+"text": "diploma",
+"start": 213.857,
+"end": 214.382
+},
+{
+"text": "means",
+"start": 214.428,
+"end": 214.837
+},
+{
+"text": "a",
+"start": 214.873,
+"end": 215.048
+},
+{
+"text": "median",
+"start": 215.063,
+"end": 215.531
+},
+{
+"text": "of",
+"start": 215.571,
+"end": 215.805
+},
+{
+"text": "about",
+"start": 215.825,
+"end": 216.234
+},
+{
+"text": "fifty-two",
+"start": 216.27,
+"end": 216.854
+},
+{
+"text": "thousand.",
+"start": 216.905,
+"end": 217.489
+},
+{
+"text": "A",
+"start": 217.94,
+"end": 218.11
+},
+{
+"text": "bachelor's",
+"start": 218.124,
+"end": 218.748
+},
+{
+"text": "degree",
+"start": 218.802,
+"end": 219.255
+},
+{
+"text": "or",
+"start": 219.295,
+"end": 219.521
+},
+{
+"text": "higher:",
+"start": 219.541,
+"end": 219.994
+},
+{
+"text": "about",
+"start": 220.034,
+"end": 220.431
+},
+{
+"text": "ninety-one",
+"start": 220.465,
+"end": 221.088
+},
+{
+"text": "thousand.",
+"start": 221.143,
+"end": 221.709
+},
+{
+"text": "That's",
+"start": 222.159,
+"end": 222.465
+},
+{
+"text": "a",
+"start": 222.492,
+"end": 222.623
+},
+{
+"text": "gap",
+"start": 222.634,
+"end": 222.853
+},
+{
+"text": "of",
+"start": 222.872,
+"end": 223.047
+},
+{
+"text": "almost",
+"start": 223.062,
+"end": 223.412
+},
+{
+"text": "forty",
+"start": 223.443,
+"end": 223.749
+},
+{
+"text": "thousand",
+"start": 223.776,
+"end": 224.213
+},
+{
+"text": "dollars",
+"start": 224.251,
+"end": 224.645
+},
+{
+"text": "a",
+"start": 224.679,
+"end": 224.81
+},
+{
+"text": "year.",
+"start": 224.822,
+"end": 225.084
+},
+{
+"text": "A",
+"start": 225.507,
+"end": 225.668
+},
+{
+"text": "degree",
+"start": 225.682,
+"end": 226.11
+},
+{
+"text": "costs",
+"start": 226.148,
+"end": 226.523
+},
+{
+"text": "money,",
+"start": 226.555,
+"end": 226.93
+},
+{
+"text": "though,",
+"start": 226.963,
+"end": 227.391
+},
+{
+"text": "and",
+"start": 227.428,
+"end": 227.696
+},
+{
+"text": "it's",
+"start": 227.72,
+"end": 227.987
+},
+{
+"text": "not",
+"start": 228.011,
+"end": 228.279
+},
+{
+"text": "the",
+"start": 228.302,
+"end": 228.57
+},
+{
+"text": "only",
+"start": 228.593,
+"end": 228.914
+},
+{
+"text": "path.",
+"start": 228.942,
+"end": 229.264
+},
+{
+"text": "Skilled",
+"start": 229.292,
+"end": 229.774
+},
+{
+"text": "trades",
+"start": 229.816,
+"end": 230.244
+},
+{
+"text": "and",
+"start": 230.281,
+"end": 230.549
+},
+{
+"text": "certifications",
+"start": 230.573,
+"end": 231.43
+},
+{
+"text": "can",
+"start": 231.504,
+"end": 231.772
+},
+{
+"text": "pay",
+"start": 231.795,
+"end": 232.063
+},
+{
+"text": "well",
+"start": 232.086,
+"end": 232.408
+},
+{
+"text": "too.",
+"start": 232.436,
+"end": 232.704
+},
+{
+"text": "There's",
+"start": 233.127,
+"end": 233.541
+},
+{
+"text": "also",
+"start": 233.578,
+"end": 233.889
+},
+{
+"text": "a",
+"start": 233.916,
+"end": 234.071
+},
+{
+"text": "gender",
+"start": 234.085,
+"end": 234.499
+},
+{
+"text": "gap.",
+"start": 234.535,
+"end": 234.794
+},
+{
+"text": "At",
+"start": 234.817,
+"end": 235.024
+},
+{
+"text": "the",
+"start": 235.042,
+"end": 235.301
+},
+{
+"text": "median,",
+"start": 235.324,
+"end": 235.739
+},
+{
+"text": "women",
+"start": 235.775,
+"end": 236.138
+},
+{
+"text": "earn",
+"start": 236.169,
+"end": 236.48
+},
+{
+"text": "about",
+"start": 236.507,
+"end": 236.87
+},
+{
+"text": "eighty-three",
+"start": 236.901,
+"end": 237.575
+},
+{
+"text": "cents",
+"start": 237.634,
+"end": 237.997
+},
+{
+"text": "for",
+"start": 238.028,
+"end": 238.287
+},
+{
+"text": "every",
+"start": 238.31,
+"end": 238.673
+},
+{
+"text": "dollar",
+"start": 238.704,
+"end": 239.119
+},
+{
+"text": "men",
+"start": 239.155,
+"end": 239.414
+},
+{
+"text": "earn.",
+"start": 239.437,
+"end": 239.748
+},
+{
+"text": "Under",
+"start": 240.175,
+"end": 240.574
+},
+{
+"text": "twenty-five,",
+"start": 240.609,
+"end": 241.294
+},
+{
+"text": "women",
+"start": 241.354,
+"end": 241.753
+},
+{
+"text": "earn",
+"start": 241.788,
+"end": 242.131
+},
+{
+"text": "about",
+"start": 242.16,
+"end": 242.56
+},
+{
+"text": "eighty-nine",
+"start": 242.595,
+"end": 243.28
+},
+{
+"text": "percent",
+"start": 243.339,
+"end": 243.853
+},
+{
+"text": "of",
+"start": 243.898,
+"end": 244.126
+},
+{
+"text": "what",
+"start": 244.146,
+"end": 244.489
+},
+{
+"text": "men",
+"start": 244.518,
+"end": 244.804
+},
+{
+"text": "earn.",
+"start": 244.829,
+"end": 245.171
+},
+{
+"text": "At",
+"start": 245.201,
+"end": 245.429
+},
+{
+"text": "fifty-five",
+"start": 245.449,
+"end": 246.077
+},
+{
+"text": "and",
+"start": 246.132,
+"end": 246.417
+},
+{
+"text": "over,",
+"start": 246.442,
+"end": 246.785
+},
+{
+"text": "it's",
+"start": 246.814,
+"end": 247.1
+},
+{
+"text": "about",
+"start": 247.125,
+"end": 247.524
+},
+{
+"text": "seventy-eight",
+"start": 247.559,
+"end": 248.358
+},
+{
+"text": "percent.",
+"start": 248.428,
+"end": 248.942
+},
+{
+"text": "Here's",
+"start": 249.386,
+"end": 249.728
+},
+{
+"text": "the",
+"start": 249.758,
+"end": 250.002
+},
+{
+"text": "part",
+"start": 250.023,
+"end": 250.316
+},
+{
+"text": "nobody",
+"start": 250.341,
+"end": 250.731
+},
+{
+"text": "talks",
+"start": 250.765,
+"end": 251.107
+},
+{
+"text": "about.",
+"start": 251.137,
+"end": 251.478
+},
+{
+"text": "Over",
+"start": 251.908,
+"end": 252.194
+},
+{
+"text": "the",
+"start": 252.219,
+"end": 252.457
+},
+{
+"text": "past",
+"start": 252.478,
+"end": 252.764
+},
+{
+"text": "year,",
+"start": 252.788,
+"end": 253.074
+},
+{
+"text": "the",
+"start": 253.099,
+"end": 253.337
+},
+{
+"text": "typical",
+"start": 253.358,
+"end": 253.787
+},
+{
+"text": "weekly",
+"start": 253.824,
+"end": 254.206
+},
+{
+"text": "paycheck",
+"start": 254.239,
+"end": 254.715
+},
+{
+"text": "grew",
+"start": 254.757,
+"end": 255.043
+},
+{
+"text": "one",
+"start": 255.067,
+"end": 255.306
+},
+{
+"text": "and",
+"start": 255.326,
+"end": 255.565
+},
+{
+"text": "a",
+"start": 255.585,
+"end": 255.728
+},
+{
+"text": "half",
+"start": 255.741,
+"end": 256.027
+},
+{
+"text": "percent.",
+"start": 256.051,
+"end": 256.48
+},
+{
+"text": "But",
+"start": 256.918,
+"end": 257.171
+},
+{
+"text": "prices,",
+"start": 257.194,
+"end": 257.6
+},
+{
+"text": "measured",
+"start": 257.635,
+"end": 258.143
+},
+{
+"text": "by",
+"start": 258.187,
+"end": 258.39
+},
+{
+"text": "the",
+"start": 258.408,
+"end": 258.661
+},
+{
+"text": "Consumer",
+"start": 258.684,
+"end": 259.191
+},
+{
+"text": "Price",
+"start": 259.235,
+"end": 259.591
+},
+{
+"text": "Index,",
+"start": 259.622,
+"end": 259.977
+},
+{
+"text": "rose",
+"start": 260.008,
+"end": 260.313
+},
+{
+"text": "three",
+"start": 260.339,
+"end": 260.694
+},
+{
+"text": "and",
+"start": 260.725,
+"end": 260.979
+},
+{
+"text": "a",
+"start": 261.001,
+"end": 261.154
+},
+{
+"text": "half",
+"start": 261.167,
+"end": 261.471
+},
+{
+"text": "percent.",
+"start": 261.498,
+"end": 261.955
+},
+{
+"text": "So",
+"start": 262.395,
+"end": 262.616
+},
+{
+"text": "the",
+"start": 262.635,
+"end": 262.912
+},
+{
+"text": "typical",
+"start": 262.936,
+"end": 263.434
+},
+{
+"text": "worker",
+"start": 263.477,
+"end": 263.92
+},
+{
+"text": "lost",
+"start": 263.959,
+"end": 264.291
+},
+{
+"text": "buying",
+"start": 264.32,
+"end": 264.762
+},
+{
+"text": "power.",
+"start": 264.801,
+"end": 265.188
+},
+{
+"text": "A",
+"start": 265.222,
+"end": 265.388
+},
+{
+"text": "raise",
+"start": 265.402,
+"end": 265.79
+},
+{
+"text": "that",
+"start": 265.824,
+"end": 266.156
+},
+{
+"text": "doesn't",
+"start": 266.184,
+"end": 266.627
+},
+{
+"text": "beat",
+"start": 266.666,
+"end": 266.998
+},
+{
+"text": "inflation",
+"start": 267.027,
+"end": 267.635
+},
+{
+"text": "is",
+"start": 267.688,
+"end": 267.91
+},
+{
+"text": "really",
+"start": 267.929,
+"end": 268.372
+},
+{
+"text": "a",
+"start": 268.41,
+"end": 268.576
+},
+{
+"text": "pay",
+"start": 268.591,
+"end": 268.867
+},
+{
+"text": "cut.",
+"start": 268.892,
+"end": 269.168
+},
+{
+"text": "If",
+"start": 269.592,
+"end": 269.773
+},
+{
+"text": "your",
+"start": 269.788,
+"end": 270.058
+},
+{
+"text": "money",
+"start": 270.082,
+"end": 270.397
+},
+{
+"text": "feels",
+"start": 270.425,
+"end": 270.74
+},
+{
+"text": "tighter",
+"start": 270.768,
+"end": 271.173
+},
+{
+"text": "than",
+"start": 271.208,
+"end": 271.479
+},
+{
+"text": "last",
+"start": 271.502,
+"end": 271.772
+},
+{
+"text": "year,",
+"start": 271.796,
+"end": 272.066
+},
+{
+"text": "it's",
+"start": 272.09,
+"end": 272.315
+},
+{
+"text": "not",
+"start": 272.334,
+"end": 272.56
+},
+{
+"text": "in",
+"start": 272.579,
+"end": 272.759
+},
+{
+"text": "your",
+"start": 272.775,
+"end": 273.045
+},
+{
+"text": "head.",
+"start": 273.069,
+"end": 273.339
+},
+{
+"text": "It's",
+"start": 273.763,
+"end": 274.001
+},
+{
+"text": "also",
+"start": 274.021,
+"end": 274.307
+},
+{
+"text": "why",
+"start": 274.331,
+"end": 274.569
+},
+{
+"text": "a",
+"start": 274.59,
+"end": 274.733
+},
+{
+"text": "budget",
+"start": 274.745,
+"end": 275.125
+},
+{
+"text": "that",
+"start": 275.158,
+"end": 275.444
+},
+{
+"text": "worked",
+"start": 275.469,
+"end": 275.849
+},
+{
+"text": "last",
+"start": 275.882,
+"end": 276.168
+},
+{
+"text": "year",
+"start": 276.192,
+"end": 276.478
+},
+{
+"text": "can",
+"start": 276.503,
+"end": 276.74
+},
+{
+"text": "feel",
+"start": 276.761,
+"end": 277.046
+},
+{
+"text": "tight",
+"start": 277.071,
+"end": 277.404
+},
+{
+"text": "today.",
+"start": 277.433,
+"end": 277.766
+},
+{
+"text": "So",
+"start": 278.195,
+"end": 278.349
+},
+{
+"text": "what",
+"start": 278.362,
+"end": 278.593
+},
+{
+"text": "do",
+"start": 278.613,
+"end": 278.767
+},
+{
+"text": "you",
+"start": 278.78,
+"end": 278.973
+},
+{
+"text": "do",
+"start": 278.989,
+"end": 279.143
+},
+{
+"text": "with",
+"start": 279.157,
+"end": 279.387
+},
+{
+"text": "your",
+"start": 279.408,
+"end": 279.638
+},
+{
+"text": "number?",
+"start": 279.658,
+"end": 279.966
+},
+{
+"text": "First,",
+"start": 280.393,
+"end": 280.741
+},
+{
+"text": "compare",
+"start": 280.771,
+"end": 281.219
+},
+{
+"text": "yourself",
+"start": 281.257,
+"end": 281.755
+},
+{
+"text": "to",
+"start": 281.798,
+"end": 281.997
+},
+{
+"text": "your",
+"start": 282.014,
+"end": 282.312
+},
+{
+"text": "age",
+"start": 282.338,
+"end": 282.587
+},
+{
+"text": "group,",
+"start": 282.608,
+"end": 282.956
+},
+{
+"text": "not",
+"start": 282.986,
+"end": 283.235
+},
+{
+"text": "to",
+"start": 283.257,
+"end": 283.455
+},
+{
+"text": "your",
+"start": 283.473,
+"end": 283.771
+},
+{
+"text": "feed.",
+"start": 283.797,
+"end": 284.095
+},
+{
+"text": "A",
+"start": 284.521,
+"end": 284.699
+},
+{
+"text": "twenty-five-year-old",
+"start": 284.714,
+"end": 285.841
+},
+{
+"text": "earning",
+"start": 285.939,
+"end": 286.473
+},
+{
+"text": "fifty-five",
+"start": 286.519,
+"end": 287.171
+},
+{
+"text": "thousand",
+"start": 287.228,
+"end": 287.821
+},
+{
+"text": "isn't",
+"start": 287.873,
+"end": 288.229
+},
+{
+"text": "behind",
+"start": 288.259,
+"end": 288.734
+},
+{
+"text": "a",
+"start": 288.775,
+"end": 288.953
+},
+{
+"text": "forty-five-year-old",
+"start": 288.968,
+"end": 290.036
+},
+{
+"text": "earning",
+"start": 290.129,
+"end": 290.662
+},
+{
+"text": "eighty.",
+"start": 290.709,
+"end": 291.183
+},
+{
+"text": "Second,",
+"start": 291.624,
+"end": 292.076
+},
+{
+"text": "if",
+"start": 292.116,
+"end": 292.342
+},
+{
+"text": "you're",
+"start": 292.361,
+"end": 292.757
+},
+{
+"text": "below",
+"start": 292.791,
+"end": 293.186
+},
+{
+"text": "the",
+"start": 293.221,
+"end": 293.503
+},
+{
+"text": "median",
+"start": 293.528,
+"end": 293.98
+},
+{
+"text": "for",
+"start": 294.019,
+"end": 294.301
+},
+{
+"text": "your",
+"start": 294.326,
+"end": 294.665
+},
+{
+"text": "age,",
+"start": 294.694,
+"end": 294.977
+},
+{
+"text": "check",
+"start": 295.001,
+"end": 295.397
+},
+{
+"text": "what",
+"start": 295.431,
+"end": 295.77
+},
+{
+"text": "your",
+"start": 295.799,
+"end": 296.138
+},
+{
+"text": "job",
+"start": 296.168,
+"end": 296.45
+},
+{
+"text": "pays",
+"start": 296.475,
+"end": 296.814
+},
+{
+"text": "elsewhere.",
+"start": 296.843,
+"end": 297.464
+},
+{
+"text": "Job",
+"start": 297.518,
+"end": 297.801
+},
+{
+"text": "postings",
+"start": 297.825,
+"end": 298.39
+},
+{
+"text": "show",
+"start": 298.439,
+"end": 298.778
+},
+{
+"text": "real",
+"start": 298.808,
+"end": 299.147
+},
+{
+"text": "pay",
+"start": 299.176,
+"end": 299.459
+},
+{
+"text": "ranges.",
+"start": 299.483,
+"end": 299.935
+},
+{
+"text": "Switching",
+"start": 300.374,
+"end": 300.923
+},
+{
+"text": "jobs",
+"start": 300.971,
+"end": 301.27
+},
+{
+"text": "or",
+"start": 301.296,
+"end": 301.495
+},
+{
+"text": "asking",
+"start": 301.513,
+"end": 301.912
+},
+{
+"text": "for",
+"start": 301.947,
+"end": 302.196
+},
+{
+"text": "a",
+"start": 302.218,
+"end": 302.367
+},
+{
+"text": "raise",
+"start": 302.38,
+"end": 302.729
+},
+{
+"text": "often",
+"start": 302.76,
+"end": 303.109
+},
+{
+"text": "moves",
+"start": 303.139,
+"end": 303.489
+},
+{
+"text": "your",
+"start": 303.519,
+"end": 303.818
+},
+{
+"text": "pay",
+"start": 303.844,
+"end": 304.094
+},
+{
+"text": "faster",
+"start": 304.115,
+"end": 304.514
+},
+{
+"text": "than",
+"start": 304.549,
+"end": 304.848
+},
+{
+"text": "waiting.",
+"start": 304.874,
+"end": 305.323
+},
+{
+"text": "Third,",
+"start": 305.762,
+"end": 306.08
+},
+{
+"text": "when",
+"start": 306.108,
+"end": 306.38
+},
+{
+"text": "you",
+"start": 306.404,
+"end": 306.631
+},
+{
+"text": "do",
+"start": 306.65,
+"end": 306.832
+},
+{
+"text": "get",
+"start": 306.848,
+"end": 307.075
+},
+{
+"text": "a",
+"start": 307.095,
+"end": 307.231
+},
+{
+"text": "raise,",
+"start": 307.243,
+"end": 307.56
+},
+{
+"text": "save",
+"start": 307.588,
+"end": 307.86
+},
+{
+"text": "part",
+"start": 307.884,
+"end": 308.157
+},
+{
+"text": "of",
+"start": 308.18,
+"end": 308.362
+},
+{
+"text": "it",
+"start": 308.378,
+"end": 308.559
+},
+{
+"text": "before",
+"start": 308.575,
+"end": 308.938
+},
+{
+"text": "you",
+"start": 308.97,
+"end": 309.197
+},
+{
+"text": "get",
+"start": 309.217,
+"end": 309.443
+},
+{
+"text": "used",
+"start": 309.463,
+"end": 309.736
+},
+{
+"text": "to",
+"start": 309.759,
+"end": 309.941
+},
+{
+"text": "it.",
+"start": 309.957,
+"end": 310.138
+},
+{
+"text": "Put",
+"start": 310.554,
+"end": 310.807
+},
+{
+"text": "half",
+"start": 310.829,
+"end": 311.132
+},
+{
+"text": "of",
+"start": 311.158,
+"end": 311.36
+},
+{
+"text": "every",
+"start": 311.378,
+"end": 311.731
+},
+{
+"text": "raise",
+"start": 311.762,
+"end": 312.116
+},
+{
+"text": "toward",
+"start": 312.146,
+"end": 312.551
+},
+{
+"text": "savings",
+"start": 312.586,
+"end": 313.04
+},
+{
+"text": "or",
+"start": 313.08,
+"end": 313.282
+},
+{
+"text": "investing,",
+"start": 313.3,
+"end": 313.855
+},
+{
+"text": "and",
+"start": 313.904,
+"end": 314.156
+},
+{
+"text": "your",
+"start": 314.178,
+"end": 314.481
+},
+{
+"text": "lifestyle",
+"start": 314.508,
+"end": 315.063
+},
+{
+"text": "still",
+"start": 315.112,
+"end": 315.465
+},
+{
+"text": "gets",
+"start": 315.496,
+"end": 315.799
+},
+{
+"text": "better.",
+"start": 315.826,
+"end": 316.23
+},
+{
+"text": "Say",
+"start": 316.665,
+"end": 316.92
+},
+{
+"text": "you",
+"start": 316.942,
+"end": 317.197
+},
+{
+"text": "earn",
+"start": 317.219,
+"end": 317.525
+},
+{
+"text": "sixty",
+"start": 317.551,
+"end": 317.908
+},
+{
+"text": "thousand",
+"start": 317.939,
+"end": 318.449
+},
+{
+"text": "and",
+"start": 318.493,
+"end": 318.748
+},
+{
+"text": "get",
+"start": 318.77,
+"end": 319.025
+},
+{
+"text": "a",
+"start": 319.047,
+"end": 319.2
+},
+{
+"text": "four",
+"start": 319.214,
+"end": 319.52
+},
+{
+"text": "percent",
+"start": 319.546,
+"end": 320.005
+},
+{
+"text": "raise.",
+"start": 320.045,
+"end": 320.402
+},
+{
+"text": "That's",
+"start": 320.433,
+"end": 320.79
+},
+{
+"text": "twenty-four",
+"start": 320.821,
+"end": 321.432
+},
+{
+"text": "hundred",
+"start": 321.485,
+"end": 321.944
+},
+{
+"text": "dollars",
+"start": 321.984,
+"end": 322.443
+},
+{
+"text": "a",
+"start": 322.483,
+"end": 322.636
+},
+{
+"text": "year.",
+"start": 322.649,
+"end": 322.955
+},
+{
+"text": "Save",
+"start": 323.382,
+"end": 323.673
+},
+{
+"text": "half,",
+"start": 323.698,
+"end": 323.99
+},
+{
+"text": "and",
+"start": 324.015,
+"end": 324.258
+},
+{
+"text": "that's",
+"start": 324.279,
+"end": 324.619
+},
+{
+"text": "twelve",
+"start": 324.648,
+"end": 325.037
+},
+{
+"text": "hundred",
+"start": 325.071,
+"end": 325.508
+},
+{
+"text": "a",
+"start": 325.546,
+"end": 325.692
+},
+{
+"text": "year,",
+"start": 325.704,
+"end": 325.996
+},
+{
+"text": "a",
+"start": 326.021,
+"end": 326.167
+},
+{
+"text": "hundred",
+"start": 326.179,
+"end": 326.616
+},
+{
+"text": "dollars",
+"start": 326.654,
+"end": 327.092
+},
+{
+"text": "a",
+"start": 327.13,
+"end": 327.275
+},
+{
+"text": "month,",
+"start": 327.288,
+"end": 327.628
+},
+{
+"text": "and",
+"start": 327.657,
+"end": 327.9
+},
+{
+"text": "you",
+"start": 327.921,
+"end": 328.164
+},
+{
+"text": "still",
+"start": 328.185,
+"end": 328.525
+},
+{
+"text": "feel",
+"start": 328.555,
+"end": 328.846
+},
+{
+"text": "the",
+"start": 328.872,
+"end": 329.114
+},
+{
+"text": "raise.",
+"start": 329.136,
+"end": 329.475
+},
+{
+"text": "Fourth,",
+"start": 329.905,
+"end": 330.314
+},
+{
+"text": "build",
+"start": 330.35,
+"end": 330.707
+},
+{
+"text": "skills",
+"start": 330.738,
+"end": 331.147
+},
+{
+"text": "that",
+"start": 331.183,
+"end": 331.49
+},
+{
+"text": "pay.",
+"start": 331.516,
+"end": 331.772
+},
+{
+"text": "That's",
+"start": 331.794,
+"end": 332.152
+},
+{
+"text": "what",
+"start": 332.183,
+"end": 332.49
+},
+{
+"text": "the",
+"start": 332.516,
+"end": 332.772
+},
+{
+"text": "early-career",
+"start": 332.794,
+"end": 333.459
+},
+{
+"text": "jump",
+"start": 333.517,
+"end": 333.823
+},
+{
+"text": "is",
+"start": 333.85,
+"end": 334.054
+},
+{
+"text": "made",
+"start": 334.072,
+"end": 334.379
+},
+{
+"text": "of.",
+"start": 334.406,
+"end": 334.61
+},
+{
+"text": "Your",
+"start": 335.028,
+"end": 335.315
+},
+{
+"text": "income",
+"start": 335.34,
+"end": 335.722
+},
+{
+"text": "is",
+"start": 335.756,
+"end": 335.947
+},
+{
+"text": "your",
+"start": 335.964,
+"end": 336.25
+},
+{
+"text": "biggest",
+"start": 336.275,
+"end": 336.706
+},
+{
+"text": "wealth-building",
+"start": 336.743,
+"end": 337.508
+},
+{
+"text": "tool.",
+"start": 337.575,
+"end": 337.862
+},
+{
+"text": "Grow",
+"start": 337.887,
+"end": 338.174
+},
+{
+"text": "it,",
+"start": 338.199,
+"end": 338.39
+},
+{
+"text": "and",
+"start": 338.407,
+"end": 338.646
+},
+{
+"text": "protect",
+"start": 338.667,
+"end": 339.097
+},
+{
+"text": "it.",
+"start": 339.135,
+"end": 339.326
+},
+{
+"text": "Let's",
+"start": 339.742,
+"end": 340.16
+},
+{
+"text": "recap.",
+"start": 340.196,
+"end": 340.683
+},
+{
+"text": "The",
+"start": 341.125,
+"end": 341.399
+},
+{
+"text": "typical",
+"start": 341.422,
+"end": 341.914
+},
+{
+"text": "full-time",
+"start": 341.957,
+"end": 342.503
+},
+{
+"text": "worker",
+"start": 342.55,
+"end": 342.987
+},
+{
+"text": "earns",
+"start": 343.025,
+"end": 343.407
+},
+{
+"text": "about",
+"start": 343.441,
+"end": 343.823
+},
+{
+"text": "sixty-four",
+"start": 343.856,
+"end": 344.457
+},
+{
+"text": "thousand",
+"start": 344.509,
+"end": 345.055
+},
+{
+"text": "dollars",
+"start": 345.103,
+"end": 345.595
+},
+{
+"text": "a",
+"start": 345.637,
+"end": 345.801
+},
+{
+"text": "year.",
+"start": 345.815,
+"end": 346.143
+},
+{
+"text": "Pay",
+"start": 346.572,
+"end": 346.845
+},
+{
+"text": "climbs",
+"start": 346.869,
+"end": 347.307
+},
+{
+"text": "fast",
+"start": 347.345,
+"end": 347.673
+},
+{
+"text": "until",
+"start": 347.702,
+"end": 348.085
+},
+{
+"text": "about",
+"start": 348.118,
+"end": 348.501
+},
+{
+"text": "thirty-five,",
+"start": 348.535,
+"end": 349.192
+},
+{
+"text": "then",
+"start": 349.249,
+"end": 349.577
+},
+{
+"text": "flattens",
+"start": 349.606,
+"end": 350.153
+},
+{
+"text": "out.",
+"start": 350.201,
+"end": 350.474
+},
+{
+"text": "A",
+"start": 350.898,
+"end": 351.035
+},
+{
+"text": "hundred",
+"start": 351.047,
+"end": 351.459
+},
+{
+"text": "thousand",
+"start": 351.495,
+"end": 351.953
+},
+{
+"text": "puts",
+"start": 351.993,
+"end": 352.267
+},
+{
+"text": "you",
+"start": 352.291,
+"end": 352.52
+},
+{
+"text": "in",
+"start": 352.54,
+"end": 352.723
+},
+{
+"text": "roughly",
+"start": 352.739,
+"end": 353.151
+},
+{
+"text": "the",
+"start": 353.187,
+"end": 353.416
+},
+{
+"text": "top",
+"start": 353.436,
+"end": 353.665
+},
+{
+"text": "quarter.",
+"start": 353.684,
+"end": 354.096
+},
+{
+"text": "And",
+"start": 354.532,
+"end": 354.777
+},
+{
+"text": "over",
+"start": 354.799,
+"end": 355.093
+},
+{
+"text": "the",
+"start": 355.118,
+"end": 355.363
+},
+{
+"text": "past",
+"start": 355.385,
+"end": 355.679
+},
+{
+"text": "year,",
+"start": 355.704,
+"end": 355.998
+},
+{
+"text": "pay",
+"start": 356.024,
+"end": 356.269
+},
+{
+"text": "grew",
+"start": 356.29,
+"end": 356.585
+},
+{
+"text": "slower",
+"start": 356.61,
+"end": 357.002
+},
+{
+"text": "than",
+"start": 357.036,
+"end": 357.33
+},
+{
+"text": "prices.",
+"start": 357.356,
+"end": 357.748
+},
+{
+"text": "Next,",
+"start": 358.182,
+"end": 358.503
+},
+{
+"text": "watch",
+"start": 358.53,
+"end": 358.904
+},
+{
+"text": "our",
+"start": 358.937,
+"end": 359.204
+},
+{
+"text": "video",
+"start": 359.227,
+"end": 359.601
+},
+{
+"text": "on",
+"start": 359.633,
+"end": 359.847
+},
+{
+"text": "retirement",
+"start": 359.865,
+"end": 360.506
+},
+{
+"text": "savings",
+"start": 360.562,
+"end": 361.042
+},
+{
+"text": "by",
+"start": 361.084,
+"end": 361.297
+},
+{
+"text": "age,",
+"start": 361.316,
+"end": 361.583
+},
+{
+"text": "to",
+"start": 361.606,
+"end": 361.82
+},
+{
+"text": "see",
+"start": 361.838,
+"end": 362.105
+},
+{
+"text": "what",
+"start": 362.129,
+"end": 362.449
+},
+{
+"text": "people",
+"start": 362.477,
+"end": 362.904
+},
+{
+"text": "your",
+"start": 362.941,
+"end": 363.261
+},
+{
+"text": "age",
+"start": 363.289,
+"end": 363.556
+},
+{
+"text": "have",
+"start": 363.579,
+"end": 363.9
+},
+{
+"text": "put",
+"start": 363.928,
+"end": 364.195
+},
+{
+"text": "away.",
+"start": 364.218,
+"end": 364.538
+},
+{
+"text": "Where",
+"start": 364.966,
+"end": 365.255
+},
+{
+"text": "do",
+"start": 365.28,
+"end": 365.445
+},
+{
+"text": "you",
+"start": 365.459,
+"end": 365.666
+},
+{
+"text": "land?",
+"start": 365.684,
+"end": 365.931
+},
+{
+"text": "Tell",
+"start": 365.953,
+"end": 366.2
+},
+{
+"text": "me",
+"start": 366.222,
+"end": 366.387
+},
+{
+"text": "in",
+"start": 366.401,
+"end": 366.566
+},
+{
+"text": "the",
+"start": 366.581,
+"end": 366.787
+},
+{
+"text": "comments.",
+"start": 366.805,
+"end": 367.217
+}
+]

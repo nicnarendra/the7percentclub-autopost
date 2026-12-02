@@ -1,0 +1,412 @@
+[
+{
+"text": "Are",
+"start": 0.0,
+"end": 0.243
+},
+{
+"text": "you",
+"start": 0.264,
+"end": 0.507
+},
+{
+"text": "underpaid",
+"start": 0.528,
+"end": 1.062
+},
+{
+"text": "for",
+"start": 1.108,
+"end": 1.351
+},
+{
+"text": "your",
+"start": 1.372,
+"end": 1.663
+},
+{
+"text": "age?",
+"start": 1.689,
+"end": 1.931
+},
+{
+"text": "Here's",
+"start": 1.952,
+"end": 2.292
+},
+{
+"text": "the",
+"start": 2.322,
+"end": 2.564
+},
+{
+"text": "real",
+"start": 2.586,
+"end": 2.877
+},
+{
+"text": "median",
+"start": 2.902,
+"end": 3.291
+},
+{
+"text": "paycheck.",
+"start": 3.324,
+"end": 3.81
+},
+{
+"text": "New",
+"start": 4.152,
+"end": 4.423
+},
+{
+"text": "government",
+"start": 4.447,
+"end": 5.099
+},
+{
+"text": "data.",
+"start": 5.155,
+"end": 5.481
+},
+{
+"text": "Full-time",
+"start": 5.509,
+"end": 6.052
+},
+{
+"text": "workers,",
+"start": 6.1,
+"end": 6.588
+},
+{
+"text": "twenty",
+"start": 6.631,
+"end": 7.065
+},
+{
+"text": "to",
+"start": 7.103,
+"end": 7.32
+},
+{
+"text": "twenty-four:",
+"start": 7.339,
+"end": 7.991
+},
+{
+"text": "about",
+"start": 8.047,
+"end": 8.427
+},
+{
+"text": "forty-two",
+"start": 8.46,
+"end": 9.003
+},
+{
+"text": "thousand",
+"start": 9.05,
+"end": 9.593
+},
+{
+"text": "a",
+"start": 9.641,
+"end": 9.804
+},
+{
+"text": "year.",
+"start": 9.818,
+"end": 10.143
+},
+{
+"text": "Twenty-five",
+"start": 10.472,
+"end": 11.156
+},
+{
+"text": "to",
+"start": 11.216,
+"end": 11.444
+},
+{
+"text": "thirty-four:",
+"start": 11.464,
+"end": 12.148
+},
+{
+"text": "about",
+"start": 12.208,
+"end": 12.607
+},
+{
+"text": "sixty-one",
+"start": 12.642,
+"end": 13.212
+},
+{
+"text": "thousand.",
+"start": 13.262,
+"end": 13.832
+},
+{
+"text": "Thirty-five",
+"start": 14.182,
+"end": 14.806
+},
+{
+"text": "to",
+"start": 14.86,
+"end": 15.068
+},
+{
+"text": "forty-four:",
+"start": 15.086,
+"end": 15.658
+},
+{
+"text": "about",
+"start": 15.708,
+"end": 16.072
+},
+{
+"text": "seventy-three",
+"start": 16.103,
+"end": 16.831
+},
+{
+"text": "and",
+"start": 16.895,
+"end": 17.155
+},
+{
+"text": "a",
+"start": 17.177,
+"end": 17.333
+},
+{
+"text": "half",
+"start": 17.347,
+"end": 17.659
+},
+{
+"text": "thousand.",
+"start": 17.686,
+"end": 18.206
+},
+{
+"text": "And",
+"start": 18.551,
+"end": 18.778
+},
+{
+"text": "then",
+"start": 18.798,
+"end": 19.071
+},
+{
+"text": "it",
+"start": 19.095,
+"end": 19.277
+},
+{
+"text": "barely",
+"start": 19.292,
+"end": 19.656
+},
+{
+"text": "moves",
+"start": 19.688,
+"end": 20.006
+},
+{
+"text": "until",
+"start": 20.034,
+"end": 20.352
+},
+{
+"text": "sixty-four.",
+"start": 20.38,
+"end": 20.88
+},
+{
+"text": "Want",
+"start": 21.224,
+"end": 21.514
+},
+{
+"text": "six",
+"start": 21.539,
+"end": 21.781
+},
+{
+"text": "figures?",
+"start": 21.803,
+"end": 22.238
+},
+{
+"text": "A",
+"start": 22.276,
+"end": 22.422
+},
+{
+"text": "hundred",
+"start": 22.434,
+"end": 22.87
+},
+{
+"text": "thousand",
+"start": 22.908,
+"end": 23.392
+},
+{
+"text": "puts",
+"start": 23.434,
+"end": 23.725
+},
+{
+"text": "you",
+"start": 23.75,
+"end": 23.992
+},
+{
+"text": "in",
+"start": 24.013,
+"end": 24.207
+},
+{
+"text": "roughly",
+"start": 24.224,
+"end": 24.659
+},
+{
+"text": "the",
+"start": 24.697,
+"end": 24.939
+},
+{
+"text": "top",
+"start": 24.961,
+"end": 25.203
+},
+{
+"text": "quarter.",
+"start": 25.224,
+"end": 25.659
+},
+{
+"text": "So",
+"start": 25.997,
+"end": 26.159
+},
+{
+"text": "if",
+"start": 26.173,
+"end": 26.335
+},
+{
+"text": "you're",
+"start": 26.349,
+"end": 26.632
+},
+{
+"text": "under",
+"start": 26.657,
+"end": 26.94
+},
+{
+"text": "these",
+"start": 26.964,
+"end": 27.248
+},
+{
+"text": "numbers,",
+"start": 27.272,
+"end": 27.636
+},
+{
+"text": "you're",
+"start": 27.668,
+"end": 27.951
+},
+{
+"text": "not",
+"start": 27.976,
+"end": 28.178
+},
+{
+"text": "failing.",
+"start": 28.195,
+"end": 28.559
+},
+{
+"text": "You're",
+"start": 28.591,
+"end": 28.874
+},
+{
+"text": "in",
+"start": 28.899,
+"end": 29.06
+},
+{
+"text": "the",
+"start": 29.074,
+"end": 29.277
+},
+{
+"text": "climb.",
+"start": 29.294,
+"end": 29.577
+},
+{
+"text": "The",
+"start": 29.902,
+"end": 30.13
+},
+{
+"text": "full",
+"start": 30.15,
+"end": 30.424
+},
+{
+"text": "breakdown",
+"start": 30.448,
+"end": 30.95
+},
+{
+"text": "by",
+"start": 30.993,
+"end": 31.176
+},
+{
+"text": "age",
+"start": 31.192,
+"end": 31.42
+},
+{
+"text": "is",
+"start": 31.44,
+"end": 31.623
+},
+{
+"text": "on",
+"start": 31.638,
+"end": 31.821
+},
+{
+"text": "our",
+"start": 31.837,
+"end": 32.065
+},
+{
+"text": "channel",
+"start": 32.085,
+"end": 32.496
+},
+{
+"text": "today.",
+"start": 32.531,
+"end": 32.851
+}
+]
