@@ -20,5 +20,6 @@
     "privacy": "public",
     "playlist": "start-here"
   },
-  "question": "Which step are you starting today: leaks, cushion, debt, or the 401(k) match?"
+  "question": "Which step are you starting today: leaks, cushion, debt, or the 401(k) match?",
+  "approved": true
 }

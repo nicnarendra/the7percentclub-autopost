@@ -27,5 +27,6 @@
     "privacy": "public",
     "playlist": "retirement"
   },
-  "question": "Are you ahead of the median for your age, or catching up?"
+  "question": "Are you ahead of the median for your age, or catching up?",
+  "approved": true
 }

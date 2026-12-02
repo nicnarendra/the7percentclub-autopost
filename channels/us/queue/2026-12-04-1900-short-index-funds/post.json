@@ -23,5 +23,6 @@
     "privacy": "public",
     "playlist": "index-funds"
   },
-  "question": "Would you rather pay a stock picker or own the whole market?"
+  "question": "Would you rather pay a stock picker or own the whole market?",
+  "approved": true
 }

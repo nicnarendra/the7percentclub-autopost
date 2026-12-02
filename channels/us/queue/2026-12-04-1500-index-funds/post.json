@@ -27,5 +27,6 @@
     "privacy": "public",
     "playlist": "index-funds"
   },
-  "question": "Do you own an index fund yet, or are you paying for a stock picker?"
+  "question": "Do you own an index fund yet, or are you paying for a stock picker?",
+  "approved": true
 }

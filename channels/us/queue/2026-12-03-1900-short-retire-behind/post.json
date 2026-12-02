@@ -21,5 +21,6 @@
     "privacy": "public",
     "playlist": "retirement"
   },
-  "question": "What's your age group, and are you above or below the median?"
+  "question": "What's your age group, and are you above or below the median?",
+  "approved": true
 }

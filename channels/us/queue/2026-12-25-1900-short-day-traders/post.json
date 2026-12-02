@@ -1,8 +1,8 @@
 {
-  "day": 6,
+  "day": 31,
   "slot": "short",
   "format": "short",
-  "publish_at": "2026-11-30T19:00:00-05:00",
+  "publish_at": "2026-12-25T19:00:00-05:00",
   "platforms": [
     "youtube"
   ],
@@ -19,5 +19,7 @@
     "categoryId": "27",
     "privacy": "public",
     "playlist": "money-mistakes"
-  }
+  },
+  "approved": true,
+  "recheck_facts_before": "2026-12-24"
 }

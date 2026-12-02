@@ -1,8 +1,8 @@
 {
-  "day": 7,
+  "day": 32,
   "slot": "long",
   "format": "long",
-  "publish_at": "2026-12-01T15:00:00-05:00",
+  "publish_at": "2026-12-26T15:00:00-05:00",
   "platforms": [
     "youtube"
   ],
@@ -25,5 +25,7 @@
     "privacy": "public",
     "playlist": "debt"
   },
-  "question": "Do you pay your card in full every month, or are you working on a balance?"
+  "question": "Do you pay your card in full every month, or are you working on a balance?",
+  "approved": true,
+  "recheck_facts_before": "2026-12-24"
 }
