@@ -1,0 +1,422 @@
+[
+{
+"text": "₹1",
+"start": 0.0,
+"end": 0.217
+},
+{
+"text": "lakh",
+"start": 0.235,
+"end": 0.669
+},
+{
+"text": "profit,",
+"start": 0.706,
+"end": 1.284
+},
+{
+"text": "aur",
+"start": 1.334,
+"end": 1.79
+},
+{
+"text": "tax",
+"start": 1.829,
+"end": 2.284
+},
+{
+"text": "₹20,000?",
+"start": 2.324,
+"end": 2.961
+},
+{
+"text": "Sirf",
+"start": 3.017,
+"end": 3.389
+},
+{
+"text": "ek",
+"start": 3.421,
+"end": 3.669
+},
+{
+"text": "mahine",
+"start": 3.69,
+"end": 4.187
+},
+{
+"text": "ki",
+"start": 4.23,
+"end": 4.478
+},
+{
+"text": "jaldi!",
+"start": 4.499,
+"end": 4.933
+},
+{
+"text": "Aapne",
+"start": 5.191,
+"end": 5.545
+},
+{
+"text": "share",
+"start": 5.576,
+"end": 5.931
+},
+{
+"text": "liya,",
+"start": 5.961,
+"end": 6.265
+},
+{
+"text": "aur",
+"start": 6.291,
+"end": 6.557
+},
+{
+"text": "11",
+"start": 6.58,
+"end": 6.793
+},
+{
+"text": "mahine",
+"start": 6.812,
+"end": 7.237
+},
+{
+"text": "baad",
+"start": 7.274,
+"end": 7.593
+},
+{
+"text": "bech",
+"start": 7.621,
+"end": 7.94
+},
+{
+"text": "diya.",
+"start": 7.967,
+"end": 8.286
+},
+{
+"text": "12",
+"start": 8.534,
+"end": 8.778
+},
+{
+"text": "mahine",
+"start": 8.8,
+"end": 9.288
+},
+{
+"text": "se",
+"start": 9.331,
+"end": 9.575
+},
+{
+"text": "kam,",
+"start": 9.596,
+"end": 9.902
+},
+{
+"text": "toh",
+"start": 9.928,
+"end": 10.48
+},
+{
+"text": "short",
+"start": 10.528,
+"end": 11.3
+},
+{
+"text": "term.",
+"start": 11.368,
+"end": 12.03
+},
+{
+"text": "Tax",
+"start": 12.087,
+"end": 12.379
+},
+{
+"text": "20%.",
+"start": 12.404,
+"end": 12.638
+},
+{
+"text": "Yaani",
+"start": 12.878,
+"end": 13.489
+},
+{
+"text": "₹1",
+"start": 13.542,
+"end": 13.804
+},
+{
+"text": "lakh",
+"start": 13.827,
+"end": 14.35
+},
+{
+"text": "pe",
+"start": 14.396,
+"end": 14.745
+},
+{
+"text": "₹20,000,",
+"start": 14.775,
+"end": 15.386
+},
+{
+"text": "plus",
+"start": 15.44,
+"end": 15.932
+},
+{
+"text": "cess.",
+"start": 15.975,
+"end": 16.468
+},
+{
+"text": "Ab",
+"start": 16.731,
+"end": 16.937
+},
+{
+"text": "wahi",
+"start": 16.955,
+"end": 17.264
+},
+{
+"text": "share",
+"start": 17.291,
+"end": 17.652
+},
+{
+"text": "12",
+"start": 17.683,
+"end": 17.889
+},
+{
+"text": "mahine",
+"start": 17.907,
+"end": 18.319
+},
+{
+"text": "se",
+"start": 18.355,
+"end": 18.561
+},
+{
+"text": "zyada",
+"start": 18.579,
+"end": 18.94
+},
+{
+"text": "hold",
+"start": 18.971,
+"end": 19.28
+},
+{
+"text": "karo.",
+"start": 19.307,
+"end": 19.616
+},
+{
+"text": "Yeh",
+"start": 19.643,
+"end": 19.914
+},
+{
+"text": "long",
+"start": 19.937,
+"end": 20.261
+},
+{
+"text": "term",
+"start": 20.29,
+"end": 20.614
+},
+{
+"text": "hai.",
+"start": 20.642,
+"end": 20.912
+},
+{
+"text": "Rate",
+"start": 21.156,
+"end": 21.563
+},
+{
+"text": "12.5%,",
+"start": 21.599,
+"end": 21.938
+},
+{
+"text": "par",
+"start": 21.968,
+"end": 22.307
+},
+{
+"text": "saal",
+"start": 22.337,
+"end": 22.744
+},
+{
+"text": "ka",
+"start": 22.78,
+"end": 23.051
+},
+{
+"text": "pehla",
+"start": 23.075,
+"end": 23.55
+},
+{
+"text": "₹1.25",
+"start": 23.592,
+"end": 23.931
+},
+{
+"text": "lakh",
+"start": 23.961,
+"end": 24.368
+},
+{
+"text": "profit",
+"start": 24.404,
+"end": 24.947
+},
+{
+"text": "tax",
+"start": 24.994,
+"end": 25.334
+},
+{
+"text": "free.",
+"start": 25.363,
+"end": 25.771
+},
+{
+"text": "Toh",
+"start": 26.026,
+"end": 26.373
+},
+{
+"text": "aapka",
+"start": 26.403,
+"end": 26.888
+},
+{
+"text": "₹1",
+"start": 26.931,
+"end": 27.139
+},
+{
+"text": "lakh",
+"start": 27.157,
+"end": 27.573
+},
+{
+"text": "ka",
+"start": 27.609,
+"end": 27.887
+},
+{
+"text": "profit?",
+"start": 27.911,
+"end": 28.466
+},
+{
+"text": "Tax",
+"start": 28.514,
+"end": 28.81
+},
+{
+"text": "zero!",
+"start": 28.835,
+"end": 29.19
+},
+{
+"text": "Bechne",
+"start": 29.441,
+"end": 29.878
+},
+{
+"text": "se",
+"start": 29.916,
+"end": 30.135
+},
+{
+"text": "pehle,",
+"start": 30.154,
+"end": 30.537
+},
+{
+"text": "buy",
+"start": 30.57,
+"end": 30.811
+},
+{
+"text": "date",
+"start": 30.832,
+"end": 31.122
+},
+{
+"text": "zaroor",
+"start": 31.147,
+"end": 31.533
+},
+{
+"text": "check",
+"start": 31.567,
+"end": 31.905
+},
+{
+"text": "karo.",
+"start": 31.934,
+"end": 32.224
+},
+{
+"text": "Aapne",
+"start": 32.469,
+"end": 32.751
+},
+{
+"text": "kabhi",
+"start": 32.776,
+"end": 33.058
+},
+{
+"text": "jaldi",
+"start": 33.083,
+"end": 33.365
+},
+{
+"text": "mein",
+"start": 33.389,
+"end": 33.631
+},
+{
+"text": "becha",
+"start": 33.652,
+"end": 33.935
+},
+{
+"text": "hai?",
+"start": 33.959,
+"end": 34.161
+},
+{
+"text": "Comment",
+"start": 34.178,
+"end": 34.603
+},
+{
+"text": "karo.",
+"start": 34.64,
+"end": 34.923
+}
+]

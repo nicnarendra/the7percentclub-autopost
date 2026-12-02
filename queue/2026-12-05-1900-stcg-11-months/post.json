@@ -1,0 +1,32 @@
+{
+  "day": 11,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-05T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹1 Lakh Profit, ₹20,000 Tax? 1 Mahine Ki Jaldi #Shorts",
+    "description": "₹1 lakh ka share profit, 11 mahine pe becha to ~₹20,800 tax. 12 mahine se zyada hold kiya to ₹0. Short term vs long term capital gains tax (STCG vs LTCG) on shares aur equity mutual funds, simple Hinglish mein.\n\nIs video ka hisaab (example, ₹1,00,000 profit, listed shares / equity MF):\n• 12 mahine tak hold = short term (STCG): 20% = ₹20,000 + 4% cess ₹800 = ₹20,800\n• 12 mahine se zyada hold = long term (LTCG): 12.5%, par har financial year ka pehla ₹1.25 lakh LTCG tax-free\n• Isliye ₹1 lakh ka LTCG = ₹0 tax (agar us saal aur LTCG nahi hai)\n• Rates Budget 2024 se laagu; Budget 2026 mein FY 2026-27 ke liye badle nahi\n• Debt funds, gold, property ke rules alag hain. Apni situation ke liye CA se poochho.\n\nSources: Union Budget 2026 coverage: Business Standard (1 Feb 2026) \"LTCG tax rates unchanged for FY27\"; Angel One (1 Feb 2026); Tata Mutual Fund \"Post Budget 2026 tax map for equity investors\" (20 Feb 2026); Income Tax Department capital gains rules.\n\nAapne kabhi jaldi mein becha hai? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#ltcg #stcg #capitalgainstax #sharemarket #personalfinancehindi",
+    "tags": [
+      "ltcg stcg",
+      "capital gains tax india",
+      "share bechne pe tax",
+      "ltcg 1.25 lakh exemption",
+      "stcg 20 percent",
+      "tax on shares hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "tax"
+  },
+  "caption": "₹1 lakh profit. 11 mahine pe becha = ~₹20,800 tax. 12 mahine ruko = ₹0 😮\n\n• 12 mahine tak: short term, 20% tax (+4% cess)\n• 12 mahine se zyada: long term, 12.5%\n• Par har saal ka pehla ₹1.25 lakh LTCG tax-free\n• Bechne se pehle buy date check karo\n\nListed shares + equity MF ke rules (FY 2026-27). Save karo, bechne se pehle kaam aayega. Aapne kabhi jaldi mein becha hai? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#ltcg #stcg #incometax #sharemarket #personalfinance #financeindia #the7percentclub",
+  "language": "hi",
+  "voice": "sarvam bulbul:v3 kabir",
+  "theme": "chalkboard",
+  "question": "Aapne kabhi jaldi mein share becha hai? Comment mein batao 👇"
+}
