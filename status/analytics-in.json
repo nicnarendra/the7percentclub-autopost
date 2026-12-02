@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-01T15:00:37.699856+00:00",
+ "generated_at": "2026-12-02T13:31:25.132124+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-03",
-   "2026-12-01"
+   "2026-11-04",
+   "2026-12-02"
   ],
   "channel": {
-   "viewCount": "810",
+   "viewCount": "850",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "12"
+   "videoCount": "13"
   },
   "videos": [
    {
+    "video": "NQ3SbPlTn8g",
+    "views": 317,
+    "estimatedMinutesWatched": 72,
+    "averageViewDuration": 35,
+    "averageViewPercentage": 63.85000000000001,
+    "subscribersGained": 3,
+    "likes": 5,
+    "comments": 1,
+    "shares": 1,
+    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-29T08:30:00+05:30"
+   },
+   {
     "video": "MySh2kVoCZM",
-    "views": 110,
+    "views": 112,
     "estimatedMinutesWatched": 17,
     "averageViewDuration": 22,
-    "averageViewPercentage": 49.37,
+    "averageViewPercentage": 50.63999999999999,
     "subscribersGained": 1,
     "likes": 3,
     "comments": 1,
@@ -30,10 +45,10 @@
    },
    {
     "video": "nKWz_rqt6Pw",
-    "views": 67,
-    "estimatedMinutesWatched": 17,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 50.66,
+    "views": 82,
+    "estimatedMinutesWatched": 19,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 46.23,
     "subscribersGained": 0,
     "likes": 2,
     "comments": 1,
@@ -45,7 +60,7 @@
    },
    {
     "video": "jE_brQQ6bo8",
-    "views": 61,
+    "views": 62,
     "estimatedMinutesWatched": 8,
     "averageViewDuration": 26,
     "averageViewPercentage": 46.68,
@@ -59,28 +74,13 @@
     "publish_at": "2026-11-25T19:30:00+05:30"
    },
    {
-    "video": "NQ3SbPlTn8g",
-    "views": 53,
-    "estimatedMinutesWatched": 10,
-    "averageViewDuration": 35,
-    "averageViewPercentage": 65.11,
-    "subscribersGained": 1,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-11-29T08:30:00+05:30"
-   },
-   {
     "video": "BlZJoG1wXTI",
-    "views": 28,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 38.85,
-    "subscribersGained": 0,
-    "likes": 0,
+    "views": 57,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 41.84,
+    "subscribersGained": 1,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "title": "₹1 Lakh, 2 Log: Ek Ne Udaaya, Ek Ne Badhaaya #Shorts",
@@ -104,26 +104,11 @@
     "publish_at": "2026-11-26T08:30:00+05:30"
    },
    {
-    "video": "o_2GKI1PA9k",
-    "views": 21,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 48.91,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Loss Ke Baad Bada Trade? Revenge Trading Account Kha Jaata Hai #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-11-27T09:14:18+05:30"
-   },
-   {
     "video": "dnXtKPymzTw",
-    "views": 17,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 43.91,
+    "views": 26,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 39.47,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -132,6 +117,36 @@
     "format": "short",
     "playlist": "scams",
     "publish_at": "2026-11-28T08:30:00+05:30"
+   },
+   {
+    "video": "o_2GKI1PA9k",
+    "views": 23,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 49.85,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0,
+    "title": "Loss Ke Baad Bada Trade? Revenge Trading Account Kha Jaata Hai #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-27T09:14:18+05:30"
+   },
+   {
+    "video": "LGuXwMTNeqA",
+    "views": 13,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 63.96999999999999,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹12.75 Lakh Salary, ₹0 Tax? Asli Hisaab #Shorts",
+    "format": "short",
+    "playlist": null,
+    "publish_at": "2026-11-29T19:00:00+05:30"
    },
    {
     "video": "pTaT5miPq5k",
@@ -152,22 +167,26 @@
   "traffic_sources": [
    [
     "SHORTS",
-    314
+    559
    ],
    [
     "YT_SEARCH",
-    60
-   ],
-   [
-    "YT_OTHER_PAGE",
-    7
+    131
    ],
    [
     "YT_CHANNEL",
-    2
+    13
+   ],
+   [
+    "YT_OTHER_PAGE",
+    9
    ],
    [
     "EXT_URL",
+    7
+   ],
+   [
+    "NOTIFICATION",
     2
    ],
    [
@@ -438,9 +457,24 @@
     "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
     "id": "18361811407175760",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 1,
     "media_product_type": "REELS",
     "timestamp": "2026-12-01T15:00:26+0000",
+    "insights": {
+     "reach": 123,
+     "views": 143,
+     "saved": 1,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-12-02-1900-ctc-in-hand",
+    "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
+    "id": "18204016249380857",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-02T13:31:11+0000",
     "insights": {
      "reach": 0,
      "views": 0,
@@ -453,7 +487,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 0,
-   "media_count": 24
+   "media_count": 25
   }
  },
  "queue": [
@@ -702,9 +736,9 @@
    "format": "short",
    "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
    "publish_at": "2026-12-02T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "tKUve82iP7g",
+   "instagram_id": "18204016249380857",
+   "facebook_id": "1470751978568172",
    "playlist": "money-traps"
   },
   {
@@ -746,6 +780,16 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-traps"
+  },
+  {
+   "dir": "2026-12-05-1900-stcg-11-months",
+   "format": "short",
+   "title": "₹1 Lakh Profit, ₹20,000 Tax? 1 Mahine Ki Jaldi #Shorts",
+   "publish_at": "2026-12-05T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "tax"
   }
  ]
 }
