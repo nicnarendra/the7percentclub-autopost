@@ -27,5 +27,6 @@
     "privacy": "public",
     "playlist": "start-here"
   },
-  "question": "What does your savings account pay right now?"
+  "question": "What does your savings account pay right now?",
+  "approved": true
 }

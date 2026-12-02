@@ -21,5 +21,6 @@
     "privacy": "public",
     "playlist": "start-here"
   },
-  "question": "What APY does your savings account pay right now?"
+  "question": "What APY does your savings account pay right now?",
+  "approved": true
 }
