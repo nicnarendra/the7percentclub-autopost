@@ -1,0 +1,25 @@
+{
+  "day": 11,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-05T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Is Your Savings Account Paying You Almost Nothing? #Shorts",
+    "description": "Is your savings account paying you almost nothing? The FDIC national average savings rate is 0.39% (Nov 2026). That's about $39 a year on $10,000. This week the top online high-yield savings accounts pay around 4% APY, about $400 a year on the same money, and you can still withdraw any time.\n\nNumbers: FDIC national rate for savings, Nov 2026 (0.39%). Top online savings APYs 4.00% to 4.40% (Bankrate, Dec 1, 2026). FDIC insurance covers $250,000 per depositor, per insured bank, per ownership category. Rates change often, so check before you switch. The phone screen is an example.\n\nSavings vs CDs vs T-bills, compared side by side: the full video is on our channel today.\n\nWhat APY does your savings account pay right now? Tell me in the comments.\n\n📌 Educational content only, not financial advice.\n\n#savings #personalfinance #shorts",
+    "tags": [
+      "high yield savings account",
+      "savings account interest",
+      "apy",
+      "fdic",
+      "personal finance",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "start-here"
+  },
+  "question": "What APY does your savings account pay right now?"
+}

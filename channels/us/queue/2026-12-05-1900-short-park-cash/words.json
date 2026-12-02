@@ -1,0 +1,507 @@
+[
+{
+"text": "Your",
+"start": 0.0,
+"end": 0.303
+},
+{
+"text": "savings",
+"start": 0.329,
+"end": 0.783
+},
+{
+"text": "account",
+"start": 0.823,
+"end": 1.277
+},
+{
+"text": "probably",
+"start": 1.316,
+"end": 1.821
+},
+{
+"text": "pays",
+"start": 1.864,
+"end": 2.167
+},
+{
+"text": "zero",
+"start": 2.194,
+"end": 2.496
+},
+{
+"text": "point",
+"start": 2.523,
+"end": 2.876
+},
+{
+"text": "three",
+"start": 2.906,
+"end": 3.26
+},
+{
+"text": "nine",
+"start": 3.29,
+"end": 3.593
+},
+{
+"text": "percent.",
+"start": 3.619,
+"end": 4.073
+},
+{
+"text": "That's",
+"start": 4.113,
+"end": 4.466
+},
+{
+"text": "the",
+"start": 4.497,
+"end": 4.749
+},
+{
+"text": "national",
+"start": 4.771,
+"end": 5.275
+},
+{
+"text": "average.",
+"start": 5.319,
+"end": 5.773
+},
+{
+"text": "On",
+"start": 6.113,
+"end": 6.312
+},
+{
+"text": "ten",
+"start": 6.33,
+"end": 6.579
+},
+{
+"text": "thousand",
+"start": 6.6,
+"end": 7.099
+},
+{
+"text": "dollars,",
+"start": 7.142,
+"end": 7.591
+},
+{
+"text": "that's",
+"start": 7.63,
+"end": 7.979
+},
+{
+"text": "thirty-nine",
+"start": 8.009,
+"end": 8.607
+},
+{
+"text": "dollars",
+"start": 8.659,
+"end": 9.108
+},
+{
+"text": "a",
+"start": 9.147,
+"end": 9.297
+},
+{
+"text": "year.",
+"start": 9.31,
+"end": 9.609
+},
+{
+"text": "This",
+"start": 9.935,
+"end": 10.239
+},
+{
+"text": "week,",
+"start": 10.265,
+"end": 10.569
+},
+{
+"text": "top",
+"start": 10.596,
+"end": 10.849
+},
+{
+"text": "online",
+"start": 10.871,
+"end": 11.277
+},
+{
+"text": "savings",
+"start": 11.312,
+"end": 11.768
+},
+{
+"text": "accounts",
+"start": 11.808,
+"end": 12.315
+},
+{
+"text": "pay",
+"start": 12.359,
+"end": 12.612
+},
+{
+"text": "around",
+"start": 12.634,
+"end": 13.04
+},
+{
+"text": "four",
+"start": 13.075,
+"end": 13.379
+},
+{
+"text": "percent.",
+"start": 13.405,
+"end": 13.862
+},
+{
+"text": "That's",
+"start": 13.901,
+"end": 14.256
+},
+{
+"text": "about",
+"start": 14.287,
+"end": 14.642
+},
+{
+"text": "four",
+"start": 14.673,
+"end": 14.977
+},
+{
+"text": "hundred",
+"start": 15.003,
+"end": 15.459
+},
+{
+"text": "dollars.",
+"start": 15.499,
+"end": 15.955
+},
+{
+"text": "Same",
+"start": 16.295,
+"end": 16.586
+},
+{
+"text": "ten",
+"start": 16.612,
+"end": 16.855
+},
+{
+"text": "thousand.",
+"start": 16.876,
+"end": 17.362
+},
+{
+"text": "Ten",
+"start": 17.404,
+"end": 17.647
+},
+{
+"text": "times",
+"start": 17.668,
+"end": 18.008
+},
+{
+"text": "the",
+"start": 18.038,
+"end": 18.281
+},
+{
+"text": "interest.",
+"start": 18.302,
+"end": 18.788
+},
+{
+"text": "And",
+"start": 18.83,
+"end": 19.073
+},
+{
+"text": "you",
+"start": 19.094,
+"end": 19.337
+},
+{
+"text": "can",
+"start": 19.358,
+"end": 19.601
+},
+{
+"text": "still",
+"start": 19.623,
+"end": 19.963
+},
+{
+"text": "take",
+"start": 19.992,
+"end": 20.284
+},
+{
+"text": "it",
+"start": 20.309,
+"end": 20.504
+},
+{
+"text": "out",
+"start": 20.52,
+"end": 20.763
+},
+{
+"text": "any",
+"start": 20.785,
+"end": 21.028
+},
+{
+"text": "time.",
+"start": 21.049,
+"end": 21.34
+},
+{
+"text": "At",
+"start": 21.666,
+"end": 21.898
+},
+{
+"text": "an",
+"start": 21.919,
+"end": 22.151
+},
+{
+"text": "FDIC-insured",
+"start": 22.172,
+"end": 22.928
+},
+{
+"text": "bank,",
+"start": 22.994,
+"end": 23.343
+},
+{
+"text": "it's",
+"start": 23.374,
+"end": 23.665
+},
+{
+"text": "covered",
+"start": 23.69,
+"end": 24.214
+},
+{
+"text": "up",
+"start": 24.26,
+"end": 24.492
+},
+{
+"text": "to",
+"start": 24.513,
+"end": 24.746
+},
+{
+"text": "two",
+"start": 24.766,
+"end": 25.057
+},
+{
+"text": "hundred",
+"start": 25.082,
+"end": 25.606
+},
+{
+"text": "fifty",
+"start": 25.652,
+"end": 26.059
+},
+{
+"text": "thousand",
+"start": 26.094,
+"end": 26.676
+},
+{
+"text": "dollars.",
+"start": 26.727,
+"end": 27.251
+},
+{
+"text": "Open",
+"start": 27.596,
+"end": 27.894
+},
+{
+"text": "your",
+"start": 27.92,
+"end": 28.217
+},
+{
+"text": "bank",
+"start": 28.243,
+"end": 28.54
+},
+{
+"text": "app",
+"start": 28.566,
+"end": 28.813
+},
+{
+"text": "and",
+"start": 28.835,
+"end": 29.083
+},
+{
+"text": "check",
+"start": 29.104,
+"end": 29.451
+},
+{
+"text": "the",
+"start": 29.481,
+"end": 29.729
+},
+{
+"text": "APY.",
+"start": 29.75,
+"end": 29.998
+},
+{
+"text": "If",
+"start": 30.019,
+"end": 30.218
+},
+{
+"text": "it",
+"start": 30.235,
+"end": 30.433
+},
+{
+"text": "starts",
+"start": 30.45,
+"end": 30.846
+},
+{
+"text": "with",
+"start": 30.881,
+"end": 31.178
+},
+{
+"text": "a",
+"start": 31.204,
+"end": 31.353
+},
+{
+"text": "zero,",
+"start": 31.366,
+"end": 31.663
+},
+{
+"text": "you're",
+"start": 31.689,
+"end": 32.035
+},
+{
+"text": "leaving",
+"start": 32.066,
+"end": 32.511
+},
+{
+"text": "money",
+"start": 32.55,
+"end": 32.897
+},
+{
+"text": "on",
+"start": 32.927,
+"end": 33.125
+},
+{
+"text": "the",
+"start": 33.142,
+"end": 33.39
+},
+{
+"text": "table.",
+"start": 33.412,
+"end": 33.758
+},
+{
+"text": "We",
+"start": 34.088,
+"end": 34.316
+},
+{
+"text": "compared",
+"start": 34.335,
+"end": 34.903
+},
+{
+"text": "savings,",
+"start": 34.953,
+"end": 35.464
+},
+{
+"text": "CDs",
+"start": 35.508,
+"end": 35.792
+},
+{
+"text": "and",
+"start": 35.817,
+"end": 36.101
+},
+{
+"text": "T-bills",
+"start": 36.126,
+"end": 36.58
+},
+{
+"text": "in",
+"start": 36.619,
+"end": 36.847
+},
+{
+"text": "the",
+"start": 36.866,
+"end": 37.15
+},
+{
+"text": "full",
+"start": 37.175,
+"end": 37.516
+},
+{
+"text": "video",
+"start": 37.545,
+"end": 37.943
+},
+{
+"text": "on",
+"start": 37.977,
+"end": 38.205
+},
+{
+"text": "our",
+"start": 38.224,
+"end": 38.508
+},
+{
+"text": "channel",
+"start": 38.533,
+"end": 39.044
+},
+{
+"text": "today.",
+"start": 39.089,
+"end": 39.486
+}
+]

@@ -38,8 +38,14 @@ Weaker:
 - List/step Shorts ("7 money steps in this order", house afford) ~46% retention. Lists lose people after step 2.
 - Long videos: 2-5 views each. Shorts are NOT sending viewers to the long videos yet (related-video views: 7).
 
+OWNER DIRECTION (2 Dec 2026, overrides the early signals above): STOP making "where do you stand / median by age"
+comparison videos. We already made 3 (You're Not Behind, Retirement by age, Earnings by age, the last one dropped).
+They are generic and repetitive. Every US video must give the viewer something USABLE: a concrete move with a
+dollar payoff they can act on the same day (where to park cash, how to cut a bill, how a tax rule saves money,
+how to fix a credit score). Before picking a topic, check the last 10 queued US titles and avoid repeating an angle.
+
 Do more:
-- "Am I behind / where do I stand" comparisons by age or income with Fed/BLS medians (retirement by age, earnings by age).
+- Practical, actionable how-to with a real dollar payoff on screen ("$10,000: $39 vs $400 a year").
 - Short titles phrased as a question to the viewer ("Are you...?", "Is $1M enough...?").
 - One idea per Short. Reveal the key number by second 10. Keep it to 35-40 s.
 Do less:
@@ -53,7 +59,8 @@ Hooks and titles (US):
 ## Topic ideas that follow the winners
 India: SIP band karne ka asli loss | Step-up SIP | ₹100/day | ₹1L 20 saal pehle: gold/FD/Nifty | 7% traders kya alag karte hain |
   Expense ratio ka lakhon ka farak | SIP vs FD 10 saal (verify FD rates).
-US: Retirement savings by age | What people earn at every age | Net worth by age (SCF 2025) | Is $1M enough? (4% rule) |
-  Emergency fund: what the median household has.
+US (owner, 2 Dec): actionable only. Sinking funds | Cut your car insurance | Credit score 550 to 750 | Raise negotiation |
+  Tax refund vs withholding | 401(k) match you're leaving behind | Is $1M enough? (4% rule, as a how-to-plan, not a comparison).
+  No more "median X by age" videos.
 
 All rules in PLAYBOOK.md still apply: verify every number on the day, state assumptions on screen, no tips, no guarantees.
