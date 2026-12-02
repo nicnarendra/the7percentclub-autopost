@@ -27,5 +27,6 @@
   "language": "hi",
   "voice": "sarvam bulbul:v3 kabir",
   "theme": "chalkboard",
-  "question": "Aapne no-cost EMI pe kya liya? Comment mein batao 👇"
+  "question": "Aapne no-cost EMI pe kya liya? Comment mein batao 👇",
+  "approved": true
 }

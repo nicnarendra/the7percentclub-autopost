@@ -28,5 +28,6 @@
   "language": "hi",
   "voice": "sarvam bulbul:v3 kabir",
   "theme": "chalkboard",
-  "question": "Aapne kabhi jaldi mein share becha hai? Comment mein batao 👇"
+  "question": "Aapne kabhi jaldi mein share becha hai? Comment mein batao 👇",
+  "approved": true
 }
