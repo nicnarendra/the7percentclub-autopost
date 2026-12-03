@@ -1,0 +1,30 @@
+{
+  "day": 12,
+  "slot": "long",
+  "format": "long",
+  "publish_at": "2026-12-06T15:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
+    "description": "Credit score explained in plain English: how a FICO score is calculated (payment history 35%, amounts owed 30%) and 4 moves you can start this week to raise it, from autopay and credit utilization to fixing errors on your free credit reports. Plus the real cost: on the same $25,000 used car, a subprime score can mean about $8,000 more in interest than a prime score.\n\nChapters\n0:00 Intro\n0:25 The payoff\n1:27 What the score is\n1:52 The recipe\n2:18 Move 1: Never 30 days late\n2:58 Move 2: Utilization\n4:01 Move 3: Protect your history\n4:42 Move 4: Check your reports\n5:22 How fast it works\n5:53 Recap\n\nNumbers in this video\n• Average used-car loan APR by credit tier, Q2 2026 (Experian): super prime 781+ 6.29% · prime 661–780 8.81% · near prime 601–660 13.93% · subprime 501–600 19.10% · deep subprime 300–500 21.62%\n• $25,000 over 60 months: at 8.81% about $517/month and about $6,000 total interest; at 19.10% about $650/month and about $14,000 total interest. Our own loan-payment math using Experian's averages; your rate will differ.\n• FICO score factors (myFICO): payment history 35%, amounts owed 30%, length of credit history 15%, new credit 10%, credit mix 10%\n• Average FICO score: 714 (FICO Score Credit Insights report, Aug 2026)\n• Late payments can stay on a credit report for up to 7 years; card issuers generally don't report a payment as late until it is 30 days past due; for the best scores keep each card's utilization under 10% (Experian)\n• Free weekly credit reports from Equifax, Experian and TransUnion at AnnualCreditReport.com (FTC)\n• The utilization example ($5,000 limit, $2,000 spent, $1,500 paid early) and the $95 annual fee are illustrations, not data.\n\nWatch next: Fix Your Finances in 90 Days: A Step-by-Step Plan.\n\nWhich of the four moves are you starting this week? Tell me in the comments.\n\n📌 Educational content only, not financial advice.\n\n#creditscore #personalfinance #fico",
+    "tags": [
+      "credit score explained",
+      "how to raise credit score",
+      "fico score",
+      "credit utilization",
+      "how credit score is calculated",
+      "improve credit score fast",
+      "annualcreditreport",
+      "credit freeze",
+      "auto loan rates by credit score",
+      "personal finance",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "debt"
+  },
+  "question": "Which of the four moves are you starting this week?"
+}

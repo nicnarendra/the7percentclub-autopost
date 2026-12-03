@@ -1,0 +1,26 @@
+{
+  "day": 12,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-06T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Is Your Credit Score Costing You $8,000? #Shorts",
+    "description": "Is your credit score costing you thousands? On the same $25,000 used car with a 5-year loan, a subprime score can mean about $8,000 more interest than a prime score. Two habits make up 65% of your FICO score: paying on time and keeping card balances low.\n\nNumbers in this video\n• Average used-car loan APR, Q2 2026 (Experian): prime (661–780) 8.81% · subprime (501–600) 19.10%\n• $25,000 over 60 months: about $6,000 vs about $14,000 in total interest (our loan-payment math using Experian's averages)\n• FICO factors (myFICO): payment history 35%, amounts owed 30%\n• For the best scores, keep each card under 10% of its limit (Experian)\n\nThe full credit score guide, with all 4 moves, is on our channel.\n\nWhat's your first move this week: autopay or paying down a card?\n\n📌 Educational content only, not financial advice.\n\n#creditscore #personalfinance #shorts",
+    "tags": [
+      "credit score",
+      "fico score",
+      "credit utilization",
+      "autopay",
+      "car loan interest",
+      "personal finance",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "debt"
+  },
+  "question": "What's your first move this week: autopay or paying down a card?"
+}
