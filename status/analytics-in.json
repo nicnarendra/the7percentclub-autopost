@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-02T13:31:25.132124+00:00",
+ "generated_at": "2026-12-03T13:36:34.081743+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-04",
-   "2026-12-02"
+   "2026-11-05",
+   "2026-12-03"
   ],
   "channel": {
-   "viewCount": "850",
+   "viewCount": "896",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "13"
+   "videoCount": "14"
   },
   "videos": [
    {
     "video": "NQ3SbPlTn8g",
-    "views": 317,
-    "estimatedMinutesWatched": 72,
-    "averageViewDuration": 35,
-    "averageViewPercentage": 63.85000000000001,
+    "views": 372,
+    "estimatedMinutesWatched": 86,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 63.59,
     "subscribersGained": 3,
-    "likes": 5,
+    "likes": 6,
     "comments": 1,
     "shares": 1,
     "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
@@ -59,6 +59,21 @@
     "publish_at": "2026-11-27T19:30:00+05:30"
    },
    {
+    "video": "BlZJoG1wXTI",
+    "views": 62,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 43.95,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹1 Lakh, 2 Log: Ek Ne Udaaya, Ek Ne Badhaaya #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-11-28T19:30:00+05:30"
+   },
+   {
     "video": "jE_brQQ6bo8",
     "views": 62,
     "estimatedMinutesWatched": 8,
@@ -74,19 +89,19 @@
     "publish_at": "2026-11-25T19:30:00+05:30"
    },
    {
-    "video": "BlZJoG1wXTI",
-    "views": 57,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 41.84,
-    "subscribersGained": 1,
-    "likes": 1,
+    "video": "dnXtKPymzTw",
+    "views": 29,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 39.47,
+    "subscribersGained": 0,
+    "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "₹1 Lakh, 2 Log: Ek Ne Udaaya, Ek Ne Badhaaya #Shorts",
+    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
     "format": "short",
-    "playlist": "investing-india",
-    "publish_at": "2026-11-28T19:30:00+05:30"
+    "playlist": "scams",
+    "publish_at": "2026-11-28T08:30:00+05:30"
    },
    {
     "video": "O_-YWOlgSxU",
@@ -104,19 +119,34 @@
     "publish_at": "2026-11-26T08:30:00+05:30"
    },
    {
-    "video": "dnXtKPymzTw",
+    "video": "LGuXwMTNeqA",
     "views": 26,
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 39.47,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 74.41,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
+    "title": "₹12.75 Lakh Salary, ₹0 Tax? Asli Hisaab #Shorts",
     "format": "short",
-    "playlist": "scams",
-    "publish_at": "2026-11-28T08:30:00+05:30"
+    "playlist": null,
+    "publish_at": "2026-11-29T19:00:00+05:30"
+   },
+   {
+    "video": "_owPjELZqVU",
+    "views": 24,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 39.69,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-11-30T19:00:00+05:30"
    },
    {
     "video": "o_2GKI1PA9k",
@@ -132,21 +162,6 @@
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-11-27T09:14:18+05:30"
-   },
-   {
-    "video": "LGuXwMTNeqA",
-    "views": 13,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 63.96999999999999,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹12.75 Lakh Salary, ₹0 Tax? Asli Hisaab #Shorts",
-    "format": "short",
-    "playlist": null,
-    "publish_at": "2026-11-29T19:00:00+05:30"
    },
    {
     "video": "pTaT5miPq5k",
@@ -167,11 +182,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    559
+    632
    ],
    [
     "YT_SEARCH",
-    131
+    159
    ],
    [
     "YT_CHANNEL",
@@ -183,7 +198,7 @@
    ],
    [
     "EXT_URL",
-    7
+    8
    ],
    [
     "NOTIFICATION",
@@ -207,7 +222,7 @@
     "timestamp": "2026-11-25T03:30:21+0000",
     "insights": {
      "reach": 110,
-     "views": 127,
+     "views": 129,
      "saved": 1,
      "shares": 0
     }
@@ -237,7 +252,7 @@
     "timestamp": "2026-11-25T15:00:58+0000",
     "insights": {
      "reach": 866,
-     "views": 1042,
+     "views": 1043,
      "saved": 2,
      "shares": 3
     }
@@ -252,7 +267,7 @@
     "timestamp": "2026-11-26T06:46:51+0000",
     "insights": {
      "reach": 105,
-     "views": 120,
+     "views": 121,
      "saved": 0,
      "shares": 0
     }
@@ -387,7 +402,7 @@
     "timestamp": "2026-11-29T04:11:35+0000",
     "insights": {
      "reach": 113,
-     "views": 128,
+     "views": 129,
      "saved": 1,
      "shares": 0
     }
@@ -472,9 +487,24 @@
     "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
     "id": "18204016249380857",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 4,
     "media_product_type": "REELS",
     "timestamp": "2026-12-02T13:31:11+0000",
+    "insights": {
+     "reach": 613,
+     "views": 711,
+     "saved": 2,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-12-03-1900-room-rent-trap",
+    "title": "₹5 Lakh Insurance, Phir Bhi ₹70,000 Jeb Se? Room Rent Trap #Shorts",
+    "id": "17951466912085438",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-03T13:36:23+0000",
     "insights": {
      "reach": 0,
      "views": 0,
@@ -487,7 +517,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 0,
-   "media_count": 25
+   "media_count": 26
   }
  },
  "queue": [
@@ -766,9 +796,9 @@
    "format": "short",
    "title": "₹5 Lakh Insurance, Phir Bhi ₹70,000 Jeb Se? Room Rent Trap #Shorts",
    "publish_at": "2026-12-03T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "ncW4qYTamhY",
+   "instagram_id": "17951466912085438",
+   "facebook_id": "1646570583939901",
    "playlist": "money-traps"
   },
   {

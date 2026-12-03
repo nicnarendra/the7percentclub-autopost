@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-02T13:30:16Z
+mode=post channel=in at 2026-12-03T13:35:24Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -6,15 +6,16 @@ Channel: The 7% Club (in)
 == 2026-12-01-1900-rule-of-72: waiting for owner approval, skipped
 == 2026-12-02-0830-fake-profit-screenshot: waiting for owner approval, skipped
 == 2026-12-02-1300-carousel-rule-of-72: waiting for owner approval, skipped
-== 2026-12-02-1900-ctc-in-hand: due 2026-12-02T19:00:00+05:30, posting to youtube, facebook, instagram
-   youtube: OK https://youtube.com/shorts/tKUve82iP7g
-   facebook: OK https://www.facebook.com/reel/1470751978568172
-   instagram: OK https://www.instagram.com/reel/Dgcqn21s4w7/
 == 2026-12-02-1900-genz-cant-save: waiting for owner approval, skipped
+== 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
+== 2026-12-03-1900-room-rent-trap: due 2026-12-03T19:00:00+05:30, posting to youtube, facebook, instagram
+   youtube: OK https://youtube.com/shorts/ncW4qYTamhY
+   facebook: OK https://www.facebook.com/reel/1646570583939901
+   instagram: OK https://www.instagram.com/reel/DgfQAwPPEwV/
 Channel description, keywords, country and language updated
-2026-12-02-1900-ctc-in-hand: title/description/tags updated
-2026-12-02-1900-ctc-in-hand: English captions uploaded
-2026-12-02-1900-ctc-in-hand: added to playlist 'Money Traps: Credit Cards, EMIs & BNPL'
-2026-12-02-1900-ctc-in-hand: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 13, views 850
-Analytics saved to status/analytics-in.json: 10 videos with data
+2026-12-03-1900-room-rent-trap: title/description/tags updated
+2026-12-03-1900-room-rent-trap: English captions uploaded
+2026-12-03-1900-room-rent-trap: added to playlist 'Money Traps: Credit Cards, EMIs & BNPL'
+2026-12-03-1900-room-rent-trap: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 14, views 896
+Analytics saved to status/analytics-in.json: 11 videos with data
