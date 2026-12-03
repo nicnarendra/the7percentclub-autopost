@@ -22,5 +22,19 @@
     "playlist": "retirement"
   },
   "question": "What's your age group, and are you above or below the median?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "tsLnFrBlq_Y",
+      "url": "https://youtube.com/shorts/tsLnFrBlq_Y",
+      "privacy": "private",
+      "scheduled_for": "2026-12-03T19:00:00-05:00",
+      "posted_at": "2026-12-03T08:46:15.674396+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "retirement"
+      }
+    }
+  }
 }

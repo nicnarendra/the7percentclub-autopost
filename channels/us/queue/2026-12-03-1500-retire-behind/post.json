@@ -28,5 +28,20 @@
     "playlist": "retirement"
   },
   "question": "Are you ahead of the median for your age, or catching up?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "w-0Z_aLKtfg",
+      "url": "https://youtube.com/watch?v=w-0Z_aLKtfg",
+      "privacy": "private",
+      "scheduled_for": "2026-12-03T15:00:00-05:00",
+      "thumbnail": "set",
+      "posted_at": "2026-12-03T08:46:13.044603+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "retirement"
+      }
+    }
+  }
 }
