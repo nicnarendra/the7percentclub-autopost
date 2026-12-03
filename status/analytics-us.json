@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:29:11.056334+00:00",
+ "generated_at": "2026-12-03T20:29:15.928000+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,20 +7,20 @@
    "2026-12-03"
   ],
   "channel": {
-   "viewCount": "2762",
+   "viewCount": "3166",
    "subscriberCount": "4",
    "hiddenSubscriberCount": false,
-   "videoCount": "12"
+   "videoCount": "13"
   },
   "videos": [
    {
     "video": "VvToIG0KthA",
-    "views": 1307,
-    "estimatedMinutesWatched": 301,
+    "views": 1310,
+    "estimatedMinutesWatched": 302,
     "averageViewDuration": 23,
-    "averageViewPercentage": 59.86,
+    "averageViewPercentage": 59.93999999999999,
     "subscribersGained": 2,
-    "likes": 16,
+    "likes": 17,
     "comments": 1,
     "shares": 2,
     "title": "Got a Raise? Watch Where It Goes in 6 Months #Shorts",
@@ -30,10 +30,10 @@
    },
    {
     "video": "48dZwfxvAFY",
-    "views": 387,
-    "estimatedMinutesWatched": 93,
+    "views": 397,
+    "estimatedMinutesWatched": 97,
     "averageViewDuration": 26,
-    "averageViewPercentage": 65.34,
+    "averageViewPercentage": 65.95,
     "subscribersGained": 0,
     "likes": 2,
     "comments": 2,
@@ -167,7 +167,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    2553
+    2563
    ],
    [
     "YT_OTHER_PAGE",
@@ -188,6 +188,10 @@
    [
     "YT_CHANNEL",
     13
+   ],
+   [
+    "NOTIFICATION",
+    3
    ],
    [
     "NO_LINK_OTHER",
@@ -356,7 +360,7 @@
    "format": "short",
    "title": "Can a Fund That Does Nothing Beat the Pros? #Shorts",
    "publish_at": "2026-12-04T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "v7iHDkJ7QN8",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "index-funds"

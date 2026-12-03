@@ -24,5 +24,19 @@
     "playlist": "index-funds"
   },
   "question": "Would you rather pay a stock picker or own the whole market?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "v7iHDkJ7QN8",
+      "url": "https://youtube.com/shorts/v7iHDkJ7QN8",
+      "privacy": "private",
+      "scheduled_for": "2026-12-04T19:00:00-05:00",
+      "posted_at": "2026-12-04T01:59:10.728051+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "index-funds"
+      }
+    }
+  }
 }
