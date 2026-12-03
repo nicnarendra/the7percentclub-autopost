@@ -39,6 +39,14 @@ CFG_APPROVAL = _CFG.get("require_approval", False)
 # fully processed in HD by the time it goes live.
 SCHEDULE_AHEAD = _CFG.get("schedule_ahead", False)
 SCHEDULE_MIN_LEAD = dt.timedelta(minutes=20)
+# Optional horizon ("schedule_ahead_hours" in channel.json): only upload videos due within this many hours,
+# so one run never spends the whole shared YouTube upload quota on videos weeks away.
+_AHEAD_H = _CFG.get("schedule_ahead_hours")
+SCHEDULE_MAX_LEAD = dt.timedelta(hours=_AHEAD_H) if _AHEAD_H else None
+
+
+def in_ahead_window(lead):
+    return lead >= SCHEDULE_MIN_LEAD and (SCHEDULE_MAX_LEAD is None or lead <= SCHEDULE_MAX_LEAD)
 GRAPH = "https://graph.facebook.com/" + os.environ.get("META_API_VERSION", "v22.0")
 RUPLOAD = "https://rupload.facebook.com"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -365,7 +373,7 @@ def main():
             res = it.get("results", {})
             if it.get("hold") or (CFG_APPROVAL and not it.get("approved")): continue
             if not [p for p in it.get("platforms", PLATFORMS) if not res.get(p, {}).get("id")]: continue
-            if SCHEDULE_AHEAD and res.get("youtube", {}).get("id") is None and due - now >= SCHEDULE_MIN_LEAD: continue
+            if SCHEDULE_AHEAD and res.get("youtube", {}).get("id") is None and in_ahead_window(due - now): continue
             if now < due <= now + dt.timedelta(minutes=wait_min): soon.append(due)
         if soon:
             target = min(soon); secs = (target - now).total_seconds() - 5
@@ -384,7 +392,7 @@ def main():
             continue
         if due > now:
             # Schedule-ahead: upload now (once approved) and let YouTube publish at the exact minute.
-            if not (SCHEDULE_AHEAD and todo == ["youtube"] and due - now >= SCHEDULE_MIN_LEAD):
+            if not (SCHEDULE_AHEAD and todo == ["youtube"] and in_ahead_window(due - now)):
                 continue
             item["_schedule_at"] = due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         if item.get("hold") or (CFG_APPROVAL and not item.get("approved")):
