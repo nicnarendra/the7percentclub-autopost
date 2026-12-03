@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:16:21.057093+00:00",
+ "generated_at": "2026-12-03T15:29:11.056334+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "2762",
    "subscriberCount": "4",
    "hiddenSubscriberCount": false,
-   "videoCount": "11"
+   "videoCount": "12"
   },
   "videos": [
    {
@@ -18,7 +18,7 @@
     "views": 1307,
     "estimatedMinutesWatched": 301,
     "averageViewDuration": 23,
-    "averageViewPercentage": 59.84,
+    "averageViewPercentage": 59.86,
     "subscribersGained": 2,
     "likes": 16,
     "comments": 1,
@@ -167,11 +167,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    2554
+    2553
    ],
    [
     "YT_OTHER_PAGE",
-    84
+    82
    ],
    [
     "SUBSCRIBER",
@@ -179,7 +179,7 @@
    ],
    [
     "YT_SEARCH",
-    40
+    39
    ],
    [
     "RELATED_VIDEO",
@@ -187,7 +187,7 @@
    ],
    [
     "YT_CHANNEL",
-    11
+    13
    ],
    [
     "NO_LINK_OTHER",
@@ -346,7 +346,7 @@
    "format": "long",
    "title": "Index Funds Explained: Why Boring Beats Brilliant",
    "publish_at": "2026-12-04T15:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "SLDtafE160w",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "index-funds"
@@ -380,6 +380,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
+  },
+  {
+   "dir": "2026-12-06-1500-credit-score",
+   "format": "long",
+   "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
+   "publish_at": "2026-12-06T15:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
+  },
+  {
+   "dir": "2026-12-06-1900-short-credit-score",
+   "format": "short",
+   "title": "Is Your Credit Score Costing You $8,000? #Shorts",
+   "publish_at": "2026-12-06T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
   },
   {
    "dir": "2026-12-25-1500-day-traders",
