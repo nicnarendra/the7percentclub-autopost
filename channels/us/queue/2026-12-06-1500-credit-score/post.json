@@ -26,5 +26,6 @@
     "privacy": "public",
     "playlist": "debt"
   },
-  "question": "Which of the four moves are you starting this week?"
+  "question": "Which of the four moves are you starting this week?",
+  "approved": true
 }

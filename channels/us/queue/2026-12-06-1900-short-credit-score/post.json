@@ -22,5 +22,6 @@
     "privacy": "public",
     "playlist": "debt"
   },
-  "question": "What's your first move this week: autopay or paying down a card?"
+  "question": "What's your first move this week: autopay or paying down a card?",
+  "approved": true
 }
