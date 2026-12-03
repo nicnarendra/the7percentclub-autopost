@@ -26,5 +26,20 @@
     "playlist": "start-here"
   },
   "question": "Which step are you starting today: leaks, cushion, debt, or the 401(k) match?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "fqwyaz-Bo1I",
+      "url": "https://youtube.com/watch?v=fqwyaz-Bo1I",
+      "privacy": "public",
+      "thumbnail": "set",
+      "posted_at": "2026-12-03T07:24:08.820219+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "start-here",
+        "comment": true
+      }
+    }
+  }
 }
