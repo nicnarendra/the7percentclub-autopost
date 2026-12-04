@@ -1,12 +1,7 @@
-mode=post channel=us at 2026-12-03T20:29:07Z
+mode=post channel=us at 2026-12-04T04:02:26Z
 Channel: The Boring Rich Club (us)
-== 2026-12-04-1900-short-index-funds: uploading now, YouTube will publish it at 2026-12-04T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/v7iHDkJ7QN8
-== 2026-12-03-1500-retire-behind: live on time (YouTube scheduled publish worked)
+== 2026-12-03-1900-short-retire-behind: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-03-1500-retire-behind: link comment posted (pin it in Studio for best results)
-2026-12-04-1900-short-index-funds: title/description/tags updated
-2026-12-04-1900-short-index-funds: English captions uploaded
-2026-12-04-1900-short-index-funds: added to playlist 'Index Funds & ETFs for Beginners'
-Profile picture saved to status/us-avatar.jpg; subscribers 4, videos 13, views 3166
+2026-12-03-1900-short-retire-behind: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 5, videos 14, views 3166
 Analytics saved to status/analytics-us.json: 10 videos with data
