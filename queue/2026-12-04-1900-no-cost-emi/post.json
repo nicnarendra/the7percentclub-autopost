@@ -28,5 +28,29 @@
   "voice": "sarvam bulbul:v3 kabir",
   "theme": "chalkboard",
   "question": "Aapne no-cost EMI pe kya liya? Comment mein batao 👇",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "LzDHoKfWxao",
+      "url": "https://youtube.com/shorts/LzDHoKfWxao",
+      "privacy": "public",
+      "posted_at": "2026-12-04T19:04:22.268452+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-traps",
+        "comment": true
+      }
+    },
+    "facebook": {
+      "id": "1028490846277510",
+      "url": "https://www.facebook.com/reel/1028490846277510",
+      "posted_at": "2026-12-04T19:04:30.928003+05:30"
+    },
+    "instagram": {
+      "id": "18143072209723104",
+      "url": "https://www.instagram.com/reel/Dgh0xfVBY6w/",
+      "posted_at": "2026-12-04T19:06:22.319974+05:30"
+    }
+  }
 }
