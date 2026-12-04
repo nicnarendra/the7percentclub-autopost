@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:40:34.631964+00:00",
+ "generated_at": "2026-12-04T21:17:57.608513+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "3233",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "14"
+   "videoCount": "15"
   },
   "videos": [
    {
@@ -42,6 +42,21 @@
     "format": "short",
     "playlist": "retirement",
     "publish_at": "2026-11-29T19:00:00-05:00"
+   },
+   {
+    "video": "_KSIlstwdG4",
+    "views": 392,
+    "estimatedMinutesWatched": 65,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 51.71,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 1,
+    "shares": 1,
+    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T19:00:00-05:00"
    },
    {
     "video": "Z7XTPkqhdO8",
@@ -162,16 +177,31 @@
     "format": "long",
     "playlist": "retirement",
     "publish_at": "2026-11-29T15:00:00-05:00"
+   },
+   {
+    "video": "fqwyaz-Bo1I",
+    "views": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    2563
+    2942
    ],
    [
     "YT_OTHER_PAGE",
-    82
+    93
    ],
    [
     "SUBSCRIBER",
@@ -179,7 +209,7 @@
    ],
    [
     "YT_SEARCH",
-    39
+    41
    ],
    [
     "RELATED_VIDEO",
