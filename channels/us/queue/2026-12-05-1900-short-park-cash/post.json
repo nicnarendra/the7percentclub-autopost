@@ -22,5 +22,19 @@
     "playlist": "start-here"
   },
   "question": "What APY does your savings account pay right now?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "m2WiM33Cc_4",
+      "url": "https://youtube.com/shorts/m2WiM33Cc_4",
+      "privacy": "private",
+      "scheduled_for": "2026-12-05T19:00:00-05:00",
+      "posted_at": "2026-12-05T01:10:30.937573+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "start-here"
+      }
+    }
+  }
 }
