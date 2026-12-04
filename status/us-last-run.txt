@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-04T04:02:26Z
+mode=post channel=us at 2026-12-04T15:22:01Z
 Channel: The Boring Rich Club (us)
-== 2026-12-03-1900-short-retire-behind: live on time (YouTube scheduled publish worked)
+== 2026-12-05-1500-park-cash: uploading now, YouTube will publish it at 2026-12-05T15:00:00-05:00
+   youtube: OK https://youtube.com/watch?v=JDSeJEy4AsU
 Channel description, keywords, country and language updated
-2026-12-03-1900-short-retire-behind: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 5, videos 14, views 3166
+2026-12-05-1500-park-cash: title/description/tags updated
+2026-12-05-1500-park-cash: English captions uploaded
+2026-12-05-1500-park-cash: added to playlist 'Start Here: Investing From $0'
+Profile picture saved to status/us-avatar.jpg; subscribers 5, videos 14, views 3164
 Analytics saved to status/analytics-us.json: 10 videos with data

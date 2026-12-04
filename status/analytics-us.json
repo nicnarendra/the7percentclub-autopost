@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:02:29.759905+00:00",
+ "generated_at": "2026-12-04T15:22:13.139584+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-04"
   ],
   "channel": {
-   "viewCount": "3166",
+   "viewCount": "3164",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
    "videoCount": "14"
@@ -30,7 +30,7 @@
    },
    {
     "video": "48dZwfxvAFY",
-    "views": 397,
+    "views": 395,
     "estimatedMinutesWatched": 97,
     "averageViewDuration": 26,
     "averageViewPercentage": 65.95,
@@ -187,19 +187,19 @@
    ],
    [
     "YT_CHANNEL",
-    13
+    12
    ],
    [
     "NOTIFICATION",
     3
    ],
    [
-    "NO_LINK_OTHER",
+    "EXT_URL",
     1
    ],
    [
-    "EXT_URL",
-    1
+    "NO_LINK_OTHER",
+    0
    ]
   ]
  },
@@ -370,7 +370,7 @@
    "format": "long",
    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
    "publish_at": "2026-12-05T15:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "JDSeJEy4AsU",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
