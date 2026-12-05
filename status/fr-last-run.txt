@@ -1,13 +1,7 @@
-mode=post channel=fr at 2026-12-05T18:39:17Z
+mode=post channel=fr at 2026-12-05T18:58:57Z
 Channel: The Fileroom (fr)
-== 2026-12-08-2130-short-gardner-fake-police: uploading now, YouTube will publish it at 2026-12-08T21:30:00+05:30
-   youtube: OK https://youtube.com/shorts/70KM3MOWREw
-== 2026-12-09-2130-short-gardner-empty-frames: uploading now, YouTube will publish it at 2026-12-09T21:30:00+05:30
-   youtube: OK https://youtube.com/shorts/7syhck25CEk
+== 2026-12-09-2130-short-gardner-fake-police: publish time moved to 2026-12-09T21:30:00+05:30
+== 2026-12-10-2130-short-gardner-empty-frames: publish time moved to 2026-12-10T21:30:00+05:30
 Channel profile is managed by hand in Studio; skipped
-2026-12-08-2130-short-gardner-fake-police: title/description/tags updated
-2026-12-08-2130-short-gardner-fake-police: added to playlist 'Case Files in 60 Seconds'
-2026-12-09-2130-short-gardner-empty-frames: title/description/tags updated
-2026-12-09-2130-short-gardner-empty-frames: added to playlist 'Case Files in 60 Seconds'
 Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 4, views 103
 Analytics saved to status/analytics-fr.json: 3 videos with data
