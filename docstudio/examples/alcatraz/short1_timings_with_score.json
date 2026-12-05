@@ -1,0 +1,446 @@
+{
+ "total": 54.148666666666664,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 5.546666666666667,
+   "cap": "June 12, 1962. Alcatraz. The morning bed check.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A01",
+     "label": "ALCATRAZ ISLAND, SAN FRANCISCO BAY"
+    },
+    {
+     "t": "island",
+     "caption": "FEDERAL PENITENTIARY"
+    },
+    {
+     "t": "cell"
+    }
+   ],
+   "say": "June twelfth, nineteen sixty-two. Alcatraz. The morning bed check.",
+   "sents": [
+    [
+     0.2,
+     2.461,
+     "June twelfth, nineteen sixty-two."
+    ],
+    [
+     2.681,
+     3.855,
+     "Alcatraz."
+    ],
+    [
+     4.075,
+     5.547,
+     "The morning bed check."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 5.8966666666666665,
+   "end": 8.499333333333333,
+   "v": {
+    "t": "cell",
+    "caption": "CELLS 138, 140, 152"
+   },
+   "say": "Three prisoners lie asleep in their bunks.",
+   "sents": [
+    [
+     5.897,
+     8.499,
+     "Three prisoners lie asleep in their bunks."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 8.849333333333334,
+   "end": 13.954666666666668,
+   "v": [
+    {
+     "t": "cell",
+     "mode": "reveal"
+    },
+    {
+     "t": "photo",
+     "img": "A02",
+     "label": "FOUND IN FRANK MORRIS'S BED (FBI)",
+     "kb": [
+      1.0,
+      1.12,
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "focus": [
+      0.5,
+      0.42,
+      0.16
+     ]
+    }
+   ],
+   "pause": 0.45,
+   "say": "But when a guard looked closer, the man in the bed wasn't a man. It was a head.",
+   "sents": [
+    [
+     8.849,
+     12.561,
+     "But when a guard looked closer, the man in the bed wasn't a man."
+    ],
+    [
+     12.781,
+     13.955,
+     "It was a head."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 14.404666666666667,
+   "end": 18.68466666666667,
+   "v": [
+    {
+     "t": "evidence",
+     "img": "A03",
+     "tag": "FRANK MORRIS"
+    },
+    {
+     "t": "evidence",
+     "img": "A04",
+     "tag": "JOHN ANGLIN"
+    },
+    {
+     "t": "evidence",
+     "img": "A05",
+     "tag": "CLARENCE ANGLIN"
+    }
+   ],
+   "say": "Frank Morris. John Anglin. And his brother, Clarence.",
+   "sents": [
+    [
+     14.405,
+     15.578,
+     "Frank Morris."
+    ],
+    [
+     15.798,
+     16.971,
+     "John Anglin."
+    ],
+    [
+     17.191,
+     18.685,
+     "And his brother, Clarence."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 19.034666666666666,
+   "end": 23.770666666666667,
+   "v": {
+    "t": "materials",
+    "items": [
+     "SOAP",
+     "TOILET PAPER",
+     "CONCRETE DUST"
+    ],
+    "icons": [
+     0,
+     3,
+     2
+    ],
+    "caption": "WHAT THE HEADS WERE MADE OF"
+   },
+   "say": "They built the heads in secret, from soap, toilet paper and concrete dust.",
+   "sents": [
+    [
+     19.035,
+     23.771,
+     "They built the heads in secret, from soap, toilet paper and concrete dust."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 24.120666666666665,
+   "end": 30.058,
+   "v": [
+    {
+     "t": "materials",
+     "items": [
+      "FLESH-TONE PAINT"
+     ],
+     "icons": [
+      4
+     ]
+    },
+    {
+     "t": "materials",
+     "items": [
+      "REAL HUMAN HAIR"
+     ],
+     "icons": [
+      5
+     ],
+     "caption": "FROM THE BARBERSHOP FLOOR"
+    }
+   ],
+   "say": "Painted with flesh-tone paint. Topped with real human hair, swept from the barbershop floor.",
+   "sents": [
+    [
+     24.121,
+     25.998,
+     "Painted with flesh-tone paint."
+    ],
+    [
+     26.218,
+     30.058,
+     "Topped with real human hair, swept from the barbershop floor."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 30.407999999999998,
+   "end": 36.44533333333333,
+   "v": [
+    {
+     "t": "cell"
+    },
+    {
+     "t": "spoon",
+     "caption": "THE AIR VENT IN THE BACK WALL",
+     "dt": 2.9
+    }
+   ],
+   "say": "Every night, the heads lay on the pillows, while the men dug behind their cells with sharpened spoons.",
+   "sents": [
+    [
+     30.408,
+     36.445,
+     "Every night, the heads lay on the pillows, while the men dug behind their cells with sharpened spoons."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 36.79533333333333,
+   "end": 44.518,
+   "cap": "On the night of June 11, the heads stayed in bed, while the men squeezed out through the vents, onto the roof, and into the bay.",
+   "v": [
+    {
+     "t": "cell"
+    },
+    {
+     "t": "photo",
+     "img": "A07",
+     "label": "THE UTILITY CORRIDOR BEHIND THE CELLS",
+     "kb": [
+      1.0,
+      1.15,
+      [
+       0,
+       0.5
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "dt": 2.6
+    },
+    {
+     "t": "raft",
+     "caption": "A RAFT MADE OF RAINCOATS",
+     "dt": 5.2
+    }
+   ],
+   "say": "On the night of June eleventh, the heads stayed in bed, while the men squeezed out through the vents, onto the roof, and into the bay.",
+   "sents": [
+    [
+     36.795,
+     44.518,
+     "On the night of June eleventh, the heads stayed in bed, while the men squeezed out through the vents, onto the roof, and into the bay."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 44.867999999999995,
+   "end": 46.403999999999996,
+   "v": {
+    "t": "island",
+    "fog": 0.8
+   },
+   "pause": 0.5,
+   "say": "They were never seen again.",
+   "sents": [
+    [
+     44.868,
+     46.404,
+     "They were never seen again."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 46.903999999999996,
+   "end": 52.79866666666666,
+   "v": {
+    "t": "evidence",
+    "img": "A02",
+    "tag": "ALCATRAZ \u00b7 JUNE 1962",
+    "stamp": "MISSING"
+   },
+   "say": "So did three fake heads buy them enough time to survive? The full case file is on our channel.",
+   "sents": [
+    [
+     46.904,
+     50.467,
+     "So did three fake heads buy them enough time to survive?"
+    ],
+    [
+     50.687,
+     52.799,
+     "The full case file is on our channel."
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "ALCATRAZ \u00b7 1962",
+  "l1": "THE FAKE HEADS THAT",
+  "l2": "FOOLED ALCATRAZ"
+ },
+ "score": [
+  {
+   "track": "Night Vigil",
+   "from": 0.0,
+   "to": 13.0,
+   "offset": 5,
+   "level": 0.05,
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "track": "Crypto",
+   "from": 13.8,
+   "to": 37.2,
+   "offset": 8,
+   "level": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 0.8
+  },
+  {
+   "track": "Volatile Reaction",
+   "from": 36.6,
+   "to": 45.0,
+   "offset": 32,
+   "level": 0.034,
+   "fade_in": 0.6,
+   "fade_out": 0.25
+  },
+  {
+   "track": "Ether Vox",
+   "from": 46.4,
+   "to": 55.648666666666664,
+   "offset": 20,
+   "level": 0.05,
+   "fade_in": 1.2,
+   "fade_out": 2.0
+  }
+ ],
+ "fx": [
+  {
+   "name": "thud",
+   "at": 0.25,
+   "vol": 0.4
+  },
+  {
+   "name": "riser",
+   "at": 10.6,
+   "vol": 0.3
+  },
+  {
+   "name": "boom",
+   "at": 12.85,
+   "vol": 0.5
+  },
+  {
+   "name": "tick",
+   "at": 14.4,
+   "vol": 0.25
+  },
+  {
+   "name": "tick",
+   "at": 15.8,
+   "vol": 0.25
+  },
+  {
+   "name": "tick",
+   "at": 17.2,
+   "vol": 0.25
+  },
+  {
+   "name": "tick",
+   "at": 19.3,
+   "vol": 0.22
+  },
+  {
+   "name": "tick",
+   "at": 20.0,
+   "vol": 0.22
+  },
+  {
+   "name": "tick",
+   "at": 20.7,
+   "vol": 0.22
+  },
+  {
+   "name": "whoosh",
+   "at": 36.8,
+   "vol": 0.4
+  },
+  {
+   "name": "river",
+   "at": 41.6,
+   "dur": 7.5,
+   "vol": 0.18,
+   "fade": 1.0
+  },
+  {
+   "name": "wind",
+   "at": 44.6,
+   "dur": 4.0,
+   "vol": 0.2,
+   "fade": 0.8
+  },
+  {
+   "name": "drone",
+   "at": 44.9,
+   "dur": 3.0,
+   "vol": 0.08,
+   "fade": 0.8
+  },
+  {
+   "name": "thud",
+   "at": 44.95,
+   "vol": 0.45
+  },
+  {
+   "name": "thud",
+   "at": 48.2,
+   "vol": 0.5
+  }
+ ]
+}

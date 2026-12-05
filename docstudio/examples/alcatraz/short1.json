@@ -1,0 +1,190 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "June twelfth, nineteen sixty-two. Alcatraz. The morning bed check.",
+   "cap": "June 12, 1962. Alcatraz. The morning bed check.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A01",
+     "label": "ALCATRAZ ISLAND, SAN FRANCISCO BAY"
+    },
+    {
+     "t": "island",
+     "caption": "FEDERAL PENITENTIARY"
+    },
+    {
+     "t": "cell"
+    }
+   ]
+  },
+  {
+   "say": "Three prisoners lie asleep in their bunks.",
+   "v": {
+    "t": "cell",
+    "caption": "CELLS 138, 140, 152"
+   }
+  },
+  {
+   "say": "But when a guard looked closer, the man in the bed wasn't a man. It was a head.",
+   "v": [
+    {
+     "t": "cell",
+     "mode": "reveal"
+    },
+    {
+     "t": "photo",
+     "img": "A02",
+     "label": "FOUND IN FRANK MORRIS'S BED (FBI)",
+     "kb": [
+      1.0,
+      1.12,
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "focus": [
+      0.5,
+      0.42,
+      0.16
+     ]
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "Frank Morris. John Anglin. And his brother, Clarence.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "A03",
+     "tag": "FRANK MORRIS"
+    },
+    {
+     "t": "evidence",
+     "img": "A04",
+     "tag": "JOHN ANGLIN"
+    },
+    {
+     "t": "evidence",
+     "img": "A05",
+     "tag": "CLARENCE ANGLIN"
+    }
+   ]
+  },
+  {
+   "say": "They built the heads in secret, from soap, toilet paper and concrete dust.",
+   "v": {
+    "t": "materials",
+    "items": [
+     "SOAP",
+     "TOILET PAPER",
+     "CONCRETE DUST"
+    ],
+    "icons": [
+     0,
+     3,
+     2
+    ],
+    "caption": "WHAT THE HEADS WERE MADE OF"
+   }
+  },
+  {
+   "say": "Painted with flesh-tone paint. Topped with real human hair, swept from the barbershop floor.",
+   "v": [
+    {
+     "t": "materials",
+     "items": [
+      "FLESH-TONE PAINT"
+     ],
+     "icons": [
+      4
+     ]
+    },
+    {
+     "t": "materials",
+     "items": [
+      "REAL HUMAN HAIR"
+     ],
+     "icons": [
+      5
+     ],
+     "caption": "FROM THE BARBERSHOP FLOOR"
+    }
+   ]
+  },
+  {
+   "say": "Every night, the heads lay on the pillows, while the men dug behind their cells with sharpened spoons.",
+   "v": [
+    {
+     "t": "cell"
+    },
+    {
+     "t": "spoon",
+     "caption": "THE AIR VENT IN THE BACK WALL",
+     "dt": 2.9
+    }
+   ]
+  },
+  {
+   "say": "On the night of June eleventh, the heads stayed in bed, while the men squeezed out through the vents, onto the roof, and into the bay.",
+   "cap": "On the night of June 11, the heads stayed in bed, while the men squeezed out through the vents, onto the roof, and into the bay.",
+   "v": [
+    {
+     "t": "cell"
+    },
+    {
+     "t": "photo",
+     "img": "A07",
+     "label": "THE UTILITY CORRIDOR BEHIND THE CELLS",
+     "kb": [
+      1.0,
+      1.15,
+      [
+       0,
+       0.5
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "dt": 2.6
+    },
+    {
+     "t": "raft",
+     "caption": "A RAFT MADE OF RAINCOATS",
+     "dt": 5.2
+    }
+   ]
+  },
+  {
+   "say": "They were never seen again.",
+   "v": {
+    "t": "island",
+    "fog": 0.8
+   },
+   "pause": 0.5
+  },
+  {
+   "say": "So did three fake heads buy them enough time to survive? The full case file is on our channel.",
+   "v": {
+    "t": "evidence",
+    "img": "A02",
+    "tag": "ALCATRAZ \u00b7 JUNE 1962",
+    "stamp": "MISSING"
+   }
+  }
+ ],
+ "head": {
+  "kicker": "ALCATRAZ \u00b7 1962",
+  "l1": "THE FAKE HEADS THAT",
+  "l2": "FOOLED ALCATRAZ"
+ }
+}
