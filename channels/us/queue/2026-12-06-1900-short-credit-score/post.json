@@ -23,5 +23,19 @@
     "playlist": "debt"
   },
   "question": "What's your first move this week: autopay or paying down a card?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "YgyqUB4Ve38",
+      "url": "https://youtube.com/shorts/YgyqUB4Ve38",
+      "privacy": "private",
+      "scheduled_for": "2026-12-06T19:00:00-05:00",
+      "posted_at": "2026-12-05T23:55:28.215852+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "debt"
+      }
+    }
+  }
 }
