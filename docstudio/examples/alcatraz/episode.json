@@ -1,0 +1,1211 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "June twelfth, nineteen sixty-two. Early morning. Alcatraz.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A01",
+     "label": "ALCATRAZ ISLAND \u00b7 SAN FRANCISCO BAY"
+    },
+    {
+     "t": "island",
+     "caption": "JUNE 12, 1962"
+    },
+    {
+     "t": "island"
+    }
+   ],
+   "cap": "June 12, 1962. Early morning. Alcatraz.",
+   "sfx": "thud"
+  },
+  {
+   "say": "A guard walks the cellblock for the morning count. Every man in his bunk. Every head on its pillow.",
+   "v": [
+    {
+     "t": "cell"
+    },
+    {
+     "t": "cell",
+     "caption": "CELL 138"
+    }
+   ]
+  },
+  {
+   "say": "He reaches through the bars to wake one prisoner who won't get up.",
+   "v": {
+    "t": "cell",
+    "caption": "THE PRISONER WON'T WAKE UP"
+   }
+  },
+  {
+   "say": "And the prisoner's head rolls off the pillow, and smashes on the concrete floor.",
+   "v": [
+    {
+     "t": "cell",
+     "mode": "reveal"
+    }
+   ],
+   "sfx": "boom",
+   "pause": 0.8
+  },
+  {
+   "say": "It isn't a head at all. It's a sculpture, made of soap, toilet paper and concrete dust, with real human hair.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A02",
+     "label": "FOUND IN FRANK MORRIS'S BED \u00b7 FBI PHOTO",
+     "focus": [
+      0.5,
+      0.42,
+      0.16
+     ]
+    },
+    {
+     "t": "materials",
+     "items": [
+      "SOAP",
+      "TOILET PAPER",
+      "CONCRETE DUST",
+      "REAL HAIR"
+     ],
+     "icons": [
+      0,
+      3,
+      2,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In three cells, three men are gone. Frank Morris. John Anglin. And his brother, Clarence.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "A03",
+     "tag": "FRANK MORRIS",
+     "stamp": "MISSING"
+    },
+    {
+     "t": "evidence",
+     "img": "A04",
+     "tag": "JOHN ANGLIN",
+     "stamp": "MISSING"
+    },
+    {
+     "t": "evidence",
+     "img": "A05",
+     "tag": "CLARENCE ANGLIN",
+     "stamp": "MISSING"
+    }
+   ]
+  },
+  {
+   "say": "They had broken out of the most secure prison in America, on an island ringed by freezing water.",
+   "v": [
+    {
+     "t": "big",
+     "text": "ESCAPE-PROOF",
+     "sub": "THE PRISON EVERYONE SAID",
+     "strike": true,
+     "text2": "ESCAPED",
+     "bg": {
+      "t": "island"
+     }
+    }
+   ]
+  },
+  {
+   "say": "More than sixty years later, no one can say for certain whether they died that night, or got away with it.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 1962,
+     "to": 2026,
+     "caption": "NEVER FOUND",
+     "head": "MISSING"
+    }
+   ],
+   "cap": "More than 60 years later, no one can say for certain whether they died that night, or got away with it."
+  },
+  {
+   "say": "This is the escape from Alcatraz.",
+   "v": {
+    "t": "big",
+    "text": "ESCAPE FROM",
+    "text2": "ALCATRAZ",
+    "bg": {
+     "t": "island",
+     "fog": 0.6
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "chapter": 1,
+   "title": "The Rock",
+   "music": "Oppressive Gloom"
+  },
+  {
+   "say": "Alcatraz sits in the middle of San Francisco Bay, a little more than a mile from the city.",
+   "v": [
+    {
+     "t": "baymap",
+     "caption": "SAN FRANCISCO BAY"
+    }
+   ]
+  },
+  {
+   "say": "From nineteen thirty-four, it was a federal penitentiary, built for the prisoners no other prison could hold.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A09",
+     "label": "THE CELLHOUSE"
+    },
+    {
+     "t": "island",
+     "caption": "FEDERAL PENITENTIARY \u00b7 1934"
+    }
+   ],
+   "cap": "From 1934, it was a federal penitentiary, built for the prisoners no other prison could hold."
+  },
+  {
+   "say": "Al Capone did time there. So did Machine Gun Kelly, and the Birdman of Alcatraz.",
+   "v": {
+    "t": "list",
+    "title": "FORMER INMATES",
+    "items": [
+     "AL CAPONE",
+     "MACHINE GUN KELLY",
+     "THE BIRDMAN OF ALCATRAZ"
+    ],
+    "bg": {
+     "t": "cell"
+    }
+   }
+  },
+  {
+   "say": "Guards counted the men about a dozen times a day. Gun towers watched the yard. Searchlights swept the water at night.",
+   "v": [
+    {
+     "t": "num",
+     "value": 12,
+     "caption": "HEAD COUNTS A DAY",
+     "bg": {
+      "t": "cell"
+     }
+    },
+    {
+     "t": "roof",
+     "caption": "GUN TOWERS AND SEARCHLIGHTS"
+    },
+    {
+     "t": "island"
+    }
+   ]
+  },
+  {
+   "say": "And beyond the walls was the real guard. The bay itself.",
+   "v": {
+    "t": "island",
+    "fog": 0.7
+   }
+  },
+  {
+   "say": "Cold water, strong tides, and currents that could drag a swimmer out under the Golden Gate into the Pacific.",
+   "v": [
+    {
+     "t": "baymap",
+     "route": "delft",
+     "caption": "TIDES AND CURRENTS"
+    }
+   ]
+  },
+  {
+   "say": "In twenty-nine years, thirty-six men tried to escape Alcatraz, in fourteen attempts.",
+   "v": {
+    "t": "num",
+    "value": 36,
+    "caption": "MEN TRIED TO ESCAPE \u00b7 14 ATTEMPTS",
+    "bg": {
+     "t": "island"
+    }
+   },
+   "cap": "In 29 years, 36 men tried to escape Alcatraz, in 14 attempts."
+  },
+  {
+   "say": "Nearly all of them were caught, or died trying.",
+   "v": {
+    "t": "big",
+    "text": "CAUGHT",
+    "text2": "OR DEAD",
+    "bg": {
+     "t": "island",
+     "fog": 0.5
+    }
+   }
+  },
+  {
+   "say": "Then, in nineteen sixty, a new prisoner arrived who thought he could do better.",
+   "v": {
+    "t": "evidence",
+    "img": "A03",
+    "tag": "FRANK LEE MORRIS \u00b7 ARRIVED JANUARY 1960"
+   },
+   "cap": "Then, in 1960, a new prisoner arrived who thought he could do better.",
+   "pause": 0.6
+  },
+  {
+   "chapter": 2,
+   "title": "Four Men, One Plan",
+   "music": "Crypto"
+  },
+  {
+   "say": "Frank Lee Morris arrived in January nineteen sixty, after convictions for bank robbery and burglary.",
+   "v": {
+    "t": "evidence",
+    "img": "A03",
+    "tag": "BANK ROBBERY \u00b7 BURGLARY",
+    "side": [
+     "FRANK MORRIS",
+     "ARRIVED 1960"
+    ]
+   },
+   "cap": "Frank Lee Morris arrived in January 1960, after convictions for bank robbery and burglary."
+  },
+  {
+   "say": "He had escaped from prisons before. Investigators noted his superior intelligence, with an I.Q. of one hundred thirty-three.",
+   "v": [
+    {
+     "t": "list",
+     "title": "FRANK MORRIS",
+     "items": [
+      "ESCAPED PRISONS BEFORE",
+      "I.Q. 133"
+     ],
+     "bg": {
+      "t": "cell"
+     }
+    },
+    {
+     "t": "num",
+     "value": 133,
+     "prefix": "I.Q. ",
+     "caption": "RATED 'SUPERIOR INTELLIGENCE'",
+     "bg": {
+      "t": "cell"
+     }
+    }
+   ],
+   "cap": "He had escaped from prisons before. Investigators noted his superior intelligence, with an I.Q. of 133."
+  },
+  {
+   "say": "Later that year came John Anglin, a bank robber. His brother Clarence followed in early nineteen sixty-one.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "A04",
+     "tag": "JOHN ANGLIN \u00b7 ARRIVED 1960"
+    },
+    {
+     "t": "evidence",
+     "img": "A05",
+     "tag": "CLARENCE ANGLIN \u00b7 ARRIVED 1961"
+    }
+   ],
+   "cap": "Later that year came John Anglin, a bank robber. His brother Clarence followed in early 1961."
+  },
+  {
+   "say": "Morris and the Anglins already knew each other from an earlier prison. And on Alcatraz, they ended up in neighbouring cells.",
+   "v": [
+    {
+     "t": "people",
+     "n": 3,
+     "labels": [
+      "MORRIS",
+      "J. ANGLIN",
+      "C. ANGLIN"
+     ],
+     "caption": "OLD ACQUAINTANCES"
+    },
+    {
+     "t": "cell",
+     "caption": "NEIGHBOURING CELLS \u00b7 B BLOCK"
+    }
+   ]
+  },
+  {
+   "say": "A fourth man joined them. Allen West, in the cell next door.",
+   "v": {
+    "t": "people",
+    "n": 4,
+    "hi": 3,
+    "labels": [
+     "MORRIS",
+     "J. ANGLIN",
+     "C. ANGLIN",
+     "ALLEN WEST"
+    ],
+    "caption": "THE FOURTH MAN"
+   }
+  },
+  {
+   "say": "In December nineteen sixty-one, they found some old saw blades. That was the start.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 1961,
+     "to": 1961,
+     "caption": "DECEMBER 1961",
+     "head": "THE PLAN"
+    },
+    {
+     "t": "big",
+     "text": "THE PLAN",
+     "text2": "BEGINS",
+     "bg": {
+      "t": "cell"
+     }
+    }
+   ],
+   "cap": "In December 1961, they found some old saw blades. That was the start."
+  },
+  {
+   "say": "The weak point wasn't the bars, or the walls. It was a small air vent at the back of each cell.",
+   "v": [
+    {
+     "t": "big",
+     "text": "NOT THE BARS",
+     "strike": true,
+     "text2": "THE VENT",
+     "bg": {
+      "t": "cell"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "A10",
+     "label": "AN ALCATRAZ CELL VENT",
+     "focus": [
+      0.5,
+      0.5,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Behind the vents ran a utility corridor, full of pipes, and nobody guarded it.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A07",
+     "label": "THE UTILITY CORRIDOR BEHIND THE CELLS",
+     "kb": [
+      1.0,
+      1.15,
+      [
+       0,
+       0.5
+      ],
+      [
+       0,
+       -1
+      ]
+     ]
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "chapter": 3,
+   "title": "Spoons and Soap",
+   "music": "Dark Walk"
+  },
+  {
+   "say": "They started digging. With spoons, sharpened and stolen from the dining hall.",
+   "v": [
+    {
+     "t": "spoon",
+     "caption": "SHARPENED SPOONS"
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "The concrete around the vents was old and damp from the salt air, and it crumbled.",
+   "v": {
+    "t": "spoon",
+    "caption": "DAMP, CRUMBLING CONCRETE"
+   }
+  },
+  {
+   "say": "Later they built a drill, out of the motor from a broken vacuum cleaner.",
+   "v": {
+    "t": "materials",
+    "items": [
+     "VACUUM MOTOR"
+    ],
+    "icons": [
+     4
+    ],
+    "caption": "A HOMEMADE DRILL"
+   }
+  },
+  {
+   "say": "They worked at night, during music hour, when the noise of the cellblock hid the sound.",
+   "v": [
+    {
+     "t": "cell",
+     "caption": "MUSIC HOUR"
+    },
+    {
+     "t": "spoon"
+    }
+   ]
+  },
+  {
+   "say": "To hide the holes, they made fake vent grilles out of cardboard and paper, painted to look like metal.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A08",
+     "label": "A FAKE GRILLE MADE BY THE ESCAPEES \u00b7 1962",
+     "focus": [
+      0.5,
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A homemade periscope let a lookout watch the guards.",
+   "v": {
+    "t": "materials",
+    "items": [
+     "PERISCOPE"
+    ],
+    "icons": [
+     3
+    ],
+    "caption": "MADE IN THE CELLS"
+   }
+  },
+  {
+   "say": "And so that nobody noticed them missing during the long hours of work, they made the heads.",
+   "v": [
+    {
+     "t": "cell"
+    },
+    {
+     "t": "materials",
+     "items": [
+      "SOAP",
+      "TOILET PAPER",
+      "CONCRETE DUST"
+     ],
+     "icons": [
+      0,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Soap, toilet paper and concrete dust, shaped into faces. Flesh-tone paint from the maintenance shop. And real hair, swept up off the barbershop floor.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A02",
+     "label": "DUMMY HEAD \u00b7 FBI",
+     "focus": [
+      0.5,
+      0.42,
+      0.16
+     ]
+    },
+    {
+     "t": "materials",
+     "items": [
+      "FLESH-TONE PAINT"
+     ],
+     "icons": [
+      4
+     ]
+    },
+    {
+     "t": "materials",
+     "items": [
+      "REAL HUMAN HAIR"
+     ],
+     "icons": [
+      5
+     ],
+     "caption": "FROM THE BARBERSHOP FLOOR"
+    }
+   ]
+  },
+  {
+   "say": "At night, the heads lay on the pillows. The guards walked past, counted them, and moved on.",
+   "v": {
+    "t": "cell"
+   }
+  },
+  {
+   "say": "Once they broke through, the men climbed up through the corridor to the top of the cellblock. There, under the roof, they set up a secret workshop.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "A07",
+     "label": "UP THROUGH THE CORRIDOR"
+    },
+    {
+     "t": "roof",
+     "caption": "A SECRET WORKSHOP ON TOP OF THE CELLBLOCK"
+    }
+   ]
+  },
+  {
+   "say": "They collected more than fifty raincoats, given away or stolen from other prisoners.",
+   "v": {
+    "t": "num",
+    "value": 50,
+    "prefix": "",
+    "suffix": "+",
+    "caption": "PRISON RAINCOATS",
+    "bg": {
+     "t": "roof"
+    }
+   },
+   "cap": "They collected more than 50 raincoats, given away or stolen from other prisoners."
+  },
+  {
+   "say": "Following instructions from magazines, they stitched them into life vests, and a rubber raft about six feet wide and fourteen feet long.",
+   "v": [
+    {
+     "t": "raft",
+     "caption": "A RAFT ABOUT 6 BY 14 FEET"
+    }
+   ],
+   "cap": "Following instructions from magazines, they stitched them into life vests, and a rubber raft about 6 feet wide and 14 feet long."
+  },
+  {
+   "say": "They sealed the seams by pressing them against the prison's hot steam pipes.",
+   "v": {
+    "t": "raft",
+    "caption": "SEAMS SEALED ON HOT STEAM PIPES"
+   }
+  },
+  {
+   "say": "They carved wooden paddles. And they turned a musical instrument, a concertina, into a pump to inflate the raft.",
+   "v": [
+    {
+     "t": "materials",
+     "items": [
+      "WOODEN PADDLES"
+     ],
+     "icons": [
+      4
+     ]
+    },
+    {
+     "t": "materials",
+     "items": [
+      "A CONCERTINA PUMP"
+     ],
+     "icons": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Above the workshop, a ventilator led to the roof, about thirty feet up. They pried it loose, and held it in place with a fake bolt, made of soap.",
+   "v": [
+    {
+     "t": "roof",
+     "caption": "THE VENTILATOR \u00b7 ABOUT 30 FEET UP"
+    },
+    {
+     "t": "materials",
+     "items": [
+      "A BOLT MADE OF SOAP"
+     ],
+     "icons": [
+      0
+     ]
+    }
+   ],
+   "cap": "Above the workshop, a ventilator led to the roof, about 30 feet up. They pried it loose, and held it in place with a fake bolt, made of soap."
+  },
+  {
+   "say": "By June, everything was ready.",
+   "v": {
+    "t": "calendar",
+    "from": 1962,
+    "to": 1962,
+    "caption": "JUNE 1962",
+    "head": "READY"
+   },
+   "pause": 0.6
+  },
+  {
+   "chapter": 4,
+   "title": "June 11, 1962",
+   "music": "Volatile Reaction"
+  },
+  {
+   "say": "Late on the night of June eleventh, nineteen sixty-two, the heads went into the beds.",
+   "v": [
+    {
+     "t": "clock",
+     "time": "10:30 PM",
+     "label": "ABOUT 10:30 PM \u00b7 JUNE 11, 1962"
+    },
+    {
+     "t": "cell"
+    }
+   ],
+   "cap": "Late on the night of June 11, 1962, the heads went into the beds."
+  },
+  {
+   "say": "Morris and the Anglin brothers pulled out their vent covers, and squeezed through into the corridor.",
+   "v": [
+    {
+     "t": "spoon",
+     "caption": "THE VENT COVERS COME OUT"
+    },
+    {
+     "t": "photo",
+     "img": "A06",
+     "label": "AN ESCAPE CELL \u00b7 THE VENT HOLE",
+     "focus": [
+      0.5,
+      0.62,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But in the cell next door, Allen West was stuck.",
+   "v": {
+    "t": "people",
+    "n": 4,
+    "hi": 3,
+    "labels": [
+     "MORRIS",
+     "J. ANGLIN",
+     "C. ANGLIN",
+     "ALLEN WEST"
+    ],
+    "caption": "STUCK IN HIS CELL"
+   }
+  },
+  {
+   "say": "His vent grille hadn't come all the way free. By the time he got it open, the others were gone.",
+   "v": [
+    {
+     "t": "spoon"
+    },
+    {
+     "t": "big",
+     "text": "LEFT",
+     "text2": "BEHIND",
+     "bg": {
+      "t": "cell"
+     }
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "Up on the roof, the three men crossed in the dark, under the searchlights.",
+   "v": {
+    "t": "roof"
+   },
+   "amb": "wind"
+  },
+  {
+   "say": "They slid down the bakery smokestack, climbed the fence, and made their way to the northeast shore of the island.",
+   "v": [
+    {
+     "t": "roof",
+     "caption": "DOWN THE BAKERY SMOKESTACK"
+    },
+    {
+     "t": "baymap",
+     "caption": "THE NORTHEAST SHORE"
+    }
+   ]
+  },
+  {
+   "say": "There, they inflated the raft, and pushed off into the black water of the bay.",
+   "v": [
+    {
+     "t": "raft"
+    },
+    {
+     "t": "baymap",
+     "route": "angel",
+     "caption": "TOWARD ANGEL ISLAND?"
+    }
+   ],
+   "amb": "river"
+  },
+  {
+   "say": "That is the last moment anyone can be sure they were alive.",
+   "v": {
+    "t": "island",
+    "fog": 0.9
+   },
+   "sfx": "boom",
+   "pause": 1.0
+  },
+  {
+   "chapter": 5,
+   "title": "The Empty Beds",
+   "music": "Dark Times"
+  },
+  {
+   "say": "The next morning, the heads were discovered, and Alcatraz went into lockdown.",
+   "v": [
+    {
+     "t": "cell",
+     "mode": "reveal"
+    },
+    {
+     "t": "big",
+     "text": "LOCKDOWN",
+     "bg": {
+      "t": "island"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The FBI, the Coast Guard and other agencies launched a huge search of the bay and the shoreline.",
+   "v": [
+    {
+     "t": "search",
+     "caption": "FBI \u00b7 COAST GUARD \u00b7 OTHER AGENCIES"
+    },
+    {
+     "t": "baymap",
+     "caption": "THE SEARCH AREA"
+    }
+   ]
+  },
+  {
+   "say": "Within two days, searchers pulled a packet of letters, sealed in rubber, out of the water. Inside were names and photos of the Anglins' relatives.",
+   "v": [
+    {
+     "t": "list",
+     "title": "FOUND IN THE WATER",
+     "items": [
+      "A PACKET OF LETTERS",
+      "SEALED IN RUBBER"
+     ],
+     "bg": {
+      "t": "island"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Pieces of wood, like paddles, and scraps of rubber turned up in the bay.",
+   "v": {
+    "t": "list",
+    "title": "FOUND IN THE BAY",
+    "items": [
+     "PADDLE-LIKE WOOD",
+     "SCRAPS OF RUBBER"
+    ],
+    "bg": {
+     "t": "raft"
+    }
+   }
+  },
+  {
+   "say": "A homemade life vest washed up on Cronkhite Beach. A paddle was found on Angel Island.",
+   "v": [
+    {
+     "t": "baymap",
+     "caption": "CRONKHITE BEACH \u00b7 ANGEL ISLAND"
+    },
+    {
+     "t": "list",
+     "title": "WASHED UP",
+     "items": [
+      "LIFE VEST \u00b7 CRONKHITE BEACH",
+      "PADDLE \u00b7 ANGEL ISLAND"
+     ],
+     "bg": {
+      "t": "baymap"
+     }
+    }
+   ]
+  },
+  {
+   "say": "But no raft. And no bodies.",
+   "v": {
+    "t": "big",
+    "text": "NO RAFT.",
+    "text2": "NO BODIES.",
+    "bg": {
+     "t": "island",
+     "fog": 0.8
+    }
+   },
+   "sfx": "thud",
+   "pause": 0.6
+  },
+  {
+   "say": "Allen West, the man left behind, told investigators everything.",
+   "v": {
+    "t": "people",
+    "n": 4,
+    "hi": 3,
+    "labels": [
+     "MORRIS",
+     "J. ANGLIN",
+     "C. ANGLIN",
+     "ALLEN WEST"
+    ],
+    "caption": "THE MAN LEFT BEHIND TALKS"
+   }
+  },
+  {
+   "say": "The plan, he said, was to reach Angel Island, swim the short channel to Marin County, then steal clothes and a car.",
+   "v": [
+    {
+     "t": "baymap",
+     "route": "angel",
+     "caption": "THE PLAN, ACCORDING TO WEST"
+    },
+    {
+     "t": "list",
+     "title": "THE PLAN",
+     "items": [
+      "ANGEL ISLAND",
+      "MARIN COUNTY",
+      "STEAL CLOTHES",
+      "STEAL A CAR"
+     ],
+     "bg": {
+      "t": "baymap"
+     }
+    }
+   ]
+  },
+  {
+   "say": "But investigators never confirmed any theft of clothes or a car that night.",
+   "v": {
+    "t": "big",
+    "text": "NO STOLEN CAR",
+    "text2": "NO STOLEN CLOTHES",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "Less than a year later, in nineteen sixty-three, Alcatraz closed for good.",
+   "v": {
+    "t": "calendar",
+    "from": 1962,
+    "to": 1963,
+    "caption": "ALCATRAZ CLOSES",
+    "head": "1963"
+   },
+   "cap": "Less than a year later, in 1963, Alcatraz closed for good.",
+   "pause": 0.6
+  },
+  {
+   "chapter": 6,
+   "title": "Did They Make It?",
+   "music": "Ether Vox"
+  },
+  {
+   "say": "The FBI worked the case for seventeen years. It found no credible evidence the men were alive, anywhere.",
+   "v": [
+    {
+     "t": "num",
+     "value": 17,
+     "caption": "YEARS OF FBI INVESTIGATION",
+     "bg": {
+      "t": "search"
+     }
+    },
+    {
+     "t": "big",
+     "text": "NO CREDIBLE",
+     "text2": "EVIDENCE",
+     "sub": "THE FBI'S CONCLUSION",
+     "bg": {
+      "t": "search"
+     }
+    }
+   ],
+   "cap": "The FBI worked the case for 17 years. It found no credible evidence the men were alive, anywhere."
+  },
+  {
+   "say": "Its conclusion: in that cold water, with those currents, they most likely drowned.",
+   "v": {
+    "t": "matchcut",
+    "word": "PRESUMED DROWNED",
+    "big": "PRESUMED DROWNED",
+    "sub": "NO BODIES WERE EVER FOUND"
+   }
+  },
+  {
+   "say": "The FBI closed its file on December thirty-first, nineteen seventy-nine.",
+   "v": {
+    "t": "calendar",
+    "from": 1962,
+    "to": 1979,
+    "caption": "FBI CASE CLOSED \u00b7 DEC 31, 1979",
+    "head": "CLOSED"
+   },
+   "cap": "The FBI closed its file on December 31, 1979."
+  },
+  {
+   "say": "But others weren't so sure.",
+   "v": {
+    "t": "island",
+    "fog": 0.6
+   },
+   "pause": 0.5
+  },
+  {
+   "say": "In two thousand three, the TV show MythBusters built a raft from raincoats, using the same kind of materials, and made it across the bay to land.",
+   "v": [
+    {
+     "t": "raft",
+     "caption": "MYTHBUSTERS \u00b7 2003"
+    },
+    {
+     "t": "big",
+     "text": "IT FLOATED",
+     "bg": {
+      "t": "raft"
+     }
+    }
+   ],
+   "cap": "In 2003, the TV show MythBusters built a raft from raincoats, using the same kind of materials, and made it across the bay to land."
+  },
+  {
+   "say": "Then in two thousand fourteen, scientists in the Netherlands, who model tides, ran the night of June eleventh through their computer model of the bay.",
+   "v": [
+    {
+     "t": "baymap",
+     "caption": "DELFT UNIVERSITY \u00b7 DELTARES \u00b7 2014"
+    }
+   ],
+   "cap": "Then in 2014, scientists in the Netherlands, who model tides, ran the night of June 11 through their computer model of the bay."
+  },
+  {
+   "say": "If the men pushed off before about half past eleven, the outgoing tide would have swept them out under the Golden Gate, into the Pacific.",
+   "v": {
+    "t": "baymap",
+    "route": "delft",
+    "caption": "BEFORE 11:30 PM"
+   },
+   "cap": "If the men pushed off before about 11:30 PM, the outgoing tide would have swept them out under the Golden Gate, into the Pacific."
+  },
+  {
+   "say": "But if they left between half past eleven and midnight, the current could have carried them to a beach just north of the bridge.",
+   "v": {
+    "t": "baymap",
+    "route": "delft",
+    "caption": "11:30 PM \u2013 MIDNIGHT"
+   },
+   "cap": "But if they left between 11:30 PM and midnight, the current could have carried them to a beach just north of the bridge."
+  },
+  {
+   "say": "Possible. Not proof.",
+   "v": {
+    "t": "big",
+    "text": "POSSIBLE.",
+    "text2": "NOT PROOF.",
+    "bg": {
+     "t": "baymap"
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "chapter": 7,
+   "title": "Still Open",
+   "music": "Lightless Dawn"
+  },
+  {
+   "say": "One agency has never closed the case. The U.S. Marshals Service.",
+   "v": {
+    "t": "big",
+    "text": "U.S. MARSHALS",
+    "sub": "THE CASE IS STILL OPEN",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "It has kept the three men on its wanted list, and released age-progressed images of what they might look like as old men.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "A04",
+     "tag": "JOHN ANGLIN \u00b7 STILL WANTED"
+    },
+    {
+     "t": "evidence",
+     "img": "A05",
+     "tag": "CLARENCE ANGLIN \u00b7 STILL WANTED"
+    }
+   ]
+  },
+  {
+   "say": "Members of the Anglin family say the brothers were photographed in Brazil in nineteen seventy-five. The photo has never been verified.",
+   "v": [
+    {
+     "t": "big",
+     "text": "BRAZIL, 1975?",
+     "sub": "A PHOTO THE FAMILY SAYS SHOWS THE BROTHERS",
+     "text2": "UNVERIFIED",
+     "bg": {
+      "t": "island",
+      "fog": 0.5
+     }
+    }
+   ],
+   "cap": "Members of the Anglin family say the brothers were photographed in Brazil in 1975. The photo has never been verified."
+  },
+  {
+   "say": "And in two thousand thirteen, a letter arrived at a San Francisco police station.",
+   "v": {
+    "t": "letter",
+    "lines": [
+     "To the San Francisco Police,"
+    ],
+    "tag": "SENT TO SFPD'S RICHMOND STATION \u00b7 2013"
+   },
+   "cap": "And in 2013, a letter arrived at a San Francisco police station."
+  },
+  {
+   "say": "It began: My name is John Anglin. I escaped from Alcatraz in June nineteen sixty-two, with my brother Clarence and Frank Morris.",
+   "v": {
+    "t": "letter",
+    "lines": [
+     "My name is John Anglin.",
+     "I escape from Alcatraz in",
+     "June 1962 with my brother",
+     "Clarence and Frank Morris."
+    ]
+   },
+   "cap": "It began: My name is John Anglin. I escaped from Alcatraz in June 1962, with my brother Clarence and Frank Morris."
+  },
+  {
+   "say": "The writer said he was eighty-three, and had cancer. And then: Yes, we all made it that night. But barely.",
+   "v": {
+    "t": "letter",
+    "lines": [
+     "I'm 83 years old and in",
+     "bad shape. I have cancer.",
+     "Yes we all made it that",
+     "night but barely!"
+    ]
+   },
+   "cap": "The writer said he was 83, and had cancer. And then: Yes, we all made it that night. But barely.",
+   "sfx": "thud"
+  },
+  {
+   "say": "The FBI tested it for fingerprints, DNA and handwriting. The results were inconclusive.",
+   "v": {
+    "t": "letter",
+    "lines": [
+     "Yes we all made it that",
+     "night but barely!"
+    ],
+    "stamp": "INCONCLUSIVE"
+   }
+  },
+  {
+   "say": "The Marshals decided the letter had no merit.",
+   "v": {
+    "t": "big",
+    "text": "NO MERIT",
+    "sub": "THE U.S. MARSHALS",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "So here's what we know.",
+   "v": {
+    "t": "island",
+    "fog": 0.5
+   }
+  },
+  {
+   "say": "Three men dug out of the most secure prison in America, with spoons and soap, and pushed off into the bay.",
+   "v": [
+    {
+     "t": "spoon"
+    },
+    {
+     "t": "raft"
+    }
+   ]
+  },
+  {
+   "say": "A vest, a paddle and a packet of letters washed up. They never did.",
+   "v": {
+    "t": "list",
+    "title": "WHAT WAS FOUND",
+    "items": [
+     "A LIFE VEST",
+     "A PADDLE",
+     "A PACKET OF LETTERS",
+     "NO BODIES"
+    ],
+    "bg": {
+     "t": "island"
+    }
+   }
+  },
+  {
+   "say": "If they drowned, the bay kept them. If they made it, they kept the secret for the rest of their lives.",
+   "v": [
+    {
+     "t": "island",
+     "fog": 0.9
+    },
+    {
+     "t": "evidence",
+     "img": "A02",
+     "tag": "ALCATRAZ \u00b7 JUNE 1962",
+     "stamp": "UNSOLVED"
+    }
+   ]
+  },
+  {
+   "say": "So what do you think happened to Frank Morris and the Anglin brothers? Tell us in the comments. And if you want more cases like this, subscribe to The Fileroom.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "intro_music": "Night Vigil",
+ "drone_chapters": [
+  4,
+  7
+ ]
+}

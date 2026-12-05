@@ -461,9 +461,9 @@ Object.assign(S, {
   calendar: (c, lt, v, d) => {
     bg(c); const y0 = v.from, y1 = v.to; const p = easeInOut(clamp01((lt - 0.2) / Math.min(2.4, d - 0.6))); const yr = Math.round(lerp(y0, y1, p)); const flip = (lt * 12) % 1;
     c.save(); c.translate(W / 2, 520); c.fillStyle = '#efe9dc'; c.fillRect(-330, -260, 660, 520); c.fillStyle = RED; c.fillRect(-330, -260, 660, 120); c.fillStyle = '#333'; for (let i = 0; i < 6; i++) c.fillRect(-250 + i * 100, -285, 16, 50);
-    c.font = '700 64px "Oswald"'; c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText('NORJAK', 0, -175); c.font = '700 230px "Oswald"'; c.fillStyle = INK; c.fillText(String(yr), 0, 140);
+    c.font = '700 64px "Oswald"'; c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText(v.head || 'ALCATRAZ', 0, -175); c.font = '700 230px "Oswald"'; c.fillStyle = INK; c.fillText(String(yr), 0, 140);
     if (p < 1) { c.save(); c.globalAlpha *= 0.55 * (1 - flip); c.translate(0, -140); c.scale(1, 1 - flip); c.fillStyle = '#d8d1c0'; c.fillRect(-330, 0, 660, 60); c.restore(); } c.restore();
-    big(c, v.caption || '', W / 2, 960, 64, GOLD, clamp01((lt - 0.5) / 0.4), 4);
+    big(c, v.caption || '', W / 2, 870, 64, GOLD, clamp01((lt - 0.5) / 0.4), 4);
   },
   money: (c, lt, v, d) => {
     bg(c); const n = Math.floor(easeOut(clamp01(lt / Math.min(3, d * 0.8))) * 70);
@@ -595,6 +595,45 @@ Object.assign(S, {
     overline(c, v.caption, lt, 160); },
 });
 
+Object.assign(S, {
+  baymap: (c, lt, v, d) => {
+    // San Francisco Bay: Alcatraz, Angel Island, Golden Gate, the city; optional animated drift paths
+    c.fillStyle = '#0a1422'; c.fillRect(0, 0, W, H); c.fillStyle = '#1a1f1a';
+    const land = (pts) => { c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.closePath(); c.fill(); };
+    land([[0, 1080], [0, 700], [260, 640], [520, 660], [700, 720], [900, 780], [1100, 760], [1300, 820], [1500, 900], [1700, 940], [1920, 900], [1920, 1080]]); // San Francisco
+    land([[0, 0], [0, 520], [180, 470], [330, 430], [470, 380], [600, 300], [760, 260], [900, 200], [980, 0]]); // Marin headlands
+    land([[1180, 230], [1290, 200], [1390, 240], [1400, 330], [1300, 380], [1200, 350]]); // Angel Island
+    c.fillStyle = '#28302a'; c.beginPath(); c.ellipse(1150, 560, 34, 20, -0.3, 0, 7); c.fill(); // Alcatraz
+    c.strokeStyle = '#c8553d'; c.lineWidth = 8; c.beginPath(); c.moveTo(250, 650); c.lineTo(300, 455); c.stroke(); // Golden Gate Bridge
+    const lab = (s2, x, y, col = MUT, size = 30) => mono(c, s2, x, y, size, col, clamp01((lt - 0.3) / 0.4), 'center', true);
+    lab('SAN FRANCISCO', 1200, 990); lab('MARIN', 420, 220); lab('ANGEL ISLAND', 1300, 440, TXT, 30); lab('ALCATRAZ', 1150, 625, RED, 34); lab('GOLDEN GATE', 210, 560, TXT, 26); lab('PACIFIC OCEAN', 140, 860, '#5f7f9f', 28);
+    const pulse = 0.5 + 0.5 * Math.sin(lt * 4); c.strokeStyle = `rgba(210,58,46,${0.4 + 0.4 * pulse})`; c.lineWidth = 4; c.beginPath(); c.arc(1150, 560, 50 + 14 * pulse, 0, 7); c.stroke();
+    const p = easeInOut(clamp01((lt - 0.6) / Math.max(1.5, d - 1.2)));
+    const path = (pts, col, w = 6) => { c.save(); c.strokeStyle = col; c.lineWidth = w; c.setLineDash([18, 12]); c.beginPath(); const n = pts.length - 1, m = p * n; for (let i = 0; i <= Math.floor(m) && i <= n; i++) (i ? c.lineTo(...pts[i]) : c.moveTo(...pts[i])); if (m < n) { const i = Math.floor(m), f = m - i; c.lineTo(lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)); } c.stroke(); c.restore(); };
+    if (v.route === 'angel') path([[1160, 545], [1190, 470], [1230, 400], [1260, 370]], GOLD);
+    if (v.route === 'delft') { path([[1140, 560], [900, 590], [600, 600], [330, 560], [100, 600], [-50, 700]], 'rgba(210,58,46,0.9)'); path([[1140, 555], [950, 520], [700, 480], [420, 470], [330, 470]], GOLD); if (p > 0.95) { lab('BEFORE 11:30 PM: SWEPT OUT TO SEA', 960, 120, RED, 32); lab('11:30 PM–MIDNIGHT: LAND NEAR THE BRIDGE', 960, 170, GOLD, 32); } }
+    if (v.distance) lab(v.distance, 960, 120, GOLD, 40);
+    if (v.caption) overline(c, v.caption, lt, 70);
+  },
+  roof: (c, lt, v, d) => {
+    // the cellhouse roof at night: ventilator, three figures crossing, a searchlight sweeping
+    night(c, 0, lt); c.fillStyle = '#14181f'; c.fillRect(0, 640, W, 440); c.fillStyle = '#1b2029'; c.fillRect(0, 630, W, 18);
+    c.fillStyle = '#20262f'; c.fillRect(1320, 470, 150, 170); c.fillStyle = '#2b323d'; c.beginPath(); c.moveTo(1300, 470); c.lineTo(1395, 410); c.lineTo(1490, 470); c.fill();
+    c.fillStyle = '#1b2029'; c.fillRect(300, 300, 70, 340); // bakery smokestack
+    const sa = Math.sin(lt * 0.7) * 0.7; c.save(); c.translate(1700, 260); c.rotate(Math.PI + sa); const gb = c.createLinearGradient(0, 0, 1400, 0); gb.addColorStop(0, 'rgba(255,240,200,0.30)'); gb.addColorStop(1, 'rgba(255,240,200,0)'); c.fillStyle = gb; c.beginPath(); c.moveTo(0, 0); c.lineTo(1400, -110); c.lineTo(1400, 110); c.closePath(); c.fill(); c.restore();
+    for (let i = 0; i < 3; i++) { const p = clamp01((lt - i * 0.5) / Math.max(2, d - 1)); person(c, lerp(1380, 420, p), 640, 170, {col: '#0b0d10', walk: lt * 7 + i, rim: 'rgba(255,255,255,0.18)'}); }
+    overline(c, v.caption, lt, 150);
+  },
+  letter: (c, lt, v, d) => {
+    bg(c); c.save(); c.translate(W / 2, 540); c.rotate(-0.025); c.fillStyle = '#efe9dc'; c.fillRect(-520, -360, 1040, 720); c.strokeStyle = 'rgba(80,110,160,0.35)'; c.lineWidth = 2;
+    for (let i = 0; i < 12; i++) { c.beginPath(); c.moveTo(-480, -270 + i * 56); c.lineTo(480, -270 + i * 56); c.stroke(); }
+    const lines = v.lines || []; const st = Math.min(1.4, (d - 0.8) / Math.max(1, lines.length)); c.font = '400 46px "Courier Prime"'; c.fillStyle = '#1d2a55'; c.textAlign = 'left';
+    lines.forEach((s2, i) => { const k = clamp01((lt - 0.3 - i * st) / st); c.fillText(s2.slice(0, Math.floor(s2.length * k)), -450, -230 + i * 84); });
+    c.restore(); mono(c, v.tag || 'ILLUSTRATION · TEXT AS REPORTED BY CBS NEWS', W / 2, 1000, 26, MUT, 1, 'center', true);
+    if (v.stamp) stamp(c, v.stamp, W / 2 + 300, 760, lt - Math.min(2.4, d * 0.6), {size: 110, rot: -9});
+  },
+});
+
 function caption(c, t) {
   const b = B.find((x) => !x.chapter && t >= x.start && t <= x.end + 0.2); if (!b) return;
   const s = b.cap || b.say; const ws = s.split(' '); const ch = []; for (let i = 0; i < ws.length; i += 7) ch.push(ws.slice(i, i + 7).join(' '));
@@ -634,7 +673,7 @@ function vframe(t, n) {
   frame(t, n); vc.fillStyle = '#0b0b0d'; vc.fillRect(0, 0, VW, VH);
   // Scenes whose subject spans the full 16:9 width (the four chutes, the plane) are shown whole instead of centre-cropped
   const cb = B.find((x) => !x.chapter && t >= x.start - 0.05 && t < (x.next ?? x.end + 0.6));
-  const vs = cb ? [].concat(cb.v || []) : []; const WIDE = new Set(['chutes', 'jump', 'plane', 'island', 'raft']);
+  const vs = cb ? [].concat(cb.v || []) : []; const WIDE = new Set(['chutes', 'jump', 'plane', 'island', 'raft', 'baymap', 'roof']);
   if (vs.some((v) => v && WIDE.has(v.t))) vc.drawImage(canvas, 0, 0, 1920, 1080, -60, 560, VW + 120, (VW + 120) * 9 / 16);
   else vc.drawImage(canvas, 240, 0, 1440, 1080, 0, 540, VW, 810);
   const a = clamp01(t / 0.3);
