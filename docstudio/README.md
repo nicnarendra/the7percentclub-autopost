@@ -11,8 +11,12 @@ that tease it; a Short posted the same day as its episode links to it.
 ## Non-negotiable rules (from Narendra)
 
 1. Load and follow the **documentary-retention-editing** skill for every script, render, mix and thumbnail.
-2. **A picture for every sentence.** Never leave a sentence on plain text: use `v` arrays (one visual per sentence)
-   and give every text beat (`big`, `num`, `list`) an animated `bg` scene.
+2. **Tell the whole story in animated 2D, one scene per sentence.** Every sentence gets its own animated 2D scene with
+   characters acting it out (use `fast/actors.mjs`: `actor()` with POSES walk/run/crouch/kneelWork/sitWork/reach/climb/
+   paddle/pull/point/armsUp and STYLES prisoner/guard/agent/officer/scientist), unless a real photo of that moment exists.
+   No scene type may cover a large share of the video: measure screen time per scene type before rendering
+   (see `examples/alcatraz/remap.py`) and keep every type under about 10%. Text cards (`big`, `num`, `list`) always sit on
+   an animated `bg` scene. Build new scenes for each case (`fast/<case>.mjs`, the Alcatraz `a_*` scenes are the model).
 3. **Music and sound must match the story.** Score the emotional arc (`score` cue list): tension for set-up,
    music drop + boom/wind at the shock moment, low drone for dread, sombre for loss, unresolved for the open question.
    Never a single generic bed, never a light/bouncy track under a dark story ("Investigations" is only for

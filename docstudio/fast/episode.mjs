@@ -47,7 +47,7 @@ function evidence(c, lt, image, tag, {rot = -2, x = 0, y = 0, maxW = 1150, maxH 
   c.filter = 'none'; if (focus) focusMark(c, -cw / 2 + pad + focus[0] * w, -ch / 2 + pad + focus[1] * h, focus[2] * w, lt);
   c.restore();
 }
-function label(c, s, lt) { // top-left typewritten label bar
+function label(c, s, lt) { if (!s) return; // top-left typewritten label bar
   const n = Math.floor(Math.max(0, lt - 0.3) * 40); if (n <= 0) return;
   c.save(); c.font = '400 28px "Courier Prime"'; const tw = c.measureText(s).width;
   c.fillStyle = 'rgba(0,0,0,0.6)'; c.fillRect(70, 70, tw + 40, 52); c.fillStyle = RED; c.fillRect(70, 70, 6, 52);
