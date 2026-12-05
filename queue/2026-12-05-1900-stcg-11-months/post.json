@@ -29,5 +29,29 @@
   "voice": "sarvam bulbul:v3 kabir",
   "theme": "chalkboard",
   "question": "Aapne kabhi jaldi mein share becha hai? Comment mein batao 👇",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "vX7UGKhP_x4",
+      "url": "https://youtube.com/shorts/vX7UGKhP_x4",
+      "privacy": "public",
+      "posted_at": "2026-12-05T19:03:52.738250+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "tax",
+        "comment": true
+      }
+    },
+    "facebook": {
+      "id": "1034722918909747",
+      "url": "https://www.facebook.com/reel/1034722918909747",
+      "posted_at": "2026-12-05T19:04:01.875262+05:30"
+    },
+    "instagram": {
+      "id": "18036438581855258",
+      "url": "https://www.instagram.com/reel/DgkZgt6S3ec/",
+      "posted_at": "2026-12-05T19:05:46.014596+05:30"
+    }
+  }
 }
