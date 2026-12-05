@@ -23,5 +23,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: did the heads buy them enough time to make it across the bay? 🌊 Full documentary: https://youtube.com/watch?v=ZQb5edYnJIk"
+  "comment": "Case file question: did the heads buy them enough time to make it across the bay? 🌊 Full documentary: https://youtube.com/watch?v=ZQb5edYnJIk",
+  "results": {
+    "youtube": {
+      "id": "NICK10_aay4",
+      "url": "https://youtube.com/shorts/NICK10_aay4",
+      "privacy": "private",
+      "scheduled_for": "2026-12-06T21:30:00+05:30",
+      "posted_at": "2026-12-05T22:31:07.219906+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }
