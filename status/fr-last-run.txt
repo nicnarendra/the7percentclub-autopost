@@ -1,15 +1,12 @@
-mode=post channel=fr at 2026-12-05T17:01:04Z
+mode=post channel=fr at 2026-12-05T18:16:53Z
 Channel: The Fileroom (fr)
-== 2026-12-06-2130-short-alcatraz-soap-heads: uploading now, YouTube will publish it at 2026-12-06T21:30:00+05:30
-   youtube: OK https://youtube.com/shorts/NICK10_aay4
-== 2026-12-07-2130-short-alcatraz-raft: uploading now, YouTube will publish it at 2026-12-07T21:30:00+05:30
-   youtube: OK https://youtube.com/shorts/FZluVzo9suM
-== 2026-12-06-2030-alcatraz: was still private after its time, made public now
+== 2026-12-08-2030-gardner-heist: uploading now, YouTube will publish it at 2026-12-08T20:30:00+05:30
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist/part00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist/part01
+   youtube: OK https://youtube.com/watch?v=ubgjny7Bvyo
 Channel profile is managed by hand in Studio; skipped
-2026-12-06-2030-alcatraz: link comment posted (pin it in Studio for best results)
-2026-12-06-2130-short-alcatraz-soap-heads: title/description/tags updated
-2026-12-06-2130-short-alcatraz-soap-heads: added to playlist 'Case Files in 60 Seconds'
-2026-12-07-2130-short-alcatraz-raft: title/description/tags updated
-2026-12-07-2130-short-alcatraz-raft: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 3, views 103
+2026-12-08-2030-gardner-heist: title/description/tags updated
+2026-12-08-2030-gardner-heist: English captions uploaded
+2026-12-08-2030-gardner-heist: added to playlist 'The Greatest Heists'
+Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 4, views 103
 Analytics saved to status/analytics-fr.json: 3 videos with data
