@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:34:57.980339+00:00",
+ "generated_at": "2026-12-05T18:39:25.735888+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -151,6 +151,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "heists"
+  },
+  {
+   "dir": "2026-12-08-2130-short-gardner-fake-police",
+   "format": "short",
+   "title": "Two fake cops stole $500 million in art #shorts",
+   "publish_at": "2026-12-08T21:30:00+05:30",
+   "youtube_id": "70KM3MOWREw",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-09-2130-short-gardner-empty-frames",
+   "format": "short",
+   "title": "Why these museum frames are still empty #shorts",
+   "publish_at": "2026-12-09T21:30:00+05:30",
+   "youtube_id": "7syhck25CEk",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
   }
  ]
 }

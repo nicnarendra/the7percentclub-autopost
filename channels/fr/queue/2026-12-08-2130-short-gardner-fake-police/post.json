@@ -22,5 +22,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: where do you think the 13 stolen works are today? 🖼️ Full documentary: https://youtube.com/watch?v=Sx4e0YdhkX4"
+  "comment": "Case file question: where do you think the 13 stolen works are today? 🖼️ Full documentary: https://youtube.com/watch?v=Sx4e0YdhkX4",
+  "results": {
+    "youtube": {
+      "id": "70KM3MOWREw",
+      "url": "https://youtube.com/shorts/70KM3MOWREw",
+      "privacy": "private",
+      "scheduled_for": "2026-12-08T21:30:00+05:30",
+      "posted_at": "2026-12-06T00:09:20.094437+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

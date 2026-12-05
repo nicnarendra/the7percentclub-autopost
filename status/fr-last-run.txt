@@ -1,13 +1,13 @@
-mode=post channel=fr at 2026-12-05T18:34:48Z
+mode=post channel=fr at 2026-12-05T18:39:17Z
 Channel: The Fileroom (fr)
-== 2026-12-08-2030-gardner-heist-v2: uploading now, YouTube will publish it at 2026-12-08T20:30:00+05:30
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist-v2/part00
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist-v2/part01
-   youtube: OK https://youtube.com/watch?v=Sx4e0YdhkX4
-== 2026-12-08-2030-gardner-heist: taken off the schedule, kept private (ubgjny7Bvyo)
+== 2026-12-08-2130-short-gardner-fake-police: uploading now, YouTube will publish it at 2026-12-08T21:30:00+05:30
+   youtube: OK https://youtube.com/shorts/70KM3MOWREw
+== 2026-12-09-2130-short-gardner-empty-frames: uploading now, YouTube will publish it at 2026-12-09T21:30:00+05:30
+   youtube: OK https://youtube.com/shorts/7syhck25CEk
 Channel profile is managed by hand in Studio; skipped
-2026-12-08-2030-gardner-heist-v2: title/description/tags updated
-2026-12-08-2030-gardner-heist-v2: English captions uploaded
-2026-12-08-2030-gardner-heist-v2: added to playlist 'The Greatest Heists'
+2026-12-08-2130-short-gardner-fake-police: title/description/tags updated
+2026-12-08-2130-short-gardner-fake-police: added to playlist 'Case Files in 60 Seconds'
+2026-12-09-2130-short-gardner-empty-frames: title/description/tags updated
+2026-12-09-2130-short-gardner-empty-frames: added to playlist 'Case Files in 60 Seconds'
 Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 4, views 103
 Analytics saved to status/analytics-fr.json: 3 videos with data
