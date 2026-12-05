@@ -8,52 +8,44 @@
     {
      "t": "photo",
      "img": "A01",
-     "label": "ALCATRAZ ISLAND, SAN FRANCISCO BAY"
+     "label": "ALCATRAZ ISLAND"
     },
     {
-     "t": "island",
-     "caption": "FEDERAL PENITENTIARY"
+     "t": "a_arrival"
     },
     {
-     "t": "cell"
+     "t": "a_count",
+     "caption": "THE MORNING COUNT"
     }
    ]
   },
   {
    "say": "Three prisoners lie asleep in their bunks.",
-   "v": {
-    "t": "cell",
-    "caption": "CELLS 138, 140, 152"
-   }
+   "v": [
+    {
+     "t": "cell",
+     "caption": "THREE MEN ASLEEP"
+    },
+    {
+     "t": "a_pillow",
+     "dt": 1.4
+    }
+   ]
   },
   {
    "say": "But when a guard looked closer, the man in the bed wasn't a man. It was a head.",
    "v": [
     {
-     "t": "cell",
-     "mode": "reveal"
+     "t": "a_reach"
     },
     {
-     "t": "photo",
-     "img": "A02",
-     "label": "FOUND IN FRANK MORRIS'S BED (FBI)",
-     "kb": [
-      1.0,
-      1.12,
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       -2
-      ]
-     ],
-     "focus": [
-      0.5,
-      0.42,
-      0.16
-     ]
+     "t": "a_reach",
+     "mode": "fall",
+     "dt": 2.0
+    },
+    {
+     "t": "a_headfloor",
+     "at": 1
     }
    ],
    "pause": 0.45
@@ -64,36 +56,45 @@
     {
      "t": "evidence",
      "img": "A03",
-     "tag": "FRANK MORRIS"
+     "tag": "FRANK MORRIS",
+     "stamp": "MISSING"
     },
     {
      "t": "evidence",
      "img": "A04",
-     "tag": "JOHN ANGLIN"
+     "tag": "JOHN ANGLIN",
+     "stamp": "MISSING"
     },
     {
      "t": "evidence",
      "img": "A05",
-     "tag": "CLARENCE ANGLIN"
+     "tag": "CLARENCE ANGLIN",
+     "stamp": "MISSING"
     }
    ]
   },
   {
    "say": "They built the heads in secret, from soap, toilet paper and concrete dust.",
-   "v": {
-    "t": "materials",
-    "items": [
-     "SOAP",
-     "TOILET PAPER",
-     "CONCRETE DUST"
-    ],
-    "icons": [
-     0,
-     3,
-     2
-    ],
-    "caption": "WHAT THE HEADS WERE MADE OF"
-   }
+   "v": [
+    {
+     "t": "a_sculpt",
+     "caption": "BUILT IN SECRET"
+    },
+    {
+     "t": "materials",
+     "items": [
+      "SOAP",
+      "TOILET PAPER",
+      "CONCRETE DUST"
+     ],
+     "icons": [
+      0,
+      3,
+      2
+     ],
+     "dt": 2.3
+    }
+   ]
   },
   {
    "say": "Painted with flesh-tone paint. Topped with real human hair, swept from the barbershop floor.",
@@ -108,14 +109,26 @@
      ]
     },
     {
-     "t": "materials",
-     "items": [
-      "REAL HUMAN HAIR"
+     "t": "photo",
+     "img": "A02",
+     "label": "REAL HAIR \u00b7 FBI PHOTO",
+     "focus": [
+      0.5,
+      0.32,
+      0.2
      ],
-     "icons": [
-      5
-     ],
-     "caption": "FROM THE BARBERSHOP FLOOR"
+     "kb": [
+      1.05,
+      1.25,
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       -2
+      ]
+     ]
     }
    ]
   },
@@ -123,12 +136,16 @@
    "say": "Every night, the heads lay on the pillows, while the men dug behind their cells with sharpened spoons.",
    "v": [
     {
-     "t": "cell"
+     "t": "a_pillow"
     },
     {
-     "t": "spoon",
-     "caption": "THE AIR VENT IN THE BACK WALL",
-     "dt": 2.9
+     "t": "a_dig",
+     "caption": "DIGGING WITH SPOONS",
+     "dt": 2.2
+    },
+    {
+     "t": "a_music",
+     "dt": 4.2
     }
    ]
   },
@@ -137,49 +154,48 @@
    "cap": "On the night of June 11, the heads stayed in bed, while the men squeezed out through the vents, onto the roof, and into the bay.",
    "v": [
     {
-     "t": "cell"
+     "t": "a_lightsout",
+     "clock": "JUNE 11, 1962"
     },
     {
-     "t": "photo",
-     "img": "A07",
-     "label": "THE UTILITY CORRIDOR BEHIND THE CELLS",
-     "kb": [
-      1.0,
-      1.15,
-      [
-       0,
-       0.5
-      ],
-      [
-       0,
-       -1
-      ]
-     ],
-     "dt": 2.6
+     "t": "a_squeeze",
+     "dt": 2.2
     },
     {
-     "t": "raft",
-     "caption": "A RAFT MADE OF RAINCOATS",
-     "dt": 5.2
+     "t": "a_roofrun",
+     "dt": 4.2
+    },
+    {
+     "t": "a_launch",
+     "mode": "push",
+     "dt": 6.0
     }
    ]
   },
   {
    "say": "They were never seen again.",
-   "v": {
-    "t": "island",
-    "fog": 0.8
-   },
+   "v": [
+    {
+     "t": "a_paddle",
+     "fade": true,
+     "fog": 0.9
+    }
+   ],
    "pause": 0.5
   },
   {
    "say": "So did three fake heads buy them enough time to survive? The full case file is on our channel.",
-   "v": {
-    "t": "evidence",
-    "img": "A02",
-    "tag": "ALCATRAZ \u00b7 JUNE 1962",
-    "stamp": "MISSING"
-   }
+   "v": [
+    {
+     "t": "a_marshals"
+    },
+    {
+     "t": "evidence",
+     "img": "A02",
+     "tag": "ALCATRAZ \u00b7 JUNE 1962",
+     "stamp": "UNSOLVED"
+    }
+   ]
   }
  ],
  "head": {

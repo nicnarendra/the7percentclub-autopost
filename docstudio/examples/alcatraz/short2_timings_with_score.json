@@ -1,0 +1,360 @@
+{
+ "total": 53.87266666666667,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 4.5520000000000005,
+   "v": [
+    {
+     "t": "a_paddle",
+     "fog": 0.5
+    }
+   ],
+   "say": "Three prisoners escaped Alcatraz on a raft made from raincoats.",
+   "sents": [
+    [
+     0.2,
+     4.552,
+     "Three prisoners escaped Alcatraz on a raft made from raincoats."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.902,
+   "end": 7.654,
+   "v": [
+    {
+     "t": "a_count",
+     "caption": "UNDER THE GUARDS' NOSES"
+    }
+   ],
+   "say": "And they built it right under the guards' noses.",
+   "sents": [
+    [
+     4.902,
+     7.654,
+     "And they built it right under the guards' noses."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 8.004,
+   "end": 14.382666666666665,
+   "v": [
+    {
+     "t": "a_dig",
+     "hole": 0.3
+    },
+    {
+     "t": "a_dig",
+     "mode": "drill",
+     "hole": 0.6,
+     "dt": 2.6
+    }
+   ],
+   "say": "First, they dug out of their cells, with sharpened spoons, and a drill made from a vacuum cleaner motor.",
+   "sents": [
+    [
+     8.004,
+     14.383,
+     "First, they dug out of their cells, with sharpened spoons, and a drill made from a vacuum cleaner motor."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 14.732666666666667,
+   "end": 19.490000000000002,
+   "v": [
+    {
+     "t": "a_climb"
+    },
+    {
+     "t": "a_workshop",
+     "caption": "A SECRET WORKSHOP",
+     "dt": 2.4
+    }
+   ],
+   "say": "They climbed to a hidden space above the cellblock, and turned it into a workshop.",
+   "sents": [
+    [
+     14.733,
+     19.49,
+     "They climbed to a hidden space above the cellblock, and turned it into a workshop."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 19.84,
+   "end": 23.21066666666667,
+   "cap": "They collected more than 50 raincoats from other prisoners.",
+   "v": [
+    {
+     "t": "a_workshop",
+     "count": 50
+    }
+   ],
+   "say": "They collected more than fifty raincoats from other prisoners.",
+   "sents": [
+    [
+     19.84,
+     23.211,
+     "They collected more than fifty raincoats from other prisoners."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 23.560666666666666,
+   "end": 33.03933333333333,
+   "cap": "Following instructions from magazines, they stitched them into a raft about 6 feet by 14. They sealed the seams on the prison's hot steam pipes.",
+   "v": [
+    {
+     "t": "raft",
+     "caption": "ABOUT 6 BY 14 FEET"
+    },
+    {
+     "t": "a_steam"
+    }
+   ],
+   "say": "Following instructions from magazines, they stitched them into a raft about six feet by fourteen. They sealed the seams on the prison's hot steam pipes.",
+   "sents": [
+    [
+     23.561,
+     29.769,
+     "Following instructions from magazines, they stitched them into a raft about six feet by fourteen."
+    ],
+    [
+     29.989,
+     33.039,
+     "They sealed the seams on the prison's hot steam pipes."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 33.38933333333333,
+   "end": 35.522666666666666,
+   "v": [
+    {
+     "t": "a_pump"
+    }
+   ],
+   "say": "A concertina became their pump.",
+   "sents": [
+    [
+     33.389,
+     35.523,
+     "A concertina became their pump."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 35.87266666666667,
+   "end": 42.358000000000004,
+   "cap": "On the night of June 11, 1962, they carried it to the shore, and pushed off into the bay.",
+   "v": [
+    {
+     "t": "a_roofrun"
+    },
+    {
+     "t": "a_launch",
+     "dt": 2.6
+    },
+    {
+     "t": "a_launch",
+     "mode": "push",
+     "dt": 4.6
+    }
+   ],
+   "say": "On the night of June eleventh, nineteen sixty-two, they carried it to the shore, and pushed off into the bay.",
+   "sents": [
+    [
+     35.873,
+     42.358,
+     "On the night of June eleventh, nineteen sixty-two, they carried it to the shore, and pushed off into the bay."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 42.708,
+   "end": 46.832,
+   "v": [
+    {
+     "t": "a_beach",
+     "item": "paddle"
+    },
+    {
+     "t": "a_paddle",
+     "fade": true,
+     "fog": 0.9
+    }
+   ],
+   "pause": 0.5,
+   "say": "A paddle and a life vest washed up. The men never did.",
+   "sents": [
+    [
+     42.708,
+     45.204,
+     "A paddle and a life vest washed up."
+    ],
+    [
+     45.424,
+     46.832,
+     "The men never did."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 47.332,
+   "end": 52.522666666666666,
+   "v": [
+    {
+     "t": "a_marshals"
+    },
+    {
+     "t": "evidence",
+     "img": "A02",
+     "tag": "ALCATRAZ \u00b7 JUNE 1962",
+     "stamp": "UNSOLVED"
+    }
+   ],
+   "say": "So did the raincoat raft carry them to freedom? The full case file is on our channel.",
+   "sents": [
+    [
+     47.332,
+     50.191,
+     "So did the raincoat raft carry them to freedom?"
+    ],
+    [
+     50.411,
+     52.523,
+     "The full case file is on our channel."
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "ALCATRAZ \u00b7 1962",
+  "l1": "THEY ESCAPED ON A RAFT",
+  "l2": "MADE OF RAINCOATS"
+ },
+ "score": [
+  {
+   "track": "Crypto",
+   "from": 0.0,
+   "to": 20.0,
+   "offset": 8,
+   "level": 0.045,
+   "fade_in": 0.3,
+   "fade_out": 0.8
+  },
+  {
+   "track": "Dark Walk",
+   "from": 19.4,
+   "to": 36.2,
+   "offset": 40,
+   "level": 0.045,
+   "fade_in": 0.8,
+   "fade_out": 0.5
+  },
+  {
+   "track": "Volatile Reaction",
+   "from": 35.7,
+   "to": 42.8,
+   "offset": 32,
+   "level": 0.035,
+   "fade_in": 0.4,
+   "fade_out": 0.25
+  },
+  {
+   "track": "Lightless Dawn",
+   "from": 46.8,
+   "to": 55.37266666666667,
+   "offset": 15,
+   "level": 0.055,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  }
+ ],
+ "fx": [
+  {
+   "name": "whoosh",
+   "at": 0.2,
+   "vol": 0.35
+  },
+  {
+   "name": "tick",
+   "at": 8.0,
+   "vol": 0.22
+  },
+  {
+   "name": "tick",
+   "at": 10.6,
+   "vol": 0.22
+  },
+  {
+   "name": "tick",
+   "at": 14.7,
+   "vol": 0.2
+  },
+  {
+   "name": "tick",
+   "at": 17.1,
+   "vol": 0.2
+  },
+  {
+   "name": "tick",
+   "at": 19.8,
+   "vol": 0.22
+  },
+  {
+   "name": "riser",
+   "at": 33.7,
+   "vol": 0.25
+  },
+  {
+   "name": "whoosh",
+   "at": 35.9,
+   "vol": 0.4
+  },
+  {
+   "name": "river",
+   "at": 40.0,
+   "dur": 7.0,
+   "vol": 0.18,
+   "fade": 1.0
+  },
+  {
+   "name": "wind",
+   "at": 42.6,
+   "dur": 4.5,
+   "vol": 0.18,
+   "fade": 0.8
+  },
+  {
+   "name": "drone",
+   "at": 42.7,
+   "dur": 4.2,
+   "vol": 0.08,
+   "fade": 0.8
+  },
+  {
+   "name": "thud",
+   "at": 45.4,
+   "vol": 0.45
+  },
+  {
+   "name": "thud",
+   "at": 51.6,
+   "vol": 0.5
+  }
+ ]
+}

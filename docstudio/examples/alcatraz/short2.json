@@ -1,0 +1,134 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "Three prisoners escaped Alcatraz on a raft made from raincoats.",
+   "v": [
+    {
+     "t": "a_paddle",
+     "fog": 0.5
+    }
+   ]
+  },
+  {
+   "say": "And they built it right under the guards' noses.",
+   "v": [
+    {
+     "t": "a_count",
+     "caption": "UNDER THE GUARDS' NOSES"
+    }
+   ]
+  },
+  {
+   "say": "First, they dug out of their cells, with sharpened spoons, and a drill made from a vacuum cleaner motor.",
+   "v": [
+    {
+     "t": "a_dig",
+     "hole": 0.3
+    },
+    {
+     "t": "a_dig",
+     "mode": "drill",
+     "hole": 0.6,
+     "dt": 2.6
+    }
+   ]
+  },
+  {
+   "say": "They climbed to a hidden space above the cellblock, and turned it into a workshop.",
+   "v": [
+    {
+     "t": "a_climb"
+    },
+    {
+     "t": "a_workshop",
+     "caption": "A SECRET WORKSHOP",
+     "dt": 2.4
+    }
+   ]
+  },
+  {
+   "say": "They collected more than fifty raincoats from other prisoners.",
+   "cap": "They collected more than 50 raincoats from other prisoners.",
+   "v": [
+    {
+     "t": "a_workshop",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "say": "Following instructions from magazines, they stitched them into a raft about six feet by fourteen. They sealed the seams on the prison's hot steam pipes.",
+   "cap": "Following instructions from magazines, they stitched them into a raft about 6 feet by 14. They sealed the seams on the prison's hot steam pipes.",
+   "v": [
+    {
+     "t": "raft",
+     "caption": "ABOUT 6 BY 14 FEET"
+    },
+    {
+     "t": "a_steam"
+    }
+   ]
+  },
+  {
+   "say": "A concertina became their pump.",
+   "v": [
+    {
+     "t": "a_pump"
+    }
+   ]
+  },
+  {
+   "say": "On the night of June eleventh, nineteen sixty-two, they carried it to the shore, and pushed off into the bay.",
+   "cap": "On the night of June 11, 1962, they carried it to the shore, and pushed off into the bay.",
+   "v": [
+    {
+     "t": "a_roofrun"
+    },
+    {
+     "t": "a_launch",
+     "dt": 2.6
+    },
+    {
+     "t": "a_launch",
+     "mode": "push",
+     "dt": 4.6
+    }
+   ]
+  },
+  {
+   "say": "A paddle and a life vest washed up. The men never did.",
+   "v": [
+    {
+     "t": "a_beach",
+     "item": "paddle"
+    },
+    {
+     "t": "a_paddle",
+     "fade": true,
+     "fog": 0.9
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "So did the raincoat raft carry them to freedom? The full case file is on our channel.",
+   "v": [
+    {
+     "t": "a_marshals"
+    },
+    {
+     "t": "evidence",
+     "img": "A02",
+     "tag": "ALCATRAZ \u00b7 JUNE 1962",
+     "stamp": "UNSOLVED"
+    }
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "ALCATRAZ \u00b7 1962",
+  "l1": "THEY ESCAPED ON A RAFT",
+  "l2": "MADE OF RAINCOATS"
+ }
+}
