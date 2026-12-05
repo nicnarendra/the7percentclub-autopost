@@ -1,0 +1,1062 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "Boston. March eighteenth, nineteen ninety. Twenty-four minutes past one in the morning.",
+   "v": [
+    {
+     "t": "g_street",
+     "caption": "BOSTON"
+    },
+    {
+     "t": "calendar",
+     "from": 1990,
+     "to": 1990,
+     "caption": "MARCH 18, 1990",
+     "head": "BOSTON"
+    },
+    {
+     "t": "clock",
+     "time": "1:24 AM",
+     "label": "ISABELLA STEWART GARDNER MUSEUM"
+    }
+   ],
+   "cap": "Boston. March 18, 1990. 1:24 in the morning.",
+   "sfx": "thud"
+  },
+  {
+   "say": "Two police officers walk up to a side door of the Isabella Stewart Gardner Museum, and press the buzzer.",
+   "v": [
+    {
+     "t": "g_car"
+    },
+    {
+     "t": "g_buzz",
+     "dt": 3.2
+    }
+   ]
+  },
+  {
+   "say": "The young guard on duty lets them in.",
+   "v": [
+    {
+     "t": "g_desk",
+     "caption": "THE GUARD ON DUTY"
+    }
+   ]
+  },
+  {
+   "say": "Eighty-one minutes later, they drive away with thirteen works of art, now worth an estimated five hundred million dollars.",
+   "v": [
+    {
+     "t": "num",
+     "value": 81,
+     "caption": "MINUTES",
+     "bg": {
+      "t": "g_dutch"
+     }
+    },
+    {
+     "t": "g_trips",
+     "dt": 2.4
+    },
+    {
+     "t": "g_reward",
+     "value": 500000000,
+     "caption2": "ESTIMATED VALUE TODAY",
+     "dt": 4.8
+    }
+   ],
+   "cap": "81 minutes later, they drive away with 13 works of art, now worth an estimated $500 million."
+  },
+  {
+   "say": "Rembrandt. Vermeer. Mah-nay. Degas.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G04",
+     "label": "REMBRANDT"
+    },
+    {
+     "t": "photo",
+     "img": "G05",
+     "label": "VERMEER"
+    },
+    {
+     "t": "photo",
+     "img": "G06",
+     "label": "MANET"
+    },
+    {
+     "t": "g_degas"
+    }
+   ],
+   "cap": "Rembrandt. Vermeer. Manet. Degas."
+  },
+  {
+   "say": "They were never police officers. And the art has never been found.",
+   "v": [
+    {
+     "t": "big",
+     "text": "NOT POLICE",
+     "bg": {
+      "t": "g_buzz"
+     }
+    },
+    {
+     "t": "big",
+     "text": "NEVER",
+     "text2": "FOUND",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "empty"
+     }
+    }
+   ],
+   "sfx": "boom",
+   "pause": 0.6
+  },
+  {
+   "say": "Today, the empty frames still hang on the museum's walls, waiting.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "empty",
+     "lit": true
+    }
+   ]
+  },
+  {
+   "say": "This is the biggest art theft in modern history. And it is still unsolved.",
+   "v": [
+    {
+     "t": "g_news",
+     "head": "MUSEUM ROBBED",
+     "sub": "13 WORKS STOLEN"
+    },
+    {
+     "t": "big",
+     "text": "STILL",
+     "text2": "UNSOLVED",
+     "bg": {
+      "t": "g_visitors"
+     }
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "chapter": 1,
+   "title": "The Palace",
+   "music": "Ether Vox"
+  },
+  {
+   "say": "Isabella Stewart Gardner was a wealthy Boston collector, who spent decades buying great art across Europe.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G03",
+     "label": "ISABELLA STEWART GARDNER \u00b7 JOHN SINGER SARGENT, 1888",
+     "kb": [
+      1.0,
+      1.15,
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       -2
+      ]
+     ]
+    },
+    {
+     "t": "photo",
+     "img": "G03",
+     "label": "A COLLECTOR OF REMBRANDT, TITIAN AND VERMEER",
+     "kb": [
+      1.25,
+      1.4,
+      [
+       0,
+       -2
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "dt": 3.4
+    }
+   ]
+  },
+  {
+   "say": "In nineteen-oh-three, she opened her own museum, built like a Venetian palace around a garden courtyard.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G01",
+     "label": "THE MUSEUM \u00b7 BOSTON"
+    },
+    {
+     "t": "photo",
+     "img": "G02",
+     "label": "THE COURTYARD",
+     "dt": 3.6
+    }
+   ],
+   "cap": "In 1903, she opened her own museum, built like a Venetian palace around a garden courtyard."
+  },
+  {
+   "say": "In her will, she left strict instructions. The collection had to stay exactly as she had arranged it.",
+   "v": [
+    {
+     "t": "letter",
+     "lines": [
+      "The collection is to",
+      "remain exactly as",
+      "I arranged it."
+     ],
+     "tag": "ILLUSTRATION \u00b7 THE SPIRIT OF HER WILL"
+    },
+    {
+     "t": "g_dutch",
+     "lit": true
+    }
+   ]
+  },
+  {
+   "say": "Nothing could be added, sold, or moved.",
+   "v": [
+    {
+     "t": "list",
+     "title": "HER RULES",
+     "items": [
+      "NOTHING ADDED",
+      "NOTHING SOLD",
+      "NOTHING MOVED"
+     ],
+     "bg": {
+      "t": "photo",
+      "img": "G02",
+      "label": null
+     }
+    }
+   ]
+  },
+  {
+   "say": "It held more than twenty-five hundred works. Until nineteen ninety, not one had ever been stolen.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "lit": true,
+     "caption": "MORE THAN 2,500 WORKS"
+    },
+    {
+     "t": "big",
+     "text": "NEVER",
+     "text2": "STOLEN",
+     "sub": "UNTIL 1990",
+     "bg": {
+      "t": "photo",
+      "img": "G02",
+      "label": null
+     }
+    }
+   ],
+   "cap": "It held more than 2,500 works. Until 1990, not one had ever been stolen."
+  },
+  {
+   "say": "By nineteen ninety, the museum's security was a few cameras, motion detectors, and two night guards.",
+   "v": [
+    {
+     "t": "g_desk"
+    },
+    {
+     "t": "g_sensor",
+     "dt": 3.0
+    }
+   ],
+   "cap": "By 1990, the museum's security was a few cameras, motion detectors, and two night guards."
+  },
+  {
+   "say": "Years earlier, the FBI had warned the museum about a plot by Boston criminals to rob it. The museum added motion detectors and cameras.",
+   "v": [
+    {
+     "t": "a_files",
+     "n": 6,
+     "caption": "AN EARLIER FBI WARNING"
+    },
+    {
+     "t": "g_sensor",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "And the collection wasn't insured against theft.",
+   "v": [
+    {
+     "t": "big",
+     "text": "NOT INSURED",
+     "sub": "AGAINST THEFT",
+     "bg": {
+      "t": "g_dutch",
+      "lit": true
+     }
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "That night was the end of Saint Patrick's Day. Boston was out celebrating.",
+   "v": [
+    {
+     "t": "g_street",
+     "caption": "SAINT PATRICK'S DAY"
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "chapter": 2,
+   "title": "Two Policemen",
+   "music": "Night Vigil"
+  },
+  {
+   "say": "A car pulls up beside the museum. Two men in police uniforms get out.",
+   "v": [
+    {
+     "t": "g_car",
+     "caption": "1:24 AM"
+    }
+   ]
+  },
+  {
+   "say": "They press the buzzer at the staff entrance, and tell the guard they're responding to a disturbance.",
+   "v": [
+    {
+     "t": "g_buzz",
+     "caption": "THE STAFF ENTRANCE"
+    },
+    {
+     "t": "g_buzz",
+     "bubble": "WE'RE RESPONDING TO A DISTURBANCE.",
+     "dt": 2.6
+    }
+   ]
+  },
+  {
+   "say": "Museum rules said: never let anyone in at night. The guard broke that rule. He buzzed them in.",
+   "v": [
+    {
+     "t": "big",
+     "text": "NO ONE IN",
+     "text2": "AT NIGHT",
+     "sub": "MUSEUM RULES",
+     "bg": {
+      "t": "g_desk"
+     }
+    },
+    {
+     "t": "big",
+     "text": "RULE",
+     "text2": "BROKEN",
+     "bg": {
+      "t": "g_desk"
+     }
+    },
+    {
+     "t": "g_desk",
+     "caption": "HE BUZZES THEM IN"
+    }
+   ]
+  },
+  {
+   "say": "Inside, one officer says the guard looks familiar, and that there might be a warrant out for his arrest. Could he come away from the desk?",
+   "v": [
+    {
+     "t": "g_cuff",
+     "bubble": "YOU LOOK FAMILIAR..."
+    },
+    {
+     "t": "g_desk",
+     "mode": "step",
+     "dt": 4.4
+    }
+   ]
+  },
+  {
+   "say": "He steps away, from the only alarm button that could call the police.",
+   "v": [
+    {
+     "t": "g_desk",
+     "mode": "panic"
+    }
+   ]
+  },
+  {
+   "say": "They push him against the wall, and handcuff him. Then they call in the second guard, and cuff him too.",
+   "v": [
+    {
+     "t": "g_cuff"
+    },
+    {
+     "t": "g_cuff",
+     "caption": "THE SECOND GUARD"
+    }
+   ]
+  },
+  {
+   "say": "Then one of them says: Gentlemen, this is a robbery.",
+   "v": [
+    {
+     "t": "g_cuff",
+     "bubble": "GENTLEMEN, THIS IS A ROBBERY."
+    }
+   ],
+   "sfx": "boom",
+   "pause": 0.6
+  },
+  {
+   "say": "They wrap the guards' heads in duct tape, lead them down to the basement, and handcuff them to a pipe and a workbench.",
+   "v": [
+    {
+     "t": "g_tape",
+     "caption": "DUCT TAPE"
+    },
+    {
+     "t": "g_basement",
+     "dt": 3.6
+    }
+   ]
+  },
+  {
+   "say": "The thieves went through the guards' wallets, and warned them: we know where you live. Don't say anything.",
+   "v": [
+    {
+     "t": "g_basement",
+     "caption": "WE KNOW WHERE YOU LIVE"
+    },
+    {
+     "t": "g_cuff",
+     "bubble": "WE KNOW WHERE YOU LIVE.",
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Now the museum is theirs.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "caption": "THE MUSEUM IS THEIRS"
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "chapter": 3,
+   "title": "81 Minutes",
+   "music": "Volatile Reaction"
+  },
+  {
+   "say": "Motion detectors record their footsteps going up to the second floor, to the Dutch Room.",
+   "v": [
+    {
+     "t": "g_sensor",
+     "caption": "MOTION DETECTORS"
+    },
+    {
+     "t": "g_dutch",
+     "caption": "THE DUTCH ROOM",
+     "dt": 3.2
+    }
+   ]
+  },
+  {
+   "say": "As they get close to the paintings, an alarm starts beeping. They smash it.",
+   "v": [
+    {
+     "t": "g_sensor"
+    },
+    {
+     "t": "g_sensor",
+     "mode": "smash"
+    }
+   ]
+  },
+  {
+   "say": "Then they take a blade to Rembrandt's only seascape, The Storm on the Sea of Galilee, and cut it out of its frame.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G04"
+    },
+    {
+     "t": "photo",
+     "img": "G04",
+     "label": "THE STORM ON THE SEA OF GALILEE \u00b7 REMBRANDT, 1633",
+     "dt": 2.6
+    },
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G04",
+     "dt": 5.4
+    }
+   ]
+  },
+  {
+   "say": "They cut out a second Rembrandt, A Lady and Gentleman in Black.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G07",
+     "label": "A LADY AND GENTLEMAN IN BLACK \u00b7 REMBRANDT"
+    },
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G07",
+     "dt": 2.0
+    }
+   ]
+  },
+  {
+   "say": "They take Vermeer's The Concert, one of only about thirty-five Vermeers known in the world.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G05"
+    },
+    {
+     "t": "photo",
+     "img": "G05",
+     "label": "THE CONCERT \u00b7 VERMEER",
+     "dt": 2.0
+    }
+   ],
+   "cap": "They take Vermeer's The Concert, one of only about 35 Vermeers known in the world."
+  },
+  {
+   "say": "They pull Rembrandt's self-portrait off the wall too. But in the end, they leave it behind, leaning on the floor.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G07"
+    },
+    {
+     "t": "g_floor",
+     "caption": "LEFT BEHIND",
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "A landscape by Govaert Flinck. An ancient Chinese bronze beaker. And a tiny Rembrandt self-portrait, about the size of a postage stamp.",
+   "v": [
+    {
+     "t": "big",
+     "text": "A FLINCK",
+     "text2": "LANDSCAPE",
+     "sub": "LANDSCAPE WITH AN OBELISK, 1638",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "cut",
+      "target": "G05"
+     }
+    },
+    {
+     "t": "big",
+     "text": "A BRONZE BEAKER",
+     "sub": "ANCIENT CHINA",
+     "bg": {
+      "t": "g_dutch"
+     }
+    },
+    {
+     "t": "big",
+     "text": "POSTAGE-STAMP",
+     "text2": "REMBRANDT",
+     "sub": "A TINY SELF-PORTRAIT ETCHING",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "empty"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In another gallery, they take five works by Degas.",
+   "v": [
+    {
+     "t": "g_degas"
+    }
+   ]
+  },
+  {
+   "say": "And strangely, they ignore the most valuable painting in the museum, a Titian, hanging one floor up.",
+   "v": [
+    {
+     "t": "big",
+     "text": "THE TITIAN",
+     "text2": "UNTOUCHED",
+     "sub": "THE MOST VALUABLE PAINTING IN THE MUSEUM",
+     "bg": {
+      "t": "g_dutch",
+      "lit": true
+     }
+    }
+   ]
+  },
+  {
+   "say": "They try to unscrew a Napoleonic flag from its frame. When it won't come loose, they take the bronze eagle from the top of its pole.",
+   "v": [
+    {
+     "t": "g_flag",
+     "caption": "A NAPOLEONIC FLAG"
+    },
+    {
+     "t": "g_flag",
+     "caption": "THEY TAKE THE EAGLE"
+    }
+   ]
+  },
+  {
+   "say": "Downstairs, a painting by Mah-nay, Shay Tor-toh-nee, disappears from the Blue Room.",
+   "v": [
+    {
+     "t": "g_blue"
+    },
+    {
+     "t": "photo",
+     "img": "G06",
+     "label": "CHEZ TORTONI \u00b7 MANET",
+     "dt": 2.2
+    }
+   ],
+   "cap": "Downstairs, a painting by Manet, Chez Tortoni, disappears from the Blue Room."
+  },
+  {
+   "say": "But the motion detectors never recorded anyone going into that room.",
+   "v": [
+    {
+     "t": "g_blue",
+     "mode": "empty",
+     "q": true,
+     "note": "NO FOOTSTEPS RECORDED"
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "Before leaving, they pull the tape out of the security video recorder, and take printouts from the motion-detector system.",
+   "v": [
+    {
+     "t": "g_tapes",
+     "caption": "THE VIDEOTAPE"
+    },
+    {
+     "t": "g_tapes",
+     "caption": "THE PRINTOUTS",
+     "dt": 3.6
+    }
+   ]
+  },
+  {
+   "say": "And they leave something behind. An empty frame, on the security director's chair.",
+   "v": [
+    {
+     "t": "g_frame_chair"
+    },
+    {
+     "t": "g_frame_chair",
+     "caption": "A MESSAGE?"
+    }
+   ]
+  },
+  {
+   "say": "They make two trips to their car. At two forty-five, they drive away.",
+   "v": [
+    {
+     "t": "g_trips"
+    },
+    {
+     "t": "g_trips",
+     "clock": "2:45 AM"
+    }
+   ],
+   "cap": "They make two trips to their car. At 2:45 AM, they drive away."
+  },
+  {
+   "say": "Eighty-one minutes. Thirteen works of art. Gone.",
+   "v": [
+    {
+     "t": "num",
+     "value": 81,
+     "caption": "MINUTES",
+     "bg": {
+      "t": "g_trips"
+     }
+    },
+    {
+     "t": "num",
+     "value": 13,
+     "caption": "WORKS OF ART",
+     "bg": {
+      "t": "g_floor"
+     }
+    },
+    {
+     "t": "big",
+     "text": "GONE.",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "empty"
+     }
+    }
+   ],
+   "cap": "81 minutes. 13 works of art. Gone.",
+   "sfx": "boom",
+   "pause": 0.8
+  },
+  {
+   "chapter": 4,
+   "title": "The Morning After",
+   "music": "Dark Times"
+  },
+  {
+   "say": "The two guards spend the rest of the night handcuffed in the basement.",
+   "v": [
+    {
+     "t": "g_basement",
+     "caption": "HOURS IN THE DARK"
+    }
+   ]
+  },
+  {
+   "say": "In the morning, the next guard arrives for his shift, and nobody answers the door.",
+   "v": [
+    {
+     "t": "g_morning"
+    }
+   ]
+  },
+  {
+   "say": "Police find the guards at eight fifteen. Upstairs, empty frames and broken glass lie on the floors.",
+   "v": [
+    {
+     "t": "g_found",
+     "caption": "8:15 AM"
+    },
+    {
+     "t": "g_floor",
+     "dt": 3.0
+    }
+   ],
+   "cap": "Police find the guards at 8:15 AM. Upstairs, empty frames and broken glass lie on the floors."
+  },
+  {
+   "say": "Two of the Rembrandts had been sliced out of their frames, damaging masterpieces that had survived for centuries.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "empty",
+     "lit": true
+    },
+    {
+     "t": "photo",
+     "img": "G04",
+     "label": "CUT FROM ITS FRAME",
+     "focus": [
+      0.5,
+      0.5,
+      0.35
+     ],
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "The museum had no theft insurance. It offered a reward, and over the years it kept raising it.",
+   "v": [
+    {
+     "t": "g_news",
+     "head": "UNINSURED",
+     "sub": "THE MUSEUM OFFERS A REWARD"
+    },
+    {
+     "t": "g_reward",
+     "value": 5000000,
+     "caption2": "THE REWARD BY 1997",
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Today it stands at ten million dollars, the largest ever offered by a private institution.",
+   "v": [
+    {
+     "t": "g_reward",
+     "value": 10000000,
+     "caption2": "THE LARGEST EVER OFFERED BY A PRIVATE INSTITUTION"
+    }
+   ],
+   "cap": "Today it stands at $10 million, the largest ever offered by a private institution.",
+   "pause": 0.6
+  },
+  {
+   "chapter": 5,
+   "title": "Who Did It?",
+   "music": "Dark Walk"
+  },
+  {
+   "say": "The FBI looked at everyone.",
+   "v": [
+    {
+     "t": "g_board",
+     "items": [
+      "THE GUARD?",
+      "THE BOSTON MOB?",
+      "AN OUTSIDE GANG?"
+     ],
+     "caption": "THE SUSPECTS"
+    }
+   ]
+  },
+  {
+   "say": "Including the guard who opened the door.",
+   "v": [
+    {
+     "t": "g_desk",
+     "caption": "THE GUARD WHO OPENED THE DOOR"
+    }
+   ]
+  },
+  {
+   "say": "Investigators chased theories about the Boston mob, the Irish Republican Army, and art dealers around the world. Tips poured in. None of them led to the art.",
+   "v": [
+    {
+     "t": "g_board",
+     "items": [
+      "BOSTON MOB?",
+      "THE IRA?",
+      "ART DEALERS?"
+     ],
+     "caption": "THEORIES"
+    },
+    {
+     "t": "a_files",
+     "n": 20,
+     "caption": "THOUSANDS OF TIPS",
+     "dt": 4.0
+    }
+   ]
+  },
+  {
+   "say": "In twenty fifteen, the FBI released security video from the night before the robbery. It shows a guard on duty letting an unidentified man in through the same door, against museum rules.",
+   "v": [
+    {
+     "t": "g_cctv",
+     "caption": "RELEASED BY THE FBI, 2015"
+    },
+    {
+     "t": "g_cctv",
+     "stamp": "MARCH 17, 1990 \u00b7 24 HOURS BEFORE",
+     "at": 1
+    }
+   ],
+   "cap": "In 2015, the FBI released security video from the night before the robbery. It shows a guard on duty letting an unidentified man in through the same door, against museum rules."
+  },
+  {
+   "say": "No one has ever been charged with the robbery.",
+   "v": [
+    {
+     "t": "big",
+     "text": "NEVER",
+     "text2": "CHARGED",
+     "bg": {
+      "t": "g_cctv"
+     }
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "In twenty thirteen, the FBI announced it knew who was responsible: a criminal organization based in New England and the mid-Atlantic states.",
+   "v": [
+    {
+     "t": "g_board",
+     "items": [
+      "THE THIEVES",
+      "NEW ENGLAND",
+      "MID-ATLANTIC"
+     ],
+     "caption": "FBI ANNOUNCEMENT \u00b7 2013"
+    }
+   ],
+   "cap": "In 2013, the FBI announced it knew who was responsible: a criminal organization based in New England and the mid-Atlantic states."
+  },
+  {
+   "say": "Two years later, it said both thieves were dead.",
+   "v": [
+    {
+     "t": "g_suspects"
+    }
+   ]
+  },
+  {
+   "say": "The FBI says the art was moved to Connecticut and the Philadelphia area, where some of it was offered for sale in the early two thousands.",
+   "v": [
+    {
+     "t": "g_trips",
+     "caption": "CONNECTICUT \u00b7 PHILADELPHIA"
+    },
+    {
+     "t": "g_board",
+     "items": [
+      "CONNECTICUT",
+      "PHILADELPHIA",
+      "EARLY 2000s"
+     ],
+     "caption": "WHERE THE ART WENT, ACCORDING TO THE FBI",
+     "dt": 3.6
+    }
+   ],
+   "cap": "The FBI says the art was moved to Connecticut and the Philadelphia area, where some of it was offered for sale in the early 2000s."
+  },
+  {
+   "say": "After that, the trail goes cold.",
+   "v": [
+    {
+     "t": "big",
+     "text": "THE TRAIL",
+     "text2": "GOES COLD",
+     "bg": {
+      "t": "g_board",
+      "items": [
+       "CONNECTICUT",
+       "PHILADELPHIA",
+       "?"
+      ]
+     }
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "chapter": 6,
+   "title": "The Empty Frames",
+   "music": "Lightless Dawn"
+  },
+  {
+   "say": "Isabella Gardner's rule still stands. Nothing can be moved.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G02",
+     "label": "THE MUSEUM TODAY"
+    },
+    {
+     "t": "g_dutch",
+     "lit": true,
+     "mode": "empty"
+    }
+   ]
+  },
+  {
+   "say": "So where the paintings once hung, the empty frames remain.",
+   "v": [
+    {
+     "t": "g_visitors",
+     "caption": "THE EMPTY FRAMES"
+    }
+   ]
+  },
+  {
+   "say": "Visitors stand in front of them, looking at nothing.",
+   "v": [
+    {
+     "t": "g_visitors"
+    }
+   ]
+  },
+  {
+   "say": "Somewhere, if they still exist, a Rembrandt, a Vermeer and a Mah-nay are hidden in the dark.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G04",
+     "label": "REMBRANDT"
+    },
+    {
+     "t": "photo",
+     "img": "G05",
+     "label": "VERMEER",
+     "dt": 2.4
+    },
+    {
+     "t": "photo",
+     "img": "G06",
+     "label": "MANET",
+     "dt": 4.2
+    }
+   ],
+   "cap": "Somewhere, if they still exist, a Rembrandt, a Vermeer and a Manet are hidden in the dark."
+  },
+  {
+   "say": "The museum says they'll stay there until every work comes home.",
+   "v": [
+    {
+     "t": "g_visitors",
+     "caption": "UNTIL EVERY WORK COMES HOME"
+    }
+   ]
+  },
+  {
+   "say": "A ten million dollar reward. Thirteen missing masterpieces. And two thieves who took the answer to their graves.",
+   "v": [
+    {
+     "t": "g_reward",
+     "value": 10000000
+    },
+    {
+     "t": "num",
+     "value": 13,
+     "caption": "MISSING MASTERPIECES",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "empty"
+     }
+    },
+    {
+     "t": "g_suspects",
+     "note": "THE ANSWER DIED WITH THEM"
+    }
+   ],
+   "cap": "A $10 million reward. 13 missing masterpieces. And two thieves who took the answer to their graves."
+  },
+  {
+   "say": "So where are the paintings now? Tell us what you think in the comments. And if you want more cases like this, subscribe to The Fileroom.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "G04",
+     "tag": "STILL MISSING",
+     "stamp": "UNSOLVED"
+    },
+    {
+     "t": "end"
+    }
+   ]
+  }
+ ],
+ "intro_music": "Crypto",
+ "drone_chapters": [
+  6
+ ]
+}
