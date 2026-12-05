@@ -1,0 +1,154 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "Boston, nineteen ninety. Two police officers buzz the door of an art museum, at one in the morning.",
+   "cap": "Boston, 1990. Two police officers buzz the door of an art museum, at 1 in the morning.",
+   "v": [
+    {
+     "t": "g_street"
+    },
+    {
+     "t": "g_buzz",
+     "dt": 2.6
+    }
+   ]
+  },
+  {
+   "say": "The guard lets them in. He shouldn't have.",
+   "v": [
+    {
+     "t": "g_desk"
+    },
+    {
+     "t": "big",
+     "text": "RULE",
+     "text2": "BROKEN",
+     "bg": {
+      "t": "g_desk"
+     }
+    }
+   ]
+  },
+  {
+   "say": "They weren't police.",
+   "v": [
+    {
+     "t": "big",
+     "text": "NOT POLICE",
+     "bg": {
+      "t": "g_cuff"
+     }
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "They handcuff both guards, tape their heads, and leave them in the basement.",
+   "v": [
+    {
+     "t": "g_cuff"
+    },
+    {
+     "t": "g_basement",
+     "dt": 2.4
+    }
+   ]
+  },
+  {
+   "say": "Then they spend eighty-one minutes in the galleries.",
+   "cap": "Then they spend 81 minutes in the galleries.",
+   "v": [
+    {
+     "t": "g_sensor"
+    },
+    {
+     "t": "num",
+     "value": 81,
+     "caption": "MINUTES",
+     "bg": {
+      "t": "g_dutch"
+     },
+     "dt": 1.6
+    }
+   ]
+  },
+  {
+   "say": "They cut two Rembrandts out of their frames. They take a Vermeer, a Mah-nay, and five works by Degas.",
+   "cap": "They cut two Rembrandts out of their frames. They take a Vermeer, a Manet, and five works by Degas.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G04"
+    },
+    {
+     "t": "photo",
+     "img": "G05",
+     "label": "VERMEER",
+     "at": 1
+    },
+    {
+     "t": "photo",
+     "img": "G06",
+     "label": "MANET",
+     "dt": 4.3
+    },
+    {
+     "t": "g_degas",
+     "dt": 5.3
+    }
+   ]
+  },
+  {
+   "say": "Thirteen works of art, now worth an estimated five hundred million dollars.",
+   "cap": "13 works of art, now worth an estimated $500 million.",
+   "v": [
+    {
+     "t": "num",
+     "value": 13,
+     "caption": "WORKS OF ART",
+     "bg": {
+      "t": "g_trips"
+     }
+    },
+    {
+     "t": "g_reward",
+     "value": 500000000,
+     "caption2": "ESTIMATED VALUE TODAY",
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "say": "None of it has ever been found.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "empty",
+     "lit": true
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "So where are the paintings now? The full case file is on our channel.",
+   "v": [
+    {
+     "t": "g_visitors"
+    },
+    {
+     "t": "evidence",
+     "img": "G04",
+     "tag": "STILL MISSING",
+     "stamp": "UNSOLVED"
+    }
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "BOSTON \u00b7 1990",
+  "l1": "TWO FAKE COPS STOLE",
+  "l2": "$500 MILLION IN ART"
+ }
+}

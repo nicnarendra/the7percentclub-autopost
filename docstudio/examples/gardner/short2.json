@@ -1,0 +1,158 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "In a museum in Boston, visitors stop in front of picture frames, with nothing in them.",
+   "v": [
+    {
+     "t": "g_visitors"
+    },
+    {
+     "t": "g_dutch",
+     "mode": "empty",
+     "lit": true,
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "The frames have been empty since nineteen ninety.",
+   "cap": "The frames have been empty since 1990.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 1990,
+     "to": 2026,
+     "caption": "EMPTY SINCE 1990",
+     "head": "GARDNER"
+    }
+   ]
+  },
+  {
+   "say": "That year, two thieves dressed as police stole thirteen works of art from the Isabella Stewart Gardner Museum.",
+   "cap": "That year, two thieves dressed as police stole 13 works of art from the Isabella Stewart Gardner Museum.",
+   "v": [
+    {
+     "t": "g_car"
+    },
+    {
+     "t": "g_trips",
+     "dt": 3.0
+    },
+    {
+     "t": "photo",
+     "img": "G01",
+     "label": "THE ISABELLA STEWART GARDNER MUSEUM",
+     "dt": 5.0
+    }
+   ]
+  },
+  {
+   "say": "Some, they cut straight out of their frames.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "cut",
+     "target": "G04"
+    }
+   ]
+  },
+  {
+   "say": "So why not hang something else in the empty spaces?",
+   "v": [
+    {
+     "t": "big",
+     "text": "WHY NOT",
+     "text2": "REPLACE THEM?",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "empty",
+      "lit": true
+     }
+    }
+   ]
+  },
+  {
+   "say": "Because Isabella Gardner's will said her collection must stay exactly as she arranged it.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "G03",
+     "label": "ISABELLA STEWART GARDNER \u00b7 SARGENT, 1888",
+     "kb": [
+      1.0,
+      1.08,
+      [
+       0,
+       100
+      ],
+      [
+       0,
+       95
+      ]
+     ]
+    },
+    {
+     "t": "letter",
+     "lines": [
+      "The collection is to",
+      "remain exactly as",
+      "I arranged it."
+     ],
+     "tag": "ILLUSTRATION \u00b7 THE SPIRIT OF HER WILL",
+     "dt": 2.6
+    }
+   ]
+  },
+  {
+   "say": "So the frames went back on the wall. Empty.",
+   "v": [
+    {
+     "t": "g_dutch",
+     "mode": "empty",
+     "lit": true
+    },
+    {
+     "t": "big",
+     "text": "EMPTY.",
+     "bg": {
+      "t": "g_dutch",
+      "mode": "empty",
+      "lit": true
+     }
+    }
+   ]
+  },
+  {
+   "say": "The museum says they'll stay there until every work comes home.",
+   "v": [
+    {
+     "t": "g_visitors",
+     "caption": "UNTIL EVERY WORK COMES HOME"
+    }
+   ]
+  },
+  {
+   "say": "Thirty-six years later, they're still waiting. Do you think the art will ever come back?",
+   "cap": "36 years later, they're still waiting. Do you think the art will ever come back?",
+   "v": [
+    {
+     "t": "g_reward",
+     "value": 10000000,
+     "caption2": "REWARD STILL UNCLAIMED"
+    },
+    {
+     "t": "evidence",
+     "img": "G04",
+     "tag": "STILL MISSING",
+     "stamp": "UNSOLVED"
+    }
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "GARDNER MUSEUM \u00b7 BOSTON",
+  "l1": "WHY THESE FRAMES",
+  "l2": "ARE STILL EMPTY"
+ }
+}
