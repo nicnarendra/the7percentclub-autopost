@@ -45,5 +45,8 @@
         "playlist": "heists"
       }
     }
-  }
+  },
+  "unschedule": true,
+  "replaced_by": "2026-12-08-2030-gardner-heist-v2",
+  "note": "Re-made: Isabella Gardner portrait framed on her face"
 }

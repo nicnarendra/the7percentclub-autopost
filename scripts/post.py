@@ -286,6 +286,31 @@ def post_ig_carousel(item, video):
 PLATFORMS = {"youtube": post_youtube, "facebook": post_facebook, "instagram": post_instagram, "instagram_carousel": post_ig_carousel}
 
 
+def unschedule(dry):
+    """Items marked "unschedule": true (a replaced upload) are taken off YouTube's schedule and kept private,
+    so they never go live. The owner deletes them in Studio."""
+    acted = 0; tok = None
+    for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
+        pj = d / "post.json"
+        if not pj.exists(): continue
+        item = json.loads(pj.read_text()); yt = item.get("results", {}).get("youtube", {})
+        if not item.get("unschedule") or not yt.get("id") or yt.get("unscheduled"): continue
+        acted += 1
+        if dry: log(f"== {d.name}: would unschedule {yt['id']}"); continue
+        try:
+            tok = tok or yt_token()
+            body = {"id": yt["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
+            r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},
+                             headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=30)
+            if r.status_code >= 300: raise RuntimeError(f"{r.status_code} {r.text[:300]}")
+            yt["unscheduled"] = dt.datetime.now(IST).isoformat(); yt["privacy"] = "private"
+            log(f"== {d.name}: taken off the schedule, kept private ({yt['id']})")
+        except Exception as e:
+            yt["unschedule_error"] = str(e)[:300]; log(f"== {d.name}: UNSCHEDULE FAILED {e}")
+        pj.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
+    return acted
+
+
 def verify_live(now, dry):
     """Safety net for schedule-ahead uploads: a few minutes after publish_at, confirm YouTube made
     the video public. If it did not, make it public now. Returns how many videos needed action."""
@@ -296,7 +321,7 @@ def verify_live(now, dry):
         if not pj.exists(): continue
         item = json.loads(pj.read_text())
         yt = item.get("results", {}).get("youtube", {})
-        if not yt.get("id") or not yt.get("scheduled_for") or yt.get("live_confirmed"): continue
+        if not yt.get("id") or not yt.get("scheduled_for") or yt.get("live_confirmed") or yt.get("unscheduled"): continue
         due = dt.datetime.fromisoformat(yt["scheduled_for"])
         if now < due + dt.timedelta(minutes=2): continue
         acted += 1
@@ -416,6 +441,7 @@ def main():
                 log(f"   {p}: FAILED {e}")
             pj.write_text(json.dumps({k: v for k, v in item.items() if k != "_schedule_at"}, indent=2, ensure_ascii=False) + "\n")
     if SCHEDULE_AHEAD:
+        attempted += unschedule(dry)
         attempted += verify_live(dt.datetime.now(IST), dry)
     if not attempted and not dry:
         sys.exit(3)  # nothing due (run.sh treats this as a quiet success)
