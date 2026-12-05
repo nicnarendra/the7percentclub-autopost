@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:20:31.537354+00:00",
+ "generated_at": "2026-12-05T16:29:42.130279+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-05"
   ],
   "channel": {
-   "viewCount": "3233",
+   "viewCount": "3257",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "16"
@@ -105,7 +105,7 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 46,
+    "views": 44,
     "estimatedMinutesWatched": 54,
     "averageViewDuration": 178,
     "averageViewPercentage": 47.27,
@@ -420,7 +420,7 @@
    "format": "long",
    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
    "publish_at": "2026-12-06T15:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "AALGLsbIaac",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "debt"

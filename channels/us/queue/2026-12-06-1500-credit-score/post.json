@@ -27,5 +27,20 @@
     "playlist": "debt"
   },
   "question": "Which of the four moves are you starting this week?",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "AALGLsbIaac",
+      "url": "https://youtube.com/watch?v=AALGLsbIaac",
+      "privacy": "private",
+      "scheduled_for": "2026-12-06T15:00:00-05:00",
+      "thumbnail": "set",
+      "posted_at": "2026-12-05T21:59:38.279843+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "debt"
+      }
+    }
+  }
 }
