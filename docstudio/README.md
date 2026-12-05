@@ -5,8 +5,9 @@ English narration, global audience. The reference standard is the D.B. Cooper ep
 (`examples/cooper/`): match or beat that quality every time.
 
 The plan is `plans/fileroom.csv` (date, IST slot, format, slug, title, playlist, status).
-Long episodes go out Tue + Sat at 20:30 IST, Shorts every day at 21:30 IST. Each episode has 3–4 Shorts
-that tease it; a Short posted the same day as its episode links to it.
+Cadence (from 8 Dec 2026): ONE post a day in a 3-day cycle. Day 1: the long episode at 20:30 IST. Day 2 and day 3:
+one Short each at 21:30 IST about that episode (no Short on episode days). Each Short links to its episode.
+When the plan runs out, add the next cases in the same 3-day rhythm.
 
 ## Non-negotiable rules (from Narendra)
 
