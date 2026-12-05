@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-05T18:25:24Z
+mode=post channel=us at 2026-12-05T21:03:56Z
 Channel: The Boring Rich Club (us)
-== 2026-12-06-1900-short-credit-score: uploading now, YouTube will publish it at 2026-12-06T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/YgyqUB4Ve38
+== 2026-12-05-1500-park-cash: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-06-1900-short-credit-score: title/description/tags updated
-2026-12-06-1900-short-credit-score: English captions uploaded
-2026-12-06-1900-short-credit-score: added to playlist 'Debt, Credit Cards & Credit Scores'
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 16, views 3257
-Analytics saved to status/analytics-us.json: 12 videos with data
+2026-12-05-1500-park-cash: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 17, views 3257
+Analytics saved to status/analytics-us.json: 14 videos with data

@@ -33,15 +33,17 @@
     "youtube": {
       "id": "JDSeJEy4AsU",
       "url": "https://youtube.com/watch?v=JDSeJEy4AsU",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-05T15:00:00-05:00",
       "thumbnail": "set",
       "posted_at": "2026-12-04T20:52:09.040102+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "start-here"
-      }
+        "playlist": "start-here",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-06T02:33:57.018822+05:30"
     }
   }
 }

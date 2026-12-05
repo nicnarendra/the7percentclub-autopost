@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:25:32.534848+00:00",
+ "generated_at": "2026-12-05T21:04:00.205010+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "3257",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "16"
+   "videoCount": "17"
   },
   "videos": [
    {
@@ -29,6 +29,21 @@
     "publish_at": "2026-11-28T19:00:00-05:00"
    },
    {
+    "video": "_KSIlstwdG4",
+    "views": 408,
+    "estimatedMinutesWatched": 69,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 52.44,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 1,
+    "shares": 1,
+    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T19:00:00-05:00"
+   },
+   {
     "video": "48dZwfxvAFY",
     "views": 395,
     "estimatedMinutesWatched": 97,
@@ -42,21 +57,6 @@
     "format": "short",
     "playlist": "retirement",
     "publish_at": "2026-11-29T19:00:00-05:00"
-   },
-   {
-    "video": "_KSIlstwdG4",
-    "views": 392,
-    "estimatedMinutesWatched": 65,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 51.71,
-    "subscribersGained": 0,
-    "likes": 4,
-    "comments": 1,
-    "shares": 1,
-    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-02T19:00:00-05:00"
    },
    {
     "video": "Z7XTPkqhdO8",
@@ -102,6 +102,21 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-11-25T19:00:00-05:00"
+   },
+   {
+    "video": "tsLnFrBlq_Y",
+    "views": 64,
+    "estimatedMinutesWatched": 18,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 91.96,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
+    "format": "short",
+    "playlist": "retirement",
+    "publish_at": "2026-12-03T19:00:00-05:00"
    },
    {
     "video": "Q5nNQ5tdafo",
@@ -164,6 +179,21 @@
     "publish_at": "2026-11-25T15:00:00-05:00"
    },
    {
+    "video": "fqwyaz-Bo1I",
+    "views": 3,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 44,
+    "averageViewPercentage": 12.5,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T15:00:00-05:00"
+   },
+   {
     "video": "Zdw4nS8B1sI",
     "views": 2,
     "estimatedMinutesWatched": 3,
@@ -179,7 +209,7 @@
     "publish_at": "2026-11-29T15:00:00-05:00"
    },
    {
-    "video": "fqwyaz-Bo1I",
+    "video": "w-0Z_aLKtfg",
     "views": 0,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 0,
@@ -188,32 +218,32 @@
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
+    "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
     "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-02T15:00:00-05:00"
+    "playlist": "retirement",
+    "publish_at": "2026-12-03T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    2942
+    3019
    ],
    [
     "YT_OTHER_PAGE",
-    93
+    94
+   ],
+   [
+    "YT_SEARCH",
+    44
    ],
    [
     "SUBSCRIBER",
     41
    ],
    [
-    "YT_SEARCH",
-    41
-   ],
-   [
     "RELATED_VIDEO",
-    19
+    21
    ],
    [
     "YT_CHANNEL",
