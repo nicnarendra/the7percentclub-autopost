@@ -1,0 +1,267 @@
+{
+ "total": 48.26266666666667,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 5.9013333333333335,
+   "cap": "D.B. Cooper demanded 4 parachutes. One of them could never open.",
+   "v": [
+    {
+     "t": "chutes"
+    },
+    {
+     "t": "chutes",
+     "dummy": true
+    }
+   ],
+   "say": "D.B. Cooper demanded four parachutes. One of them could never open."
+  },
+  {
+   "i": 1,
+   "start": 6.1513333333333335,
+   "end": 11.186,
+   "cap": "In 1971, he hijacked a jet for $200,000.",
+   "v": [
+    {
+     "t": "cabin",
+     "mode": "note"
+    },
+    {
+     "t": "money",
+     "value": 200000,
+     "caption": "AND 4 PARACHUTES"
+    }
+   ],
+   "say": "In nineteen seventy-one, he hijacked a jet for two hundred thousand dollars."
+  },
+  {
+   "i": 2,
+   "start": 11.436,
+   "end": 14.913333333333334,
+   "v": {
+    "t": "chutes",
+    "dummy": true
+   },
+   "say": "In the rush, one of the reserve chutes was a training dummy."
+  },
+  {
+   "i": 3,
+   "start": 15.163333333333334,
+   "end": 18.576666666666668,
+   "v": {
+    "t": "big",
+    "text": "SEWN SHUT",
+    "sub": "A TRAINING DUMMY",
+    "bg": {
+     "t": "chutes",
+     "dummy": true
+    }
+   },
+   "say": "Its canopy had been sewn shut, for classroom practice."
+  },
+  {
+   "i": 4,
+   "start": 18.826666666666668,
+   "end": 22.410666666666668,
+   "v": [
+    {
+     "t": "plane",
+     "mode": "stairs"
+    },
+    {
+     "t": "jump"
+    }
+   ],
+   "say": "Over Washington, at night, in freezing rain, he jumped."
+  },
+  {
+   "i": 5,
+   "start": 22.660666666666668,
+   "end": 26.116666666666667,
+   "v": {
+    "t": "list",
+    "title": "MISSING FROM THE PLANE",
+    "items": [
+     "DAN COOPER",
+     "$200,000",
+     "2 OF 4 PARACHUTES"
+    ],
+    "bg": {
+     "t": "jump"
+    }
+   },
+   "say": "When agents searched the plane, two parachutes were missing."
+  },
+  {
+   "i": 6,
+   "start": 26.366666666666667,
+   "end": 28.052,
+   "v": {
+    "t": "chutes",
+    "dummy": true,
+    "taken": true
+   },
+   "pause": 0.4,
+   "say": "One of them was the dummy."
+  },
+  {
+   "i": 7,
+   "start": 28.452,
+   "end": 32.27066666666667,
+   "v": {
+    "t": "fall"
+   },
+   "say": "The FBI says a skilled skydiver would have checked his reserve."
+  },
+  {
+   "i": 8,
+   "start": 32.52066666666667,
+   "end": 33.60866666666667,
+   "v": {
+    "t": "big",
+    "text": "HE DIDN'T",
+    "text2": "CHECK.",
+    "bg": {
+     "t": "fall"
+    }
+   },
+   "pause": 0.4,
+   "say": "Cooper didn't."
+  },
+  {
+   "i": 9,
+   "start": 34.00866666666667,
+   "end": 38.80866666666667,
+   "v": {
+    "t": "big",
+    "text": "PROBABLY",
+    "text2": "DIDN'T SURVIVE",
+    "sub": "THE FBI'S CONCLUSION",
+    "bg": {
+     "t": "search"
+    }
+   },
+   "say": "So the FBI decided he was no expert, and probably didn't survive."
+  },
+  {
+   "i": 10,
+   "start": 39.05866666666667,
+   "end": 42.38666666666667,
+   "v": {
+    "t": "list",
+    "title": "NEVER FOUND",
+    "items": [
+     "NO BODY",
+     "NO PARACHUTE"
+    ],
+    "bg": {
+     "t": "search"
+    }
+   },
+   "say": "But no body, and no parachute, have ever been found."
+  },
+  {
+   "i": 11,
+   "start": 42.63666666666667,
+   "end": 47.01266666666667,
+   "v": {
+    "t": "evidence",
+    "img": "sketchB",
+    "tag": "FBI COMPOSITE B",
+    "stamp": "UNSOLVED"
+   },
+   "say": "Did Dan Cooper survive the jump? The full story is on our channel."
+  }
+ ],
+ "head": {
+  "kicker": "D.B. COOPER \u00b7 1971",
+  "l1": "THE PARACHUTE THAT",
+  "l2": "COULD NEVER OPEN"
+ },
+ "score": [
+  {
+   "track": "Gathering Darkness",
+   "from": 0.0,
+   "to": 18.976666666666667,
+   "offset": 5,
+   "level": 0.042,
+   "fade_in": 0.2,
+   "fade_out": 0.25
+  },
+  {
+   "track": "Long Note Four",
+   "from": 22.160666666666668,
+   "to": 29.252000000000002,
+   "offset": 10,
+   "level": 0.05,
+   "fade_in": 1.2,
+   "fade_out": 1.0
+  },
+  {
+   "track": "Lightless Dawn",
+   "from": 28.152,
+   "to": 49.76266666666667,
+   "offset": 15,
+   "level": 0.05,
+   "fade_in": 1.5,
+   "fade_out": 2.0
+  }
+ ],
+ "fx": [
+  {
+   "name": "thud",
+   "at": 0.25,
+   "vol": 0.45
+  },
+  {
+   "name": "thud",
+   "at": 15.213333333333335,
+   "vol": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 16.62666666666667,
+   "vol": 0.35
+  },
+  {
+   "name": "whoosh",
+   "at": 18.826666666666668,
+   "vol": 0.5
+  },
+  {
+   "name": "boom",
+   "at": 18.92666666666667,
+   "vol": 0.55
+  },
+  {
+   "name": "wind",
+   "at": 18.826666666666668,
+   "dur": 4.6339999999999995,
+   "vol": 0.22,
+   "fade": 0.6
+  },
+  {
+   "name": "rain",
+   "at": 18.826666666666668,
+   "dur": 4.6339999999999995,
+   "vol": 0.12,
+   "fade": 0.6
+  },
+  {
+   "name": "thud",
+   "at": 26.416666666666668,
+   "vol": 0.35
+  },
+  {
+   "name": "thud",
+   "at": 32.57066666666667,
+   "vol": 0.5
+  },
+  {
+   "name": "thud",
+   "at": 42.73666666666667,
+   "vol": 0.45
+  }
+ ]
+}

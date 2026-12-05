@@ -1,0 +1,82 @@
+# The Fileroom documentary studio (channel key `fr`)
+
+True-crime documentaries for **The Fileroom** (@fileroomdocs, channel UCw0qaVuxQqs5WBroO-HN1Aw).
+English narration, global audience. The reference standard is the D.B. Cooper episode and its Shorts
+(`examples/cooper/`): match or beat that quality every time.
+
+The plan is `plans/fileroom.csv` (date, IST slot, format, slug, title, playlist, status).
+Long episodes go out Tue + Sat at 20:30 IST, Shorts every day at 21:30 IST. Each episode has 3–4 Shorts
+that tease it; a Short posted the same day as its episode links to it.
+
+## Non-negotiable rules (from Narendra)
+
+1. Load and follow the **documentary-retention-editing** skill for every script, render, mix and thumbnail.
+2. **A picture for every sentence.** Never leave a sentence on plain text: use `v` arrays (one visual per sentence)
+   and give every text beat (`big`, `num`, `list`) an animated `bg` scene.
+3. **Music and sound must match the story.** Score the emotional arc (`score` cue list): tension for set-up,
+   music drop + boom/wind at the shock moment, low drone for dread, sombre for loss, unresolved for the open question.
+   Never a single generic bed, never a light/bouncy track under a dark story ("Investigations" is only for
+   playful puzzle moments). Describe the cue plan in the approval message.
+4. **Facts checked today** against primary or reputable sources (FBI, court records, museum/agency pages, major
+   newspapers). No guesswork presented as fact; say "believed", "the FBI thinks" where it is a theory.
+   No gore, no real victims' photos used for shock.
+5. **Every video waits for approval** (`"approved": false`). Never set approved yourself.
+6. Never queue a broken video: check stills, voice QA and loudness first. If blocked, report and stop.
+
+## Setup
+```bash
+bash docstudio/setup.sh          # npm canvas, kokoro-onnx + model, faster-whisper, ffmpeg
+```
+
+## Making a Short (35–55 s, 1080x1920)
+Work in `/tmp/fr/<slug>/` (renders are big; never commit work files).
+1. Script JSON like `examples/cooper/short2.json`: `voice` "am_michael", `beats` [{say, cap?, v, pause?}],
+   `head` {kicker, l1, l2} (the title band; l2 is gold), `score` and `fx` cue lists
+   (see `examples/cooper/short2_timings_with_score.json`). Hook in the first sentence; end with a question
+   that sends viewers to the full episode.
+2. `python docstudio/tools/tts.py short.json /tmp/fr/<slug>/s --short` → s_narr.wav + s_timings.json.
+   Put the `score`/`fx` times after voicing (use the beat start times in s_timings.json).
+3. `python docstudio/tools/qa_voice.py s_timings.json s_narr.wav` (number formatting mismatches are fine).
+4. `python docstudio/tools/mix_scored.py s_timings.json s_narr.wav s_mix.wav`
+5. Renderer: copy `docstudio/fast/episode.mjs` to `docstudio/fast/<case>.mjs` the first time for a new case and
+   add the case's scenes there (keep shared scenes as they are). Stills first:
+   `node docstudio/fast/<case>.mjs s_timings.json /tmp/fr/<slug>/st --short --stills 1 5 10 ...` — look at them,
+   fix overlaps, cut-off subjects (wide subjects show whole automatically for chutes/jump/plane; add yours to `WIDE`).
+6. Full render, then mux: `ffmpeg -i pic.mp4 -i s_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest video.mp4`.
+   Loudness must be about −14 LUFS (`-af ebur128`).
+
+## Making an episode (12–18 min, 1920x1080)
+Same flow with `examples/cooper/episode.json` as the model: chapters (`{"chapter": n, "title", "music"}`),
+a cold-open hook, an open loop before every chapter break, `sfx`/`amb` cues, photos with `focus` marks,
+a match cut, a sign-off "subscribe to The Fileroom".
+- Photos: list Commons files in photos.json, `python docstudio/tools/fetch_photos.py photos.json <dir>`;
+  credits.md gives author + licence for the description. Prefer public domain / CC BY / CC BY-SA.
+- Voice: `python docstudio/tools/tts.py episode.json /tmp/fr/<slug>/e` (episode mode).
+- Mix: `python docstudio/tools/mix_episode.py e_timings.json e_narr.wav e_mix.wav` (set `intro_music` and
+  `drone_chapters` in the timings when needed; chapter `music` must fit each chapter's mood).
+- Render in two parallel halves: `--t0 0 --t1 <mid>` and `--t0 <mid>`, then concat (about 25 min on 2 CPUs).
+- Captions: `python docstudio/tools/make_srt.py e_timings.json captions.srt`.
+- Thumbnail: adapt `docstudio/fast/thumb.mjs` (1280x720, 3 options, big 2–4 word hook, one face/object, red stamp).
+
+## Queueing (posting robot)
+Folder `channels/fr/queue/<YYYY-MM-DD>-<HHMM>-<slug>/` with `post.json`:
+```json
+{"format": "short" | "long", "publish_at": "2026-12-06T21:30:00+05:30", "platforms": ["youtube"], "approved": false,
+ "youtube": {"title": "...", "description": "...", "tags": [...], "categoryId": "27", "privacy": "public",
+             "playlist": "shorts|unsolved|heists|cons|cracked|escapes", "synthetic": false},
+ "comment": "Case file question: ... Full documentary: <link>"}
+```
+- Shorts: `video.mp4` in the folder (under 100 MB).
+- Episodes: `thumbnail.png` + `captions.srt` in the folder; the mp4 goes to an orphan branch (over GitHub's 100 MB limit):
+  `split -b 95m -d video.mp4 part`, push the parts to branch `media/fr-<folder>`, and set `"video_branch"`,
+  `"video_parts"` and `"video_bytes"` in post.json. The robot joins them and deletes the branch after posting.
+- Descriptions: hook, 3–4 sentence summary, chapters (episodes), SOURCES, "Some scenes are illustrations",
+  MUSIC credits (Kevin MacLeod, incompetech.com, CC BY 4.0, with track names), IMAGES credits, hashtags.
+- Mark the plan row `Queued` in plans/fileroom.csv. Commit with `git pull --rebase --autostash` first.
+
+## Approval
+Send Narendra each video (SendUserFile) with title, publish time IST, a 2-line summary, the music plan and sources.
+When he approves in chat: set `"approved": true`, push, then start the robot at once
+(REST `POST /repos/nicnarendra/the7percentclub-autopost/actions/workflows/post.yml/dispatches`
+with `{"ref":"main","inputs":{"mode":"post","channel":"fr"}}`). The robot uploads it as a YouTube-scheduled
+video, so it goes live at the exact minute. Approval must come at least 20 minutes before the slot.

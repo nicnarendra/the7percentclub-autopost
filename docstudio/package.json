@@ -1,0 +1,1 @@
+{"name":"docstudio","private":true,"type":"module","dependencies":{"@napi-rs/canvas":"^1.2.1","topojson-client":"^3.1.0","us-atlas":"^3.0.1"}}

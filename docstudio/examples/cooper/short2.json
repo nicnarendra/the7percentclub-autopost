@@ -1,0 +1,144 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "D.B. Cooper demanded four parachutes. One of them could never open.",
+   "cap": "D.B. Cooper demanded 4 parachutes. One of them could never open.",
+   "v": [
+    {
+     "t": "chutes"
+    },
+    {
+     "t": "chutes",
+     "dummy": true
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "In nineteen seventy-one, he hijacked a jet for two hundred thousand dollars.",
+   "cap": "In 1971, he hijacked a jet for $200,000.",
+   "v": [
+    {
+     "t": "cabin",
+     "mode": "note"
+    },
+    {
+     "t": "money",
+     "value": 200000,
+     "caption": "AND 4 PARACHUTES"
+    }
+   ]
+  },
+  {
+   "say": "In the rush, one of the reserve chutes was a training dummy.",
+   "v": {
+    "t": "chutes",
+    "dummy": true
+   }
+  },
+  {
+   "say": "Its canopy had been sewn shut, for classroom practice.",
+   "v": {
+    "t": "big",
+    "text": "SEWN SHUT",
+    "sub": "A TRAINING DUMMY",
+    "bg": {
+     "t": "chutes",
+     "dummy": true
+    }
+   },
+   "sfx": "thud"
+  },
+  {
+   "say": "Over Washington, at night, in freezing rain, he jumped.",
+   "v": [
+    {
+     "t": "plane",
+     "mode": "stairs"
+    },
+    {
+     "t": "jump"
+    }
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "When agents searched the plane, two parachutes were missing.",
+   "v": {
+    "t": "list",
+    "title": "MISSING FROM THE PLANE",
+    "items": [
+     "DAN COOPER",
+     "$200,000",
+     "2 OF 4 PARACHUTES"
+    ],
+    "bg": {
+     "t": "jump"
+    }
+   }
+  },
+  {
+   "say": "One of them was the dummy.",
+   "v": {
+    "t": "chutes",
+    "dummy": true,
+    "taken": true
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "The FBI says a skilled skydiver would have checked his reserve.",
+   "v": {
+    "t": "fall"
+   }
+  },
+  {
+   "say": "Cooper didn't.",
+   "v": {
+    "t": "big",
+    "text": "HE DIDN'T",
+    "text2": "CHECK.",
+    "bg": {
+     "t": "fall"
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "So the FBI decided he was no expert, and probably didn't survive.",
+   "v": {
+    "t": "big",
+    "text": "PROBABLY",
+    "text2": "DIDN'T SURVIVE",
+    "sub": "THE FBI'S CONCLUSION",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "But no body, and no parachute, have ever been found.",
+   "v": {
+    "t": "list",
+    "title": "NEVER FOUND",
+    "items": [
+     "NO BODY",
+     "NO PARACHUTE"
+    ],
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "Did Dan Cooper survive the jump? The full story is on our channel.",
+   "v": {
+    "t": "evidence",
+    "img": "sketchB",
+    "tag": "FBI COMPOSITE B",
+    "stamp": "UNSOLVED"
+   }
+  }
+ ]
+}

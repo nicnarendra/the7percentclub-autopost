@@ -1,0 +1,1702 @@
+{
+ "title": "D.B. Cooper: The Man Who Vanished With $200,000",
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "On the night before Thanksgiving, nineteen seventy-one, a man jumped out of a passenger jet, into a freezing storm, somewhere over the forests of Washington State.",
+   "cap": "On the night before Thanksgiving, 1971, a man jumped out of a passenger jet, into a freezing storm, somewhere over the forests of Washington State.",
+   "v": {
+    "t": "jump"
+   },
+   "music": "Gathering Darkness"
+  },
+  {
+   "say": "Strapped to his body were two hundred thousand dollars in ransom money.",
+   "cap": "Strapped to his body were $200,000 in ransom money.",
+   "v": {
+    "t": "money",
+    "value": 200000,
+    "caption": "RANSOM, IN $20 BILLS"
+   }
+  },
+  {
+   "say": "He was never seen again.",
+   "v": {
+    "t": "evidence",
+    "img": "sketchA",
+    "tag": "EXHIBIT A · FBI COMPOSITE, 1971",
+    "stamp": "NEVER FOUND"
+   },
+   "pause": 0.8
+  },
+  {
+   "say": "The FBI chased him for forty-five years.",
+   "cap": "The FBI chased him for 45 years.",
+   "v": {
+    "t": "calendar",
+    "from": 1971,
+    "to": 2016,
+    "caption": "45 YEARS OF FBI INVESTIGATION"
+   }
+  },
+  {
+   "say": "Agents considered more than eight hundred suspects.",
+   "cap": "Agents considered more than 800 suspects.",
+   "v": {
+    "t": "suspectgrid",
+    "n": 800
+   }
+  },
+  {
+   "say": "They searched forests, rivers, and the bottom of a lake.",
+   "v": {
+    "t": "search",
+    "caption": "FORESTS · RIVERS · A LAKE"
+   }
+  },
+  {
+   "say": "And the only trace of his money ever found turned up more than eight years later, buried in the sand of a riverbank, dug up by an eight-year-old boy.",
+   "v": {
+    "t": "evidence",
+    "img": "money",
+    "tag": "RANSOM BILLS RECOVERED, 1980 · FBI"
+   }
+  },
+  {
+   "say": "So who was Dan Cooper?",
+   "v": {
+    "t": "sketchq",
+    "img": "sketchA",
+    "tag": "FBI COMPOSITE, 1971",
+    "text": "WHO WAS DAN COOPER?"
+   }
+  },
+  {
+   "say": "And how did he disappear so completely, that the most powerful police force in America still can't answer that question?",
+   "v": {
+    "t": "evidence",
+    "img": "sketchB",
+    "tag": "FBI COMPOSITE B · 1973"
+   },
+   "pause": 1.2
+  },
+  {
+   "chapter": 1,
+   "title": "The Passenger in 18-E",
+   "music": "Dark Fog"
+  },
+  {
+   "say": "Portland, Oregon. Wednesday, November twenty-fourth, nineteen seventy-one.",
+   "cap": "Portland, Oregon. Wednesday, November 24, 1971.",
+   "v": [
+    {
+     "t": "map",
+     "phase": "portland"
+    },
+    {
+     "t": "terminal",
+     "mode": "crowd",
+     "over": "WEDNESDAY · NOVEMBER 24, 1971"
+    }
+   ]
+  },
+  {
+   "say": "It's the busiest travel day of the year. The airport is full of families heading home for Thanksgiving.",
+   "v": [
+    {
+     "t": "terminal",
+     "mode": "crowd"
+    },
+    {
+     "t": "terminal",
+     "mode": "crowd",
+     "over": "THANKSGIVING EVE · PORTLAND INTERNATIONAL"
+    }
+   ]
+  },
+  {
+   "say": "A man in a dark business suit walks up to the Northwest Orient counter.",
+   "v": {
+    "t": "terminal",
+    "mode": "counter"
+   }
+  },
+  {
+   "say": "He asks for a one-way ticket on Flight three-oh-five, a thirty-minute hop north to Seattle.",
+   "cap": "He asks for a one-way ticket on Flight 305, a 30-minute hop north to Seattle.",
+   "v": [
+    {
+     "t": "terminal",
+     "mode": "counter",
+     "ticket": true
+    }
+   ]
+  },
+  {
+   "say": "He pays in cash. He gives his name as Dan Cooper.",
+   "v": [
+    {
+     "t": "terminal",
+     "mode": "counter",
+     "cash": true,
+     "ticket": true
+    },
+    {
+     "t": "big",
+     "text": "\"DAN COOPER\"",
+     "sub": "NAME ON THE TICKET",
+     "bg": {
+      "t": "terminal",
+      "mode": "crowd",
+      "noboard": true
+     }
+    }
+   ]
+  },
+  {
+   "say": "In nineteen seventy-one, nobody checks your ID. Nobody checks your bag.",
+   "cap": "In 1971, nobody checks your ID. Nobody checks your bag.",
+   "v": [
+    {
+     "t": "terminal",
+     "mode": "gate"
+    }
+   ]
+  },
+  {
+   "say": "Witnesses will later describe him as a white man in his mid-forties, around six feet tall, with dark hair and brown eyes.",
+   "cap": "Witnesses will later describe him as a white man in his mid-40s, around 6 feet tall, with dark hair and brown eyes.",
+   "v": {
+    "t": "cooper",
+    "mode": "describe",
+    "items": [
+     "MID-40s",
+     "ABOUT 6 FT",
+     "DARK HAIR",
+     "BROWN EYES"
+    ]
+   }
+  },
+  {
+   "say": "He wears a white shirt, a thin black tie, and a raincoat. He carries a black briefcase.",
+   "v": [
+    {
+     "t": "cooper",
+     "items": [
+      [
+       "shirt",
+       "WHITE SHIRT"
+      ],
+      [
+       "tie",
+       "THIN BLACK TIE"
+      ],
+      [
+       "coat",
+       "RAINCOAT"
+      ]
+     ]
+    },
+    {
+     "t": "cooper",
+     "items": [
+      [
+       "shirt",
+       "WHITE SHIRT"
+      ],
+      [
+       "tie",
+       "THIN BLACK TIE"
+      ],
+      [
+       "coat",
+       "RAINCOAT"
+      ],
+      [
+       "case",
+       "BLACK BRIEFCASE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Quiet. Polite. Completely forgettable.",
+   "v": [
+    {
+     "t": "cooper",
+     "mode": "fade",
+     "over": "QUIET. POLITE."
+    },
+    {
+     "t": "cooper",
+     "mode": "fade",
+     "over": "COMPLETELY FORGETTABLE.",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "say": "He takes seat eighteen E, near the back of the plane, and orders a bourbon and soda.",
+   "cap": "He takes seat 18-E, near the back of the plane, and orders a bourbon and soda.",
+   "v": {
+    "t": "cabin",
+    "mode": "seat"
+   }
+  },
+  {
+   "say": "At two-fifty in the afternoon, Flight three-oh-five pushes back with thirty-six passengers and six crew.",
+   "cap": "At 2:50 PM, Flight 305 pushes back with 36 passengers and 6 crew.",
+   "v": {
+    "t": "cabin",
+    "mode": "pushback",
+    "time": "2:50 PM",
+    "over": "FLIGHT 305 · 36 PASSENGERS · 6 CREW"
+   }
+  },
+  {
+   "say": "Shortly after takeoff, the man in eighteen E hands a note to the flight attendant sitting nearest to him, Florence Schaffner.",
+   "cap": "Shortly after takeoff, the man in 18-E hands a note to the flight attendant sitting nearest to him, Florence Schaffner.",
+   "v": {
+    "t": "cabin",
+    "mode": "note"
+   }
+  },
+  {
+   "say": "She assumes it's his phone number. Lonely businessmen did this all the time. She drops it in her bag without reading it.",
+   "v": [
+    {
+     "t": "cabin",
+     "mode": "purse"
+    }
+   ]
+  },
+  {
+   "say": "He leans over and says quietly: Miss, you'd better look at that note. I have a bomb.",
+   "v": [
+    {
+     "t": "cabin",
+     "mode": "whisper"
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "The note is written in neat capital letters, in felt-tip pen.",
+   "v": {
+    "t": "note"
+   }
+  },
+  {
+   "say": "It says: Miss. I have a bomb in my briefcase, and want you to sit by me.",
+   "cap": "\"Miss — I have a bomb in my briefcase and want you to sit by me.\"",
+   "v": {
+    "t": "note",
+    "highlight": true
+   }
+  },
+  {
+   "say": "She sits down beside him. He opens the briefcase just enough for her to see inside.",
+   "v": [
+    {
+     "t": "cabin",
+     "mode": "sitby"
+    },
+    {
+     "t": "briefcase"
+    }
+   ]
+  },
+  {
+   "say": "Red cylinders. Wires. A battery.",
+   "v": {
+    "t": "briefcase"
+   }
+  },
+  {
+   "say": "Real or not, nobody on that plane was going to find out.",
+   "v": {
+    "t": "cabin",
+    "mode": "announce",
+    "dark": 0
+   },
+   "pause": 0.9,
+   "loop": true
+  },
+  {
+   "say": "And the demands he dictated next would reveal that this was no panicked amateur.",
+   "v": {
+    "t": "big",
+    "text": "THE DEMANDS",
+    "bg": {
+     "t": "cabin",
+     "mode": "seat"
+    }
+   },
+   "pause": 1.0
+  },
+  {
+   "chapter": 2,
+   "title": "Two Hours Over Seattle",
+   "music": "Night Vigil"
+  },
+  {
+   "say": "Schaffner writes down his demands and carries them to the cockpit.",
+   "v": {
+    "t": "cockpit",
+    "night": false,
+    "over": "SCHAFFNER CARRIES THE DEMANDS TO THE COCKPIT"
+   }
+  },
+  {
+   "say": "Two hundred thousand dollars, in negotiable American currency.",
+   "cap": "$200,000, in negotiable American currency.",
+   "v": {
+    "t": "money",
+    "value": 200000,
+    "caption": "IN NEGOTIABLE AMERICAN CURRENCY"
+   }
+  },
+  {
+   "say": "Four parachutes. Two main chutes for the back, and two reserves for the front.",
+   "v": {
+    "t": "chutes"
+   }
+  },
+  {
+   "say": "And fuel trucks waiting when they land in Seattle.",
+   "v": {
+    "t": "map",
+    "phase": "route_sea"
+   }
+  },
+  {
+   "say": "Captain William Scott radios the airline. The airline's president makes a fast decision.",
+   "v": [
+    {
+     "t": "cockpit",
+     "mode": "radio"
+    },
+    {
+     "t": "cockpit",
+     "mode": "radio",
+     "stamp": "PAY HIM"
+    }
+   ]
+  },
+  {
+   "say": "Give the man whatever he wants. Get everyone off safely.",
+   "v": [
+    {
+     "t": "cockpit",
+     "stamp": "PAY HIM"
+    },
+    {
+     "t": "people",
+     "mode": "stairs",
+     "caption": "GET EVERYONE OFF SAFELY"
+    }
+   ]
+  },
+  {
+   "say": "The passengers are told there's a small mechanical problem. Most of them never realise they're on a hijacked plane.",
+   "v": [
+    {
+     "t": "cabin",
+     "mode": "announce"
+    },
+    {
+     "t": "cabin",
+     "mode": "seat",
+     "over": "MOST NEVER KNEW THEY WERE HIJACKED"
+    }
+   ]
+  },
+  {
+   "say": "For about two hours, Flight three-oh-five circles over Puget Sound, while the money and the parachutes are gathered on the ground.",
+   "cap": "For about 2 hours, Flight 305 circles over Puget Sound, while the money and the parachutes are gathered on the ground.",
+   "v": {
+    "t": "map",
+    "phase": "circle"
+   }
+  },
+  {
+   "say": "The FBI collects ten thousand unmarked twenty-dollar bills from Seattle First National Bank.",
+   "cap": "The FBI collects 10,000 unmarked $20 bills from Seattle First National Bank.",
+   "v": {
+    "t": "money",
+    "caption": "10,000 × $20 · SEATTLE FIRST NATIONAL BANK"
+   }
+  },
+  {
+   "say": "About nineteen pounds of cash.",
+   "cap": "About 19 pounds of cash.",
+   "v": {
+    "t": "money",
+    "value": 19,
+    "prefix": "",
+    "suffix": " LB",
+    "caption": "OF CASH · ABOUT 8.6 KG"
+   }
+  },
+  {
+   "say": "And before handing it over, agents do something Cooper didn't ask for, and wouldn't have liked.",
+   "v": {
+    "t": "big",
+    "text": "BUT FIRST...",
+    "bg": {
+     "t": "bills"
+    }
+   }
+  },
+  {
+   "say": "They photograph every single serial number on microfilm.",
+   "v": {
+    "t": "camera",
+    "text": "EVERY BILL PHOTOGRAPHED"
+   }
+  },
+  {
+   "say": "If even one of those bills is ever spent, they'll know.",
+   "v": {
+    "t": "serials",
+    "highlight": true
+   },
+   "pause": 0.8
+  },
+  {
+   "say": "The parachutes come from a local skydiving school and a local pilot.",
+   "v": {
+    "t": "chutes"
+   }
+  },
+  {
+   "say": "But in the rush, one of the reserve chutes delivered to the plane is a training dummy. Its canopy was sewn shut, for classroom demonstrations.",
+   "v": {
+    "t": "chutes",
+    "dummy": true
+   }
+  },
+  {
+   "say": "It would never open.",
+   "v": {
+    "t": "fall"
+   },
+   "sfx": "thud",
+   "pause": 0.8
+  },
+  {
+   "say": "Remember that parachute. It matters later.",
+   "v": {
+    "t": "chutes",
+    "dummy": true
+   },
+   "loop": true
+  },
+  {
+   "say": "At five twenty-four, the crew gets word. The parachutes have arrived. The money is ready.",
+   "cap": "At 5:24 PM, the crew gets word. The parachutes have arrived. The money is ready.",
+   "v": [
+    {
+     "t": "clock",
+     "time": "5:24 PM",
+     "label": "WORD REACHES THE CREW"
+    },
+    {
+     "t": "chutes"
+    },
+    {
+     "t": "bills",
+     "bag": true
+    }
+   ]
+  },
+  {
+   "say": "Cooper tells them to land.",
+   "v": {
+    "t": "map",
+    "phase": "seattle"
+   },
+   "pause": 1.0
+  },
+  {
+   "chapter": 3,
+   "title": "The Exchange",
+   "music": "Dark Times"
+  },
+  {
+   "say": "At five forty-six, Flight three-oh-five touches down at Seattle Tacoma airport.",
+   "cap": "At 5:46 PM, Flight 305 touches down at Seattle–Tacoma airport.",
+   "v": {
+    "t": "clock",
+    "time": "5:46 PM",
+    "label": "LANDS AT SEA-TAC"
+   }
+  },
+  {
+   "say": "Cooper orders the plane parked on a remote, partly lit stretch of runway, far from the terminal.",
+   "v": {
+    "t": "plane",
+    "mode": "night"
+   }
+  },
+  {
+   "say": "And he tells the crew to close the window shades, so no sniper can see in.",
+   "v": {
+    "t": "cabin",
+    "mode": "seat",
+    "dark": 1,
+    "over": "WINDOW SHADES DOWN · NO SNIPER CAN SEE IN"
+   }
+  },
+  {
+   "say": "An airline employee walks out alone, carrying a heavy bank bag full of cash.",
+   "v": {
+    "t": "bills",
+    "bag": true
+   }
+  },
+  {
+   "say": "Flight attendant Tina Mucklow goes down the rear stairs, takes the bag, and carries it back up to Cooper.",
+   "v": {
+    "t": "plane",
+    "mode": "stairs"
+   }
+  },
+  {
+   "say": "Then she makes a second trip, for the four parachutes.",
+   "v": {
+    "t": "chutes"
+   }
+  },
+  {
+   "say": "With the ransom in his hands, Cooper keeps his word. All thirty-six passengers walk off the plane, unharmed.",
+   "cap": "With the ransom in his hands, Cooper keeps his word. All 36 passengers walk off the plane, unharmed.",
+   "v": [
+    {
+     "t": "people",
+     "mode": "stairs",
+     "caption": "COOPER KEEPS HIS WORD"
+    },
+    {
+     "t": "people",
+     "mode": "stairs",
+     "value": 36,
+     "caption": "PASSENGERS RELEASED UNHARMED"
+    }
+   ]
+  },
+  {
+   "say": "Two of the flight attendants are released too. But Cooper wants Tina Mucklow to stay.",
+   "v": [
+    {
+     "t": "people",
+     "n": 3,
+     "skirt": [
+      0,
+      1,
+      2
+     ],
+     "labels": [
+      "FLIGHT ATTENDANT",
+      "FLIGHT ATTENDANT",
+      "TINA MUCKLOW"
+     ],
+     "hi": -1,
+     "caption": "TWO ARE RELEASED"
+    },
+    {
+     "t": "big",
+     "text": "\"STAY.\"",
+     "sub": "COOPER TO TINA MUCKLOW",
+     "bg": {
+      "t": "cabin",
+      "mode": "seat"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So does the cockpit crew. Captain Scott, First Officer Bill Rataczak, and Flight Engineer Harold Anderson.",
+   "v": [
+    {
+     "t": "cockpit",
+     "night": true
+    },
+    {
+     "t": "people",
+     "n": 5,
+     "hi": 0,
+     "skirt": [
+      1
+     ],
+     "labels": [
+      "COOPER",
+      "MUCKLOW",
+      "CAPT. SCOTT",
+      "F/O RATACZAK",
+      "F/E ANDERSON"
+     ],
+     "caption": "STILL ON BOARD"
+    }
+   ]
+  },
+  {
+   "say": "While the fuel trucks work, Cooper gives the pilots their flight plan. And it is very, very specific.",
+   "v": [
+    {
+     "t": "cockpit",
+     "night": true,
+     "over": "FUEL TRUCKS AT WORK"
+    },
+    {
+     "t": "big",
+     "text": "THE FLIGHT PLAN",
+     "bg": {
+      "t": "cockpit",
+      "night": true
+     }
+    }
+   ],
+   "loop": true
+  },
+  {
+   "say": "Fly south toward Mexico City.",
+   "v": {
+    "t": "map",
+    "phase": "mexico"
+   }
+  },
+  {
+   "say": "Stay below ten thousand feet.",
+   "cap": "Stay below 10,000 feet.",
+   "v": {
+    "t": "gauge",
+    "kind": "alt"
+   }
+  },
+  {
+   "say": "Fly as slowly as possible without stalling.",
+   "v": {
+    "t": "gauge",
+    "kind": "speed"
+   }
+  },
+  {
+   "say": "Landing gear down. Wing flaps set to fifteen degrees. Cabin unpressurized.",
+   "cap": "Landing gear down. Wing flaps set to 15°. Cabin unpressurized.",
+   "v": {
+    "t": "list",
+    "title": "COOPER'S FLIGHT SETTINGS",
+    "items": [
+     "BELOW 10,000 FEET",
+     "SLOWEST SAFE SPEED",
+     "LANDING GEAR DOWN",
+     "FLAPS AT 15°",
+     "CABIN UNPRESSURIZED"
+    ]
+   }
+  },
+  {
+   "say": "Those aren't the demands of a man who's never been near an airplane.",
+   "v": {
+    "t": "big",
+    "text": "HE KNEW",
+    "text2": "AIRPLANES.",
+    "bg": {
+     "t": "plane",
+     "mode": "settings"
+    }
+   }
+  },
+  {
+   "say": "Every one of those settings makes it possible to survive a jump.",
+   "v": {
+    "t": "plane",
+    "mode": "settings"
+   }
+  },
+  {
+   "say": "Then he makes one last demand. Take off with the rear door open, and the rear stairs lowered.",
+   "v": {
+    "t": "plane",
+    "mode": "stairs"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The Boeing seven twenty-seven had something almost no other airliner had: a staircase that folded down from under the tail, and could be opened in flight.",
+   "cap": "The Boeing 727 had something almost no other airliner had: a staircase that folded down from under the tail, and could be opened in flight.",
+   "v": {
+    "t": "photo",
+    "img": "airstair",
+    "label": "THE AFT AIRSTAIR OF A BOEING 727",
+    "kb": [
+     1.0,
+     1.15,
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      -2
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The airline refuses to take off with the stairs down. It's too dangerous.",
+   "v": [
+    {
+     "t": "big",
+     "text": "REFUSED.",
+     "bg": {
+      "t": "plane",
+      "mode": "stairs"
+     }
+    },
+    {
+     "t": "big",
+     "text": "TOO DANGEROUS.",
+     "bg": {
+      "t": "plane",
+      "mode": "stairs"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Cooper agrees to lower them himself, once they're in the air.",
+   "v": {
+    "t": "plane",
+    "mode": "stairs"
+   },
+   "pause": 1.1
+  },
+  {
+   "chapter": 4,
+   "title": "8:13 P.M.",
+   "music": "Ossuary 6 - Air"
+  },
+  {
+   "say": "At about seven forty, Flight three-oh-five takes off again, into a dark, wet night.",
+   "cap": "At about 7:40 PM, Flight 305 takes off again, into a dark, wet night.",
+   "v": {
+    "t": "clock",
+    "time": "7:40 PM",
+    "label": "TAKEOFF FROM SEATTLE · BOUND FOR RENO TO REFUEL"
+   },
+   "amb": "rain"
+  },
+  {
+   "say": "On board, five people. Cooper, Mucklow, and the three pilots.",
+   "v": {
+    "t": "people",
+    "n": 5,
+    "hi": 0,
+    "skirt": [
+     1
+    ],
+    "labels": [
+     "COOPER",
+     "MUCKLOW",
+     "CAPT. SCOTT",
+     "F/O RATACZAK",
+     "F/E ANDERSON"
+    ],
+    "caption": "5 PEOPLE ON BOARD"
+   }
+  },
+  {
+   "say": "Somewhere behind them, out of sight, two Air Force F one-oh-six fighter jets and a trainer jet follow in wide S-shaped curves.",
+   "cap": "Somewhere behind them, out of sight, two Air Force F-106 fighter jets and a trainer jet follow in wide S-shaped curves.",
+   "v": {
+    "t": "map",
+    "phase": "chase"
+   }
+  },
+  {
+   "say": "Cooper sends Mucklow to the cockpit and tells her to stay there.",
+   "v": {
+    "t": "seat",
+    "empty": true
+   }
+  },
+  {
+   "say": "The last time she sees him, he's tying something around his waist. The money bag.",
+   "v": {
+    "t": "big",
+    "text": "THE LAST",
+    "text2": "TIME SHE SAW HIM",
+    "bg": {
+     "t": "jump"
+    }
+   }
+  },
+  {
+   "say": "Now he is completely alone in the back of the plane.",
+   "v": {
+    "t": "plane",
+    "mode": "alone"
+   },
+   "pause": 0.8
+  },
+  {
+   "say": "At about eight o'clock, a red light flashes on the cockpit panel. The rear staircase has been opened.",
+   "cap": "At about 8:00 PM, a red light flashes on the cockpit panel. The rear staircase has been opened.",
+   "v": {
+    "t": "clock",
+    "time": "8:00 PM",
+    "label": "AFT STAIR WARNING LIGHT"
+   },
+   "sfx": "alarm"
+  },
+  {
+   "say": "The crew asks over the intercom if he needs help. He says no.",
+   "v": {
+    "t": "big",
+    "text": "\"NO.\"",
+    "sub": "COOPER'S LAST KNOWN WORD",
+    "bg": {
+     "t": "jump"
+    }
+   }
+  },
+  {
+   "say": "Cold air roars through the cabin. The pilots feel their ears pop.",
+   "v": {
+    "t": "plane",
+    "mode": "stairs"
+   },
+   "amb": "wind"
+  },
+  {
+   "say": "Then, at thirteen minutes past eight, the tail of the plane suddenly jolts upward.",
+   "cap": "Then, at 8:13 PM, the tail of the plane suddenly jolts upward.",
+   "v": {
+    "t": "clock",
+    "time": "8:13 PM",
+    "label": "THE TAIL JOLTS UPWARD"
+   },
+   "sfx": "boom",
+   "pause": 1.0
+  },
+  {
+   "say": "The pilots level it out. And keep flying.",
+   "v": {
+    "t": "plane",
+    "mode": "level"
+   }
+  },
+  {
+   "say": "Most investigators believe that was the moment. Cooper's weight leaving the end of the stairs.",
+   "v": {
+    "t": "jump"
+   },
+   "pause": 1.2
+  },
+  {
+   "say": "But nobody on board knows for sure. Nobody goes back to check.",
+   "v": {
+    "t": "big",
+    "text": "NOBODY",
+    "text2": "WENT BACK.",
+    "bg": {
+     "t": "jump"
+    }
+   }
+  },
+  {
+   "say": "At eleven-oh-two, Flight three-oh-five lands in Reno, Nevada, with the rear stairs still hanging open.",
+   "cap": "At 11:02 PM, Flight 305 lands in Reno, Nevada, with the rear stairs still hanging open.",
+   "v": {
+    "t": "map",
+    "phase": "reno"
+   }
+  },
+  {
+   "say": "Police surround the plane. Mucklow calls out to Cooper again and again. No answer.",
+   "v": {
+    "t": "clock",
+    "time": "11:02 PM",
+    "label": "LANDS IN RENO · NO ANSWER FROM THE CABIN"
+   }
+  },
+  {
+   "say": "When agents finally board, the cabin is empty.",
+   "v": {
+    "t": "seat",
+    "empty": true,
+    "stamp": "EMPTY"
+   },
+   "sfx": "thud"
+  },
+  {
+   "say": "Cooper is gone. The money is gone. And two of the four parachutes are gone.",
+   "v": {
+    "t": "list",
+    "title": "MISSING FROM THE PLANE",
+    "items": [
+     "DAN COOPER",
+     "$200,000",
+     "2 OF THE 4 PARACHUTES"
+    ],
+    "bg": {
+     "t": "jump"
+    }
+   }
+  },
+  {
+   "say": "Including the dummy, the one that was sewn shut.",
+   "v": {
+    "t": "chutes",
+    "dummy": true,
+    "taken": true
+   },
+   "pause": 0.8
+  },
+  {
+   "say": "Here's what he left behind.",
+   "v": {
+    "t": "big",
+    "text": "WHAT HE",
+    "text2": "LEFT BEHIND",
+    "bg": {
+     "t": "jump"
+    }
+   }
+  },
+  {
+   "say": "One main parachute, untouched. One opened reserve chute, with some of its cords cut.",
+   "v": {
+    "t": "chutes",
+    "taken": true
+   }
+  },
+  {
+   "say": "Eight cigarette butts in the armrest ashtray.",
+   "v": {
+    "t": "ashtray"
+   }
+  },
+  {
+   "say": "Sixty-six unidentified fingerprints, scattered around the plane.",
+   "cap": "66 unidentified fingerprints, scattered around the plane.",
+   "v": {
+    "t": "prints"
+   }
+  },
+  {
+   "say": "And on seat eighteen E, a thin black clip-on tie, with a gold tie clip.",
+   "cap": "And on seat 18-E, a thin black clip-on tie, with a gold tie clip.",
+   "v": {
+    "t": "tie"
+   }
+  },
+  {
+   "say": "That tie would sit in an evidence box for decades. And then, under a microscope, it would start to talk.",
+   "cap": "That tie would sit in an evidence box for decades. And then, under a microscope, it would start to talk.",
+   "v": {
+    "t": "tie",
+    "zoom": true
+   },
+   "loop": true,
+   "pause": 1.1
+  },
+  {
+   "chapter": 5,
+   "title": "The Hunt",
+   "music": "Ghost Story"
+  },
+  {
+   "say": "The next morning, an FBI artist sits down with the flight attendants and draws the face that would become famous.",
+   "v": {
+    "t": "evidence",
+    "img": "sketchA",
+    "tag": "COMPOSITE A · DRAWN NOVEMBER 25, 1971"
+   }
+  },
+  {
+   "say": "The FBI names the case NORJAK, short for Northwest Hijacking.",
+   "v": {
+    "t": "big",
+    "text": "NORJAK",
+    "sub": "NORTHWEST HIJACKING · FBI CASE NAME",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "And then, almost immediately, the press gets his name wrong.",
+   "v": {
+    "t": "big",
+    "text": "DAN COOPER",
+    "strike": true,
+    "text2": "D.B. COOPER",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "Agents had briefly questioned a Portland man with the initials D.B. He had nothing to do with it. But in a rushed news report, Dan Cooper became D.B. Cooper.",
+   "cap": "Agents had briefly questioned a Portland man with the initials D.B. He had nothing to do with it. But in a rushed news report, Dan Cooper became \"D.B. Cooper\".",
+   "v": {
+    "t": "matchcut",
+    "word": "D.B. COOPER",
+    "big": "\"D.B. COOPER\"",
+    "sub": "A PRESS MISTAKE THAT STUCK FOREVER"
+   }
+  },
+  {
+   "say": "The FBI calls that name a myth. It stuck anyway.",
+   "v": {
+    "t": "evidence",
+    "img": "poster",
+    "tag": "FBI WANTED BULLETIN"
+   }
+  },
+  {
+   "say": "The search that follows is one of the biggest in the FBI's history.",
+   "v": {
+    "t": "photo",
+    "img": "sthelens",
+    "label": "SOUTHWEST WASHINGTON · USGS",
+    "kb": [
+     1.1,
+     1.25,
+     [
+      -3,
+      0
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Even an SR-71 Blackbird spy plane is sent to photograph the flight path. Five flights. Bad weather ruins the pictures.",
+   "cap": "Even an SR-71 Blackbird spy plane is sent to photograph the flight path. 5 flights. Bad weather ruins the pictures.",
+   "v": {
+    "t": "photo",
+    "img": "sr71",
+    "label": "LOCKHEED SR-71 BLACKBIRD · USAF",
+    "kb": [
+     1.0,
+     1.15,
+     [
+      2,
+      0
+     ],
+     [
+      -2,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Agents push a two-hundred-pound sled off the stairs of the same type of plane in flight.",
+   "cap": "Agents push a 200-pound sled off the stairs of the same type of plane in flight.",
+   "v": {
+    "t": "plane",
+    "mode": "sled"
+   }
+  },
+  {
+   "say": "The tail jolts upward, exactly like it did at eight thirteen. That's how they pinned down the moment he jumped.",
+   "cap": "The tail jolts upward, exactly like it did at 8:13. That's how they pinned down the moment he jumped.",
+   "v": {
+    "t": "clock",
+    "time": "8:13 PM",
+    "label": "CONFIRMED BY THE SLED TEST"
+   }
+  },
+  {
+   "say": "They map the likely drop zone, in the woods north of Portland, near Lake Merwin and the Lewis River.",
+   "v": {
+    "t": "map",
+    "phase": "jumpzone"
+   }
+  },
+  {
+   "say": "In the spring of nineteen seventy-two, around two hundred soldiers from Fort Lewis comb the forests on foot.",
+   "cap": "In the spring of 1972, around 200 soldiers from Fort Lewis comb the forests on foot.",
+   "v": {
+    "t": "search",
+    "value": 200,
+    "caption": "SOLDIERS FROM FORT LEWIS"
+   }
+  },
+  {
+   "say": "A submarine searches the depths of Lake Merwin.",
+   "v": {
+    "t": "map",
+    "phase": "jumpzone",
+    "pin": "LAKE MERWIN"
+   }
+  },
+  {
+   "say": "They find nothing. No parachute. No body. No money.",
+   "v": {
+    "t": "list",
+    "title": "SEARCH RESULTS, 1972",
+    "items": [
+     "NO PARACHUTE",
+     "NO BODY",
+     "NO MONEY"
+    ],
+    "bg": {
+     "t": "search"
+    }
+   },
+   "sfx": "thud"
+  },
+  {
+   "say": "Meanwhile, Cooper becomes a folk hero. And within months, there are copycats.",
+   "v": {
+    "t": "big",
+    "text": "COPYCATS",
+    "bg": {
+     "t": "search"
+    }
+   }
+  },
+  {
+   "say": "Less than five months later, a man named Richard McCoy hijacks a United flight, demands half a million dollars and four parachutes, and jumps over Utah.",
+   "v": {
+    "t": "suspect",
+    "name": "RICHARD McCOY",
+    "note": "APRIL 1972 · UNITED FLIGHT 855"
+   }
+  },
+  {
+   "say": "He's caught within days. For a while, many believe he's Cooper.",
+   "v": {
+    "t": "suspect",
+    "name": "RICHARD McCOY",
+    "note": "CAUGHT WITHIN DAYS"
+   }
+  },
+  {
+   "say": "But the FBI rules him out. He doesn't match the descriptions from the crew who sat with Cooper for hours.",
+   "v": {
+    "t": "suspect",
+    "name": "RICHARD McCOY",
+    "note": "DIDN'T MATCH WITNESS DESCRIPTIONS",
+    "stamp": "RULED OUT"
+   }
+  },
+  {
+   "say": "By the fifth anniversary, the FBI has looked at more than eight hundred suspects, and eliminated all but about two dozen.",
+   "cap": "By the fifth anniversary, the FBI has looked at more than 800 suspects, and eliminated all but about two dozen.",
+   "v": {
+    "t": "suspectgrid",
+    "n": 800,
+    "left": 24
+   }
+  },
+  {
+   "say": "The trail goes cold. For years, there is nothing.",
+   "v": {
+    "t": "big",
+    "text": "THE TRAIL",
+    "text2": "GOES COLD.",
+    "bg": {
+     "t": "search"
+    }
+   },
+   "pause": 0.8
+  },
+  {
+   "say": "Then, in nineteen seventy-eight, a deer hunter in the woods north of Lake Merwin finds something strange.",
+   "cap": "Then, in 1978, a deer hunter in the woods north of Lake Merwin finds something strange.",
+   "v": {
+    "t": "map",
+    "phase": "jumpzone",
+    "pin": "1978 FIND"
+   }
+  },
+  {
+   "say": "A small metal sign, from a Boeing seven twenty-seven. The instruction placard for lowering the rear stairs.",
+   "cap": "A small metal sign, from a Boeing 727. The instruction placard for lowering the rear stairs.",
+   "v": {
+    "t": "placard"
+   }
+  },
+  {
+   "say": "Right under the flight path. But still no Cooper.",
+   "v": {
+    "t": "map",
+    "phase": "jumpzone",
+    "pin": "PLACARD"
+   },
+   "loop": true
+  },
+  {
+   "say": "And the next clue would come from somewhere nobody was looking at all.",
+   "v": {
+    "t": "big",
+    "text": "THE NEXT CLUE",
+    "bg": {
+     "t": "search"
+    }
+   },
+   "pause": 1.1
+  },
+  {
+   "chapter": 6,
+   "title": "The Money in the Sand",
+   "music": "Lightless Dawn"
+  },
+  {
+   "say": "February tenth, nineteen eighty. A family is having a picnic on a sandy beach called Tina Bar, on the Washington side of the Columbia River.",
+   "cap": "February 10, 1980. A family is having a picnic on a sandy beach called Tina Bar, on the Washington side of the Columbia River.",
+   "v": {
+    "t": "photo",
+    "img": "river555400",
+    "label": "COLUMBIA RIVER SANDBARS, 1973 · NARA",
+    "kb": [
+     1.0,
+     1.18,
+     [
+      0,
+      0
+     ],
+     [
+      -3,
+      2
+     ]
+    ]
+   },
+   "amb": "river"
+  },
+  {
+   "say": "Eight-year-old Brian Ingram is raking the sand to make a spot for a campfire.",
+   "v": {
+    "t": "map",
+    "phase": "tinabar"
+   }
+  },
+  {
+   "say": "His hand hits something buried just under the surface.",
+   "v": {
+    "t": "photo",
+    "img": "river555399",
+    "label": "SAND ON THE COLUMBIA RIVER, 1973 · NARA",
+    "kb": [
+     1.05,
+     1.3,
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      -2
+     ]
+    ],
+    "title": "SOMETHING IN THE SAND"
+   },
+   "sfx": "thud"
+  },
+  {
+   "say": "Three bundles of twenty-dollar bills. Rotting, falling apart, still held together by rubber bands.",
+   "v": {
+    "t": "evidence",
+    "img": "money",
+    "tag": "THE TINA BAR MONEY · FBI"
+   }
+  },
+  {
+   "say": "The FBI checks the serial numbers against the microfilm from nineteen seventy-one.",
+   "cap": "The FBI checks the serial numbers against the microfilm from 1971.",
+   "v": {
+    "t": "serials",
+    "highlight": true
+   }
+  },
+  {
+   "say": "They match. It's Cooper's ransom.",
+   "v": {
+    "t": "evidence",
+    "img": "money",
+    "tag": "SERIAL NUMBERS MATCH",
+    "stamp": "MATCH",
+    "focus": [
+     0.32,
+     0.24,
+     0.09
+    ]
+   },
+   "sfx": "thud"
+  },
+  {
+   "say": "Five thousand eight hundred dollars, out of two hundred thousand.",
+   "cap": "$5,800, out of $200,000.",
+   "v": {
+    "t": "money",
+    "value": 5800,
+    "caption": "OUT OF $200,000 · THE ONLY RANSOM EVER FOUND"
+   }
+  },
+  {
+   "say": "It's the only piece of the money that has ever been found. And instead of solving the case, it made it stranger.",
+   "v": {
+    "t": "big",
+    "text": "IT MADE IT",
+    "text2": "STRANGER.",
+    "bg": {
+     "t": "photo",
+     "img": "river555400",
+     "label": "COLUMBIA RIVER, 1973 · NARA"
+    }
+   }
+  },
+  {
+   "say": "Tina Bar is miles away from the drop zone. Upstream rivers don't easily carry bundles of cash to that spot.",
+   "v": {
+    "t": "map",
+    "phase": "tinabar",
+    "zone": true
+   }
+  },
+  {
+   "say": "The bundles were still wrapped in their rubber bands, as if they'd arrived together.",
+   "v": {
+    "t": "evidence",
+    "img": "money",
+    "tag": "STILL IN RUBBER BANDS",
+    "focus": [
+     0.88,
+     0.45,
+     0.1
+    ]
+   }
+  },
+  {
+   "say": "Some scientists think they arrived after the Army Corps of Engineers dredged the river in nineteen seventy-four.",
+   "cap": "Some scientists think they arrived after the Army Corps of Engineers dredged the river in 1974.",
+   "v": {
+    "t": "big",
+    "text": "THEORY 1",
+    "sub": "DEPOSITED BY RIVER DREDGING, 1974",
+    "bg": {
+     "t": "photo",
+     "img": "river555400",
+     "label": "COLUMBIA RIVER, 1973 · NARA"
+    }
+   }
+  },
+  {
+   "say": "A twenty-twenty study found only tiny spring-blooming algae on the bills, suggesting the money went into the water months after the hijacking, not on the night of the jump.",
+   "cap": "A 2020 study found only tiny spring-blooming algae on the bills, suggesting the money went into the water months after the hijacking, not on the night of the jump.",
+   "v": {
+    "t": "big",
+    "text": "THEORY 2",
+    "sub": "IN THE WATER MONTHS AFTER THE JUMP",
+    "bg": {
+     "t": "photo",
+     "img": "river555400",
+     "label": "COLUMBIA RIVER, 1973 · NARA"
+    }
+   }
+  },
+  {
+   "say": "If that's true, someone, or something, moved that money. Months after Cooper disappeared.",
+   "v": {
+    "t": "big",
+    "text": "WHO MOVED",
+    "text2": "THE MONEY?",
+    "bg": {
+     "t": "photo",
+     "img": "river555400",
+     "label": "COLUMBIA RIVER, 1973 · NARA"
+    }
+   },
+   "pause": 1.1,
+   "loop": true
+  },
+  {
+   "chapter": 7,
+   "title": "The Tie",
+   "music": "Long Note Four"
+  },
+  {
+   "say": "For decades, the clip-on tie from seat eighteen E sat in storage.",
+   "cap": "For decades, the clip-on tie from seat 18-E sat in storage.",
+   "v": {
+    "t": "tie"
+   }
+  },
+  {
+   "say": "It was a cheap tie, sold at JC Penney, and discontinued in nineteen sixty-eight.",
+   "cap": "It was a cheap tie, sold at J.C. Penney, and discontinued in 1968.",
+   "v": {
+    "t": "list",
+    "title": "THE TIE",
+    "items": [
+     "CLIP-ON, THIN, BLACK",
+     "SOLD AT J.C. PENNEY",
+     "DISCONTINUED IN 1968",
+     "GOLD TIE CLIP, MOTHER-OF-PEARL"
+    ],
+    "bg": {
+     "t": "tie"
+    }
+   }
+  },
+  {
+   "say": "In two thousand seven, the FBI got a partial DNA profile from it. But they couldn't prove it came from Cooper.",
+   "cap": "In 2007, the FBI got a partial DNA profile from it. But they couldn't prove it came from Cooper.",
+   "v": {
+    "t": "big",
+    "text": "PARTIAL DNA",
+    "sub": "NO CONFIRMED LINK TO COOPER",
+    "bg": {
+     "t": "tie"
+    }
+   }
+  },
+  {
+   "say": "Then a team of citizen scientists, led by paleontologist Tom Kaye, put the tie under an electron microscope.",
+   "v": {
+    "t": "tie",
+    "zoom": true
+   }
+  },
+  {
+   "say": "They found pollen spores. Tiny metal particles. And titanium. Pure, unalloyed titanium.",
+   "v": {
+    "t": "particles"
+   }
+  },
+  {
+   "say": "In nineteen seventy-one, pure titanium was rare. It was used in places like aerospace and chemical plants.",
+   "cap": "In 1971, pure titanium was rare. It was used in places like aerospace and chemical plants.",
+   "v": {
+    "t": "particles",
+    "label": true
+   }
+  },
+  {
+   "say": "A later analysis of about a hundred and eighty thousand particles found titanium, gold, palladium and more.",
+   "cap": "A later analysis of about 180,000 particles found titanium, gold, palladium and more.",
+   "v": {
+    "t": "num",
+    "value": 180000,
+    "caption": "PARTICLES ANALYSED FROM THE TIE",
+    "bg": {
+     "t": "tie"
+    }
+   }
+  },
+  {
+   "say": "The researchers believe the man who wore that tie may have worked in aviation, aerospace, or metals manufacturing.",
+   "v": {
+    "t": "big",
+    "text": "AN AEROSPACE",
+    "text2": "WORKER?",
+    "bg": {
+     "t": "tie"
+    }
+   }
+  },
+  {
+   "say": "Which would fit the man who knew exactly how to set up a seven twenty-seven for a jump.",
+   "cap": "Which would fit the man who knew exactly how to set up a 727 for a jump.",
+   "v": {
+    "t": "plane",
+    "mode": "settings"
+   },
+   "pause": 1.0,
+   "loop": true
+  },
+  {
+   "say": "But it still doesn't answer the biggest question of all.",
+   "v": {
+    "t": "big",
+    "text": "DID HE",
+    "text2": "SURVIVE?",
+    "bg": {
+     "t": "tie"
+    }
+   },
+   "pause": 1.1
+  },
+  {
+   "chapter": 8,
+   "title": "Did He Survive?",
+   "music": "Darkling"
+  },
+  {
+   "say": "Think about where he jumped.",
+   "v": {
+    "t": "jump"
+   },
+   "amb": "wind"
+  },
+  {
+   "say": "At night. In a cold November rain. Into thick forest, in a business suit and dress shoes.",
+   "v": {
+    "t": "list",
+    "title": "THE JUMP",
+    "items": [
+     "NIGHT",
+     "COLD NOVEMBER RAIN",
+     "THICK FOREST BELOW",
+     "BUSINESS SUIT AND DRESS SHOES"
+    ],
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "The parachutes he was given couldn't be steered.",
+   "v": {
+    "t": "chutes",
+    "taken": true
+   }
+  },
+  {
+   "say": "And he picked up the dummy reserve, the one that would never open, without noticing.",
+   "v": {
+    "t": "chutes",
+    "dummy": true,
+    "taken": true
+   }
+  },
+  {
+   "say": "The FBI's conclusion: he probably wasn't an experienced skydiver, and he probably didn't survive.",
+   "v": {
+    "t": "big",
+    "text": "PROBABLY",
+    "text2": "DIDN'T SURVIVE.",
+    "sub": "THE FBI'S VIEW",
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "But the agents who worked the case never agreed.",
+   "v": {
+    "t": "big",
+    "text": "THE AGENTS",
+    "text2": "DISAGREED.",
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "One believed he made it out alive. Another was sure he drowned in Lake Merwin.",
+   "v": {
+    "t": "list",
+    "title": "WHAT THE INVESTIGATORS BELIEVED",
+    "items": [
+     "HE SURVIVED",
+     "HE DROWNED IN LAKE MERWIN",
+     "HE DIED IN THE FOREST"
+    ],
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "And if he died that night, why was no body ever found? No parachute? No briefcase?",
+   "v": {
+    "t": "list",
+    "title": "NEVER FOUND",
+    "items": [
+     "NO BODY",
+     "NO PARACHUTE",
+     "NO BRIEFCASE",
+     "$194,200 OF THE RANSOM"
+    ],
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "And if he survived, why didn't a single one of those ten thousand serial numbers ever show up again? In over fifty years?",
+   "cap": "And if he survived, why didn't a single one of those 10,000 serial numbers ever show up again? In over 50 years?",
+   "v": {
+    "t": "serials",
+    "highlight": true
+   },
+   "pause": 1.0
+  },
+  {
+   "say": "On July eighth, twenty sixteen, the FBI suspended its active investigation.",
+   "cap": "On July 8, 2016, the FBI suspended its active investigation.",
+   "v": {
+    "t": "evidence",
+    "img": "sketchA",
+    "tag": "UNSUB · NORJAK",
+    "stamp": "SUSPENDED · 2016"
+   },
+   "sfx": "thud"
+  },
+  {
+   "say": "The case file runs to sixty-six volumes.",
+   "cap": "The case file runs to 66 volumes.",
+   "v": {
+    "t": "num",
+    "value": 66,
+    "caption": "VOLUMES IN THE CASE FILE",
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "Today, it remains the only unsolved hijacking in the history of American commercial aviation.",
+   "v": {
+    "t": "big",
+    "text": "STILL",
+    "text2": "UNSOLVED.",
+    "bg": {
+     "t": "fall",
+     "text": " "
+    }
+   }
+  },
+  {
+   "say": "A quiet man in seat eighteen E. Two hundred thousand dollars. One jump into the dark.",
+   "cap": "A quiet man in seat 18-E. $200,000. One jump into the dark.",
+   "v": {
+    "t": "seat",
+    "empty": true
+   }
+  },
+  {
+   "say": "So who was Dan Cooper?",
+   "v": {
+    "t": "evidence",
+    "img": "sketchB",
+    "tag": "FBI COMPOSITE B"
+   },
+   "pause": 1.0
+  },
+  {
+   "say": "Tell us what you think happened in the comments. And if you want more cases like this, subscribe to The Fileroom.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ]
+}

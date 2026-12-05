@@ -1,0 +1,13 @@
+{"voice":"am_michael","beats":[
+{"say":"In nineteen seventy-one, a man hijacked a passenger jet, collected two hundred thousand dollars, and jumped out into the night.","cap":"In 1971, a man hijacked a passenger jet, collected $200,000, and jumped out into the night.","v":{"t":"jump"}},
+{"say":"He was never seen again.","v":{"t":"evidence","img":"sketchA","tag":"FBI COMPOSITE, 1971","stamp":"NEVER FOUND"},"pause":0.3},
+{"say":"He bought his ticket in cash, under the name Dan Cooper.","v":{"t":"evidence","img":"ticket","tag":"THE TICKET · FBI","rot":1.5}},
+{"say":"Then he handed a flight attendant a note. I have a bomb.","v":{"t":"note","highlight":true},"sfx":"thud"},
+{"say":"He demanded two hundred thousand dollars, and four parachutes.","cap":"He demanded $200,000, and four parachutes.","v":{"t":"num","value":200000,"prefix":"$","caption":"AND 4 PARACHUTES"}},
+{"say":"And he told the pilots exactly how to fly. Low. Slow. Landing gear down.","v":{"t":"plane","mode":"settings"}},
+{"say":"Somewhere over Washington, he lowered the rear stairs, and jumped.","v":{"t":"clock","time":"8:13 PM","label":"THE TAIL JOLTS UPWARD"},"sfx":"boom"},
+{"say":"The FBI hunted him for forty-five years.","cap":"The FBI hunted him for 45 years.","v":{"t":"num","value":45,"suffix":" YEARS","caption":"OF FBI INVESTIGATION"}},
+{"say":"Eight years later, a boy found some of the cash, buried in a riverbank.","v":{"t":"evidence","img":"money","tag":"RANSOM BILLS FOUND, 1980 · FBI"}},
+{"say":"The rest has never been found.","v":{"t":"big","text":"$194,200","text2":"STILL MISSING"},"pause":0.6},
+{"say":"So who was Dan Cooper? The full story is on our channel.","v":{"t":"evidence","img":"sketchB","tag":"FBI COMPOSITE B","stamp":"UNSOLVED"}}
+]}
