@@ -1,7 +1,7 @@
-mode=post channel=us at 2026-12-04T21:17:54Z
+mode=post channel=us at 2026-12-05T02:20:28Z
 Channel: The Boring Rich Club (us)
-== 2026-12-04-1500-index-funds: live on time (YouTube scheduled publish worked)
+== 2026-12-04-1900-short-index-funds: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-04-1500-index-funds: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 5, videos 15, views 3233
+2026-12-04-1900-short-index-funds: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 16, views 3233
 Analytics saved to status/analytics-us.json: 12 videos with data
