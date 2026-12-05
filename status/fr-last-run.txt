@@ -1,12 +1,13 @@
-mode=post channel=fr at 2026-12-05T18:16:53Z
+mode=post channel=fr at 2026-12-05T18:34:48Z
 Channel: The Fileroom (fr)
-== 2026-12-08-2030-gardner-heist: uploading now, YouTube will publish it at 2026-12-08T20:30:00+05:30
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist/part00
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist/part01
-   youtube: OK https://youtube.com/watch?v=ubgjny7Bvyo
+== 2026-12-08-2030-gardner-heist-v2: uploading now, YouTube will publish it at 2026-12-08T20:30:00+05:30
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist-v2/part00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-08-2030-gardner-heist-v2/part01
+   youtube: OK https://youtube.com/watch?v=Sx4e0YdhkX4
+== 2026-12-08-2030-gardner-heist: taken off the schedule, kept private (ubgjny7Bvyo)
 Channel profile is managed by hand in Studio; skipped
-2026-12-08-2030-gardner-heist: title/description/tags updated
-2026-12-08-2030-gardner-heist: English captions uploaded
-2026-12-08-2030-gardner-heist: added to playlist 'The Greatest Heists'
+2026-12-08-2030-gardner-heist-v2: title/description/tags updated
+2026-12-08-2030-gardner-heist-v2: English captions uploaded
+2026-12-08-2030-gardner-heist-v2: added to playlist 'The Greatest Heists'
 Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 4, views 103
 Analytics saved to status/analytics-fr.json: 3 videos with data
