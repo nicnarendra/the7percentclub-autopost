@@ -1,19 +1,94 @@
 {
- "generated_at": "2026-12-02T18:47:19.245452+00:00",
+ "generated_at": "2026-12-05T16:41:36.950049+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-04",
-   "2026-12-02"
+   "2026-11-07",
+   "2026-12-05"
   ],
   "channel": {
-   "viewCount": "16",
+   "viewCount": "103",
    "subscriberCount": "0",
    "hiddenSubscriberCount": false,
    "videoCount": "3"
   },
-  "videos": [],
-  "traffic_sources": []
+  "videos": [
+   {
+    "video": "eud_W7ovaYo",
+    "views": 47,
+    "estimatedMinutesWatched": 326,
+    "averageViewDuration": 431,
+    "averageViewPercentage": 46.39,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   },
+   {
+    "video": "mgl6vX3Y-_k",
+    "views": 44,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 63.029999999999994,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "D.B. Cooper's parachute could never open #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-02T21:30:00+05:30"
+   },
+   {
+    "video": "dVfZ4Dfli1o",
+    "views": 4,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 8,
+    "averageViewPercentage": 15.879999999999999,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   }
+  ],
+  "traffic_sources": [
+   [
+    "SHORTS",
+    46
+   ],
+   [
+    "RELATED_VIDEO",
+    42
+   ],
+   [
+    "SUBSCRIBER",
+    2
+   ],
+   [
+    "YT_SEARCH",
+    2
+   ],
+   [
+    "NO_LINK_OTHER",
+    1
+   ],
+   [
+    "YT_CHANNEL",
+    1
+   ],
+   [
+    "PLAYLIST",
+    1
+   ]
+  ]
  },
  "meta": null,
  "queue": [
@@ -23,6 +98,26 @@
    "title": "D.B. Cooper's parachute could never open #shorts",
    "publish_at": "2026-12-02T21:30:00+05:30",
    "youtube_id": "mgl6vX3Y-_k",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-06-2030-alcatraz",
+   "format": "long",
+   "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+   "publish_at": "2026-12-06T20:30:00+05:30",
+   "youtube_id": "ZQb5edYnJIk",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "escapes"
+  },
+  {
+   "dir": "2026-12-06-2130-short-alcatraz-soap-heads",
+   "format": "short",
+   "title": "The fake heads that fooled Alcatraz #shorts",
+   "publish_at": "2026-12-06T21:30:00+05:30",
+   "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
