@@ -46,6 +46,15 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
     - Everyday Hindi over rare English jargon ("नकली भीड़" not "astroturfing", "group वालों के आदमी" not "operators", "post" not "claims"). Keep English only for words people really say (profit, SIP, loss, group, app, screenshot).
     - Don't speak long dates or fiddly numbers; put them on screen ("SEBI ने भी warning दी है" + "22 Oct 2026" as text).
     - Pace 1.05 (kabir_voice.py default). A Short may run up to ~57 s if clarity needs it.
+    - **Voice consistency (owner feedback 7 Dec 2026: "different voices in every video", "words not matching").**
+      Sarvam gives a slightly different take on every request, so each line is voiced 3 times
+      (lines.json `"takes": 3`, `"temperature": 0.4`, `"speaker": "kabir"`, `"pace": 1.05`; kabir_voice.py request writes these).
+      After the takes arrive, run `python studio/kabir_voice.py pick <work-dir> <slug>`: per line it keeps the take that is
+      clearest, closest to Kabir's reference pitch (110 Hz) and has no stutter, and it flags any caption number the voice did not say.
+      Never use a voice.wav that was not built by `pick`.
+    - **Captions = the exact words Kabir speaks.** If the voice says "48 sau crore se zyada", the caption says
+      "₹4,800 crore se zyada", never "₹4,843 crore". Precise figures (₹4,843.57 cr, 80.3%) go in the on-screen graphics only.
+      Fix every NUMBERS warning from `pick` before rendering.
     - After the voice arrives, run `python studio/kabir_voice.py check <work-dir> <slug>` and read every line's "heard" text. Rewrite any line flagged UNCLEAR or where a key word (Hindi or English) is garbled, delete voice-jobs/<slug>/voice.wav and timing.json, and request again before building scenes.
   - **Captions (`display.json`):** one entry per line of lines.json, the same sentence in **Roman Hinglish** with digits and ₹ ("₹5,000 ka monthly SIP, ₹50 lakh ban sakta hai."). tts.py takes caption words and timings from it, so `at(i, 'word')` cues use the Roman words.
   - **On-screen text and carousels:** Roman Hinglish only, **no Devanagari** ("GROWTH LATE DIKHTI HAI", "12% per year maan kar"). Render normally (no STUDIO_LANG), so the Caveat hand font is used.

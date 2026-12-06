@@ -2,706 +2,726 @@
 {
 "text": "Aaj",
 "start": 0.0,
-"end": 0.205
+"end": 0.27
 },
 {
 "text": "se",
-"start": 0.223,
-"end": 0.387
+"start": 0.294,
+"end": 0.51
 },
 {
 "text": "share",
-"start": 0.401,
-"end": 0.689
+"start": 0.528,
+"end": 0.906
 },
 {
 "text": "market",
-"start": 0.714,
-"end": 1.042
+"start": 0.939,
+"end": 1.371
 },
 {
 "text": "ka",
-"start": 1.071,
-"end": 1.235
+"start": 1.409,
+"end": 1.625
 },
 {
 "text": "closing",
-"start": 1.249,
-"end": 1.618
+"start": 1.644,
+"end": 2.13
 },
 {
 "text": "badal",
-"start": 1.651,
-"end": 1.938
+"start": 2.172,
+"end": 2.55
 },
 {
 "text": "gaya.",
-"start": 1.963,
-"end": 2.209
+"start": 2.583,
+"end": 2.907
 },
 {
 "text": "Aur",
-"start": 2.23,
-"end": 2.434
+"start": 2.936,
+"end": 3.133
 },
 {
 "text": "shayad",
-"start": 2.452,
-"end": 2.778
+"start": 3.151,
+"end": 3.467
 },
 {
 "text": "aapko",
-"start": 2.806,
-"end": 3.092
+"start": 3.495,
+"end": 3.772
 },
 {
 "text": "pata",
-"start": 3.117,
-"end": 3.361
+"start": 3.796,
+"end": 4.033
 },
 {
 "text": "bhi",
-"start": 3.382,
-"end": 3.586
+"start": 4.054,
+"end": 4.252
 },
 {
 "text": "nahi",
-"start": 3.604,
-"end": 3.849
+"start": 4.269,
+"end": 4.506
 },
 {
 "text": "chala.",
-"start": 3.87,
-"end": 4.155
+"start": 4.527,
+"end": 4.804
 },
 {
 "text": "Ab",
-"start": 4.4,
-"end": 4.676
+"start": 5.048,
+"end": 5.251
 },
 {
 "text": "F&O",
-"start": 4.7,
-"end": 4.976
+"start": 5.269,
+"end": 5.471
 },
 {
 "text": "wale",
-"start": 5.0,
-"end": 5.414
+"start": 5.489,
+"end": 5.793
 },
 {
 "text": "stocks",
-"start": 5.45,
-"end": 6.002
+"start": 5.82,
+"end": 6.226
 },
 {
 "text": "mein",
-"start": 6.05,
-"end": 6.465
+"start": 6.261,
+"end": 6.565
 },
 {
 "text": "normal",
-"start": 6.501,
-"end": 7.053
+"start": 6.592,
+"end": 6.997
 },
 {
 "text": "trading",
-"start": 7.101,
-"end": 7.722
+"start": 7.033,
+"end": 7.489
 },
 {
 "text": "3:30",
-"start": 7.776,
-"end": 8.121
+"start": 7.529,
+"end": 7.783
+},
+{
+"text": "baje",
+"start": 7.805,
+"end": 8.109
 },
 {
 "text": "tak.",
-"start": 8.151,
-"end": 8.496
+"start": 8.135,
+"end": 8.389
 },
 {
 "text": "Phir",
-"start": 8.746,
-"end": 9.269
+"start": 8.631,
+"end": 9.084
 },
 {
 "text": "3:30",
-"start": 9.314,
-"end": 9.75
+"start": 9.123,
+"end": 9.501
 },
 {
 "text": "se",
-"start": 9.788,
-"end": 10.136
+"start": 9.533,
+"end": 9.835
 },
 {
 "text": "3:40",
-"start": 10.167,
-"end": 10.602
+"start": 9.861,
+"end": 10.239
 },
 {
 "text": "tak,",
-"start": 10.64,
-"end": 11.076
+"start": 10.272,
+"end": 10.649
 },
 {
 "text": "closing",
-"start": 11.114,
-"end": 11.448
+"start": 10.682,
+"end": 11.228
 },
 {
 "text": "auction.",
-"start": 11.477,
-"end": 11.811
+"start": 11.276,
+"end": 11.823
 },
 {
 "text": "Closing",
-"start": 11.84,
-"end": 12.516
+"start": 11.87,
+"end": 12.287
 },
 {
 "text": "price",
-"start": 12.574,
-"end": 13.1
+"start": 12.324,
+"end": 12.648
 },
 {
 "text": "yahin",
-"start": 13.145,
-"end": 13.671
+"start": 12.676,
+"end": 13.001
 },
 {
 "text": "banta",
-"start": 13.716,
-"end": 14.242
+"start": 13.029,
+"end": 13.354
 },
 {
 "text": "hai.",
-"start": 14.287,
-"end": 14.662
+"start": 13.382,
+"end": 13.614
 },
 {
 "text": "Auction",
-"start": 14.915,
-"end": 15.392
+"start": 13.854,
+"end": 14.371
 },
 {
 "text": "mein",
-"start": 15.434,
-"end": 15.752
+"start": 14.416,
+"end": 14.761
 },
 {
 "text": "3:36",
-"start": 15.78,
-"end": 16.045
+"start": 14.791,
+"end": 15.078
 },
 {
 "text": "tak",
-"start": 16.068,
-"end": 16.333
+"start": 15.103,
+"end": 15.39
 },
 {
 "text": "har",
-"start": 16.356,
-"end": 16.621
+"start": 15.415,
+"end": 15.702
 },
 {
 "text": "order",
-"start": 16.644,
-"end": 17.016
+"start": 15.727,
+"end": 16.129
 },
 {
 "text": "chalega.",
-"start": 17.048,
-"end": 17.525
+"start": 16.164,
+"end": 16.681
 },
 {
 "text": "Phir",
-"start": 17.567,
-"end": 17.882
+"start": 16.726,
+"end": 17.113
 },
 {
 "text": "sirf",
-"start": 17.909,
-"end": 18.224
+"start": 17.147,
+"end": 17.533
 },
 {
 "text": "limit",
-"start": 18.251,
-"end": 18.619
+"start": 17.567,
+"end": 18.018
 },
 {
 "text": "order.",
-"start": 18.651,
-"end": 19.018
+"start": 18.058,
+"end": 18.509
 },
 {
 "text": "Aur",
-"start": 19.27,
-"end": 19.53
+"start": 18.768,
+"end": 19.001
 },
 {
 "text": "auction",
-"start": 19.552,
-"end": 20.019
+"start": 19.022,
+"end": 19.442
 },
 {
 "text": "band",
-"start": 20.06,
-"end": 20.372
+"start": 19.478,
+"end": 19.758
 },
 {
 "text": "kab",
-"start": 20.399,
-"end": 20.658
+"start": 19.783,
+"end": 20.016
 },
 {
 "text": "hoga?",
-"start": 20.681,
-"end": 20.992
+"start": 20.036,
+"end": 20.316
 },
 {
 "text": "Koi",
-"start": 21.02,
-"end": 21.301
+"start": 20.341,
+"end": 20.617
 },
 {
 "text": "nahi",
-"start": 21.326,
-"end": 21.664
+"start": 20.641,
+"end": 20.972
 },
 {
 "text": "jaanta.",
-"start": 21.694,
-"end": 22.145
+"start": 21.0,
+"end": 21.442
 },
 {
 "text": "3:38",
-"start": 22.404,
-"end": 22.822
+"start": 21.7,
+"end": 22.053
 },
 {
 "text": "se",
-"start": 22.858,
-"end": 23.192
+"start": 22.084,
+"end": 22.366
 },
 {
 "text": "3:40",
-"start": 23.222,
-"end": 23.639
+"start": 22.391,
+"end": 22.744
 },
 {
 "text": "ke",
-"start": 23.676,
-"end": 24.01
+"start": 22.775,
+"end": 23.057
 },
 {
 "text": "beech,",
-"start": 24.039,
-"end": 24.624
+"start": 23.082,
+"end": 23.576
 },
 {
 "text": "kisi",
-"start": 24.675,
-"end": 24.938
+"start": 23.619,
+"end": 23.935
 },
 {
 "text": "bhi",
-"start": 24.961,
-"end": 25.181
+"start": 23.963,
+"end": 24.226
 },
 {
 "text": "second.",
-"start": 25.2,
-"end": 25.551
+"start": 24.249,
+"end": 24.671
 },
 {
 "text": "Random.",
-"start": 25.581,
-"end": 26.113
+"start": 24.707,
+"end": 25.21
 },
 {
 "text": "Kyun?",
-"start": 26.379,
-"end": 26.907
+"start": 25.474,
+"end": 26.058
 },
 {
 "text": "Taaki",
-"start": 26.953,
-"end": 27.322
+"start": 26.109,
+"end": 26.47
 },
 {
 "text": "aakhri",
-"start": 27.354,
-"end": 27.776
+"start": 26.502,
+"end": 26.915
 },
 {
 "text": "second",
-"start": 27.813,
-"end": 28.235
+"start": 26.951,
+"end": 27.364
 },
 {
 "text": "mein",
-"start": 28.271,
-"end": 28.588
+"start": 27.4,
+"end": 27.71
 },
 {
 "text": "koi",
-"start": 28.615,
-"end": 28.879
+"start": 27.737,
+"end": 27.995
 },
 {
 "text": "price",
-"start": 28.902,
-"end": 29.271
+"start": 28.017,
+"end": 28.379
 },
 {
 "text": "na",
-"start": 29.303,
-"end": 29.514
+"start": 28.41,
+"end": 28.617
 },
 {
 "text": "kheench",
-"start": 29.532,
-"end": 30.007
+"start": 28.635,
+"end": 29.1
 },
 {
 "text": "sake.",
-"start": 30.048,
-"end": 30.364
+"start": 29.14,
+"end": 29.45
 },
 {
 "text": "Aur",
-"start": 30.612,
-"end": 30.965
+"start": 29.697,
+"end": 30.075
 },
 {
 "text": "F&O",
-"start": 30.996,
-"end": 31.279
+"start": 30.108,
+"end": 30.41
 },
 {
 "text": "expiry",
-"start": 31.303,
-"end": 31.868
+"start": 30.437,
+"end": 31.041
 },
 {
 "text": "ka",
-"start": 31.918,
-"end": 32.2
+"start": 31.094,
+"end": 31.397
 },
 {
 "text": "settlement?",
-"start": 32.225,
-"end": 33.073
+"start": 31.423,
+"end": 32.33
 },
 {
 "text": "Ab",
-"start": 33.146,
-"end": 33.443
+"start": 32.409,
+"end": 32.651
 },
 {
-"text": "3:00",
-"start": 33.469,
-"end": 33.839
+"text": "3",
+"start": 32.672,
+"end": 32.853
+},
+{
+"text": "baje",
+"start": 32.869,
+"end": 33.232
 },
 {
 "text": "se",
-"start": 33.871,
-"end": 34.168
+"start": 33.264,
+"end": 33.506
 },
 {
 "text": "3:30",
-"start": 34.194,
-"end": 34.564
+"start": 33.527,
+"end": 33.829
+},
+{
+"text": "tak",
+"start": 33.855,
+"end": 34.158
 },
 {
 "text": "ka",
-"start": 34.596,
-"end": 34.893
+"start": 34.184,
+"end": 34.426
 },
 {
 "text": "average",
-"start": 34.918,
-"end": 35.585
+"start": 34.447,
+"end": 34.991
 },
 {
 "text": "price.",
-"start": 35.643,
-"end": 36.162
+"start": 35.039,
+"end": 35.462
 },
 {
 "text": "Yaad",
-"start": 36.427,
-"end": 36.724
+"start": 35.719,
+"end": 35.954
 },
 {
 "text": "hai",
-"start": 36.75,
-"end": 36.998
+"start": 35.974,
+"end": 36.17
 },
 {
 "text": "Jane",
-"start": 37.019,
-"end": 37.316
+"start": 36.187,
+"end": 36.422
 },
 {
 "text": "Street?",
-"start": 37.342,
-"end": 37.738
+"start": 36.443,
+"end": 36.756
 },
 {
 "text": "SEBI",
-"start": 37.773,
-"end": 38.165
+"start": 36.784,
+"end": 37.127
 },
 {
 "text": "ka",
-"start": 38.199,
-"end": 38.46
+"start": 37.156,
+"end": 37.385
 },
 {
 "text": "aarop",
-"start": 38.483,
-"end": 38.94
+"start": 37.405,
+"end": 37.805
 },
 {
 "text": "tha,",
-"start": 38.98,
-"end": 39.307
+"start": 37.84,
+"end": 38.126
 },
 {
 "text": "expiry",
-"start": 39.335,
-"end": 39.745
+"start": 38.151,
+"end": 38.571
 },
 {
 "text": "ke",
-"start": 39.78,
-"end": 39.985
+"start": 38.608,
+"end": 38.818
 },
 {
 "text": "din",
-"start": 40.003,
-"end": 40.259
+"start": 38.836,
+"end": 39.099
 },
 {
 "text": "closing",
-"start": 40.282,
-"end": 40.742
+"start": 39.122,
+"end": 39.594
 },
 {
 "text": "ke",
-"start": 40.783,
-"end": 40.987
+"start": 39.635,
+"end": 39.845
 },
 {
 "text": "saath",
-"start": 41.005,
-"end": 41.364
+"start": 39.864,
+"end": 40.231
 },
 {
 "text": "khel.",
-"start": 41.395,
-"end": 41.702
+"start": 40.263,
+"end": 40.579
 },
 {
 "text": "Ab",
-"start": 41.949,
-"end": 42.162
+"start": 40.826,
+"end": 41.031
 },
 {
 "text": "settlement",
-"start": 42.18,
-"end": 42.819
+"start": 41.049,
+"end": 41.663
 },
 {
 "text": "ek",
-"start": 42.875,
-"end": 43.088
+"start": 41.717,
+"end": 41.922
 },
 {
 "text": "pal",
-"start": 43.106,
-"end": 43.372
+"start": 41.94,
+"end": 42.196
 },
 {
 "text": "ke",
-"start": 43.396,
-"end": 43.609
+"start": 42.218,
+"end": 42.423
 },
 {
 "text": "price",
-"start": 43.627,
-"end": 44.0
+"start": 42.441,
+"end": 42.799
 },
 {
 "text": "pe",
-"start": 44.032,
-"end": 44.245
+"start": 42.831,
+"end": 43.036
 },
 {
 "text": "nahi,",
-"start": 44.264,
-"end": 44.583
+"start": 43.053,
+"end": 43.361
 },
 {
 "text": "aadhe",
-"start": 44.611,
-"end": 44.975
+"start": 43.388,
+"end": 43.793
 },
 {
 "text": "ghante",
-"start": 45.007,
-"end": 45.423
+"start": 43.829,
+"end": 44.292
 },
 {
 "text": "ke",
-"start": 45.459,
-"end": 45.667
+"start": 44.333,
+"end": 44.565
 },
 {
 "text": "average",
-"start": 45.685,
-"end": 46.153
+"start": 44.585,
+"end": 45.107
 },
 {
 "text": "pe.",
-"start": 46.194,
-"end": 46.402
+"start": 45.152,
+"end": 45.384
 },
 {
 "text": "Stock",
-"start": 46.64,
-"end": 47.332
+"start": 45.624,
+"end": 46.264
 },
 {
 "text": "F&O",
-"start": 47.392,
-"end": 47.787
+"start": 46.32,
+"end": 46.685
 },
 {
 "text": "ab",
-"start": 47.822,
-"end": 48.217
+"start": 46.717,
+"end": 47.083
 },
 {
 "text": "3:45",
-"start": 48.251,
-"end": 48.745
+"start": 47.114,
+"end": 47.572
+},
+{
+"text": "baje",
+"start": 47.611,
+"end": 48.16
 },
 {
 "text": "tak.",
-"start": 48.788,
-"end": 49.282
+"start": 48.207,
+"end": 48.665
 },
 {
 "text": "Expiry",
-"start": 49.325,
-"end": 49.844
+"start": 48.704,
+"end": 49.265
 },
 {
 "text": "wale",
-"start": 49.889,
-"end": 50.278
+"start": 49.313,
+"end": 49.733
 },
 {
 "text": "index",
-"start": 50.312,
-"end": 50.766
+"start": 49.77,
+"end": 50.26
 },
 {
 "text": "contract",
-"start": 50.806,
-"end": 51.454
+"start": 50.303,
+"end": 51.003
 },
 {
 "text": "3:30",
-"start": 51.511,
-"end": 51.835
+"start": 51.064,
+"end": 51.414
 },
 {
-"text": "pe",
-"start": 51.863,
-"end": 52.122
+"text": "baje",
+"start": 51.445,
+"end": 51.865
 },
 {
 "text": "band.",
-"start": 52.145,
-"end": 52.534
+"start": 51.901,
+"end": 52.321
 },
 {
 "text": "Expiry",
-"start": 52.788,
-"end": 53.251
+"start": 52.578,
+"end": 53.017
 },
 {
 "text": "pe",
-"start": 53.291,
-"end": 53.522
+"start": 53.055,
+"end": 53.274
 },
 {
 "text": "trade",
-"start": 53.542,
-"end": 53.947
+"start": 53.293,
+"end": 53.677
 },
 {
 "text": "karte",
-"start": 53.982,
-"end": 54.387
+"start": 53.71,
+"end": 54.094
 },
 {
 "text": "ho?",
-"start": 54.422,
-"end": 54.653
+"start": 54.127,
+"end": 54.347
 },
 {
 "text": "Yeh",
-"start": 54.673,
-"end": 54.937
+"start": 54.366,
+"end": 54.644
 },
 {
 "text": "timings",
-"start": 54.96,
-"end": 55.435
+"start": 54.668,
+"end": 55.169
 },
 {
 "text": "save",
-"start": 55.477,
-"end": 55.793
+"start": 55.213,
+"end": 55.546
 },
 {
 "text": "kar",
-"start": 55.821,
-"end": 56.085
+"start": 55.576,
+"end": 55.854
 },
 {
 "text": "lo.",
-"start": 56.108,
-"end": 56.319
+"start": 55.878,
+"end": 56.101
 },
 {
 "text": "Follow",
-"start": 56.557,
-"end": 57.334
+"start": 56.34,
+"end": 56.956
 },
 {
 "text": "karo",
-"start": 57.401,
-"end": 57.984
+"start": 57.009,
+"end": 57.471
 },
 {
 "text": "The",
-"start": 58.035,
-"end": 58.52
+"start": 57.511,
+"end": 57.896
 },
 {
 "text": "7%",
-"start": 58.562,
-"end": 58.853
+"start": 57.929,
+"end": 58.16
 },
 {
 "text": "Club!",
-"start": 58.879,
-"end": 59.461
+"start": 58.18,
+"end": 58.642
 }
 ]

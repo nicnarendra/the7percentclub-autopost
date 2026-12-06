@@ -27,7 +27,7 @@ if mode == "request":
     lines = json.load(open(f"{W}/voice_lines.json", encoding="utf-8")); disp = json.load(open(f"{W}/display.json", encoding="utf-8"))
     assert len(lines) == len(disp), "voice_lines.json and display.json need the same number of lines"
     os.makedirs(J, exist_ok=True)
-    json.dump({"speaker": "kabir", "pace": 1.05, "lines": lines}, open(f"{J}/lines.json", "w"), ensure_ascii=False, indent=1)
+    json.dump({"speaker": "kabir", "pace": 1.05, "temperature": 0.4, "takes": 3, "mode": "per_line", "lines": lines}, open(f"{J}/lines.json", "w"), ensure_ascii=False, indent=1)
     print("wrote", J + "/lines.json  -> git add -f, commit, push, then poll for voice.wav"); sys.exit(0)
 if mode == "check":
     import difflib, unicodedata
@@ -85,7 +85,7 @@ if mode == "pick":
         b = max(cand, key=lambda c: c["score"]); x = b["x"] if b["sr"] == SRo else librosa.resample(b["x"], orig_sr=b["sr"], target_sr=SRo)
         nums_d = set(re.sub(r"[,\s]", "", n) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", disp[k] if k < len(disp) else ""))
         nums_h = set(re.sub(r"[,\s]", "", n) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", b["heard"]))
-        miss = sorted(n for n in nums_d if n not in nums_h)
+        miss = sorted(n for n in nums_d if n not in nums_h) if nums_h else []  # numbers spoken as words come back as words: only compare when digits were heard
         flag = "UNCLEAR" if b["r"] < 0.7 else "ok     "
         print(f"{flag} {k:2d} take {os.path.basename(b['f'])} clarity {b['r']:.2f} pitch {b['f0']:5.1f} Hz (others: " +
               ", ".join(f"{c['r']:.2f}/{c['f0']:.0f}Hz" for c in cand if c is not b) + ")")
