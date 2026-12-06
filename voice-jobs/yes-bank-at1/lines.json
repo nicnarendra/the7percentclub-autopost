@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "Bank ने कहा: ये Super एफ़-डी है। एफ़-डी जितना safe. नौ percent ब्याज।",
   "दो सौ सतहत्तर लोगों ने, अपनी FD तोड़ के ये ख़रीदा।",

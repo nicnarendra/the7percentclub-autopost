@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "India के सबसे बड़े stock exchange की CEO. Secrets भेजती थी, एक Himalayan योगी को।",
   "नाम: चित्रा रामकृष्णा। NSE की MD और CEO.",

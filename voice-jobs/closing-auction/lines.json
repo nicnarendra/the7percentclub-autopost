@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "आज से share market का closing बदल गया। और शायद आपको पता भी नहीं चला।",
   "अब F&O वाले stocks में normal trading साढ़े तीन बजे तक।",

@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "आठ लोगों की company. बाइक के दो showroom. बारह करोड़ का IPO. और bids आईं, अड़तालीस सौ करोड़ की।",
   "Resourceful Automobile. August दो हज़ार चौबीस।",

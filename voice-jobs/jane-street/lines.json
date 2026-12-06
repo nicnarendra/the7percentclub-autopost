@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "एक American trading firm. Indian options से छत्तीस हज़ार करोड़ का profit.",
   "और ये सब, सिर्फ़ दो साल के अंदर।",

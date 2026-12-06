@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "Contact list में नाम: Jack. Boss. भाई. ममता भाभी। सब एक ही आदमी।",
   "केतन पारेख। दो हज़ार एक के crash के बाद, चौदह साल का ban.",

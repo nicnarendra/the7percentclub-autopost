@@ -1,6 +1,9 @@
 """Voice every voice-jobs/<slug>/lines.json that has no voice.wav yet, with Sarvam Bulbul v3.
 lines.json = {"speaker": "kabir", "pace": 1.05, "lines": [...]}  (Devanagari Hindi, English words in English letters)
-Optional: "temperature" (default 0.2), "mode": "full" (default) | "per_line".
+Optional: "temperature" (default 0.4), "mode": "per_line" (default) | "full", "takes" (default 3).
+With takes > 1 every line is voiced several times and saved under takes/line<k>_<i>.flac; voice.wav is assembled
+from take 0. Then run `python studio/kabir_voice.py pick <work-dir> <slug>` locally: it keeps, per line, the take
+that is clearest (speech recognition vs the script) and closest to Kabir's reference pitch, and rebuilds voice.wav.
 Writes voice.wav (24 kHz mono) and timing.json ([{line,start,end}]). Needs SARVAM_API_KEY.
 
 Why "full" mode (7 Dec 2026): voicing each line as its own request at Sarvam's default temperature (0.6)
@@ -84,9 +87,10 @@ for f in sorted(glob.glob("voice-jobs/*/lines.json")):
     if os.path.exists(f"{d}/voice.wav"): continue
     try:
         job = json.load(open(f, encoding="utf-8")); L = job["lines"]
-        spk, pace, temp = job.get("speaker", "kabir"), job.get("pace", 1.05), job.get("temperature", 0.2)
+        spk, pace, temp = job.get("speaker", "kabir"), job.get("pace", 1.05), job.get("temperature", 0.4)
+        ntake = int(job.get("takes", 3)); mode = job.get("mode", "per_line")
         parts, tim, t = [], [], 0.0
-        for ch in (chunks(L) if job.get("mode", "full") == "full" else [[k] for k in range(len(L))]):
+        for ch in (chunks(L) if mode == "full" else [[k] for k in range(len(L))]):
             segs = None
             if len(ch) > 1:
                 a = trim(tts("\n".join(L[k] for k in ch), spk, pace, temp)); segs = align(a, [L[k] for k in ch])
@@ -94,6 +98,9 @@ for f in sorted(glob.glob("voice-jobs/*/lines.json")):
             if segs is None:
                 for k in ch:
                     b = trim(tts(L[k], spk, pace, temp))
+                    if ntake > 1:
+                        os.makedirs(f"{d}/takes", exist_ok=True); sf.write(f"{d}/takes/line{k}_0.flac", b, SR)
+                        for i in range(1, ntake): sf.write(f"{d}/takes/line{k}_{i}.flac", trim(tts(L[k], spk, pace, temp)), SR)
                     tim.append({"line": k, "start": round(t, 3), "end": round(t + len(b) / SR, 3)})
                     parts += [b, np.zeros(int(GAP * SR), np.float32)]; t += len(b) / SR + GAP
             else:

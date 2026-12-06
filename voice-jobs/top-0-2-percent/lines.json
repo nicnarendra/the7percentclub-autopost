@@ -1,6 +1,9 @@
 {
  "speaker": "kabir",
  "pace": 1.05,
+ "temperature": 0.4,
+ "takes": 3,
+ "mode": "per_line",
  "lines": [
   "Share market में हर पाँच सौ में से एक आदमी। और वो करता है अस्सी percent trading.",
   "NSE का नया data, October दो हज़ार छब्बीस।",
