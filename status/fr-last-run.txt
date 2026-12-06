@@ -1,7 +1,7 @@
-mode=post channel=fr at 2026-12-05T18:58:57Z
+mode=post channel=fr at 2026-12-06T16:30:47Z
 Channel: The Fileroom (fr)
-== 2026-12-09-2130-short-gardner-fake-police: publish time moved to 2026-12-09T21:30:00+05:30
-== 2026-12-10-2130-short-gardner-empty-frames: publish time moved to 2026-12-10T21:30:00+05:30
+== 2026-12-06-2130-short-alcatraz-soap-heads: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 4, views 103
+2026-12-06-2130-short-alcatraz-soap-heads: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 0, videos 5, views 103
 Analytics saved to status/analytics-fr.json: 3 videos with data

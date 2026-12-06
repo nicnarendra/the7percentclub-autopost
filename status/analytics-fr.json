@@ -1,39 +1,24 @@
 {
- "generated_at": "2026-12-05T18:59:00.221907+00:00",
+ "generated_at": "2026-12-06T16:30:53.077395+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-07",
-   "2026-12-05"
+   "2026-11-08",
+   "2026-12-06"
   ],
   "channel": {
    "viewCount": "103",
    "subscriberCount": "0",
    "hiddenSubscriberCount": false,
-   "videoCount": "4"
+   "videoCount": "5"
   },
   "videos": [
    {
-    "video": "eud_W7ovaYo",
-    "views": 47,
-    "estimatedMinutesWatched": 326,
-    "averageViewDuration": 431,
-    "averageViewPercentage": 46.39,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": null,
-    "format": null,
-    "playlist": null,
-    "publish_at": null
-   },
-   {
     "video": "mgl6vX3Y-_k",
-    "views": 44,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 31,
-    "averageViewPercentage": 63.029999999999994,
+    "views": 55,
+    "estimatedMinutesWatched": 156,
+    "averageViewDuration": 715,
+    "averageViewPercentage": 1431.44,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -44,8 +29,23 @@
     "publish_at": "2026-12-02T21:30:00+05:30"
    },
    {
+    "video": "eud_W7ovaYo",
+    "views": 48,
+    "estimatedMinutesWatched": 332,
+    "averageViewDuration": 431,
+    "averageViewPercentage": 46.32,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   },
+   {
     "video": "dVfZ4Dfli1o",
-    "views": 4,
+    "views": 5,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 8,
     "averageViewPercentage": 15.879999999999999,
@@ -62,7 +62,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    46
+    51
    ],
    [
     "RELATED_VIDEO",
@@ -70,7 +70,7 @@
    ],
    [
     "SUBSCRIBER",
-    2
+    3
    ],
    [
     "YT_SEARCH",
