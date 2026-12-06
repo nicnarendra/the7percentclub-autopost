@@ -1,0 +1,19 @@
+{
+ "speaker": "kabir",
+ "pace": 1.05,
+ "lines": [
+  "आज से share market का closing बदल गया। और शायद आपको पता भी नहीं चला।",
+  "अब F&O वाले stocks में normal trading साढ़े तीन बजे तक।",
+  "फिर साढ़े तीन से तीन चालीस तक, closing auction. Closing price यहीं बनता है।",
+  "Auction में तीन छत्तीस तक हर order चलेगा। फिर सिर्फ़ limit order.",
+  "और auction बंद कब होगा? कोई नहीं जानता।",
+  "तीन अड़तीस से तीन चालीस के बीच, किसी भी second. Random.",
+  "क्यों? ताकि आख़िरी second में कोई price ना खींच सके।",
+  "और F&O expiry का settlement? अब तीन बजे से साढ़े तीन तक का average price.",
+  "याद है Jane Street? SEBI का आरोप था, expiry के दिन closing के साथ खेल।",
+  "अब settlement एक पल के price पे नहीं, आधे घंटे के average पे।",
+  "Stock F&O अब पौने चार बजे तक। Expiry वाले index contract साढ़े तीन बजे बंद।",
+  "Expiry पे trade करते हो? ये timings save कर लो।",
+  "Follow करो The Seven Percent Club!"
+ ]
+}
