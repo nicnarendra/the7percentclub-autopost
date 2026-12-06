@@ -27,14 +27,16 @@
     "youtube": {
       "id": "m2WiM33Cc_4",
       "url": "https://youtube.com/shorts/m2WiM33Cc_4",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-05T19:00:00-05:00",
       "posted_at": "2026-12-05T01:10:30.937573+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "start-here"
-      }
+        "playlist": "start-here",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-06T06:03:48.263602+05:30"
     }
   }
 }
