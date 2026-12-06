@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:33:50.564336+00:00",
+ "generated_at": "2026-12-06T21:02:47.933328+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-06"
   ],
   "channel": {
-   "viewCount": "3257",
+   "viewCount": "3276",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "18"
+   "videoCount": "19"
   },
   "videos": [
    {
@@ -30,12 +30,12 @@
    },
    {
     "video": "_KSIlstwdG4",
-    "views": 408,
-    "estimatedMinutesWatched": 69,
+    "views": 415,
+    "estimatedMinutesWatched": 71,
     "averageViewDuration": 20,
-    "averageViewPercentage": 52.44,
+    "averageViewPercentage": 52.89,
     "subscribersGained": 0,
-    "likes": 4,
+    "likes": 5,
     "comments": 1,
     "shares": 1,
     "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
@@ -60,7 +60,7 @@
    },
    {
     "video": "Z7XTPkqhdO8",
-    "views": 375,
+    "views": 376,
     "estimatedMinutesWatched": 77,
     "averageViewDuration": 26,
     "averageViewPercentage": 70.83,
@@ -105,10 +105,10 @@
    },
    {
     "video": "tsLnFrBlq_Y",
-    "views": 64,
-    "estimatedMinutesWatched": 18,
+    "views": 68,
+    "estimatedMinutesWatched": 19,
     "averageViewDuration": 37,
-    "averageViewPercentage": 91.96,
+    "averageViewPercentage": 92.33,
     "subscribersGained": 1,
     "likes": 1,
     "comments": 0,
@@ -132,6 +132,21 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
+    "video": "v7iHDkJ7QN8",
+    "views": 12,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 30.7,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Can a Fund That Does Nothing Beat the Pros? #Shorts",
+    "format": "short",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
     "video": "BqnUYXPTCLE",
@@ -164,6 +179,21 @@
     "publish_at": "2026-11-26T15:00:00-05:00"
    },
    {
+    "video": "fqwyaz-Bo1I",
+    "views": 5,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 113,
+    "averageViewPercentage": 31.480000000000004,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T15:00:00-05:00"
+   },
+   {
     "video": "9t64sSYmMOg",
     "views": 4,
     "estimatedMinutesWatched": 5,
@@ -177,21 +207,6 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-11-25T15:00:00-05:00"
-   },
-   {
-    "video": "fqwyaz-Bo1I",
-    "views": 3,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 44,
-    "averageViewPercentage": 12.5,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
     "video": "Zdw4nS8B1sI",
@@ -227,15 +242,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3019
+    3025
    ],
    [
     "YT_OTHER_PAGE",
-    94
+    96
    ],
    [
     "YT_SEARCH",
-    44
+    47
    ],
    [
     "SUBSCRIBER",
