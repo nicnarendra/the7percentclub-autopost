@@ -1,0 +1,32 @@
+{
+  "day": 13,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-07T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
+    "description": "Aaj (7 Dec 2026) se share market ka closing badal gaya: F&O stocks mein normal trading 3:30 tak, phir 3:30-3:40 closing auction jo 3:38-3:40 ke beech random time pe band hota hai. F&O expiry settlement ab 3:00-3:30 ke average price (VWAP) pe. Stock F&O 3:45 tak. Simple Hinglish mein.\n\nIs video ke timings (SEBI circular, 15 Oct 2026, effective 7 Dec 2026):\n• Normal trading (CAS wale stocks) 3:30 PM tak\n• Closing Auction Session 3:30-3:40 PM; reference price = last 15 min ka VWAP\n• 3:31-3:36 market aur limit order; 3:36 ke baad sirf limit (market orders modify/cancel nahi)\n• Auction order entry 3:38-3:40 ke beech random band\n• Post-close session 3:50-4:00 PM, closing price pe\n• Stock F&O 3:45 PM tak (expiry day bhi); expiring index contracts 3:30 pe band\n• F&O final settlement price = last 30 min (3:00-3:30) ka VWAP\n• Jane Street: SEBI interim order, 4 Jul 2025 (aarop, final faisla nahi)\n\nSource: SEBI circular \"Review of certain aspects of the Closing Auction Session, market timings and settlement methodology for derivatives contracts\" (15 Oct 2026).\n\nExpiry pe trade karte ho? Kaunsa change sabse bada laga? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#sharemarket #fno #expiry #sebi #nifty",
+    "tags": [
+      "closing auction session",
+      "sebi new rules",
+      "f&o timings",
+      "expiry settlement vwap",
+      "share market new timing",
+      "market closing time",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "options-basics"
+  },
+  "caption": "Aaj se market ka closing badal gaya ⏰\n\n• 3:30: normal trading band (F&O stocks)\n• 3:30-3:40: closing auction\n• 3:38-3:40: auction RANDOM time pe band\n• Expiry settlement: 3:00-3:30 ka average price\n• Stock F&O: 3:45 tak | Expiring index contracts: 3:30 band\n\nSource: SEBI circular, 15 Oct 2026. Save karo, expiry pe kaam aayega. Aapko kaunsa change pata tha? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#sharemarket #fno #optionstrading #sebi #nifty #banknifty #the7percentclub",
+  "language": "hi",
+  "voice": "sarvam bulbul:v3 kabir",
+  "question": "Expiry pe trade karte ho? Kaunsa change sabse bada laga? Comment mein batao 👇",
+  "approved": true
+}
