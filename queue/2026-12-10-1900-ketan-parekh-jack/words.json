@@ -1,0 +1,692 @@
+[
+{
+"text": "Contact",
+"start": 0.0,
+"end": 0.591
+},
+{
+"text": "list",
+"start": 0.642,
+"end": 1.036
+},
+{
+"text": "mein",
+"start": 1.07,
+"end": 1.464
+},
+{
+"text": "naam:",
+"start": 1.499,
+"end": 1.892
+},
+{
+"text": "Jack.",
+"start": 1.927,
+"end": 2.642
+},
+{
+"text": "Boss.",
+"start": 2.704,
+"end": 3.47
+},
+{
+"text": "Bhai.",
+"start": 3.536,
+"end": 3.451
+},
+{
+"text": "Mamta",
+"start": 3.444,
+"end": 4.005
+},
+{
+"text": "Bhabhi.",
+"start": 4.054,
+"end": 4.695
+},
+{
+"text": "Sab",
+"start": 4.751,
+"end": 5.066
+},
+{
+"text": "ek",
+"start": 5.093,
+"end": 5.346
+},
+{
+"text": "hi",
+"start": 5.368,
+"end": 5.62
+},
+{
+"text": "aadmi.",
+"start": 5.642,
+"end": 6.084
+},
+{
+"text": "Ketan",
+"start": 6.342,
+"end": 6.767
+},
+{
+"text": "Parekh.",
+"start": 6.803,
+"end": 7.289
+},
+{
+"text": "2001",
+"start": 7.331,
+"end": 7.761
+},
+{
+"text": "ke",
+"start": 7.798,
+"end": 8.085
+},
+{
+"text": "crash",
+"start": 8.11,
+"end": 8.612
+},
+{
+"text": "ke",
+"start": 8.656,
+"end": 8.942
+},
+{
+"text": "baad,",
+"start": 8.967,
+"end": 9.397
+},
+{
+"text": "14",
+"start": 9.435,
+"end": 9.647
+},
+{
+"text": "saal",
+"start": 9.666,
+"end": 9.984
+},
+{
+"text": "ka",
+"start": 10.012,
+"end": 10.224
+},
+{
+"text": "ban.",
+"start": 10.243,
+"end": 10.508
+},
+{
+"text": "SEBI",
+"start": 10.751,
+"end": 11.052
+},
+{
+"text": "ke",
+"start": 11.078,
+"end": 11.278
+},
+{
+"text": "naye",
+"start": 11.296,
+"end": 11.596
+},
+{
+"text": "order",
+"start": 11.623,
+"end": 11.973
+},
+{
+"text": "ke",
+"start": 12.004,
+"end": 12.204
+},
+{
+"text": "hisaab",
+"start": 12.222,
+"end": 12.623
+},
+{
+"text": "se,",
+"start": 12.657,
+"end": 12.858
+},
+{
+"text": "woh",
+"start": 12.875,
+"end": 13.094
+},
+{
+"text": "phir",
+"start": 13.113,
+"end": 13.376
+},
+{
+"text": "khel",
+"start": 13.399,
+"end": 13.662
+},
+{
+"text": "rahe",
+"start": 13.685,
+"end": 13.948
+},
+{
+"text": "the.",
+"start": 13.971,
+"end": 14.19
+},
+{
+"text": "Ek",
+"start": 14.429,
+"end": 14.643
+},
+{
+"text": "bada",
+"start": 14.662,
+"end": 14.983
+},
+{
+"text": "American",
+"start": 15.011,
+"end": 15.546
+},
+{
+"text": "fund.",
+"start": 15.592,
+"end": 15.913
+},
+{
+"text": "Kareeb",
+"start": 15.941,
+"end": 16.344
+},
+{
+"text": "2.5",
+"start": 16.379,
+"end": 16.58
+},
+{
+"text": "trillion",
+"start": 16.598,
+"end": 17.101
+},
+{
+"text": "dollar",
+"start": 17.145,
+"end": 17.548
+},
+{
+"text": "manage",
+"start": 17.583,
+"end": 17.985
+},
+{
+"text": "karta",
+"start": 18.02,
+"end": 18.373
+},
+{
+"text": "hai.",
+"start": 18.403,
+"end": 18.655
+},
+{
+"text": "Uska",
+"start": 18.897,
+"end": 19.221
+},
+{
+"text": "trader",
+"start": 19.25,
+"end": 19.682
+},
+{
+"text": "Singapore",
+"start": 19.72,
+"end": 20.314
+},
+{
+"text": "mein.",
+"start": 20.366,
+"end": 20.69
+},
+{
+"text": "Use",
+"start": 20.719,
+"end": 21.019
+},
+{
+"text": "pata",
+"start": 21.045,
+"end": 21.405
+},
+{
+"text": "hota",
+"start": 21.436,
+"end": 21.796
+},
+{
+"text": "tha,",
+"start": 21.828,
+"end": 22.128
+},
+{
+"text": "fund",
+"start": 22.154,
+"end": 22.495
+},
+{
+"text": "kya",
+"start": 22.525,
+"end": 22.81
+},
+{
+"text": "khareedega.",
+"start": 22.834,
+"end": 23.518
+},
+{
+"text": "Woh",
+"start": 23.797,
+"end": 24.061
+},
+{
+"text": "Parekh",
+"start": 24.084,
+"end": 24.507
+},
+{
+"text": "ko",
+"start": 24.544,
+"end": 24.755
+},
+{
+"text": "batata.",
+"start": 24.773,
+"end": 25.196
+},
+{
+"text": "Parekh",
+"start": 25.233,
+"end": 25.693
+},
+{
+"text": "6",
+"start": 25.733,
+"end": 25.906
+},
+{
+"text": "logon",
+"start": 25.921,
+"end": 26.324
+},
+{
+"text": "ko.",
+"start": 26.359,
+"end": 26.589
+},
+{
+"text": "Woh",
+"start": 26.829,
+"end": 27.081
+},
+{
+"text": "log",
+"start": 27.103,
+"end": 27.355
+},
+{
+"text": "fund",
+"start": 27.377,
+"end": 27.679
+},
+{
+"text": "se",
+"start": 27.705,
+"end": 27.907
+},
+{
+"text": "pehle",
+"start": 27.924,
+"end": 28.277
+},
+{
+"text": "khareed",
+"start": 28.307,
+"end": 28.761
+},
+{
+"text": "lete.",
+"start": 28.8,
+"end": 29.103
+},
+{
+"text": "Fund",
+"start": 29.129,
+"end": 29.458
+},
+{
+"text": "ka",
+"start": 29.487,
+"end": 29.706
+},
+{
+"text": "order",
+"start": 29.725,
+"end": 30.109
+},
+{
+"text": "aata,",
+"start": 30.142,
+"end": 30.471
+},
+{
+"text": "price",
+"start": 30.5,
+"end": 30.95
+},
+{
+"text": "upar.",
+"start": 30.99,
+"end": 31.375
+},
+{
+"text": "Phir",
+"start": 31.629,
+"end": 31.873
+},
+{
+"text": "bech",
+"start": 31.895,
+"end": 32.139
+},
+{
+"text": "do.",
+"start": 32.16,
+"end": 32.323
+},
+{
+"text": "Ise",
+"start": 32.337,
+"end": 32.622
+},
+{
+"text": "kehte",
+"start": 32.647,
+"end": 33.045
+},
+{
+"text": "hain",
+"start": 33.079,
+"end": 33.421
+},
+{
+"text": "front-running.",
+"start": 33.45,
+"end": 34.247
+},
+{
+"text": "10",
+"start": 34.536,
+"end": 34.727
+},
+{
+"text": "phone",
+"start": 34.744,
+"end": 35.078
+},
+{
+"text": "numbers,",
+"start": 35.107,
+"end": 35.537
+},
+{
+"text": "alag-alag",
+"start": 35.575,
+"end": 36.074
+},
+{
+"text": "naamon",
+"start": 36.117,
+"end": 36.517
+},
+{
+"text": "se.",
+"start": 36.552,
+"end": 36.752
+},
+{
+"text": "Pakde",
+"start": 36.989,
+"end": 37.32
+},
+{
+"text": "kaise",
+"start": 37.349,
+"end": 37.681
+},
+{
+"text": "gaye?",
+"start": 37.709,
+"end": 37.993
+},
+{
+"text": "Ek",
+"start": 38.018,
+"end": 38.239
+},
+{
+"text": "birthday",
+"start": 38.259,
+"end": 38.812
+},
+{
+"text": "message.",
+"start": 38.86,
+"end": 39.358
+},
+{
+"text": "\"Jack",
+"start": 39.402,
+"end": 39.799
+},
+{
+"text": "Latest\"",
+"start": 39.834,
+"end": 40.363
+},
+{
+"text": "ko,",
+"start": 40.41,
+"end": 40.674
+},
+{
+"text": "15",
+"start": 40.697,
+"end": 41.007
+},
+{
+"text": "February.",
+"start": 41.034,
+"end": 41.808
+},
+{
+"text": "Parekh",
+"start": 41.875,
+"end": 42.267
+},
+{
+"text": "ka",
+"start": 42.301,
+"end": 42.497
+},
+{
+"text": "birthday.",
+"start": 42.514,
+"end": 43.004
+},
+{
+"text": "SEBI",
+"start": 43.267,
+"end": 43.685
+},
+{
+"text": "ne",
+"start": 43.721,
+"end": 43.999
+},
+{
+"text": "₹65.77",
+"start": 44.023,
+"end": 44.441
+},
+{
+"text": "crore",
+"start": 44.477,
+"end": 44.964
+},
+{
+"text": "impound",
+"start": 45.007,
+"end": 45.633
+},
+{
+"text": "kiye.",
+"start": 45.687,
+"end": 46.105
+},
+{
+"text": "Yeh",
+"start": 46.141,
+"end": 46.439
+},
+{
+"text": "abhi",
+"start": 46.465,
+"end": 46.822
+},
+{
+"text": "interim",
+"start": 46.853,
+"end": 47.388
+},
+{
+"text": "order",
+"start": 47.435,
+"end": 47.851
+},
+{
+"text": "hai.",
+"start": 47.888,
+"end": 48.185
+},
+{
+"text": "Bade",
+"start": 48.431,
+"end": 48.686
+},
+{
+"text": "player",
+"start": 48.709,
+"end": 49.049
+},
+{
+"text": "ka",
+"start": 49.079,
+"end": 49.249
+},
+{
+"text": "order",
+"start": 49.264,
+"end": 49.562
+},
+{
+"text": "market",
+"start": 49.588,
+"end": 49.928
+},
+{
+"text": "mein",
+"start": 49.958,
+"end": 50.213
+},
+{
+"text": "aata",
+"start": 50.236,
+"end": 50.491
+},
+{
+"text": "hai.",
+"start": 50.513,
+"end": 50.726
+},
+{
+"text": "Par",
+"start": 50.745,
+"end": 50.973
+},
+{
+"text": "kisi",
+"start": 50.993,
+"end": 51.267
+},
+{
+"text": "ko",
+"start": 51.291,
+"end": 51.474
+},
+{
+"text": "pehle",
+"start": 51.49,
+"end": 51.81
+},
+{
+"text": "pata",
+"start": 51.838,
+"end": 52.112
+},
+{
+"text": "chal",
+"start": 52.136,
+"end": 52.411
+},
+{
+"text": "jaata",
+"start": 52.435,
+"end": 52.755
+},
+{
+"text": "hai.",
+"start": 52.782,
+"end": 53.011
+},
+{
+"text": "Follow",
+"start": 53.251,
+"end": 53.73
+},
+{
+"text": "karo",
+"start": 53.772,
+"end": 54.131
+},
+{
+"text": "The",
+"start": 54.162,
+"end": 54.461
+},
+{
+"text": "7%",
+"start": 54.487,
+"end": 54.667
+},
+{
+"text": "Club!",
+"start": 54.683,
+"end": 55.042
+}
+]
