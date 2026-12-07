@@ -1,66 +1,58 @@
-# What's working (weekly review, 30 Nov 2026)
+# What's working (weekly review, 7 Dec 2026)
 
-Week 1 only (both channels launched 25 Nov). Treat everything below as EARLY SIGNALS, not rules.
-YouTube Analytics lags ~2 days, so videos from 28 Nov onward have no data yet. Full report: reports/weekly-2026-11-30.md
+Week 2. Samples are still small (tens to low thousands of views): EARLY SIGNALS, not rules. Full report: reports/weekly-2026-12-07.md
+India analytics last refreshed 5 Dec (no India post since), so 3-5 Dec videos have little or no YouTube data yet.
 ## The 7% Club (India)
-Schedule now: 1 Short daily at 19:00 IST (the PM row of each day). AM rows are backups and are held unless the owner approves.
-Long videos Wed + Sat 18:00 IST are promised in the channel description but are not in the plan yet.
-
+Schedule: 1 Short daily 19:00 IST. AM rows are backups, held unless the owner approves. 8-13 Dec = owner-approved scam/market-story week (plans/scripts/approved-week-2026-12-08.md), reviewed 14 Dec. Don't change it.
 Working:
-- SIP / compounding with a ₹ amount in the hook [F1]. "₹5,000 SIP se ₹50 Lakh? Phir Itna Slow Kyun Lagta Hai" hit 1,042 IG views
-  (8x every other reel), 13 likes, 3 shares, 2 saves. The ₹500 SIP Short held 79% retention on YouTube (tiny sample).
-- Big official shock stat in the title: "93% of F&O Traders Lose Money: SEBI Study" is the best YouTube Short (112 views, 51%, the only sub).
-- 87% of YouTube views come from the Shorts feed; search is ~6%. The first 2 seconds decide everything.
-
-Weaker so far:
-- Trading-psychology "you" callouts (revenge trading, Telegram tips, candlesticks) sit at the ~120 IG views baseline.
-- Retention under 45% on the 52-55 s Shorts. The 36-45 s ones held better. Aim for 35-45 s.
-- Carousels show 0 reach in the API (may be a metric bug; owner to check in the IG app). Keep making them, don't optimise on them yet.
-
+- Salary/money question with a ₹ figure, aimed at "you": "₹12 Lakh CTC, Haath Mein Kitna?" = 712 IG views (5x baseline), 2nd breakout after "₹5,000 SIP se ₹50 Lakh?" (1,043).
+- Searchable how-to titles on YouTube: "Candlestick Chart Kaise Padhein?" = 380 views, 64% retention, 3 of 5 channel subs. YouTube search jumped from 11 to 183 views (20% of traffic).
+- Short, tight tax/salary explainers hold: "₹12.75 Lakh Salary, ₹0 Tax?" 74% retention at ~32 s.
+Weaker:
+- Trading-psychology / SEBI-stat Shorts that run 53-59 s: intraday SEBI 37%, Telegram pump-dump 34%. Long = drop-off.
+- ₹500 SIP crorepati: 4 YT views, 31%. Insurance room-rent reel 114 IG views (lowest PM reel).
+- IG followers still 0; carousels still report 0 reach (API or real, unresolved).
 Do more:
-- Money questions with a rupee number and a twist: "₹X se ₹Y?", "₹X ka asli cost", "kitne saal mein?".
-- Follow-ups to SIP-feels-slow: stopping SIP early, step-up SIP, ₹100/day, gold vs FD vs Nifty.
-- Use the brand hook: 93% vs 7%. The 7% angle ("7% kya alag karte hain") should recur.
+- "₹X salary/CTC/loan: asli hisaab" questions people ask about their own pay: tax, in-hand, EMI, CIBIL, emergency fund.
+- One searchable "Kaise ..." explainer a week (title = what people type into YouTube, in Hinglish).
+- Keep Shorts 32-45 s. Every line > 12 words gets split or cut. Over 50 s only if the owner approved the script.
 Do less:
-- Abstract psychology with no number (confirmation bias, "holy grail"). If you do one, put a ₹ figure in line 1.
+- Abstract trading psychology with no ₹ number. Lists ("3 traps", "5 lines").
+Investing basics rows marked "Backlog (moved: investing cap)" stay in backlog until the owner says otherwise.
 
 Hooks and titles (India):
-- Line 1 = the title's promise with a ₹ number, spoken in under 2 s. Example: "₹5,000 ka SIP, ₹50 lakh ban sakta hai. Phir slow kyun lagta hai?"
-- Title: Roman Hinglish question, ₹ figure in the first 3 words, ≤ 60 chars before #Shorts.
-- Shock stats: name the source in the title (SEBI, RBI, AMFI). Credibility = clicks.
-- End on a question in the caption to start comments (all videos have 0-1 comments).
+- Line 1 = the title's promise with a ₹ number, under 2 s: "₹12 lakh CTC. Matlab ₹1 lakh mahina? Bilkul nahi!"
+- Title: Roman Hinglish question, ₹ figure in the first 3 words, ≤ 60 chars before #Shorts. Or "X Kaise ...?" for how-tos.
+- Name the source in shock-stat titles (SEBI, RBI, NSE). End the caption on a question (comments are still 0-1).
 
 ## The Boring Rich Club (US)
+OWNER DIRECTION (2 Dec, still in force): no more "where do you stand / median by age" videos. Every video gives a usable
+move with a dollar payoff. Check the last 10 US titles before picking an angle.
 Working:
-- "Are You Actually Behind? What the Typical American Has" Short: 369 views, 71% retention, 7 likes, 2 comments. Best by far.
-  Reassuring "where do you stand" + official data (Fed SCF) + question title addressed to the viewer.
+- "Got a Raise? Watch Where It Goes in 6 Months" Short: 1,310 views (3x any other), 60% retention, 17 likes, 2 subs.
+  Pattern: a life moment the viewer is in right now + "watch what happens" + a time frame. Relatable beats informational.
+- Question Shorts with one clear decision: "Roth IRA or 401(k)? One Question Decides It" 395 views, 66%.
+- All Shorts are ~37-42 s. Retention 53-71% at that length is good; keep it.
 Weaker:
-- List/step Shorts ("7 money steps in this order", house afford) ~46% retention. Lists lose people after step 2.
-- Long videos: 2-5 views each. Shorts are NOT sending viewers to the long videos yet (related-video views: 7).
-
-OWNER DIRECTION (2 Dec 2026, overrides the early signals above): STOP making "where do you stand / median by age"
-comparison videos. We already made 3 (You're Not Behind, Retirement by age, Earnings by age, the last one dropped).
-They are generic and repetitive. Every US video must give the viewer something USABLE: a concrete move with a
-dollar payoff they can act on the same day (where to park cash, how to cut a bill, how a tax rule saves money,
-how to fix a credit score). Before picking a topic, check the last 10 queued US titles and avoid repeating an angle.
-
+- "Can a Fund That Does Nothing Beat the Pros?" Short: 12 views, 31%. Vague riddle title, no dollar figure, no "you".
+- Long videos: 2-6 views each except "How Much House Can You Really Afford?" (44 views, 47%, 3 min avg, 1 sub).
+- Shorts -> long funnel still weak: 3,179 Short views vs 67 long views (~2%). Related-video traffic 21 views.
 Do more:
-- Practical, actionable how-to with a real dollar payoff on screen ("$10,000: $39 vs $400 a year").
-- Short titles phrased as a question to the viewer ("Are you...?", "Is $1M enough...?").
-- One idea per Short. Reveal the key number by second 10. Keep it to 35-40 s.
+- Life-moment hooks: raise, first paycheck, tax refund, new car, bonus, year-end. "Got X? Do this before Y."
+- Dollar number in the Short title or first line ("$8,000", "$250 a month"). One decision per Short.
+- Long-form: practical, with numbers for 2-3 example salaries (the house video's format), payoff in the first 15 s.
 Do less:
-- "N steps / N rules" Shorts. If a list is needed, show 1-2 items and send the rest to the long video.
+- Riddle titles that hide the topic. "N steps / N rules" Shorts. Generic comparisons.
 
 Hooks and titles (US):
-- Short line 1: challenge a belief the viewer holds ("Think you're behind? Here's the real median at your age.").
-- Short end: name the long video in one concrete line ("The full breakdown by age is on our channel"), not a generic CTA.
-- Long-form: keep the title promise in the first 15 s and show the payoff number early. Retention is 11-31% on ~6 min videos.
+- Short line 1 puts the viewer in the moment: "Got a raise? Change this one number before your first bigger paycheck."
+- Short end: name the long video's concrete payoff ("The full math for $60K, $100K and $150K is on our channel").
+- Long titles: "How Much X Can You Really Afford? ($60K, $100K, $150K)" style (specific salaries) beats abstract.
 
 ## Topic ideas that follow the winners
-India: SIP band karne ka asli loss | Step-up SIP | ₹100/day | ₹1L 20 saal pehle: gold/FD/Nifty | 7% traders kya alag karte hain |
-  Expense ratio ka lakhon ka farak | SIP vs FD 10 saal (verify FD rates).
-US (owner, 2 Dec): actionable only. Sinking funds | Cut your car insurance | Credit score 550 to 750 | Raise negotiation |
-  Tax refund vs withholding | 401(k) match you're leaving behind | Is $1M enough? (4% rule, as a how-to-plan, not a comparison).
-  No more "median X by age" videos.
+India: ₹15L new-regime tax | Salary ₹40k se ₹80k, savings zero | CIBIL kaise badhayein | Form 16 kaise padhein |
+  Pehli salary ka pehla mahina | Support/resistance kaise pehchanein (chart part 2) | ₹20L home loan EMI by CIBIL.
+US: Raise follow-up (bump 401(k) %) | Paycheck smaller than salary | Tax refund = W-4 fix | Year-end bonus: what to do |
+  How much car can you afford ($60K/$100K/$150K) | Cut your car insurance | 401(k) match you're leaving behind.
 
 All rules in PLAYBOOK.md still apply: verify every number on the day, state assumptions on screen, no tips, no guarantees.
