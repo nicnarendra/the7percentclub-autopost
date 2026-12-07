@@ -28,5 +28,29 @@
   "language": "hi",
   "voice": "sarvam bulbul:v3 kabir (best-of-3 takes)",
   "question": "Expiry pe trade karte ho? Kaunsa change sabse bada laga? Comment mein batao 👇",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "hPSYvc7XsXs",
+      "url": "https://youtube.com/shorts/hPSYvc7XsXs",
+      "privacy": "public",
+      "posted_at": "2026-12-07T20:22:24.893857+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "options-basics",
+        "comment": true
+      }
+    },
+    "facebook": {
+      "id": "1175710464841801",
+      "url": "https://www.facebook.com/reel/1175710464841801",
+      "posted_at": "2026-12-07T20:22:33.804013+05:30"
+    },
+    "instagram": {
+      "id": "18083033033724413",
+      "url": "https://www.instagram.com/reel/Dgpr_65Bsht/",
+      "posted_at": "2026-12-07T20:23:36.020217+05:30"
+    }
+  }
 }
