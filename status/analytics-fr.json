@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:54:30.352118+00:00",
+ "generated_at": "2026-12-07T20:56:24.230646+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-07"
   ],
   "channel": {
-   "viewCount": "103",
-   "subscriberCount": "1",
+   "viewCount": "920",
+   "subscriberCount": "2",
    "hiddenSubscriberCount": false,
-   "videoCount": "5"
+   "videoCount": "6"
   },
   "videos": [
    {
@@ -57,6 +57,21 @@
     "format": null,
     "playlist": null,
     "publish_at": null
+   },
+   {
+    "video": "ZQb5edYnJIk",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 3.82,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "format": "long",
+    "playlist": "escapes",
+    "publish_at": "2026-12-05T22:25:30+05:30"
    }
   ],
   "traffic_sources": [
@@ -77,11 +92,11 @@
     3
    ],
    [
-    "NO_LINK_OTHER",
-    1
+    "YT_CHANNEL",
+    2
    ],
    [
-    "YT_CHANNEL",
+    "NO_LINK_OTHER",
     1
    ],
    [
