@@ -1,36 +1,51 @@
 {
- "format": "long",
- "publish_at": "2026-12-11T20:30:00+05:30",
- "platforms": [
-  "youtube"
- ],
- "approved": true,
- "youtube": {
-  "title": "The Zodiac Killer's Code Was Unbreakable for 51 Years. Then 3 Strangers Cracked It.",
-  "description": "In 1969, the Zodiac killer mailed the San Francisco Chronicle a grid of 340 strange symbols and dared anyone to read it. For 51 years, nobody could. Not the FBI's cryptanalysts, not thousands of amateurs. Then, in December 2020, three strangers on three continents cracked it.\n\nHow a schoolteacher and his wife broke the Zodiac's first cipher in about a week, why the 340 defeated everyone for half a century, how a software developer in Virginia, a mathematician in Melbourne and a programmer in Belgium finally solved it, what the message actually says, and the two short ciphers that are still unsolved, including the one that begins \"My name is\".\n\nWho do you think the Zodiac was? Tell us in the comments.\n\nCHAPTERS\n0:00 Cracked after 51 years\n0:51 A Summer of Fear\n2:34 The First Code\n4:12 Three Hundred and Forty\n5:26 Fifty-One Years\n7:09 Three Strangers\n9:03 The Message\n10:28 My Name Is\n\nSOURCES\nD. Oranchak, S. Blake, J. Van Eycke, \"The Solution of the Zodiac Killer's 340-Character Cipher\" (arXiv:2403.17350, 2024)\nFBI San Francisco statement, December 11, 2020 (via CBS News)\nABC7 News / KGO-TV, \"Zodiac Killer's '340 Cipher' ... solved\" (December 11, 2020)\nHistory.com, \"The Zodiac Ciphers: What We Know\" (Craig P. Bauer) and \"Could Any of These Men Have Been the Zodiac Killer?\"\nDiscover Magazine, \"How Mathematicians Cracked the Zodiac Killer's Cipher\"\nSF State Bay Area Television Archive, KPIX report of October 22, 1969\n\nSome scenes are illustrations or recreations and are labelled on screen. Cipher symbols shown in animations are illustrations, not the real transcription.\n\nMUSIC\n\"Gathering Darkness\", \"Oppressive Gloom\", \"Crypto\", \"Night Vigil\", \"Ether Vox\", \"Volatile Reaction\", \"Dark Fog\", \"Lightless Dawn\" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0\n\nIMAGES (Wikimedia Commons)\nThe 340 cipher and card, November 1969: public domain\nSFPD composite sketch, 1969: San Francisco Police Department, public domain\nLake Berryessa: James Postema, CC BY 4.0\nSan Francisco Chronicle Building: Beyond My Ken, CC BY-SA 4.0\n\n#ZodiacKiller #TrueCrime #Unsolved #TheFileroom",
-  "tags": [
-   "zodiac killer",
-   "zodiac cipher",
-   "z340",
-   "340 cipher solved",
-   "zodiac code cracked",
-   "david oranchak",
-   "unsolved mystery",
-   "true crime documentary",
-   "codebreaking",
-   "the fileroom"
+  "format": "long",
+  "publish_at": "2026-12-11T20:30:00+05:30",
+  "platforms": [
+    "youtube"
   ],
-  "categoryId": "27",
-  "privacy": "public",
-  "playlist": "cracked",
-  "synthetic": false
- },
- "comment": "Case file question: the Zodiac's 13-symbol cipher begins \"My name is\". Do you think it will ever be cracked? 🔐 Tell us below 👇",
- "video_branch": "media/fr-2026-12-11-2030-zodiac-cipher",
- "video_parts": [
-  "part00",
-  "part01",
-  "part02"
- ],
- "video_bytes": 218609612
+  "approved": true,
+  "youtube": {
+    "title": "The Zodiac Killer's Code Was Unbreakable for 51 Years. Then 3 Strangers Cracked It.",
+    "description": "In 1969, the Zodiac killer mailed the San Francisco Chronicle a grid of 340 strange symbols and dared anyone to read it. For 51 years, nobody could. Not the FBI's cryptanalysts, not thousands of amateurs. Then, in December 2020, three strangers on three continents cracked it.\n\nHow a schoolteacher and his wife broke the Zodiac's first cipher in about a week, why the 340 defeated everyone for half a century, how a software developer in Virginia, a mathematician in Melbourne and a programmer in Belgium finally solved it, what the message actually says, and the two short ciphers that are still unsolved, including the one that begins \"My name is\".\n\nWho do you think the Zodiac was? Tell us in the comments.\n\nCHAPTERS\n0:00 Cracked after 51 years\n0:51 A Summer of Fear\n2:34 The First Code\n4:12 Three Hundred and Forty\n5:26 Fifty-One Years\n7:09 Three Strangers\n9:03 The Message\n10:28 My Name Is\n\nSOURCES\nD. Oranchak, S. Blake, J. Van Eycke, \"The Solution of the Zodiac Killer's 340-Character Cipher\" (arXiv:2403.17350, 2024)\nFBI San Francisco statement, December 11, 2020 (via CBS News)\nABC7 News / KGO-TV, \"Zodiac Killer's '340 Cipher' ... solved\" (December 11, 2020)\nHistory.com, \"The Zodiac Ciphers: What We Know\" (Craig P. Bauer) and \"Could Any of These Men Have Been the Zodiac Killer?\"\nDiscover Magazine, \"How Mathematicians Cracked the Zodiac Killer's Cipher\"\nSF State Bay Area Television Archive, KPIX report of October 22, 1969\n\nSome scenes are illustrations or recreations and are labelled on screen. Cipher symbols shown in animations are illustrations, not the real transcription.\n\nMUSIC\n\"Gathering Darkness\", \"Oppressive Gloom\", \"Crypto\", \"Night Vigil\", \"Ether Vox\", \"Volatile Reaction\", \"Dark Fog\", \"Lightless Dawn\" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0\n\nIMAGES (Wikimedia Commons)\nThe 340 cipher and card, November 1969: public domain\nSFPD composite sketch, 1969: San Francisco Police Department, public domain\nLake Berryessa: James Postema, CC BY 4.0\nSan Francisco Chronicle Building: Beyond My Ken, CC BY-SA 4.0\n\n#ZodiacKiller #TrueCrime #Unsolved #TheFileroom",
+    "tags": [
+      "zodiac killer",
+      "zodiac cipher",
+      "z340",
+      "340 cipher solved",
+      "zodiac code cracked",
+      "david oranchak",
+      "unsolved mystery",
+      "true crime documentary",
+      "codebreaking",
+      "the fileroom"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "cracked",
+    "synthetic": false
+  },
+  "comment": "Case file question: the Zodiac's 13-symbol cipher begins \"My name is\". Do you think it will ever be cracked? 🔐 Tell us below 👇",
+  "video_branch": "media/fr-2026-12-11-2030-zodiac-cipher",
+  "video_parts": [
+    "part00",
+    "part01",
+    "part02"
+  ],
+  "video_bytes": 218609612,
+  "results": {
+    "youtube": {
+      "id": "6788HzCJGBs",
+      "url": "https://youtube.com/watch?v=6788HzCJGBs",
+      "privacy": "private",
+      "scheduled_for": "2026-12-11T20:30:00+05:30",
+      "thumbnail": "set",
+      "posted_at": "2026-12-07T11:24:26.969105+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "cracked"
+      }
+    }
+  }
 }
