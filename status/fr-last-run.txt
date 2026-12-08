@@ -1,7 +1,13 @@
-mode=post channel=fr at 2026-12-07T20:56:22Z
+mode=post channel=fr at 2026-12-08T04:26:48Z
 Channel: The Fileroom (fr)
-== 2026-12-07-2130-short-alcatraz-raft: live on time (YouTube scheduled publish worked)
+== 2026-12-12-2130-short-zodiac-340: uploading now, YouTube will publish it at 2026-12-12T21:30:00+05:30
+   youtube: OK https://youtube.com/shorts/Bca89blPdhI
+== 2026-12-13-2130-short-zodiac-amateurs: uploading now, YouTube will publish it at 2026-12-13T21:30:00+05:30
+   youtube: OK https://youtube.com/shorts/oPA7XoQBY_I
 Channel profile is managed by hand in Studio; skipped
-2026-12-07-2130-short-alcatraz-raft: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 5, views 390
+2026-12-12-2130-short-zodiac-340: title/description/tags updated
+2026-12-12-2130-short-zodiac-340: added to playlist 'Case Files in 60 Seconds'
+2026-12-13-2130-short-zodiac-amateurs: title/description/tags updated
+2026-12-13-2130-short-zodiac-amateurs: added to playlist 'Case Files in 60 Seconds'
+Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 6, views 1172
 Analytics saved to status/analytics-fr.json: 4 videos with data

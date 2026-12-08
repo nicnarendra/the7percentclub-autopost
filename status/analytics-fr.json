@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T20:56:24.230646+00:00",
+ "generated_at": "2026-12-08T04:26:55.824540+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-09",
-   "2026-12-07"
+   "2026-11-10",
+   "2026-12-08"
   ],
   "channel": {
    "viewCount": "920",
@@ -196,6 +196,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "cracked"
+  },
+  {
+   "dir": "2026-12-12-2130-short-zodiac-340",
+   "format": "short",
+   "title": "340 symbols nobody could read for 51 years #shorts",
+   "publish_at": "2026-12-12T21:30:00+05:30",
+   "youtube_id": "Bca89blPdhI",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-13-2130-short-zodiac-amateurs",
+   "format": "short",
+   "title": "How three amateurs cracked the Zodiac's code #shorts",
+   "publish_at": "2026-12-13T21:30:00+05:30",
+   "youtube_id": "oPA7XoQBY_I",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
   }
  ]
 }

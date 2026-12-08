@@ -1,26 +1,39 @@
 {
- "format": "short",
- "publish_at": "2026-12-13T21:30:00+05:30",
- "platforms": [
-  "youtube"
- ],
- "approved": true,
- "youtube": {
-  "title": "How three amateurs cracked the Zodiac's code #shorts",
-  "description": "A codebreaker in Virginia, a mathematician in Australia and a programmer in Belgium tested more than 650,000 reading orders of the Zodiac's 340 cipher. In December 2020, one came back in English, and the FBI confirmed it.\n\nFull documentary: https://youtube.com/watch?v=6788HzCJGBs\n\nSources: FBI San Francisco statement, 11 Dec 2020 (via CBS News); ABC7 News/KGO-TV (Dec 2020); Oranchak, Blake & Van Eycke, \"The Solution of the Zodiac Killer's 340-Character Cipher\" (arXiv:2403.17350).\nSome scenes are illustrations. Cipher symbols in animations are illustrations, not the real transcription.\n\nIMAGES: the 340 cipher card, November 1969, public domain, via Wikimedia Commons.\nMUSIC: \"Gathering Darkness\", \"Volatile Reaction\" and \"Ether Vox\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#shorts #ZodiacKiller #TrueCrime #TheFileroom",
-  "tags": [
-   "zodiac killer",
-   "zodiac cipher",
-   "340 cipher",
-   "codebreaking",
-   "unsolved",
-   "true crime",
-   "the fileroom"
+  "format": "short",
+  "publish_at": "2026-12-13T21:30:00+05:30",
+  "platforms": [
+    "youtube"
   ],
-  "categoryId": "27",
-  "privacy": "public",
-  "playlist": "shorts",
-  "synthetic": false
- },
- "comment": "Case file question: could you have cracked it? 🧩 Full documentary: https://youtube.com/watch?v=6788HzCJGBs"
+  "approved": true,
+  "youtube": {
+    "title": "How three amateurs cracked the Zodiac's code #shorts",
+    "description": "A codebreaker in Virginia, a mathematician in Australia and a programmer in Belgium tested more than 650,000 reading orders of the Zodiac's 340 cipher. In December 2020, one came back in English, and the FBI confirmed it.\n\nFull documentary: https://youtube.com/watch?v=6788HzCJGBs\n\nSources: FBI San Francisco statement, 11 Dec 2020 (via CBS News); ABC7 News/KGO-TV (Dec 2020); Oranchak, Blake & Van Eycke, \"The Solution of the Zodiac Killer's 340-Character Cipher\" (arXiv:2403.17350).\nSome scenes are illustrations. Cipher symbols in animations are illustrations, not the real transcription.\n\nIMAGES: the 340 cipher card, November 1969, public domain, via Wikimedia Commons.\nMUSIC: \"Gathering Darkness\", \"Volatile Reaction\" and \"Ether Vox\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#shorts #ZodiacKiller #TrueCrime #TheFileroom",
+    "tags": [
+      "zodiac killer",
+      "zodiac cipher",
+      "340 cipher",
+      "codebreaking",
+      "unsolved",
+      "true crime",
+      "the fileroom"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "shorts",
+    "synthetic": false
+  },
+  "comment": "Case file question: could you have cracked it? 🧩 Full documentary: https://youtube.com/watch?v=6788HzCJGBs",
+  "results": {
+    "youtube": {
+      "id": "oPA7XoQBY_I",
+      "url": "https://youtube.com/shorts/oPA7XoQBY_I",
+      "privacy": "private",
+      "scheduled_for": "2026-12-13T21:30:00+05:30",
+      "posted_at": "2026-12-08T09:56:52.861683+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }
