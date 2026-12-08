@@ -1,0 +1,26 @@
+{
+  "day": 108,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-16T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "83% of People Who Asked Got a Lower Credit Card Rate. Say This #Shorts",
+    "description": "83% of cardholders who asked their credit card company for a lower interest rate got one, with an average cut of 6.7 points. Here's exactly what to say on the call, and what it saves on $7,000 of card debt.\n\nNumbers in this video:\n• LendingTree survey of 2,050 U.S. consumers, May 2025: 83% of those who asked got a lower APR; average reduction 6.7 points\n• Example: $7,000 at 27% paying $250 a month = $4,171 interest; at 20.3% = $2,565, about $1,600 saved (LendingTree)\n\nTry the call this week, then tell me: did it work? 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "lower credit card interest rate",
+      "credit card apr",
+      "how to negotiate credit card",
+      "credit card debt",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "debt"
+  },
+  "question": "Try the call this week, then tell me: did it work?",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #8"
+}

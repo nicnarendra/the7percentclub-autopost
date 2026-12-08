@@ -1,0 +1,532 @@
+[
+{
+"text": "In",
+"start": 0.0,
+"end": 0.252
+},
+{
+"text": "2000,",
+"start": 0.274,
+"end": 0.652
+},
+{
+"text": "Netflix",
+"start": 0.685,
+"end": 1.252
+},
+{
+"text": "offered",
+"start": 1.301,
+"end": 1.868
+},
+{
+"text": "to",
+"start": 1.917,
+"end": 2.169
+},
+{
+"text": "sell",
+"start": 2.191,
+"end": 2.569
+},
+{
+"text": "itself",
+"start": 2.602,
+"end": 3.106
+},
+{
+"text": "to",
+"start": 3.149,
+"end": 3.401
+},
+{
+"text": "Blockbuster",
+"start": 3.423,
+"end": 4.242
+},
+{
+"text": "for",
+"start": 4.313,
+"end": 4.628
+},
+{
+"text": "$50",
+"start": 4.656,
+"end": 4.908
+},
+{
+"text": "million.",
+"start": 4.929,
+"end": 5.496
+},
+{
+"text": "Blockbuster",
+"start": 5.546,
+"end": 6.365
+},
+{
+"text": "said",
+"start": 6.436,
+"end": 6.814
+},
+{
+"text": "no.",
+"start": 6.847,
+"end": 7.098
+},
+{
+"text": "Netflix",
+"start": 7.4,
+"end": 7.776
+},
+{
+"text": "co-founder",
+"start": 7.808,
+"end": 8.267
+},
+{
+"text": "Marc",
+"start": 8.307,
+"end": 8.557
+},
+{
+"text": "Randolph",
+"start": 8.579,
+"end": 8.996
+},
+{
+"text": "says",
+"start": 9.032,
+"end": 9.283
+},
+{
+"text": "they",
+"start": 9.304,
+"end": 9.555
+},
+{
+"text": "were",
+"start": 9.576,
+"end": 9.827
+},
+{
+"text": "laughed",
+"start": 9.848,
+"end": 10.224
+},
+{
+"text": "out",
+"start": 10.256,
+"end": 10.465
+},
+{
+"text": "of",
+"start": 10.483,
+"end": 10.65
+},
+{
+"text": "the",
+"start": 10.664,
+"end": 10.873
+},
+{
+"text": "room.",
+"start": 10.891,
+"end": 11.141
+},
+{
+"text": "In",
+"start": 11.443,
+"end": 11.654
+},
+{
+"text": "Randolph's",
+"start": 11.672,
+"end": 12.251
+},
+{
+"text": "telling,",
+"start": 12.301,
+"end": 12.775
+},
+{
+"text": "Blockbuster",
+"start": 12.817,
+"end": 13.501
+},
+{
+"text": "called",
+"start": 13.561,
+"end": 13.982
+},
+{
+"text": "Netflix",
+"start": 14.018,
+"end": 14.492
+},
+{
+"text": "a",
+"start": 14.534,
+"end": 14.692
+},
+{
+"text": "niche",
+"start": 14.705,
+"end": 15.074
+},
+{
+"text": "business.",
+"start": 15.106,
+"end": 15.632
+},
+{
+"text": "Blockbuster's",
+"start": 15.678,
+"end": 16.415
+},
+{
+"text": "CEO",
+"start": 16.48,
+"end": 16.743
+},
+{
+"text": "says",
+"start": 16.766,
+"end": 17.082
+},
+{
+"text": "he",
+"start": 17.109,
+"end": 17.32
+},
+{
+"text": "only",
+"start": 17.338,
+"end": 17.654
+},
+{
+"text": "stopped",
+"start": 17.681,
+"end": 18.155
+},
+{
+"text": "by",
+"start": 18.197,
+"end": 18.407
+},
+{
+"text": "the",
+"start": 18.425,
+"end": 18.689
+},
+{
+"text": "meeting",
+"start": 18.712,
+"end": 19.186
+},
+{
+"text": "to",
+"start": 19.227,
+"end": 19.437
+},
+{
+"text": "say",
+"start": 19.456,
+"end": 19.719
+},
+{
+"text": "hello.",
+"start": 19.742,
+"end": 20.11
+},
+{
+"text": "Either",
+"start": 20.422,
+"end": 20.765
+},
+{
+"text": "way,",
+"start": 20.794,
+"end": 21.008
+},
+{
+"text": "the",
+"start": 21.027,
+"end": 21.24
+},
+{
+"text": "answer",
+"start": 21.259,
+"end": 21.601
+},
+{
+"text": "was",
+"start": 21.631,
+"end": 21.844
+},
+{
+"text": "no.",
+"start": 21.863,
+"end": 22.034
+},
+{
+"text": "Blockbuster",
+"start": 22.329,
+"end": 23.103
+},
+{
+"text": "once",
+"start": 23.17,
+"end": 23.528
+},
+{
+"text": "had",
+"start": 23.559,
+"end": 23.856
+},
+{
+"text": "about",
+"start": 23.882,
+"end": 24.299
+},
+{
+"text": "9,000",
+"start": 24.335,
+"end": 24.693
+},
+{
+"text": "stores.",
+"start": 24.724,
+"end": 25.2
+},
+{
+"text": "Today",
+"start": 25.242,
+"end": 25.658
+},
+{
+"text": "there's",
+"start": 25.695,
+"end": 26.171
+},
+{
+"text": "one",
+"start": 26.212,
+"end": 26.51
+},
+{
+"text": "left,",
+"start": 26.536,
+"end": 26.893
+},
+{
+"text": "in",
+"start": 26.924,
+"end": 27.163
+},
+{
+"text": "Bend,",
+"start": 27.183,
+"end": 27.541
+},
+{
+"text": "Oregon.",
+"start": 27.572,
+"end": 28.048
+},
+{
+"text": "By",
+"start": 28.369,
+"end": 28.718
+},
+{
+"text": "2023,",
+"start": 28.749,
+"end": 29.272
+},
+{
+"text": "Netflix",
+"start": 29.317,
+"end": 30.102
+},
+{
+"text": "was",
+"start": 30.171,
+"end": 30.607
+},
+{
+"text": "worth",
+"start": 30.645,
+"end": 31.255
+},
+{
+"text": "over",
+"start": 31.308,
+"end": 31.832
+},
+{
+"text": "$150",
+"start": 31.877,
+"end": 32.313
+},
+{
+"text": "billion.",
+"start": 32.351,
+"end": 33.136
+},
+{
+"text": "The",
+"start": 33.484,
+"end": 33.725
+},
+{
+"text": "lesson",
+"start": 33.746,
+"end": 34.132
+},
+{
+"text": "for",
+"start": 34.166,
+"end": 34.407
+},
+{
+"text": "your",
+"start": 34.428,
+"end": 34.717
+},
+{
+"text": "money:",
+"start": 34.742,
+"end": 35.079
+},
+{
+"text": "nobody,",
+"start": 35.109,
+"end": 35.494
+},
+{
+"text": "not",
+"start": 35.528,
+"end": 35.769
+},
+{
+"text": "even",
+"start": 35.79,
+"end": 36.079
+},
+{
+"text": "the",
+"start": 36.104,
+"end": 36.345
+},
+{
+"text": "experts,",
+"start": 36.366,
+"end": 36.8
+},
+{
+"text": "can",
+"start": 36.838,
+"end": 37.079
+},
+{
+"text": "tell",
+"start": 37.1,
+"end": 37.389
+},
+{
+"text": "which",
+"start": 37.414,
+"end": 37.752
+},
+{
+"text": "company",
+"start": 37.781,
+"end": 38.215
+},
+{
+"text": "wins.",
+"start": 38.253,
+"end": 38.542
+},
+{
+"text": "That's",
+"start": 38.847,
+"end": 39.139
+},
+{
+"text": "why",
+"start": 39.165,
+"end": 39.374
+},
+{
+"text": "an",
+"start": 39.392,
+"end": 39.559
+},
+{
+"text": "index",
+"start": 39.573,
+"end": 39.866
+},
+{
+"text": "fund",
+"start": 39.891,
+"end": 40.142
+},
+{
+"text": "owns",
+"start": 40.163,
+"end": 40.414
+},
+{
+"text": "them",
+"start": 40.436,
+"end": 40.686
+},
+{
+"text": "all.",
+"start": 40.708,
+"end": 40.917
+},
+{
+"text": "Would",
+"start": 41.215,
+"end": 41.475
+},
+{
+"text": "you",
+"start": 41.497,
+"end": 41.683
+},
+{
+"text": "have",
+"start": 41.699,
+"end": 41.922
+},
+{
+"text": "bought",
+"start": 41.941,
+"end": 42.238
+},
+{
+"text": "Netflix",
+"start": 42.264,
+"end": 42.597
+},
+{
+"text": "for",
+"start": 42.626,
+"end": 42.812
+},
+{
+"text": "$50",
+"start": 42.828,
+"end": 42.976
+},
+{
+"text": "million?",
+"start": 42.989,
+"end": 43.323
+}
+]

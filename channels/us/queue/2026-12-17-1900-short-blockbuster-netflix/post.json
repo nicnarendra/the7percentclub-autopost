@@ -1,0 +1,27 @@
+{
+  "day": 109,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-17T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Netflix Asked Blockbuster for $50 Million. Blockbuster Said No #Shorts",
+    "description": "In 2000, Netflix offered to sell itself to Blockbuster for $50 million. Co-founder Marc Randolph says they were laughed out of the room; Blockbuster's then-CEO disputes that. Blockbuster once had about 9,000 stores; one is left. The money lesson: nobody can pick the winner, so own them all.\n\nNumbers in this video:\n• 2000 offer: $50 million; \"laughed us out of the room\" (Marc Randolph, via Fortune 2023)\n• Blockbuster CEO John Antioco: \"I was not a part of that meeting\" (via Newsweek 2021)\n• About 9,000 stores at its peak; one left, in Bend, Oregon; Netflix worth over $150 billion by 2023 (Fortune 2023; Newsweek 2021)\n\nWould you have bought Netflix for $50 million? 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "blockbuster netflix",
+      "blockbuster",
+      "netflix",
+      "index funds",
+      "business mistakes",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "index-funds"
+  },
+  "question": "Would you have bought Netflix for $50 million?",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #9"
+}

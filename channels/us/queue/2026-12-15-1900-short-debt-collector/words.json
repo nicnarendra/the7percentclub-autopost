@@ -1,0 +1,482 @@
+[
+{
+"text": "If",
+"start": 0.0,
+"end": 0.185
+},
+{
+"text": "a",
+"start": 0.201,
+"end": 0.34
+},
+{
+"text": "debt",
+"start": 0.352,
+"end": 0.63
+},
+{
+"text": "collector",
+"start": 0.654,
+"end": 1.163
+},
+{
+"text": "calls",
+"start": 1.207,
+"end": 1.531
+},
+{
+"text": "you,",
+"start": 1.559,
+"end": 1.79
+},
+{
+"text": "don't",
+"start": 1.81,
+"end": 2.088
+},
+{
+"text": "say",
+"start": 2.112,
+"end": 2.343
+},
+{
+"text": "\"yes,",
+"start": 2.363,
+"end": 2.595
+},
+{
+"text": "that's",
+"start": 2.615,
+"end": 2.939
+},
+{
+"text": "mine.\"",
+"start": 2.967,
+"end": 3.244
+},
+{
+"text": "Say",
+"start": 3.268,
+"end": 3.5
+},
+{
+"text": "this",
+"start": 3.52,
+"end": 3.797
+},
+{
+"text": "instead.",
+"start": 3.822,
+"end": 4.238
+},
+{
+"text": "\"Please",
+"start": 4.554,
+"end": 4.903
+},
+{
+"text": "send",
+"start": 4.933,
+"end": 5.195
+},
+{
+"text": "me",
+"start": 5.217,
+"end": 5.392
+},
+{
+"text": "the",
+"start": 5.407,
+"end": 5.625
+},
+{
+"text": "validation",
+"start": 5.644,
+"end": 6.167
+},
+{
+"text": "notice",
+"start": 6.212,
+"end": 6.561
+},
+{
+"text": "in",
+"start": 6.592,
+"end": 6.766
+},
+{
+"text": "writing.\"",
+"start": 6.781,
+"end": 7.173
+},
+{
+"text": "By",
+"start": 7.487,
+"end": 7.665
+},
+{
+"text": "law,",
+"start": 7.68,
+"end": 7.902
+},
+{
+"text": "they",
+"start": 7.921,
+"end": 8.187
+},
+{
+"text": "have",
+"start": 8.211,
+"end": 8.477
+},
+{
+"text": "to",
+"start": 8.5,
+"end": 8.677
+},
+{
+"text": "send",
+"start": 8.693,
+"end": 8.959
+},
+{
+"text": "you",
+"start": 8.982,
+"end": 9.204
+},
+{
+"text": "one:",
+"start": 9.223,
+"end": 9.445
+},
+{
+"text": "who",
+"start": 9.464,
+"end": 9.686
+},
+{
+"text": "you",
+"start": 9.705,
+"end": 9.927
+},
+{
+"text": "owe,",
+"start": 9.946,
+"end": 10.168
+},
+{
+"text": "how",
+"start": 10.187,
+"end": 10.409
+},
+{
+"text": "much,",
+"start": 10.428,
+"end": 10.694
+},
+{
+"text": "and",
+"start": 10.717,
+"end": 10.939
+},
+{
+"text": "how",
+"start": 10.958,
+"end": 11.18
+},
+{
+"text": "it",
+"start": 11.2,
+"end": 11.377
+},
+{
+"text": "was",
+"start": 11.392,
+"end": 11.614
+},
+{
+"text": "calculated.",
+"start": 11.633,
+"end": 12.166
+},
+{
+"text": "And",
+"start": 12.492,
+"end": 12.702
+},
+{
+"text": "it",
+"start": 12.721,
+"end": 12.889
+},
+{
+"text": "gives",
+"start": 12.903,
+"end": 13.198
+},
+{
+"text": "you",
+"start": 13.224,
+"end": 13.434
+},
+{
+"text": "30",
+"start": 13.452,
+"end": 13.621
+},
+{
+"text": "days",
+"start": 13.635,
+"end": 13.888
+},
+{
+"text": "to",
+"start": 13.91,
+"end": 14.078
+},
+{
+"text": "dispute.",
+"start": 14.093,
+"end": 14.471
+},
+{
+"text": "If",
+"start": 14.784,
+"end": 14.965
+},
+{
+"text": "you",
+"start": 14.981,
+"end": 15.206
+},
+{
+"text": "dispute",
+"start": 15.226,
+"end": 15.632
+},
+{
+"text": "in",
+"start": 15.668,
+"end": 15.848
+},
+{
+"text": "writing",
+"start": 15.864,
+"end": 16.27
+},
+{
+"text": "inside",
+"start": 16.306,
+"end": 16.667
+},
+{
+"text": "those",
+"start": 16.698,
+"end": 17.014
+},
+{
+"text": "30",
+"start": 17.042,
+"end": 17.222
+},
+{
+"text": "days,",
+"start": 17.238,
+"end": 17.509
+},
+{
+"text": "they",
+"start": 17.532,
+"end": 17.803
+},
+{
+"text": "have",
+"start": 17.827,
+"end": 18.098
+},
+{
+"text": "to",
+"start": 18.121,
+"end": 18.302
+},
+{
+"text": "pause",
+"start": 18.318,
+"end": 18.634
+},
+{
+"text": "collecting",
+"start": 18.661,
+"end": 19.203
+},
+{
+"text": "until",
+"start": 19.25,
+"end": 19.566
+},
+{
+"text": "they",
+"start": 19.594,
+"end": 19.865
+},
+{
+"text": "prove",
+"start": 19.888,
+"end": 20.204
+},
+{
+"text": "it.",
+"start": 20.232,
+"end": 20.412
+},
+{
+"text": "Debts",
+"start": 20.708,
+"end": 21.075
+},
+{
+"text": "get",
+"start": 21.107,
+"end": 21.369
+},
+{
+"text": "sold,",
+"start": 21.392,
+"end": 21.706
+},
+{
+"text": "mixed",
+"start": 21.733,
+"end": 22.1
+},
+{
+"text": "up,",
+"start": 22.132,
+"end": 22.342
+},
+{
+"text": "and",
+"start": 22.36,
+"end": 22.622
+},
+{
+"text": "inflated.",
+"start": 22.645,
+"end": 23.169
+},
+{
+"text": "Sometimes",
+"start": 23.214,
+"end": 23.791
+},
+{
+"text": "it's",
+"start": 23.841,
+"end": 24.103
+},
+{
+"text": "not",
+"start": 24.126,
+"end": 24.388
+},
+{
+"text": "even",
+"start": 24.411,
+"end": 24.725
+},
+{
+"text": "yours.",
+"start": 24.753,
+"end": 25.119
+},
+{
+"text": "Don't",
+"start": 25.431,
+"end": 25.691
+},
+{
+"text": "pay",
+"start": 25.714,
+"end": 25.93
+},
+{
+"text": "a",
+"start": 25.949,
+"end": 26.079
+},
+{
+"text": "single",
+"start": 26.09,
+"end": 26.436
+},
+{
+"text": "dollar",
+"start": 26.466,
+"end": 26.813
+},
+{
+"text": "until",
+"start": 26.843,
+"end": 27.146
+},
+{
+"text": "you've",
+"start": 27.172,
+"end": 27.475
+},
+{
+"text": "seen",
+"start": 27.501,
+"end": 27.761
+},
+{
+"text": "proof.",
+"start": 27.784,
+"end": 28.087
+},
+{
+"text": "Send",
+"start": 28.393,
+"end": 28.649
+},
+{
+"text": "this",
+"start": 28.671,
+"end": 28.927
+},
+{
+"text": "to",
+"start": 28.95,
+"end": 29.12
+},
+{
+"text": "someone",
+"start": 29.135,
+"end": 29.519
+},
+{
+"text": "who's",
+"start": 29.552,
+"end": 29.808
+},
+{
+"text": "been",
+"start": 29.831,
+"end": 30.087
+},
+{
+"text": "getting",
+"start": 30.109,
+"end": 30.493
+},
+{
+"text": "those",
+"start": 30.526,
+"end": 30.825
+},
+{
+"text": "calls.",
+"start": 30.851,
+"end": 31.15
+}
+]

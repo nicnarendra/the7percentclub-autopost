@@ -1,0 +1,497 @@
+[
+{
+"text": "Starbucks",
+"start": 0.0,
+"end": 0.676
+},
+{
+"text": "is",
+"start": 0.735,
+"end": 0.981
+},
+{
+"text": "holding",
+"start": 1.002,
+"end": 1.555
+},
+{
+"text": "$1.75",
+"start": 1.603,
+"end": 1.911
+},
+{
+"text": "billion",
+"start": 1.937,
+"end": 2.491
+},
+{
+"text": "of",
+"start": 2.539,
+"end": 2.785
+},
+{
+"text": "its",
+"start": 2.806,
+"end": 3.113
+},
+{
+"text": "customers'",
+"start": 3.14,
+"end": 3.816
+},
+{
+"text": "money,",
+"start": 3.875,
+"end": 4.305
+},
+{
+"text": "and",
+"start": 4.343,
+"end": 4.65
+},
+{
+"text": "pays",
+"start": 4.677,
+"end": 5.046
+},
+{
+"text": "them",
+"start": 5.078,
+"end": 5.446
+},
+{
+"text": "zero",
+"start": 5.478,
+"end": 5.847
+},
+{
+"text": "interest",
+"start": 5.879,
+"end": 6.494
+},
+{
+"text": "on",
+"start": 6.547,
+"end": 6.793
+},
+{
+"text": "it.",
+"start": 6.815,
+"end": 7.06
+},
+{
+"text": "It's",
+"start": 7.362,
+"end": 7.568
+},
+{
+"text": "the",
+"start": 7.586,
+"end": 7.793
+},
+{
+"text": "money",
+"start": 7.811,
+"end": 8.1
+},
+{
+"text": "sitting",
+"start": 8.125,
+"end": 8.496
+},
+{
+"text": "on",
+"start": 8.529,
+"end": 8.694
+},
+{
+"text": "Starbucks",
+"start": 8.708,
+"end": 9.162
+},
+{
+"text": "cards",
+"start": 9.202,
+"end": 9.491
+},
+{
+"text": "and",
+"start": 9.516,
+"end": 9.722
+},
+{
+"text": "in",
+"start": 9.74,
+"end": 9.905
+},
+{
+"text": "the",
+"start": 9.92,
+"end": 10.126
+},
+{
+"text": "app.",
+"start": 10.144,
+"end": 10.35
+},
+{
+"text": "When",
+"start": 10.648,
+"end": 10.972
+},
+{
+"text": "you",
+"start": 11.0,
+"end": 11.269
+},
+{
+"text": "preload",
+"start": 11.292,
+"end": 11.777
+},
+{
+"text": "$50,",
+"start": 11.819,
+"end": 12.035
+},
+{
+"text": "you've",
+"start": 12.054,
+"end": 12.431
+},
+{
+"text": "given",
+"start": 12.464,
+"end": 12.841
+},
+{
+"text": "them",
+"start": 12.874,
+"end": 13.197
+},
+{
+"text": "$50",
+"start": 13.225,
+"end": 13.44
+},
+{
+"text": "before",
+"start": 13.459,
+"end": 13.89
+},
+{
+"text": "you've",
+"start": 13.928,
+"end": 14.305
+},
+{
+"text": "bought",
+"start": 14.337,
+"end": 14.768
+},
+{
+"text": "a",
+"start": 14.806,
+"end": 14.968
+},
+{
+"text": "single",
+"start": 14.982,
+"end": 15.413
+},
+{
+"text": "coffee.",
+"start": 15.45,
+"end": 15.881
+},
+{
+"text": "Millions",
+"start": 16.199,
+"end": 16.652
+},
+{
+"text": "of",
+"start": 16.691,
+"end": 16.872
+},
+{
+"text": "people",
+"start": 16.888,
+"end": 17.25
+},
+{
+"text": "do",
+"start": 17.282,
+"end": 17.463
+},
+{
+"text": "it.",
+"start": 17.479,
+"end": 17.66
+},
+{
+"text": "That",
+"start": 17.676,
+"end": 17.948
+},
+{
+"text": "adds",
+"start": 17.971,
+"end": 18.243
+},
+{
+"text": "up",
+"start": 18.267,
+"end": 18.448
+},
+{
+"text": "to",
+"start": 18.464,
+"end": 18.645
+},
+{
+"text": "a",
+"start": 18.661,
+"end": 18.797
+},
+{
+"text": "pile",
+"start": 18.808,
+"end": 19.08
+},
+{
+"text": "bigger",
+"start": 19.104,
+"end": 19.466
+},
+{
+"text": "than",
+"start": 19.498,
+"end": 19.77
+},
+{
+"text": "many",
+"start": 19.793,
+"end": 20.065
+},
+{
+"text": "banks",
+"start": 20.089,
+"end": 20.406
+},
+{
+"text": "hold.",
+"start": 20.433,
+"end": 20.705
+},
+{
+"text": "And",
+"start": 21.009,
+"end": 21.198
+},
+{
+"text": "some",
+"start": 21.215,
+"end": 21.442
+},
+{
+"text": "of",
+"start": 21.462,
+"end": 21.614
+},
+{
+"text": "it",
+"start": 21.627,
+"end": 21.779
+},
+{
+"text": "never",
+"start": 21.792,
+"end": 22.057
+},
+{
+"text": "gets",
+"start": 22.08,
+"end": 22.308
+},
+{
+"text": "spent",
+"start": 22.328,
+"end": 22.593
+},
+{
+"text": "at",
+"start": 22.616,
+"end": 22.768
+},
+{
+"text": "all.",
+"start": 22.781,
+"end": 22.971
+},
+{
+"text": "Your",
+"start": 23.267,
+"end": 23.517
+},
+{
+"text": "money",
+"start": 23.538,
+"end": 23.83
+},
+{
+"text": "move:",
+"start": 23.855,
+"end": 24.105
+},
+{
+"text": "don't",
+"start": 24.126,
+"end": 24.376
+},
+{
+"text": "preload",
+"start": 24.398,
+"end": 24.772
+},
+{
+"text": "more",
+"start": 24.805,
+"end": 25.054
+},
+{
+"text": "than",
+"start": 25.076,
+"end": 25.326
+},
+{
+"text": "you'll",
+"start": 25.348,
+"end": 25.639
+},
+{
+"text": "spend",
+"start": 25.664,
+"end": 25.955
+},
+{
+"text": "this",
+"start": 25.981,
+"end": 26.23
+},
+{
+"text": "week.",
+"start": 26.252,
+"end": 26.502
+},
+{
+"text": "Keep",
+"start": 26.803,
+"end": 27.063
+},
+{
+"text": "the",
+"start": 27.086,
+"end": 27.303
+},
+{
+"text": "rest",
+"start": 27.321,
+"end": 27.581
+},
+{
+"text": "in",
+"start": 27.604,
+"end": 27.777
+},
+{
+"text": "a",
+"start": 27.792,
+"end": 27.922
+},
+{
+"text": "savings",
+"start": 27.934,
+"end": 28.323
+},
+{
+"text": "account",
+"start": 28.357,
+"end": 28.747
+},
+{
+"text": "that",
+"start": 28.781,
+"end": 29.041
+},
+{
+"text": "pays",
+"start": 29.064,
+"end": 29.323
+},
+{
+"text": "you",
+"start": 29.346,
+"end": 29.563
+},
+{
+"text": "interest",
+"start": 29.582,
+"end": 30.015
+},
+{
+"text": "instead.",
+"start": 30.052,
+"end": 30.442
+},
+{
+"text": "How",
+"start": 30.756,
+"end": 30.941
+},
+{
+"text": "much",
+"start": 30.957,
+"end": 31.178
+},
+{
+"text": "is",
+"start": 31.197,
+"end": 31.345
+},
+{
+"text": "sitting",
+"start": 31.358,
+"end": 31.69
+},
+{
+"text": "on",
+"start": 31.719,
+"end": 31.866
+},
+{
+"text": "your",
+"start": 31.879,
+"end": 32.101
+},
+{
+"text": "coffee",
+"start": 32.12,
+"end": 32.415
+},
+{
+"text": "app",
+"start": 32.441,
+"end": 32.625
+},
+{
+"text": "right",
+"start": 32.641,
+"end": 32.9
+},
+{
+"text": "now?",
+"start": 32.922,
+"end": 33.107
+}
+]

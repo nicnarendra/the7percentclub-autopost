@@ -1,0 +1,487 @@
+[
+{
+"text": "83%",
+"start": 0.0,
+"end": 0.202
+},
+{
+"text": "of",
+"start": 0.22,
+"end": 0.422
+},
+{
+"text": "people",
+"start": 0.44,
+"end": 0.845
+},
+{
+"text": "who",
+"start": 0.88,
+"end": 1.133
+},
+{
+"text": "called",
+"start": 1.155,
+"end": 1.56
+},
+{
+"text": "their",
+"start": 1.595,
+"end": 1.949
+},
+{
+"text": "credit",
+"start": 1.98,
+"end": 2.384
+},
+{
+"text": "card",
+"start": 2.42,
+"end": 2.723
+},
+{
+"text": "company",
+"start": 2.75,
+"end": 3.205
+},
+{
+"text": "and",
+"start": 3.245,
+"end": 3.498
+},
+{
+"text": "asked",
+"start": 3.52,
+"end": 3.874
+},
+{
+"text": "for",
+"start": 3.905,
+"end": 4.157
+},
+{
+"text": "a",
+"start": 4.179,
+"end": 4.331
+},
+{
+"text": "lower",
+"start": 4.344,
+"end": 4.699
+},
+{
+"text": "rate",
+"start": 4.729,
+"end": 5.033
+},
+{
+"text": "got",
+"start": 5.059,
+"end": 5.312
+},
+{
+"text": "one.",
+"start": 5.334,
+"end": 5.587
+},
+{
+"text": "The",
+"start": 5.889,
+"end": 6.133
+},
+{
+"text": "average",
+"start": 6.155,
+"end": 6.594
+},
+{
+"text": "cut",
+"start": 6.632,
+"end": 6.876
+},
+{
+"text": "was",
+"start": 6.898,
+"end": 7.142
+},
+{
+"text": "almost",
+"start": 7.163,
+"end": 7.554
+},
+{
+"text": "7",
+"start": 7.588,
+"end": 7.734
+},
+{
+"text": "points.",
+"start": 7.747,
+"end": 8.137
+},
+{
+"text": "Here's",
+"start": 8.451,
+"end": 8.744
+},
+{
+"text": "what",
+"start": 8.77,
+"end": 9.021
+},
+{
+"text": "to",
+"start": 9.042,
+"end": 9.21
+},
+{
+"text": "say.",
+"start": 9.224,
+"end": 9.434
+},
+{
+"text": "\"I've",
+"start": 9.732,
+"end": 9.99
+},
+{
+"text": "been",
+"start": 10.012,
+"end": 10.322
+},
+{
+"text": "a",
+"start": 10.348,
+"end": 10.503
+},
+{
+"text": "customer",
+"start": 10.517,
+"end": 11.032
+},
+{
+"text": "for",
+"start": 11.077,
+"end": 11.335
+},
+{
+"text": "a",
+"start": 11.358,
+"end": 11.512
+},
+{
+"text": "while",
+"start": 11.526,
+"end": 11.887
+},
+{
+"text": "and",
+"start": 11.918,
+"end": 12.176
+},
+{
+"text": "I",
+"start": 12.199,
+"end": 12.353
+},
+{
+"text": "pay",
+"start": 12.367,
+"end": 12.625
+},
+{
+"text": "on",
+"start": 12.647,
+"end": 12.854
+},
+{
+"text": "time.",
+"start": 12.871,
+"end": 13.181
+},
+{
+"text": "I'm",
+"start": 13.208,
+"end": 13.414
+},
+{
+"text": "getting",
+"start": 13.432,
+"end": 13.896
+},
+{
+"text": "offers",
+"start": 13.937,
+"end": 14.349
+},
+{
+"text": "with",
+"start": 14.385,
+"end": 14.695
+},
+{
+"text": "lower",
+"start": 14.722,
+"end": 15.083
+},
+{
+"text": "rates.",
+"start": 15.114,
+"end": 15.475
+},
+{
+"text": "Can",
+"start": 15.507,
+"end": 15.765
+},
+{
+"text": "you",
+"start": 15.787,
+"end": 16.045
+},
+{
+"text": "lower",
+"start": 16.067,
+"end": 16.428
+},
+{
+"text": "my",
+"start": 16.46,
+"end": 16.666
+},
+{
+"text": "APR?\"",
+"start": 16.684,
+"end": 16.942
+},
+{
+"text": "If",
+"start": 17.244,
+"end": 17.432
+},
+{
+"text": "they",
+"start": 17.449,
+"end": 17.73
+},
+{
+"text": "say",
+"start": 17.755,
+"end": 17.99
+},
+{
+"text": "no,",
+"start": 18.01,
+"end": 18.198
+},
+{
+"text": "ask:",
+"start": 18.214,
+"end": 18.449
+},
+{
+"text": "\"Is",
+"start": 18.47,
+"end": 18.658
+},
+{
+"text": "there",
+"start": 18.674,
+"end": 19.003
+},
+{
+"text": "anything",
+"start": 19.031,
+"end": 19.501
+},
+{
+"text": "you",
+"start": 19.542,
+"end": 19.777
+},
+{
+"text": "can",
+"start": 19.797,
+"end": 20.032
+},
+{
+"text": "do?\"",
+"start": 20.052,
+"end": 20.24
+},
+{
+"text": "On",
+"start": 20.536,
+"end": 20.837
+},
+{
+"text": "$7,000",
+"start": 20.863,
+"end": 21.313
+},
+{
+"text": "of",
+"start": 21.352,
+"end": 21.653
+},
+{
+"text": "card",
+"start": 21.679,
+"end": 22.129
+},
+{
+"text": "debt,",
+"start": 22.168,
+"end": 22.619
+},
+{
+"text": "paying",
+"start": 22.658,
+"end": 23.258
+},
+{
+"text": "$250",
+"start": 23.31,
+"end": 23.686
+},
+{
+"text": "a",
+"start": 23.718,
+"end": 23.944
+},
+{
+"text": "month,",
+"start": 23.963,
+"end": 24.489
+},
+{
+"text": "that",
+"start": 24.534,
+"end": 24.985
+},
+{
+"text": "cut",
+"start": 25.024,
+"end": 25.399
+},
+{
+"text": "saves",
+"start": 25.432,
+"end": 25.957
+},
+{
+"text": "about",
+"start": 26.003,
+"end": 26.528
+},
+{
+"text": "$1,600",
+"start": 26.574,
+"end": 27.024
+},
+{
+"text": "in",
+"start": 27.063,
+"end": 27.364
+},
+{
+"text": "interest.",
+"start": 27.39,
+"end": 28.14
+},
+{
+"text": "It's",
+"start": 28.486,
+"end": 28.756
+},
+{
+"text": "one",
+"start": 28.779,
+"end": 29.049
+},
+{
+"text": "phone",
+"start": 29.072,
+"end": 29.45
+},
+{
+"text": "call.",
+"start": 29.483,
+"end": 29.807
+},
+{
+"text": "5",
+"start": 29.835,
+"end": 29.997
+},
+{
+"text": "minutes.",
+"start": 30.011,
+"end": 30.497
+},
+{
+"text": "Try",
+"start": 30.819,
+"end": 31.032
+},
+{
+"text": "it",
+"start": 31.05,
+"end": 31.22
+},
+{
+"text": "this",
+"start": 31.235,
+"end": 31.49
+},
+{
+"text": "week,",
+"start": 31.513,
+"end": 31.768
+},
+{
+"text": "then",
+"start": 31.79,
+"end": 32.045
+},
+{
+"text": "come",
+"start": 32.067,
+"end": 32.323
+},
+{
+"text": "back",
+"start": 32.345,
+"end": 32.6
+},
+{
+"text": "and",
+"start": 32.622,
+"end": 32.835
+},
+{
+"text": "tell",
+"start": 32.853,
+"end": 33.109
+},
+{
+"text": "me",
+"start": 33.131,
+"end": 33.301
+},
+{
+"text": "if",
+"start": 33.316,
+"end": 33.486
+},
+{
+"text": "it",
+"start": 33.501,
+"end": 33.671
+},
+{
+"text": "worked.",
+"start": 33.686,
+"end": 34.026
+}
+]

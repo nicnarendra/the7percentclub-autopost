@@ -1,0 +1,532 @@
+[
+{
+"text": "In",
+"start": 0.0,
+"end": 0.265
+},
+{
+"text": "1935,",
+"start": 0.288,
+"end": 0.684
+},
+{
+"text": "a",
+"start": 0.719,
+"end": 0.917
+},
+{
+"text": "secretary",
+"start": 0.935,
+"end": 1.662
+},
+{
+"text": "bought",
+"start": 1.725,
+"end": 2.254
+},
+{
+"text": "3",
+"start": 2.3,
+"end": 2.499
+},
+{
+"text": "shares",
+"start": 2.516,
+"end": 3.045
+},
+{
+"text": "of",
+"start": 3.091,
+"end": 3.356
+},
+{
+"text": "her",
+"start": 3.379,
+"end": 3.709
+},
+{
+"text": "company's",
+"start": 3.738,
+"end": 4.399
+},
+{
+"text": "stock.",
+"start": 4.457,
+"end": 4.92
+},
+{
+"text": "She",
+"start": 4.96,
+"end": 5.291
+},
+{
+"text": "never",
+"start": 5.32,
+"end": 5.782
+},
+{
+"text": "sold.",
+"start": 5.823,
+"end": 6.22
+},
+{
+"text": "She",
+"start": 6.254,
+"end": 6.585
+},
+{
+"text": "died",
+"start": 6.613,
+"end": 7.01
+},
+{
+"text": "with",
+"start": 7.045,
+"end": 7.442
+},
+{
+"text": "$7",
+"start": 7.476,
+"end": 7.675
+},
+{
+"text": "million.",
+"start": 7.692,
+"end": 8.287
+},
+{
+"text": "Grace",
+"start": 8.619,
+"end": 8.989
+},
+{
+"text": "Groner",
+"start": 9.021,
+"end": 9.444
+},
+{
+"text": "worked",
+"start": 9.481,
+"end": 9.904
+},
+{
+"text": "at",
+"start": 9.941,
+"end": 10.153
+},
+{
+"text": "Abbott",
+"start": 10.171,
+"end": 10.594
+},
+{
+"text": "Laboratories",
+"start": 10.631,
+"end": 11.372
+},
+{
+"text": "for",
+"start": 11.436,
+"end": 11.701
+},
+{
+"text": "43",
+"start": 11.724,
+"end": 11.935
+},
+{
+"text": "years.",
+"start": 11.954,
+"end": 12.324
+},
+{
+"text": "Those",
+"start": 12.636,
+"end": 13.139
+},
+{
+"text": "3",
+"start": 13.183,
+"end": 13.398
+},
+{
+"text": "shares",
+"start": 13.417,
+"end": 13.992
+},
+{
+"text": "cost",
+"start": 14.042,
+"end": 14.473
+},
+{
+"text": "about",
+"start": 14.51,
+"end": 15.013
+},
+{
+"text": "$180.",
+"start": 15.057,
+"end": 15.416
+},
+{
+"text": "Every",
+"start": 15.727,
+"end": 16.056
+},
+{
+"text": "time",
+"start": 16.084,
+"end": 16.365
+},
+{
+"text": "the",
+"start": 16.39,
+"end": 16.624
+},
+{
+"text": "shares",
+"start": 16.645,
+"end": 17.02
+},
+{
+"text": "split,",
+"start": 17.053,
+"end": 17.381
+},
+{
+"text": "she",
+"start": 17.409,
+"end": 17.644
+},
+{
+"text": "got",
+"start": 17.664,
+"end": 17.899
+},
+{
+"text": "more.",
+"start": 17.919,
+"end": 18.2
+},
+{
+"text": "She",
+"start": 18.225,
+"end": 18.459
+},
+{
+"text": "reinvested",
+"start": 18.48,
+"end": 19.042
+},
+{
+"text": "the",
+"start": 19.091,
+"end": 19.326
+},
+{
+"text": "dividends.",
+"start": 19.346,
+"end": 19.862
+},
+{
+"text": "And",
+"start": 19.907,
+"end": 20.141
+},
+{
+"text": "she",
+"start": 20.162,
+"end": 20.396
+},
+{
+"text": "never",
+"start": 20.416,
+"end": 20.745
+},
+{
+"text": "touched",
+"start": 20.773,
+"end": 21.195
+},
+{
+"text": "it.",
+"start": 21.232,
+"end": 21.42
+},
+{
+"text": "She",
+"start": 21.716,
+"end": 21.986
+},
+{
+"text": "lived",
+"start": 22.01,
+"end": 22.389
+},
+{
+"text": "in",
+"start": 22.422,
+"end": 22.638
+},
+{
+"text": "a",
+"start": 22.657,
+"end": 22.819
+},
+{
+"text": "one-bedroom",
+"start": 22.834,
+"end": 23.483
+},
+{
+"text": "cottage.",
+"start": 23.539,
+"end": 24.027
+},
+{
+"text": "No",
+"start": 24.069,
+"end": 24.285
+},
+{
+"text": "car.",
+"start": 24.304,
+"end": 24.575
+},
+{
+"text": "Clothes",
+"start": 24.598,
+"end": 25.085
+},
+{
+"text": "from",
+"start": 25.128,
+"end": 25.452
+},
+{
+"text": "rummage",
+"start": 25.481,
+"end": 25.968
+},
+{
+"text": "sales.",
+"start": 26.01,
+"end": 26.389
+},
+{
+"text": "She",
+"start": 26.702,
+"end": 27.063
+},
+{
+"text": "died",
+"start": 27.095,
+"end": 27.529
+},
+{
+"text": "in",
+"start": 27.566,
+"end": 27.856
+},
+{
+"text": "2010,",
+"start": 27.881,
+"end": 28.315
+},
+{
+"text": "at",
+"start": 28.353,
+"end": 28.642
+},
+{
+"text": "100.",
+"start": 28.667,
+"end": 29.029
+},
+{
+"text": "Her",
+"start": 29.34,
+"end": 29.622
+},
+{
+"text": "estate:",
+"start": 29.647,
+"end": 30.099
+},
+{
+"text": "more",
+"start": 30.138,
+"end": 30.477
+},
+{
+"text": "than",
+"start": 30.507,
+"end": 30.846
+},
+{
+"text": "$7",
+"start": 30.875,
+"end": 31.045
+},
+{
+"text": "million,",
+"start": 31.06,
+"end": 31.568
+},
+{
+"text": "left",
+"start": 31.612,
+"end": 31.951
+},
+{
+"text": "to",
+"start": 31.981,
+"end": 32.207
+},
+{
+"text": "her",
+"start": 32.227,
+"end": 32.509
+},
+{
+"text": "college",
+"start": 32.534,
+"end": 33.042
+},
+{
+"text": "for",
+"start": 33.086,
+"end": 33.369
+},
+{
+"text": "students.",
+"start": 33.393,
+"end": 33.959
+},
+{
+"text": "You",
+"start": 34.288,
+"end": 34.498
+},
+{
+"text": "don't",
+"start": 34.517,
+"end": 34.769
+},
+{
+"text": "need",
+"start": 34.791,
+"end": 35.044
+},
+{
+"text": "a",
+"start": 35.066,
+"end": 35.192
+},
+{
+"text": "big",
+"start": 35.203,
+"end": 35.414
+},
+{
+"text": "start.",
+"start": 35.432,
+"end": 35.727
+},
+{
+"text": "You",
+"start": 35.753,
+"end": 35.963
+},
+{
+"text": "need",
+"start": 35.982,
+"end": 36.234
+},
+{
+"text": "a",
+"start": 36.256,
+"end": 36.383
+},
+{
+"text": "long",
+"start": 36.394,
+"end": 36.646
+},
+{
+"text": "time",
+"start": 36.668,
+"end": 36.921
+},
+{
+"text": "and",
+"start": 36.943,
+"end": 37.154
+},
+{
+"text": "no",
+"start": 37.172,
+"end": 37.341
+},
+{
+"text": "panic",
+"start": 37.355,
+"end": 37.65
+},
+{
+"text": "selling.",
+"start": 37.676,
+"end": 38.055
+},
+{
+"text": "What",
+"start": 38.368,
+"end": 38.603
+},
+{
+"text": "would",
+"start": 38.624,
+"end": 38.899
+},
+{
+"text": "you",
+"start": 38.923,
+"end": 39.119
+},
+{
+"text": "buy",
+"start": 39.136,
+"end": 39.333
+},
+{
+"text": "today",
+"start": 39.35,
+"end": 39.625
+},
+{
+"text": "and",
+"start": 39.648,
+"end": 39.845
+},
+{
+"text": "never",
+"start": 39.862,
+"end": 40.137
+},
+{
+"text": "sell?",
+"start": 40.161,
+"end": 40.396
+},
+{
+"text": "Comment",
+"start": 40.417,
+"end": 40.77
+},
+{
+"text": "it.",
+"start": 40.801,
+"end": 40.958
+}
+]

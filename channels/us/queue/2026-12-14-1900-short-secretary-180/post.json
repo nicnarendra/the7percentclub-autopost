@@ -1,0 +1,27 @@
+{
+  "day": 106,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-14T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "She Bought 3 Shares for $180 in 1935. She Died With $7 Million #Shorts",
+    "description": "In 1935, Abbott Laboratories secretary Grace Groner bought three shares of company stock for about $180. She reinvested the dividends, never sold, lived in a one-bedroom cottage, and died in 2010 at 100 with more than $7 million, left to her college.\n\nNumbers in this video:\n• Grace Groner: secretary at Abbott for 43 years; bought three $60 shares in 1935; reinvested dividends; died 2010, age 100; estate over $7 million left to a Lake Forest College foundation (Wikipedia; Christian Science Monitor 2010)\n• One stock is risky; most people diversify with an index fund.\n\nWhat would you buy today and never sell? Comment it 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "grace groner",
+      "secret millionaire",
+      "buy and hold",
+      "reinvest dividends",
+      "compound interest",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "index-funds"
+  },
+  "question": "What would you buy today and never sell? Comment it",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #6"
+}

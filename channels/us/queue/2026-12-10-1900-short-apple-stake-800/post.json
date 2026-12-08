@@ -1,0 +1,27 @@
+{
+  "day": 102,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-10T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "He Owned 10% of Apple. He Sold It for $800 #Shorts",
+    "description": "In 1976 Ronald Wayne, Apple's third co-founder, owned 10% of the company. Twelve days in, worried about personal liability, he sold it for $800. Fortune says that stake could be worth up to $400 billion today, and he says he has no regrets.\n\nNumbers in this video:\n• Ronald Wayne: 10% stake, sold for $800 about 12 days after founding, later $1,500 more to give up any claim (Fortune, Jan 2026; Wikipedia)\n• Fortune: the stake could be worth \"up to $400 billion\" today (article range: $75 billion to $360 billion)\n• $10,000 held 30 years at an assumed 7% a year is about $76,000 (illustration, not guaranteed)\n\nWould you have sold for $800? Be honest 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "ronald wayne",
+      "apple co-founder",
+      "apple stock",
+      "selling too early",
+      "long term investing",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes"
+  },
+  "question": "Would you have sold for $800? Be honest",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #2"
+}

@@ -1,0 +1,26 @@
+{
+  "day": 105,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-13T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
+    "description": "Harry Markopolos looked at Bernie Madoff's numbers and knew in five minutes they didn't add up. He warned the SEC in 2000, 2001 and 2005. Madoff kept going until December 2008. Here's the red flag that would have saved investors $65 billion.\n\nNumbers in this video:\n• Markopolos complaints to the SEC: May 2000, March 2001, October 2005 (SEC Inspector General report, 2009)\n• 2005 memo: \"The World's Largest Hedge Fund is a Fraud\"; \"five minutes\" to suspect, four more hours to prove (Wikipedia)\n• $65 billion reported lost; Madoff sentenced to 150 years; only 4 losing months in 14+ years (Wikipedia)\n\nWould you have trusted Madoff's returns? 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "bernie madoff",
+      "harry markopolos",
+      "ponzi scheme",
+      "investment fraud red flags",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "scams"
+  },
+  "question": "Would you have trusted Madoff's returns?",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #5"
+}

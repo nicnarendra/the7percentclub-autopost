@@ -1,0 +1,27 @@
+{
+  "day": 103,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-11T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Costco's Founder Threatened the CEO Over a $1.50 Hot Dog #Shorts",
+    "description": "Costco's co-founder Jim Sinegal told the CEO: \"If you raise the effing hot dog, I will kill you. Figure it out.\" Here's why the $1.50 hot dog never changes, and the math on whether the $130 Executive membership is worth it for you.\n\nNumbers in this video:\n• Quote as recalled by Costco CEO Craig Jelinek in 2018 (Fortune; Wikipedia)\n• $1.50 hot dog and soda combo, unchanged since the 1980s\n• Gold Star $65 a year, Executive $130; Executive earns 2% back, up to $1,250 a year (costco.com)\n• The $65 upgrade pays for itself only above $3,250 of yearly spending ($3,250 x 2% = $65)\n\nCheck your Costco app: are you over or under $3,250 a year? 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "costco",
+      "costco hot dog",
+      "costco executive membership",
+      "is costco executive worth it",
+      "jim sinegal",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes"
+  },
+  "question": "Check your Costco app: are you over or under $3,250 a year?",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #3"
+}

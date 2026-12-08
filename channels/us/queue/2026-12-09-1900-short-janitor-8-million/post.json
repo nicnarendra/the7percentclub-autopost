@@ -1,0 +1,28 @@
+{
+  "day": 101,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-09T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "A Janitor Died With $8 Million. Nobody Knew Until They Read His Will #Shorts",
+    "description": "Ronald Read pumped gas and swept floors at JCPenney, drove a used Toyota and held his coat together with safety pins. When he died in 2014 at 92, he left about $8 million, built by buying dividend stocks and almost never selling.\n\nNumbers in this video:\n• Ronald Read: gas station attendant and part-time JCPenney janitor, Brattleboro, Vermont; died 2014, age 92; estate nearly $8 million (Wikipedia, citing the Wall Street Journal; CNBC 2016)\n• At least 95 stocks, certificates kept in a safe deposit box; $1.2M left to Brooks Memorial Library and $4.8M to Brattleboro Memorial Hospital\n• $300 a month for 40 years at an assumed 7% a year is about $787,000 (illustration, not guaranteed)\n\nWould you live like Ronald to die rich? Yes or no 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "secret millionaire",
+      "ronald read",
+      "janitor millionaire",
+      "buy and hold",
+      "dividend investing",
+      "how to build wealth",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes"
+  },
+  "question": "Would you live like Ronald to die rich? Yes or no",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #1"
+}

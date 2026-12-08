@@ -1,0 +1,27 @@
+{
+  "day": 107,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-15T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
+    "description": "If a debt collector calls, don't say \"yes, that's mine.\" Ask for the validation notice in writing. It must show who you owe, how much and how it was calculated, and you get 30 days to dispute.\n\nNumbers in this video:\n• Debt collectors must give you a validation notice with the creditor, the amount and an itemization, plus a 30-day dispute window (CFPB)\n• If you dispute in writing within 30 days, the collector must pause collecting until it responds with verification (CFPB)\n• General information, not legal advice.\n\nHave you been getting debt collector calls? 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "debt collector",
+      "debt validation letter",
+      "how to deal with debt collectors",
+      "cfpb",
+      "debt",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "debt"
+  },
+  "question": "Have you been getting debt collector calls?",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #7"
+}

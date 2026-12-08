@@ -1,0 +1,27 @@
+{
+  "day": 110,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-18T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Starbucks Is Holding $1.75 Billion of Customers' Money #Shorts",
+    "description": "Starbucks holds about $1.75 billion of customers' money on gift cards and in its app, and pays no interest on it. When you preload $50, you've lent them $50 before your first coffee. The fix: preload only a week's worth.\n\nNumbers in this video:\n• Stored value cards and loyalty program deferred revenue: $1,751.7 million at Sept 28, 2025 (Starbucks FY2025 Form 10-K, Note 11)\n\nHow much is sitting on your coffee app right now? 👇\n\n📌 Educational content only, not financial advice.\n\n#shorts #money #personalfinance",
+    "tags": [
+      "starbucks",
+      "starbucks app",
+      "gift card balance",
+      "preload",
+      "save money",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes"
+  },
+  "question": "How much is sitting on your coffee app right now?",
+  "approved": false,
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #10"
+}

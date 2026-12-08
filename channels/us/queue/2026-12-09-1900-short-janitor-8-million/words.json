@@ -1,0 +1,612 @@
+[
+{
+"text": "He",
+"start": 0.0,
+"end": 0.233
+},
+{
+"text": "pumped",
+"start": 0.254,
+"end": 0.72
+},
+{
+"text": "gas",
+"start": 0.761,
+"end": 1.052
+},
+{
+"text": "and",
+"start": 1.078,
+"end": 1.369
+},
+{
+"text": "swept",
+"start": 1.395,
+"end": 1.803
+},
+{
+"text": "floors",
+"start": 1.839,
+"end": 2.305
+},
+{
+"text": "at",
+"start": 2.346,
+"end": 2.579
+},
+{
+"text": "JCPenney.",
+"start": 2.599,
+"end": 3.183
+},
+{
+"text": "When",
+"start": 3.233,
+"end": 3.583
+},
+{
+"text": "he",
+"start": 3.614,
+"end": 3.847
+},
+{
+"text": "died,",
+"start": 3.867,
+"end": 4.217
+},
+{
+"text": "he",
+"start": 4.248,
+"end": 4.481
+},
+{
+"text": "left",
+"start": 4.501,
+"end": 4.851
+},
+{
+"text": "$8",
+"start": 4.882,
+"end": 5.057
+},
+{
+"text": "million.",
+"start": 5.072,
+"end": 5.597
+},
+{
+"text": "His",
+"start": 5.922,
+"end": 6.28
+},
+{
+"text": "name",
+"start": 6.311,
+"end": 6.74
+},
+{
+"text": "was",
+"start": 6.777,
+"end": 7.134
+},
+{
+"text": "Ronald",
+"start": 7.165,
+"end": 7.737
+},
+{
+"text": "Read.",
+"start": 7.787,
+"end": 8.215
+},
+{
+"text": "Vermont.",
+"start": 8.253,
+"end": 8.896
+},
+{
+"text": "Died",
+"start": 8.952,
+"end": 9.381
+},
+{
+"text": "in",
+"start": 9.418,
+"end": 9.704
+},
+{
+"text": "2014,",
+"start": 9.729,
+"end": 10.157
+},
+{
+"text": "at",
+"start": 10.195,
+"end": 10.481
+},
+{
+"text": "92.",
+"start": 10.505,
+"end": 10.791
+},
+{
+"text": "He",
+"start": 11.096,
+"end": 11.292
+},
+{
+"text": "drove",
+"start": 11.309,
+"end": 11.651
+},
+{
+"text": "a",
+"start": 11.681,
+"end": 11.828
+},
+{
+"text": "used",
+"start": 11.841,
+"end": 12.134
+},
+{
+"text": "Toyota.",
+"start": 12.16,
+"end": 12.551
+},
+{
+"text": "He",
+"start": 12.585,
+"end": 12.781
+},
+{
+"text": "held",
+"start": 12.798,
+"end": 13.091
+},
+{
+"text": "his",
+"start": 13.117,
+"end": 13.361
+},
+{
+"text": "coat",
+"start": 13.383,
+"end": 13.676
+},
+{
+"text": "together",
+"start": 13.702,
+"end": 14.191
+},
+{
+"text": "with",
+"start": 14.233,
+"end": 14.527
+},
+{
+"text": "safety",
+"start": 14.552,
+"end": 14.944
+},
+{
+"text": "pins.",
+"start": 14.978,
+"end": 15.271
+},
+{
+"text": "He",
+"start": 15.577,
+"end": 15.761
+},
+{
+"text": "chopped",
+"start": 15.777,
+"end": 16.191
+},
+{
+"text": "his",
+"start": 16.227,
+"end": 16.458
+},
+{
+"text": "own",
+"start": 16.478,
+"end": 16.708
+},
+{
+"text": "firewood",
+"start": 16.728,
+"end": 17.188
+},
+{
+"text": "into",
+"start": 17.228,
+"end": 17.504
+},
+{
+"text": "his",
+"start": 17.529,
+"end": 17.759
+},
+{
+"text": "90s.",
+"start": 17.779,
+"end": 18.009
+},
+{
+"text": "His",
+"start": 18.309,
+"end": 18.555
+},
+{
+"text": "own",
+"start": 18.577,
+"end": 18.823
+},
+{
+"text": "stepson",
+"start": 18.844,
+"end": 19.288
+},
+{
+"text": "said",
+"start": 19.326,
+"end": 19.622
+},
+{
+"text": "nobody",
+"start": 19.648,
+"end": 20.042
+},
+{
+"text": "had",
+"start": 20.076,
+"end": 20.323
+},
+{
+"text": "any",
+"start": 20.344,
+"end": 20.59
+},
+{
+"text": "idea",
+"start": 20.612,
+"end": 20.907
+},
+{
+"text": "he",
+"start": 20.933,
+"end": 21.13
+},
+{
+"text": "was",
+"start": 21.147,
+"end": 21.394
+},
+{
+"text": "a",
+"start": 21.415,
+"end": 21.563
+},
+{
+"text": "multimillionaire.",
+"start": 21.576,
+"end": 22.463
+},
+{
+"text": "Then",
+"start": 22.82,
+"end": 23.089
+},
+{
+"text": "they",
+"start": 23.112,
+"end": 23.381
+},
+{
+"text": "opened",
+"start": 23.404,
+"end": 23.763
+},
+{
+"text": "his",
+"start": 23.794,
+"end": 24.018
+},
+{
+"text": "safe",
+"start": 24.037,
+"end": 24.306
+},
+{
+"text": "deposit",
+"start": 24.33,
+"end": 24.733
+},
+{
+"text": "box.",
+"start": 24.768,
+"end": 24.992
+},
+{
+"text": "Stock",
+"start": 25.292,
+"end": 25.683
+},
+{
+"text": "certificates.",
+"start": 25.717,
+"end": 26.499
+},
+{
+"text": "At",
+"start": 26.567,
+"end": 26.79
+},
+{
+"text": "least",
+"start": 26.81,
+"end": 27.201
+},
+{
+"text": "95",
+"start": 27.235,
+"end": 27.458
+},
+{
+"text": "companies.",
+"start": 27.478,
+"end": 28.092
+},
+{
+"text": "Bought",
+"start": 28.146,
+"end": 28.592
+},
+{
+"text": "over",
+"start": 28.631,
+"end": 28.966
+},
+{
+"text": "decades,",
+"start": 28.996,
+"end": 29.498
+},
+{
+"text": "and",
+"start": 29.542,
+"end": 29.821
+},
+{
+"text": "almost",
+"start": 29.846,
+"end": 30.293
+},
+{
+"text": "never",
+"start": 30.331,
+"end": 30.723
+},
+{
+"text": "sold.",
+"start": 30.757,
+"end": 31.092
+},
+{
+"text": "He",
+"start": 31.401,
+"end": 31.615
+},
+{
+"text": "left",
+"start": 31.633,
+"end": 31.954
+},
+{
+"text": "$6",
+"start": 31.982,
+"end": 32.143
+},
+{
+"text": "million",
+"start": 32.157,
+"end": 32.638
+},
+{
+"text": "to",
+"start": 32.68,
+"end": 32.894
+},
+{
+"text": "his",
+"start": 32.912,
+"end": 33.18
+},
+{
+"text": "town's",
+"start": 33.203,
+"end": 33.577
+},
+{
+"text": "library",
+"start": 33.61,
+"end": 34.091
+},
+{
+"text": "and",
+"start": 34.133,
+"end": 34.4
+},
+{
+"text": "hospital.",
+"start": 34.424,
+"end": 34.958
+},
+{
+"text": "No",
+"start": 35.285,
+"end": 35.508
+},
+{
+"text": "big",
+"start": 35.527,
+"end": 35.806
+},
+{
+"text": "salary.",
+"start": 35.83,
+"end": 36.276
+},
+{
+"text": "No",
+"start": 36.315,
+"end": 36.538
+},
+{
+"text": "hot",
+"start": 36.557,
+"end": 36.836
+},
+{
+"text": "tips.",
+"start": 36.86,
+"end": 37.195
+},
+{
+"text": "Just",
+"start": 37.224,
+"end": 37.558
+},
+{
+"text": "time,",
+"start": 37.587,
+"end": 37.922
+},
+{
+"text": "and",
+"start": 37.951,
+"end": 38.23
+},
+{
+"text": "not",
+"start": 38.254,
+"end": 38.532
+},
+{
+"text": "selling.",
+"start": 38.557,
+"end": 39.058
+},
+{
+"text": "$300",
+"start": 39.382,
+"end": 39.928
+},
+{
+"text": "a",
+"start": 39.975,
+"end": 40.303
+},
+{
+"text": "month",
+"start": 40.331,
+"end": 41.096
+},
+{
+"text": "for",
+"start": 41.162,
+"end": 41.708
+},
+{
+"text": "40",
+"start": 41.755,
+"end": 42.192
+},
+{
+"text": "years,",
+"start": 42.23,
+"end": 42.994
+},
+{
+"text": "at",
+"start": 43.061,
+"end": 43.498
+},
+{
+"text": "7%,",
+"start": 43.536,
+"end": 43.863
+},
+{
+"text": "is",
+"start": 43.892,
+"end": 44.328
+},
+{
+"text": "about",
+"start": 44.366,
+"end": 45.131
+},
+{
+"text": "$787,000.",
+"start": 45.197,
+"end": 46.071
+},
+{
+"text": "Would",
+"start": 46.426,
+"end": 46.753
+},
+{
+"text": "you",
+"start": 46.781,
+"end": 47.015
+},
+{
+"text": "live",
+"start": 47.035,
+"end": 47.315
+},
+{
+"text": "like",
+"start": 47.339,
+"end": 47.619
+},
+{
+"text": "Ronald",
+"start": 47.643,
+"end": 48.016
+},
+{
+"text": "to",
+"start": 48.049,
+"end": 48.235
+},
+{
+"text": "die",
+"start": 48.251,
+"end": 48.485
+},
+{
+"text": "rich?",
+"start": 48.505,
+"end": 48.785
+},
+{
+"text": "Yes",
+"start": 48.809,
+"end": 49.042
+},
+{
+"text": "or",
+"start": 49.063,
+"end": 49.249
+},
+{
+"text": "no.",
+"start": 49.265,
+"end": 49.452
+}
+]
