@@ -1182,8 +1182,9 @@ function vframe(t, n) {
   frame(t, n); vc.fillStyle = '#0b0b0d'; vc.fillRect(0, 0, VW, VH);
   // Scenes whose subject spans the full 16:9 width (the four chutes, the plane) are shown whole instead of centre-cropped
   const cb = B.find((x) => !x.chapter && t >= x.start - 0.05 && t < (x.next ?? x.end + 0.6));
-  const vs = cb ? [].concat(cb.v || []) : []; const WIDE = new Set(['chutes', 'jump', 'plane', 'island', 'raft', 'baymap', 'roof', 'a_roofrun', 'a_paddle', 'a_boats', 'a_cells4', 'a_music', 'a_closing', 'a_marshals', 'a_arrival', 'a_launch', 'a_testraft', 'g_street', 'g_car', 'g_trips', 'g_degas', 'g_board', 'g_visitors', 'g_morning', 'z_globe', 'z_bay', 'z_mail3', 'z_crowd', 'z_candles', 'z_phones', 'z_news2020', 'z_cinema', 'z_coder']);
-  if (vs.some((v) => v && WIDE.has(v.t))) vc.drawImage(canvas, 0, 0, 1920, 1080, -60, 560, VW + 120, (VW + 120) * 9 / 16);
+  const vs = cb ? [].concat(cb.v || []) : []; const WIDE = new Set(['chutes', 'jump', 'plane', 'island', 'raft', 'baymap', 'roof', 'a_roofrun', 'a_paddle', 'a_boats', 'a_cells4', 'a_music', 'a_closing', 'a_marshals', 'a_arrival', 'a_launch', 'a_testraft', 'g_street', 'g_car', 'g_trips', 'g_degas', 'g_board', 'g_visitors', 'g_morning', 'z_globe', 'z_bay', 'z_mail3', 'z_crowd', 'z_candles', 'z_phones', 'z_news2020', 'z_cinema']); const FIT = new Set(['z_coder', 'z_path', 'z_compute', 'z_email']);
+  if (vs.some((v) => v && FIT.has(v.t))) vc.drawImage(canvas, 0, 0, 1920, 1080, 0, 555, VW, VW * 9 / 16);
+  else if (vs.some((v) => v && WIDE.has(v.t))) vc.drawImage(canvas, 0, 0, 1920, 1080, -60, 560, VW + 120, (VW + 120) * 9 / 16);
   else vc.drawImage(canvas, 240, 0, 1440, 1080, 0, 540, VW, 810);
   const a = clamp01(t / 0.3);
   const HD = TM.head || {kicker: 'UNSOLVED · 1971', l1: 'HE JUMPED OUT OF A JET', l2: 'WITH $200,000'};
