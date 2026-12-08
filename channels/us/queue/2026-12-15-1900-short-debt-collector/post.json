@@ -22,6 +22,6 @@
     "playlist": "debt"
   },
   "question": "Have you been getting debt collector calls?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #7"
 }

@@ -21,6 +21,6 @@
     "playlist": "scams"
   },
   "question": "Would you have trusted Madoff's returns?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #5"
 }

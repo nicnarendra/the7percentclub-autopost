@@ -22,6 +22,6 @@
     "playlist": "money-mistakes"
   },
   "question": "How much is sitting on your coffee app right now?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #10"
 }

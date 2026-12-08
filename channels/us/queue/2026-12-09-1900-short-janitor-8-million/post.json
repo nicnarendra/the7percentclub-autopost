@@ -23,6 +23,6 @@
     "playlist": "money-mistakes"
   },
   "question": "Would you live like Ronald to die rich? Yes or no",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #1"
 }

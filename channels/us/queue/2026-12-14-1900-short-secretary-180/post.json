@@ -22,6 +22,6 @@
     "playlist": "index-funds"
   },
   "question": "What would you buy today and never sell? Comment it",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #6"
 }

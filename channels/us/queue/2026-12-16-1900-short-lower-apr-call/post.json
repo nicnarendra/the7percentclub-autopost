@@ -21,6 +21,6 @@
     "playlist": "debt"
   },
   "question": "Try the call this week, then tell me: did it work?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #8"
 }
