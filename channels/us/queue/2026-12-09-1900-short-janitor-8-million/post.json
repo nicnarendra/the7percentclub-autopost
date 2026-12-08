@@ -24,5 +24,19 @@
   },
   "question": "Would you live like Ronald to die rich? Yes or no",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #1"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #1",
+  "results": {
+    "youtube": {
+      "id": "PpOUWqdA5j4",
+      "url": "https://youtube.com/shorts/PpOUWqdA5j4",
+      "privacy": "private",
+      "scheduled_for": "2026-12-09T19:00:00-05:00",
+      "posted_at": "2026-12-09T03:47:55.467843+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }

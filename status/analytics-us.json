@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T00:38:50.727967+00:00",
+ "generated_at": "2026-12-08T22:17:59.491458+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-09",
-   "2026-12-07"
+   "2026-11-10",
+   "2026-12-08"
   ],
   "channel": {
-   "viewCount": "3276",
+   "viewCount": "3333",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "20"
@@ -30,11 +30,11 @@
    },
    {
     "video": "_KSIlstwdG4",
-    "views": 400,
-    "estimatedMinutesWatched": 70,
+    "views": 401,
+    "estimatedMinutesWatched": 71,
     "averageViewDuration": 20,
-    "averageViewPercentage": 52.89,
-    "subscribersGained": 0,
+    "averageViewPercentage": 53.03,
+    "subscribersGained": 1,
     "likes": 5,
     "comments": 1,
     "shares": 1,
@@ -48,7 +48,7 @@
     "views": 395,
     "estimatedMinutesWatched": 97,
     "averageViewDuration": 26,
-    "averageViewPercentage": 65.95,
+    "averageViewPercentage": 66.2,
     "subscribersGained": 0,
     "likes": 2,
     "comments": 2,
@@ -105,13 +105,13 @@
    },
    {
     "video": "tsLnFrBlq_Y",
-    "views": 68,
+    "views": 67,
     "estimatedMinutesWatched": 19,
     "averageViewDuration": 37,
-    "averageViewPercentage": 92.33,
+    "averageViewPercentage": 91.21,
     "subscribersGained": 1,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
     "format": "short",
@@ -120,10 +120,10 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 44,
+    "views": 45,
     "estimatedMinutesWatched": 54,
-    "averageViewDuration": 178,
-    "averageViewPercentage": 47.27,
+    "averageViewDuration": 200,
+    "averageViewPercentage": 53.09,
     "subscribersGained": 1,
     "likes": 1,
     "comments": 1,
@@ -134,6 +134,36 @@
     "publish_at": "2026-11-27T15:00:00-05:00"
    },
    {
+    "video": "m2WiM33Cc_4",
+    "views": 45,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 44.79,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Is Your Savings Account Paying You Almost Nothing? #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T19:00:00-05:00"
+   },
+   {
+    "video": "YgyqUB4Ve38",
+    "views": 19,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 25.21,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Is Your Credit Score Costing You $8,000? #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-06T19:00:00-05:00"
+   },
+   {
     "video": "v7iHDkJ7QN8",
     "views": 12,
     "estimatedMinutesWatched": 1,
@@ -141,7 +171,7 @@
     "averageViewPercentage": 30.7,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Can a Fund That Does Nothing Beat the Pros? #Shorts",
     "format": "short",
@@ -162,6 +192,21 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-28T15:00:00-05:00"
+   },
+   {
+    "video": "JDSeJEy4AsU",
+    "views": 6,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 208,
+    "averageViewPercentage": 56.07,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T15:00:00-05:00"
    },
    {
     "video": "JVgEUH2Jd70",
@@ -224,8 +269,23 @@
     "publish_at": "2026-11-29T15:00:00-05:00"
    },
    {
+    "video": "SLDtafE160w",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Index Funds Explained: Why Boring Beats Brilliant",
+    "format": "long",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-04T15:00:00-05:00"
+   },
+   {
     "video": "w-0Z_aLKtfg",
-    "views": 0,
+    "views": 1,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 0,
     "averageViewPercentage": 0,
@@ -242,15 +302,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3025
+    3085
    ],
    [
     "YT_OTHER_PAGE",
-    96
+    97
    ],
    [
     "YT_SEARCH",
-    47
+    58
    ],
    [
     "SUBSCRIBER",
@@ -270,6 +330,10 @@
    ],
    [
     "EXT_URL",
+    1
+   ],
+   [
+    "PLAYLIST",
     1
    ],
    [
@@ -481,10 +545,100 @@
    "playlist": "debt"
   },
   {
-   "dir": "2026-12-25-1500-day-traders",
-   "format": "long",
-   "title": "Why 97% of Day Traders Lose Money (The Data)",
-   "publish_at": "2026-12-25T15:00:00-05:00",
+   "dir": "2026-12-09-1900-short-janitor-8-million",
+   "format": "short",
+   "title": "A Janitor Died With $8 Million. Nobody Knew Until They Read His Will #Shorts",
+   "publish_at": "2026-12-09T19:00:00-05:00",
+   "youtube_id": "PpOUWqdA5j4",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-10-1900-short-apple-stake-800",
+   "format": "short",
+   "title": "He Owned 10% of Apple. He Sold It for $800 #Shorts",
+   "publish_at": "2026-12-10T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-11-1900-short-costco-hot-dog",
+   "format": "short",
+   "title": "Costco's Founder Threatened the CEO Over a $1.50 Hot Dog #Shorts",
+   "publish_at": "2026-12-11T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-12-1900-short-bitcoin-pizza",
+   "format": "short",
+   "title": "He Paid for 2 Pizzas With Bitcoin. They're Now Worth $778 Million #Shorts",
+   "publish_at": "2026-12-12T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-13-1900-short-madoff-5-minutes",
+   "format": "short",
+   "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
+   "publish_at": "2026-12-13T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "scams"
+  },
+  {
+   "dir": "2026-12-14-1900-short-secretary-180",
+   "format": "short",
+   "title": "She Bought 3 Shares for $180 in 1935. She Died With $7 Million #Shorts",
+   "publish_at": "2026-12-14T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "index-funds"
+  },
+  {
+   "dir": "2026-12-15-1900-short-debt-collector",
+   "format": "short",
+   "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
+   "publish_at": "2026-12-15T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
+  },
+  {
+   "dir": "2026-12-16-1900-short-lower-apr-call",
+   "format": "short",
+   "title": "83% of People Who Asked Got a Lower Credit Card Rate. Say This #Shorts",
+   "publish_at": "2026-12-16T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
+  },
+  {
+   "dir": "2026-12-17-1900-short-blockbuster-netflix",
+   "format": "short",
+   "title": "Netflix Asked Blockbuster for $50 Million. Blockbuster Said No #Shorts",
+   "publish_at": "2026-12-17T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "index-funds"
+  },
+  {
+   "dir": "2026-12-18-1900-short-starbucks-bank",
+   "format": "short",
+   "title": "Starbucks Is Holding $1.75 Billion of Customers' Money #Shorts",
+   "publish_at": "2026-12-18T19:00:00-05:00",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
@@ -499,16 +653,6 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
-  },
-  {
-   "dir": "2026-12-26-1500-credit-card-companies",
-   "format": "long",
-   "title": "How Credit Card Companies Make Money Off You",
-   "publish_at": "2026-12-26T15:00:00-05:00",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
-   "playlist": "debt"
   },
   {
    "dir": "2026-12-26-1900-short-credit-card-minimum",

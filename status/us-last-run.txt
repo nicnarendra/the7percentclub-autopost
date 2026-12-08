@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-07T00:38:47Z
+mode=post channel=us at 2026-12-08T22:17:50Z
 Channel: The Boring Rich Club (us)
-== 2026-12-06-1900-short-credit-score: live on time (YouTube scheduled publish worked)
+== 2026-12-09-1900-short-janitor-8-million: uploading now, YouTube will publish it at 2026-12-09T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/PpOUWqdA5j4
 Channel description, keywords, country and language updated
-2026-12-06-1900-short-credit-score: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 20, views 3276
-Analytics saved to status/analytics-us.json: 15 videos with data
+2026-12-09-1900-short-janitor-8-million: title/description/tags updated
+2026-12-09-1900-short-janitor-8-million: English captions uploaded
+2026-12-09-1900-short-janitor-8-million: added to playlist 'Money Mistakes That Keep You Broke'
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 20, views 3333
+Analytics saved to status/analytics-us.json: 19 videos with data
