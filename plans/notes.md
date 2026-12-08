@@ -26,6 +26,9 @@ Hooks and titles (India):
 - Name the source in shock-stat titles (SEBI, RBI, NSE). End the caption on a question (comments are still 0-1).
 
 ## The Boring Rich Club (US)
+OWNER DIRECTION (9 Dec 2026, overrides the slot rules below): ONE video per day only, a Short at 7:00 PM ET. Long-form is STOPPED
+until a Short clearly wins. Format = true money stories with a named person or famous company + a shock dollar number + a held-back
+ending + one lesson + a comment question (see plans/scripts/us-viral-stories-top10-2026-12-09.md). Never plan 2 videos on one day.
 OWNER DIRECTION (2 Dec, still in force): no more "where do you stand / median by age" videos. Every video gives a usable
 move with a dollar payoff. Check the last 10 US titles before picking an angle.
 Working:
