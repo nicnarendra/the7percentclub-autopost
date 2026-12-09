@@ -23,5 +23,19 @@
   },
   "question": "Would you have sold for $800? Be honest",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #2"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #2",
+  "results": {
+    "youtube": {
+      "id": "RCSRsHlBFG8",
+      "url": "https://youtube.com/shorts/RCSRsHlBFG8",
+      "privacy": "private",
+      "scheduled_for": "2026-12-10T19:00:00-05:00",
+      "posted_at": "2026-12-10T04:10:50.786356+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }

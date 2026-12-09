@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T22:17:59.491458+00:00",
+ "generated_at": "2026-12-09T22:40:54.536024+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-10",
-   "2026-12-08"
+   "2026-11-11",
+   "2026-12-09"
   ],
   "channel": {
-   "viewCount": "3333",
+   "viewCount": "3346",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "20"
@@ -119,23 +119,8 @@
     "publish_at": "2026-12-03T19:00:00-05:00"
    },
    {
-    "video": "Q5nNQ5tdafo",
-    "views": 45,
-    "estimatedMinutesWatched": 54,
-    "averageViewDuration": 200,
-    "averageViewPercentage": 53.09,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "How Much House Can You Really Afford? ($60K, $100K, $150K)",
-    "format": "long",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-11-27T15:00:00-05:00"
-   },
-   {
     "video": "m2WiM33Cc_4",
-    "views": 45,
+    "views": 50,
     "estimatedMinutesWatched": 4,
     "averageViewDuration": 18,
     "averageViewPercentage": 44.79,
@@ -149,11 +134,26 @@
     "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
+    "video": "Q5nNQ5tdafo",
+    "views": 48,
+    "estimatedMinutesWatched": 58,
+    "averageViewDuration": 201,
+    "averageViewPercentage": 53.339999999999996,
+    "subscribersGained": 1,
+    "likes": 2,
+    "comments": 2,
+    "shares": 0,
+    "title": "How Much House Can You Really Afford? ($60K, $100K, $150K)",
+    "format": "long",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
     "video": "YgyqUB4Ve38",
-    "views": 19,
+    "views": 23,
     "estimatedMinutesWatched": 1,
     "averageViewDuration": 10,
-    "averageViewPercentage": 25.21,
+    "averageViewPercentage": 25.08,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -179,6 +179,21 @@
     "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
+    "video": "JDSeJEy4AsU",
+    "views": 8,
+    "estimatedMinutesWatched": 14,
+    "averageViewDuration": 208,
+    "averageViewPercentage": 56.07,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T15:00:00-05:00"
+   },
+   {
     "video": "BqnUYXPTCLE",
     "views": 6,
     "estimatedMinutesWatched": 7,
@@ -192,21 +207,6 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-28T15:00:00-05:00"
-   },
-   {
-    "video": "JDSeJEy4AsU",
-    "views": 6,
-    "estimatedMinutesWatched": 13,
-    "averageViewDuration": 208,
-    "averageViewPercentage": 56.07,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-05T15:00:00-05:00"
    },
    {
     "video": "JVgEUH2Jd70",
@@ -255,7 +255,7 @@
    },
    {
     "video": "Zdw4nS8B1sI",
-    "views": 2,
+    "views": 4,
     "estimatedMinutesWatched": 3,
     "averageViewDuration": 103,
     "averageViewPercentage": 30.06,
@@ -302,7 +302,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3085
+    3092
    ],
    [
     "YT_OTHER_PAGE",
@@ -310,7 +310,7 @@
    ],
    [
     "YT_SEARCH",
-    58
+    65
    ],
    [
     "SUBSCRIBER",
@@ -559,7 +559,7 @@
    "format": "short",
    "title": "He Owned 10% of Apple. He Sold It for $800 #Shorts",
    "publish_at": "2026-12-10T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "RCSRsHlBFG8",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
