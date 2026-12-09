@@ -27,13 +27,15 @@
     "youtube": {
       "id": "70KM3MOWREw",
       "url": "https://youtube.com/shorts/70KM3MOWREw",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-09T21:30:00+05:30",
       "posted_at": "2026-12-06T00:09:20.094437+05:30",
       "seo": {
         "metadata": true,
-        "playlist": "shorts"
-      }
+        "playlist": "shorts",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-09T21:36:26.329130+05:30"
     }
   }
 }

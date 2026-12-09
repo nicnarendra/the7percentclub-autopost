@@ -1,7 +1,7 @@
-mode=post channel=fr at 2026-12-08T19:40:16Z
+mode=post channel=fr at 2026-12-09T16:06:25Z
 Channel: The Fileroom (fr)
-== 2026-12-08-2030-gardner-heist-v2: live on time (YouTube scheduled publish worked)
+== 2026-12-09-2130-short-gardner-fake-police: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-08-2030-gardner-heist-v2: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 7, views 1172
-Analytics saved to status/analytics-fr.json: 4 videos with data
+2026-12-09-2130-short-gardner-fake-police: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 8, views 1479
+Analytics saved to status/analytics-fr.json: 5 videos with data
