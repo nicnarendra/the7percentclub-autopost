@@ -32,7 +32,7 @@
   "results": {
     "youtube": {
       "error": "YouTube upload start failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid video description.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid video description.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidDescription\",\n        \"location\": \"body.snippet.description\",\n        \"locationType\": \"other\"\n      }\n    ]\n  }\n}\n",
-      "failed_at": "2026-12-09T19:06:10.482875+05:30"
+      "failed_at": "2026-12-09T19:13:09.858334+05:30"
     },
     "facebook": {
       "id": "1822024349085902",
