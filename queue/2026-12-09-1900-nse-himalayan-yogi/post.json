@@ -26,8 +26,7 @@
   },
   "caption": "NSE ki CEO. Secrets jaate the ek 'Himalayan yogi' ko 🏔️📧\n\nSEBI order (Feb 2022) ke hisaab se:\n• NSE structure, dividend plan, results, HR policy: sab email pe\n• Anand Subramanian: <₹15 lakh se ₹1.68 cr offer, phir ₹4.21 cr\n• CBI ka dawa: yogi = Anand (saabit nahi)\n• Chitra par ₹3 cr fine, 3 saal ka ban\n\nAapke hisaab se yogi kaun tha? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#nse #chitraramkrishna #sebi #sharemarket #scam #stockmarketindia #the7percentclub",
   "language": "hi",
-  "voice": "sarvam bulbul:v3 kabir",
+  "voice": "indic-parler-tts Rohit (open source)",
   "question": "Aapko kya lagta hai, yogi kaun tha? Comment mein batao 👇",
-  "hold": true,
-  "hold_reason": "Old voice; re-voicing with best-of-3 takes + matching captions (7 Dec). Do not approve this version."
+  "approved": true
 }

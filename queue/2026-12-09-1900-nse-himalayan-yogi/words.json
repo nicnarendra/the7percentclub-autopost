@@ -1,727 +1,727 @@
 [
 {
 "text": "India",
-"start": 0.0,
-"end": 0.32
+"start": 0.35,
+"end": 0.63
 },
 {
 "text": "ke",
-"start": 0.348,
-"end": 0.531
+"start": 0.69,
+"end": 0.75
 },
 {
 "text": "sabse",
-"start": 0.547,
-"end": 0.867
+"start": 0.85,
+"end": 1.15
 },
 {
 "text": "bade",
-"start": 0.895,
-"end": 1.17
+"start": 1.21,
+"end": 1.39
 },
 {
 "text": "stock",
-"start": 1.194,
-"end": 1.514
+"start": 1.47,
+"end": 1.79
 },
 {
 "text": "exchange",
-"start": 1.542,
-"end": 1.999
+"start": 2.09,
+"end": 2.51
 },
 {
 "text": "ki",
-"start": 2.039,
-"end": 2.222
+"start": 2.59,
+"end": 2.73
 },
 {
 "text": "CEO.",
-"start": 2.238,
-"end": 2.467
+"start": 3.07,
+"end": 4.01
 },
 {
 "text": "Secrets",
-"start": 2.487,
-"end": 3.137
+"start": 4.31,
+"end": 4.79
 },
 {
 "text": "bhejti",
-"start": 3.193,
-"end": 3.771
+"start": 4.81,
+"end": 5.17
 },
 {
 "text": "thi,",
-"start": 3.821,
-"end": 4.183
+"start": 5.21,
+"end": 5.35
 },
 {
 "text": "ek",
-"start": 4.214,
-"end": 4.411
+"start": 5.69,
+"end": 5.81
 },
 {
 "text": "\"Himalayan",
-"start": 4.428,
-"end": 4.97
+"start": 5.87,
+"end": 6.31
 },
 {
 "text": "yogi\"",
-"start": 5.017,
-"end": 5.312
+"start": 6.37,
+"end": 6.65
 },
 {
 "text": "ko.",
-"start": 5.338,
-"end": 5.535
+"start": 6.69,
+"end": 6.95
 },
 {
 "text": "Naam:",
-"start": 5.772,
-"end": 6.263
+"start": 7.25,
+"end": 7.49
 },
 {
 "text": "Chitra",
-"start": 6.306,
-"end": 7.078
+"start": 7.79,
+"end": 8.17
 },
 {
 "text": "Ramkrishna.",
-"start": 7.145,
-"end": 8.302
+"start": 8.21,
+"end": 9.13
 },
 {
 "text": "NSE",
-"start": 8.402,
-"end": 8.868
+"start": 9.43,
+"end": 9.99
 },
 {
 "text": "ki",
-"start": 8.908,
-"end": 9.28
+"start": 10.03,
+"end": 10.21
 },
 {
 "text": "MD",
-"start": 9.313,
-"end": 9.685
+"start": 10.57,
+"end": 10.89
 },
 {
 "text": "aur",
-"start": 9.717,
-"end": 10.183
+"start": 10.93,
+"end": 11.07
 },
 {
 "text": "CEO.",
-"start": 10.223,
-"end": 10.689
+"start": 11.31,
+"end": 12.23
 },
 {
 "text": "SEBI",
-"start": 10.949,
-"end": 11.254
+"start": 12.53,
+"end": 12.87
 },
 {
 "text": "ke",
-"start": 11.281,
-"end": 11.484
+"start": 12.91,
+"end": 12.97
 },
 {
 "text": "order",
-"start": 11.502,
-"end": 11.858
+"start": 13.05,
+"end": 13.33
 },
 {
 "text": "ke",
-"start": 11.889,
-"end": 12.092
+"start": 13.37,
+"end": 13.43
 },
 {
 "text": "hisaab",
-"start": 12.11,
-"end": 12.516
+"start": 13.51,
+"end": 13.83
 },
 {
 "text": "se,",
-"start": 12.552,
-"end": 12.755
+"start": 13.93,
+"end": 14.01
 },
 {
 "text": "unhone",
-"start": 12.773,
-"end": 13.208
+"start": 14.33,
+"end": 14.63
 },
 {
 "text": "email",
-"start": 13.246,
-"end": 13.626
+"start": 14.77,
+"end": 15.03
 },
 {
 "text": "pe",
-"start": 13.66,
-"end": 13.877
+"start": 15.09,
+"end": 15.17
 },
 {
 "text": "bheja",
-"start": 13.896,
-"end": 14.277
+"start": 15.25,
+"end": 15.59
 },
 {
 "text": "NSE",
-"start": 14.31,
-"end": 14.582
+"start": 15.95,
+"end": 16.43
 },
 {
 "text": "ka",
-"start": 14.605,
-"end": 14.823
+"start": 16.51,
+"end": 16.67
 },
 {
 "text": "structure.",
-"start": 14.842,
-"end": 15.44
+"start": 17.13,
+"end": 17.95
 },
 {
 "text": "Dividend",
-"start": 15.712,
-"end": 16.308
+"start": 18.25,
+"end": 18.71
 },
 {
 "text": "ke",
-"start": 16.36,
-"end": 16.598
+"start": 18.75,
+"end": 18.81
 },
 {
 "text": "plan.",
-"start": 16.619,
-"end": 16.976
+"start": 18.89,
+"end": 19.49
 },
 {
 "text": "Financial",
-"start": 17.007,
-"end": 17.82
+"start": 19.79,
+"end": 20.39
 },
 {
 "text": "results.",
-"start": 17.891,
-"end": 18.557
+"start": 20.41,
+"end": 21.19
 },
 {
 "text": "HR",
-"start": 18.615,
-"end": 18.987
+"start": 21.49,
+"end": 21.83
 },
 {
 "text": "policy.",
-"start": 19.019,
-"end": 19.763
+"start": 21.89,
+"end": 22.85
 },
 {
 "text": "Kisko?",
-"start": 20.048,
-"end": 20.505
+"start": 23.15,
+"end": 23.77
 },
 {
 "text": "Ek",
-"start": 20.545,
-"end": 20.799
+"start": 24.19,
+"end": 24.31
 },
 {
 "text": "anjaan",
-"start": 20.821,
-"end": 21.329
+"start": 24.41,
+"end": 24.73
 },
 {
 "text": "email",
-"start": 21.373,
-"end": 21.818
+"start": 24.85,
+"end": 25.11
 },
 {
 "text": "ID",
-"start": 21.857,
-"end": 22.111
+"start": 25.17,
+"end": 25.49
 },
 {
 "text": "ko.",
-"start": 22.133,
-"end": 22.387
+"start": 25.51,
+"end": 26.11
 },
 {
 "text": "Unke",
-"start": 22.629,
-"end": 22.956
+"start": 26.41,
+"end": 26.65
 },
 {
 "text": "hisaab",
-"start": 22.984,
-"end": 23.42
+"start": 26.75,
+"end": 27.09
 },
 {
 "text": "se",
-"start": 23.458,
-"end": 23.675
+"start": 27.17,
+"end": 27.25
 },
 {
 "text": "yeh",
-"start": 23.694,
-"end": 23.966
+"start": 27.33,
+"end": 27.41
 },
 {
 "text": "ek",
-"start": 23.99,
-"end": 24.208
+"start": 28.01,
+"end": 28.11
 },
 {
 "text": "siddh",
-"start": 24.227,
-"end": 24.608
+"start": 28.21,
+"end": 28.49
 },
 {
 "text": "purush",
-"start": 24.641,
-"end": 25.077
+"start": 28.51,
+"end": 28.75
 },
 {
 "text": "tha,",
-"start": 25.115,
-"end": 25.387
+"start": 28.81,
+"end": 28.99
 },
 {
 "text": "jo",
-"start": 25.411,
-"end": 25.559
+"start": 29.37,
+"end": 29.45
 },
 {
 "text": "Himalaya",
-"start": 25.572,
-"end": 25.944
+"start": 29.55,
+"end": 29.91
 },
 {
 "text": "mein",
-"start": 25.977,
-"end": 26.2
+"start": 29.99,
+"end": 30.09
 },
 {
 "text": "rehta",
-"start": 26.22,
-"end": 26.48
+"start": 30.13,
+"end": 30.43
 },
 {
 "text": "hai.",
-"start": 26.503,
-"end": 26.689
+"start": 30.49,
+"end": 30.85
 },
 {
 "text": "Phir",
-"start": 26.925,
-"end": 27.204
+"start": 31.15,
+"end": 31.29
 },
 {
 "text": "ek",
-"start": 27.228,
-"end": 27.413
+"start": 31.35,
+"end": 31.43
 },
 {
 "text": "aadmi",
-"start": 27.43,
-"end": 27.755
+"start": 31.51,
+"end": 31.81
 },
 {
 "text": "aaya:",
-"start": 27.783,
-"end": 28.061
+"start": 31.87,
+"end": 32.11
 },
 {
 "text": "Anand",
-"start": 28.086,
-"end": 28.573
+"start": 32.41,
+"end": 32.71
 },
 {
 "text": "Subramanian.",
-"start": 28.616,
-"end": 29.521
+"start": 32.77,
+"end": 33.65
 },
 {
 "text": "Pehle",
-"start": 29.6,
-"end": 30.021
+"start": 33.95,
+"end": 34.21
 },
 {
 "text": "unki",
-"start": 30.058,
-"end": 30.419
+"start": 34.29,
+"end": 34.55
 },
 {
 "text": "salary",
-"start": 30.451,
-"end": 30.933
+"start": 34.59,
+"end": 35.01
 },
 {
 "text": "thi,",
-"start": 30.975,
-"end": 31.276
+"start": 35.05,
+"end": 35.21
 },
 {
 "text": "15",
-"start": 31.302,
-"end": 31.545
+"start": 35.51,
+"end": 35.83
 },
 {
 "text": "lakh",
-"start": 31.566,
-"end": 31.93
+"start": 35.87,
+"end": 36.03
 },
 {
 "text": "se",
-"start": 31.962,
-"end": 32.204
+"start": 36.07,
+"end": 36.15
 },
 {
 "text": "neeche.",
-"start": 32.225,
-"end": 32.711
+"start": 36.21,
+"end": 36.91
 },
 {
 "text": "NSE",
-"start": 32.973,
-"end": 33.423
+"start": 37.21,
+"end": 37.57
 },
 {
 "text": "ne",
-"start": 33.462,
-"end": 33.823
+"start": 37.63,
+"end": 37.69
 },
 {
 "text": "offer",
-"start": 33.854,
-"end": 34.484
+"start": 37.87,
+"end": 38.13
 },
 {
 "text": "diya,",
-"start": 34.539,
-"end": 35.079
+"start": 38.17,
+"end": 38.43
 },
 {
 "text": "₹1.68",
-"start": 35.126,
-"end": 35.669
+"start": 38.81,
+"end": 39.67
 },
 {
 "text": "crore.",
-"start": 35.716,
-"end": 36.477
+"start": 39.71,
+"end": 40.31
 },
 {
 "text": "Teen",
-"start": 36.543,
-"end": 36.941
+"start": 40.61,
+"end": 40.79
 },
 {
 "text": "saal",
-"start": 36.976,
-"end": 37.374
+"start": 40.87,
+"end": 41.05
 },
 {
 "text": "mein,",
-"start": 37.409,
-"end": 37.807
+"start": 41.13,
+"end": 41.27
 },
 {
 "text": "₹4.21",
-"start": 37.842,
-"end": 38.51
+"start": 41.59,
+"end": 42.55
 },
 {
 "text": "crore.",
-"start": 38.568,
-"end": 39.503
+"start": 42.65,
+"end": 43.31
 },
 {
 "text": "CBI",
-"start": 39.804,
-"end": 40.13
+"start": 43.61,
+"end": 44.11
 },
 {
 "text": "ne",
-"start": 40.158,
-"end": 40.419
+"start": 44.15,
+"end": 44.23
 },
 {
 "text": "court",
-"start": 40.441,
-"end": 40.897
+"start": 44.39,
+"end": 44.67
 },
 {
 "text": "mein",
-"start": 40.937,
-"end": 41.328
+"start": 44.69,
+"end": 44.79
 },
 {
 "text": "kaha:",
-"start": 41.362,
-"end": 41.753
+"start": 44.83,
+"end": 45.07
 },
 {
 "text": "yogi",
-"start": 41.787,
-"end": 42.211
+"start": 45.47,
+"end": 45.79
 },
 {
 "text": "wala",
-"start": 42.248,
-"end": 42.672
+"start": 45.81,
+"end": 46.07
 },
 {
 "text": "email,",
-"start": 42.709,
-"end": 43.204
+"start": 46.19,
+"end": 46.51
 },
 {
 "text": "Anand",
-"start": 43.247,
-"end": 43.821
+"start": 46.81,
+"end": 47.11
 },
 {
 "text": "ne",
-"start": 43.871,
-"end": 44.199
+"start": 47.25,
+"end": 47.33
 },
 {
 "text": "hi",
-"start": 44.227,
-"end": 44.556
+"start": 47.37,
+"end": 47.47
 },
 {
 "text": "banaya",
-"start": 44.584,
-"end": 45.24
+"start": 47.51,
+"end": 47.87
 },
 {
 "text": "tha.",
-"start": 45.297,
-"end": 45.708
+"start": 47.93,
+"end": 48.27
 },
 {
 "text": "Yeh",
-"start": 45.743,
-"end": 46.012
+"start": 48.57,
+"end": 48.63
 },
 {
 "text": "abhi",
-"start": 46.035,
-"end": 46.358
+"start": 48.73,
+"end": 48.95
 },
 {
 "text": "saabit",
-"start": 46.386,
-"end": 46.815
+"start": 49.01,
+"end": 49.35
 },
 {
 "text": "nahi",
-"start": 46.853,
-"end": 47.175
+"start": 49.41,
+"end": 49.65
 },
 {
 "text": "hua.",
-"start": 47.203,
-"end": 47.472
+"start": 49.67,
+"end": 50.21
 },
 {
 "text": "SEBI",
-"start": 47.715,
-"end": 48.093
+"start": 50.51,
+"end": 50.83
 },
 {
 "text": "ne",
-"start": 48.126,
-"end": 48.378
+"start": 50.87,
+"end": 50.93
 },
 {
 "text": "Chitra",
-"start": 48.399,
-"end": 48.903
+"start": 51.01,
+"end": 51.37
 },
 {
 "text": "par",
-"start": 48.947,
-"end": 49.262
+"start": 51.41,
+"end": 51.57
 },
 {
 "text": "₹3",
-"start": 49.289,
-"end": 49.478
+"start": 51.79,
+"end": 51.97
 },
 {
 "text": "crore",
-"start": 49.495,
-"end": 49.935
+"start": 52.03,
+"end": 52.31
 },
 {
 "text": "ka",
-"start": 49.974,
-"end": 50.226
+"start": 52.37,
+"end": 52.47
 },
 {
 "text": "fine",
-"start": 50.247,
-"end": 50.625
+"start": 52.53,
+"end": 52.73
 },
 {
 "text": "lagaya.",
-"start": 50.658,
-"end": 51.162
+"start": 52.77,
+"end": 53.47
 },
 {
 "text": "Teen",
-"start": 51.206,
-"end": 51.632
+"start": 53.77,
+"end": 53.97
 },
 {
 "text": "saal",
-"start": 51.669,
-"end": 52.095
+"start": 54.05,
+"end": 54.25
 },
 {
 "text": "ka",
-"start": 52.132,
-"end": 52.416
+"start": 54.33,
+"end": 54.43
 },
 {
 "text": "ban.",
-"start": 52.44,
-"end": 52.795
+"start": 54.47,
+"end": 55.11
 },
 {
 "text": "Jis",
-"start": 53.046,
-"end": 53.329
+"start": 55.41,
+"end": 55.57
 },
 {
 "text": "exchange",
-"start": 53.354,
-"end": 53.921
+"start": 55.69,
+"end": 56.05
 },
 {
 "text": "pe",
-"start": 53.97,
-"end": 54.196
+"start": 56.11,
+"end": 56.17
 },
 {
 "text": "aap",
-"start": 54.216,
-"end": 54.499
+"start": 56.23,
+"end": 56.35
 },
 {
 "text": "trade",
-"start": 54.524,
-"end": 54.921
+"start": 56.39,
+"end": 56.63
 },
 {
 "text": "karte",
-"start": 54.955,
-"end": 55.352
+"start": 56.69,
+"end": 56.95
 },
 {
 "text": "ho,",
-"start": 55.386,
-"end": 55.613
+"start": 57.03,
+"end": 57.11
 },
 {
 "text": "uske",
-"start": 55.633,
-"end": 55.938
+"start": 57.49,
+"end": 57.73
 },
 {
 "text": "andar",
-"start": 55.965,
-"end": 56.321
+"start": 57.85,
+"end": 58.11
 },
 {
 "text": "yeh",
-"start": 56.352,
-"end": 56.607
+"start": 58.15,
+"end": 58.21
 },
 {
 "text": "chal",
-"start": 56.629,
-"end": 56.935
+"start": 58.27,
+"end": 58.39
 },
 {
 "text": "raha",
-"start": 56.961,
-"end": 57.267
+"start": 58.45,
+"end": 58.67
 },
 {
 "text": "tha.",
-"start": 57.293,
-"end": 57.548
+"start": 58.71,
+"end": 59.41
 },
 {
 "text": "Aapko",
-"start": 57.79,
-"end": 58.046
+"start": 59.71,
+"end": 59.97
 },
 {
 "text": "kya",
-"start": 58.068,
-"end": 58.25
+"start": 60.05,
+"end": 60.23
 },
 {
 "text": "lagta",
-"start": 58.266,
-"end": 58.522
+"start": 60.27,
+"end": 60.61
 },
 {
 "text": "hai,",
-"start": 58.544,
-"end": 58.727
+"start": 60.65,
+"end": 60.77
 },
 {
 "text": "yogi",
-"start": 58.742,
-"end": 59.015
+"start": 61.07,
+"end": 61.37
 },
 {
 "text": "kaun",
-"start": 59.039,
-"end": 59.311
+"start": 61.41,
+"end": 61.61
 },
 {
 "text": "tha?",
-"start": 59.335,
-"end": 59.562
+"start": 61.67,
+"end": 62.23
 },
 {
 "text": "Comment",
-"start": 59.582,
-"end": 59.943
+"start": 62.65,
+"end": 63.01
 },
 {
 "text": "karo.",
-"start": 59.975,
-"end": 60.216
+"start": 63.07,
+"end": 63.61
 },
 {
 "text": "Follow",
-"start": 60.457,
-"end": 60.929
+"start": 63.91,
+"end": 64.17
 },
 {
 "text": "karo",
-"start": 60.97,
-"end": 61.324
+"start": 64.27,
+"end": 64.45
 },
 {
 "text": "The",
-"start": 61.355,
-"end": 61.65
+"start": 64.83,
+"end": 64.91
 },
 {
 "text": "7%",
-"start": 61.676,
-"end": 61.853
+"start": 64.99,
+"end": 65.73
 },
 {
 "text": "Club!",
-"start": 61.868,
-"end": 62.222
+"start": 65.79,
+"end": 66.29
 }
 ]
