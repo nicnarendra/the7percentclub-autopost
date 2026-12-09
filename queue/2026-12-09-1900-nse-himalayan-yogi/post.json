@@ -28,5 +28,21 @@
   "language": "hi",
   "voice": "indic-parler-tts Rohit (open source)",
   "question": "Aapko kya lagta hai, yogi kaun tha? Comment mein batao 👇",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "error": "YouTube upload start failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid video description.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid video description.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidDescription\",\n        \"location\": \"body.snippet.description\",\n        \"locationType\": \"other\"\n      }\n    ]\n  }\n}\n",
+      "failed_at": "2026-12-09T19:06:10.482875+05:30"
+    },
+    "facebook": {
+      "id": "1822024349085902",
+      "url": "https://www.facebook.com/reel/1822024349085902",
+      "posted_at": "2026-12-09T19:06:22.109840+05:30"
+    },
+    "instagram": {
+      "id": "18201725617397830",
+      "url": "https://www.instagram.com/reel/Dgus3gLuJuJ/",
+      "posted_at": "2026-12-09T19:07:15.597468+05:30"
+    }
+  }
 }
