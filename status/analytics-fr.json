@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09T16:06:27.963369+00:00",
+ "generated_at": "2026-12-10T06:56:45.857052+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-11",
-   "2026-12-09"
+   "2026-11-12",
+   "2026-12-10"
   ],
   "channel": {
-   "viewCount": "1479",
+   "viewCount": "1614",
    "subscriberCount": "2",
    "hiddenSubscriberCount": false,
    "videoCount": "8"
@@ -15,22 +15,37 @@
   "videos": [
    {
     "video": "NICK10_aay4",
-    "views": 729,
-    "estimatedMinutesWatched": 191,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 51.93,
-    "subscribersGained": 2,
-    "likes": 11,
+    "views": 1077,
+    "estimatedMinutesWatched": 379,
+    "averageViewDuration": 38,
+    "averageViewPercentage": 68.78,
+    "subscribersGained": 3,
+    "likes": 14,
     "comments": 1,
-    "shares": 0,
+    "shares": 1,
     "title": "The fake heads that fooled Alcatraz #shorts",
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-06T21:30:00+05:30"
    },
    {
+    "video": "FZluVzo9suM",
+    "views": 154,
+    "estimatedMinutesWatched": 24,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 47.18,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "title": "They escaped Alcatraz on a raft made of raincoats #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-07T21:30:00+05:30"
+   },
+   {
     "video": "eud_W7ovaYo",
-    "views": 51,
+    "views": 52,
     "estimatedMinutesWatched": 346,
     "averageViewDuration": 429,
     "averageViewPercentage": 46.17,
@@ -45,10 +60,10 @@
    },
    {
     "video": "mgl6vX3Y-_k",
-    "views": 49,
-    "estimatedMinutesWatched": 155,
-    "averageViewDuration": 715,
-    "averageViewPercentage": 1431.44,
+    "views": 51,
+    "estimatedMinutesWatched": 156,
+    "averageViewDuration": 668,
+    "averageViewPercentage": 1336.13,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -75,10 +90,10 @@
    },
    {
     "video": "ZQb5edYnJIk",
-    "views": 1,
+    "views": 0,
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 3.82,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -92,7 +107,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    766
+    1257
    ],
    [
     "RELATED_VIDEO",
@@ -100,11 +115,11 @@
    ],
    [
     "YT_SEARCH",
-    11
+    19
    ],
    [
     "SUBSCRIBER",
-    4
+    5
    ],
    [
     "SOUND_PAGE",
@@ -115,11 +130,11 @@
     2
    ],
    [
-    "NO_LINK_OTHER",
-    1
+    "YT_OTHER_PAGE",
+    2
    ],
    [
-    "YT_OTHER_PAGE",
+    "NO_LINK_OTHER",
     1
    ],
    [
@@ -236,6 +251,36 @@
    "title": "How three amateurs cracked the Zodiac's code #shorts",
    "publish_at": "2026-12-13T21:30:00+05:30",
    "youtube_id": "oPA7XoQBY_I",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-14-2030-lufthansa-heist",
+   "format": "long",
+   "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
+   "publish_at": "2026-12-14T20:30:00+05:30",
+   "youtube_id": "44p172GzieY",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "heists"
+  },
+  {
+   "dir": "2026-12-15-2130-short-lufthansa-biggest",
+   "format": "short",
+   "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
+   "publish_at": "2026-12-15T21:30:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-16-2130-short-lufthansa-goodfellas",
+   "format": "short",
+   "title": "The real heist behind Goodfellas #shorts",
+   "publish_at": "2026-12-16T21:30:00+05:30",
+   "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"

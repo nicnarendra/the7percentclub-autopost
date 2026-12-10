@@ -1,7 +1,15 @@
-mode=post channel=fr at 2026-12-09T16:06:25Z
+mode=post channel=fr at 2026-12-10T06:56:36Z
 Channel: The Fileroom (fr)
-== 2026-12-09-2130-short-gardner-fake-police: live on time (YouTube scheduled publish worked)
+== 2026-12-14-2030-lufthansa-heist: uploading now, YouTube will publish it at 2026-12-14T20:30:00+05:30
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-14-2030-lufthansa-heist/part00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-14-2030-lufthansa-heist/part01
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-14-2030-lufthansa-heist/part02
+   youtube: OK https://youtube.com/watch?v=44p172GzieY
+== 2026-12-15-2130-short-lufthansa-biggest: waiting for owner approval, skipped
+== 2026-12-16-2130-short-lufthansa-goodfellas: waiting for owner approval, skipped
 Channel profile is managed by hand in Studio; skipped
-2026-12-09-2130-short-gardner-fake-police: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 8, views 1479
-Analytics saved to status/analytics-fr.json: 5 videos with data
+2026-12-14-2030-lufthansa-heist: title/description/tags updated
+2026-12-14-2030-lufthansa-heist: English captions uploaded
+2026-12-14-2030-lufthansa-heist: added to playlist 'The Greatest Heists'
+Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 8, views 1527
+Analytics saved to status/analytics-fr.json: 6 videos with data
