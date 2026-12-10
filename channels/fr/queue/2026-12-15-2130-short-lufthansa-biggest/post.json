@@ -21,5 +21,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: almost none of the $5 million was ever found. Where do you think it went? 💰 Full documentary: https://youtube.com/watch?v=44p172GzieY"
+  "comment": "Case file question: almost none of the $5 million was ever found. Where do you think it went? 💰 Full documentary: https://youtube.com/watch?v=44p172GzieY",
+  "results": {
+    "youtube": {
+      "id": "WLI6XSZ3SqM",
+      "url": "https://youtube.com/shorts/WLI6XSZ3SqM",
+      "privacy": "private",
+      "scheduled_for": "2026-12-15T21:30:00+05:30",
+      "posted_at": "2026-12-10T12:29:59.206262+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }
