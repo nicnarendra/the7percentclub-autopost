@@ -27,6 +27,5 @@
   "language": "hi",
   "voice": "sarvam bulbul:v3 kabir",
   "question": "Kya aapko lagta hai bade orders ki khabar pehle leak hoti hai? Comment mein batao 👇",
-  "hold": true,
-  "hold_reason": "Old voice; re-voicing with best-of-3 takes + matching captions (7 Dec). Do not approve this version."
+  "approved": true
 }
