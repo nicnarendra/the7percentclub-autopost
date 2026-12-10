@@ -1,13 +1,7 @@
-mode=post channel=fr at 2026-12-10T06:59:56Z
+mode=post channel=fr at 2026-12-10T16:06:29Z
 Channel: The Fileroom (fr)
-== 2026-12-15-2130-short-lufthansa-biggest: uploading now, YouTube will publish it at 2026-12-15T21:30:00+05:30
-   youtube: OK https://youtube.com/shorts/WLI6XSZ3SqM
-== 2026-12-16-2130-short-lufthansa-goodfellas: uploading now, YouTube will publish it at 2026-12-16T21:30:00+05:30
-   youtube: OK https://youtube.com/shorts/u4-kEjMicXM
+== 2026-12-10-2130-short-gardner-empty-frames: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-15-2130-short-lufthansa-biggest: title/description/tags updated
-2026-12-15-2130-short-lufthansa-biggest: added to playlist 'Case Files in 60 Seconds'
-2026-12-16-2130-short-lufthansa-goodfellas: title/description/tags updated
-2026-12-16-2130-short-lufthansa-goodfellas: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 8, views 1614
+2026-12-10-2130-short-gardner-empty-frames: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 9, views 1614
 Analytics saved to status/analytics-fr.json: 6 videos with data
