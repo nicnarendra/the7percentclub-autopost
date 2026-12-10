@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-09T13:44:40Z
+mode=post channel=in at 2026-12-10T13:53:44Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -9,12 +9,14 @@ Channel: The 7% Club (in)
 == 2026-12-02-1900-genz-cant-save: waiting for owner approval, skipped
 == 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
 == 2026-12-08-1900-jane-street: waiting for owner approval, skipped
-== 2026-12-09-1900-nse-himalayan-yogi: due 2026-12-09T19:00:00+05:30, posting to youtube
-   youtube: OK https://youtube.com/shorts/HtenfUEBcNU
+== 2026-12-10-1900-ketan-parekh-jack: due 2026-12-10T19:00:00+05:30, posting to youtube, facebook, instagram (LATE by 24 min)
+   youtube: OK https://youtube.com/shorts/igkruz9QEVc
+   facebook: OK https://www.facebook.com/reel/29364194123272505
+   instagram: OK https://www.instagram.com/reel/DgxTrfuP9eZ/
 Channel description, keywords, country and language updated
-2026-12-09-1900-nse-himalayan-yogi: title/description/tags updated
-2026-12-09-1900-nse-himalayan-yogi: English captions uploaded
-2026-12-09-1900-nse-himalayan-yogi: added to playlist 'Trading Psychology: Why 93% Lose'
-2026-12-09-1900-nse-himalayan-yogi: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 17, views 1167
-Analytics saved to status/analytics-in.json: 16 videos with data
+2026-12-10-1900-ketan-parekh-jack: title/description/tags updated
+2026-12-10-1900-ketan-parekh-jack: English captions uploaded
+2026-12-10-1900-ketan-parekh-jack: added to playlist 'Trading Psychology: Why 93% Lose'
+2026-12-10-1900-ketan-parekh-jack: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 19, views 1182
+Analytics saved to status/analytics-in.json: 17 videos with data

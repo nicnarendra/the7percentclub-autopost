@@ -27,5 +27,29 @@
   "language": "hi",
   "voice": "sarvam bulbul:v3 kabir",
   "question": "Kya aapko lagta hai bade orders ki khabar pehle leak hoti hai? Comment mein batao 👇",
-  "approved": true
+  "approved": true,
+  "results": {
+    "youtube": {
+      "id": "igkruz9QEVc",
+      "url": "https://youtube.com/shorts/igkruz9QEVc",
+      "privacy": "public",
+      "posted_at": "2026-12-10T19:23:47.446773+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "trading-psychology",
+        "comment": true
+      }
+    },
+    "facebook": {
+      "id": "29364194123272505",
+      "url": "https://www.facebook.com/reel/29364194123272505",
+      "posted_at": "2026-12-10T19:23:55.620878+05:30"
+    },
+    "instagram": {
+      "id": "18417686377089105",
+      "url": "https://www.instagram.com/reel/DgxTrfuP9eZ/",
+      "posted_at": "2026-12-10T19:25:00.049941+05:30"
+    }
+  }
 }
