@@ -23,5 +23,19 @@
   },
   "question": "Check your Costco app: are you over or under $3,250 a year?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #3"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #3",
+  "results": {
+    "youtube": {
+      "id": "oFRYAAgUP90",
+      "url": "https://youtube.com/shorts/oFRYAAgUP90",
+      "privacy": "private",
+      "scheduled_for": "2026-12-11T19:00:00-05:00",
+      "posted_at": "2026-12-11T00:25:31.808044+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }

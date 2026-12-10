@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-10T01:25:09Z
+mode=post channel=us at 2026-12-10T18:55:28Z
 Channel: The Boring Rich Club (us)
-== 2026-12-09-1900-short-janitor-8-million: live on time (YouTube scheduled publish worked)
+== 2026-12-11-1900-short-costco-hot-dog: uploading now, YouTube will publish it at 2026-12-11T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/oFRYAAgUP90
 Channel description, keywords, country and language updated
-2026-12-09-1900-short-janitor-8-million: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 21, views 3346
+2026-12-11-1900-short-costco-hot-dog: title/description/tags updated
+2026-12-11-1900-short-costco-hot-dog: English captions uploaded
+2026-12-11-1900-short-costco-hot-dog: added to playlist 'Money Mistakes That Keep You Broke'
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 21, views 3390
 Analytics saved to status/analytics-us.json: 19 videos with data
