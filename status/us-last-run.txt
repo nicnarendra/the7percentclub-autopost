@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-09T22:40:48Z
+mode=post channel=us at 2026-12-10T01:25:09Z
 Channel: The Boring Rich Club (us)
-== 2026-12-10-1900-short-apple-stake-800: uploading now, YouTube will publish it at 2026-12-10T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/RCSRsHlBFG8
+== 2026-12-09-1900-short-janitor-8-million: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-10-1900-short-apple-stake-800: title/description/tags updated
-2026-12-10-1900-short-apple-stake-800: English captions uploaded
-2026-12-10-1900-short-apple-stake-800: added to playlist 'Money Mistakes That Keep You Broke'
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 20, views 3346
+2026-12-09-1900-short-janitor-8-million: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 21, views 3346
 Analytics saved to status/analytics-us.json: 19 videos with data

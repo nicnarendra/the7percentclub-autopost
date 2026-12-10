@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-09T22:40:54.536024+00:00",
+ "generated_at": "2026-12-10T01:25:12.471078+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-11",
-   "2026-12-09"
+   "2026-11-12",
+   "2026-12-10"
   ],
   "channel": {
    "viewCount": "3346",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "20"
+   "videoCount": "21"
   },
   "videos": [
    {
@@ -119,21 +119,6 @@
     "publish_at": "2026-12-03T19:00:00-05:00"
    },
    {
-    "video": "m2WiM33Cc_4",
-    "views": 50,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 44.79,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Is Your Savings Account Paying You Almost Nothing? #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-05T19:00:00-05:00"
-   },
-   {
     "video": "Q5nNQ5tdafo",
     "views": 48,
     "estimatedMinutesWatched": 58,
@@ -147,6 +132,21 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
+    "video": "m2WiM33Cc_4",
+    "views": 48,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 44.79,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Is Your Savings Account Paying You Almost Nothing? #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
