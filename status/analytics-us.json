@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-10T18:55:36.277050+00:00",
+ "generated_at": "2026-12-11T00:30:00.695645+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-12",
-   "2026-12-10"
+   "2026-11-13",
+   "2026-12-11"
   ],
   "channel": {
    "viewCount": "3390",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "21"
+   "videoCount": "22"
   },
   "videos": [
    {
@@ -120,10 +120,10 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 48,
-    "estimatedMinutesWatched": 58,
-    "averageViewDuration": 201,
-    "averageViewPercentage": 53.339999999999996,
+    "views": 55,
+    "estimatedMinutesWatched": 70,
+    "averageViewDuration": 198,
+    "averageViewPercentage": 52.53,
     "subscribersGained": 1,
     "likes": 2,
     "comments": 2,
@@ -150,10 +150,10 @@
    },
    {
     "video": "YgyqUB4Ve38",
-    "views": 23,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 25.08,
+    "views": 24,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 34.11,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -180,10 +180,10 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 8,
-    "estimatedMinutesWatched": 14,
-    "averageViewDuration": 208,
-    "averageViewPercentage": 56.07,
+    "views": 9,
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 241,
+    "averageViewPercentage": 64.8,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -239,6 +239,21 @@
     "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
+    "video": "w-0Z_aLKtfg",
+    "views": 5,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 122,
+    "averageViewPercentage": 32.6,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
+    "format": "long",
+    "playlist": "retirement",
+    "publish_at": "2026-12-03T15:00:00-05:00"
+   },
+   {
     "video": "9t64sSYmMOg",
     "views": 4,
     "estimatedMinutesWatched": 5,
@@ -282,21 +297,6 @@
     "format": "long",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T15:00:00-05:00"
-   },
-   {
-    "video": "w-0Z_aLKtfg",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
-    "format": "long",
-    "playlist": "retirement",
-    "publish_at": "2026-12-03T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
@@ -306,11 +306,11 @@
    ],
    [
     "YT_OTHER_PAGE",
-    97
+    100
    ],
    [
     "YT_SEARCH",
-    65
+    73
    ],
    [
     "SUBSCRIBER",
@@ -318,7 +318,7 @@
    ],
    [
     "RELATED_VIDEO",
-    21
+    23
    ],
    [
     "YT_CHANNEL",

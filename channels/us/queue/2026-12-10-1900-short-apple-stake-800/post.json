@@ -28,14 +28,16 @@
     "youtube": {
       "id": "RCSRsHlBFG8",
       "url": "https://youtube.com/shorts/RCSRsHlBFG8",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-10T19:00:00-05:00",
       "posted_at": "2026-12-10T04:10:50.786356+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "money-mistakes"
-      }
+        "playlist": "money-mistakes",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-11T05:59:58.413218+05:30"
     }
   }
 }
