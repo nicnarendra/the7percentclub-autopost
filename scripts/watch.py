@@ -195,7 +195,10 @@ def ntfy(title, text):
 def alert(problems, now):
     open_issues = [i for i in gh("GET", "/issues", params={"state": "open", "per_page": 50})
                    if i.get("title") == TITLE and "pull_request" not in i]
+    open_issues.sort(key=lambda i: i["number"])
     issue = open_issues[0] if open_issues else None
+    for extra in open_issues[1:]:  # two runs raced: keep the oldest issue
+        gh("PATCH", f"/issues/{extra['number']}", json={"state": "closed"})
     state = {}
     if issue:
         m = MARK.search(issue.get("body") or "")
