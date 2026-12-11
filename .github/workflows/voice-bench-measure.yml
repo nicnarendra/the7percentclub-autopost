@@ -1,0 +1,31 @@
+name: Voice bench - measure Maya and Svara takes
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/bench/mrun/**"]
+permissions:
+  contents: write
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - name: Measure
+        run: |
+          cd voice-lab/bench/out
+          for f in maya_*.mp3 svara_*.mp3; do [ -f "$f" ] && ffmpeg -loglevel error -y -i "$f" -ac 1 -ar 24000 "${f%.mp3}.wav"; done
+          cd -; python voice-lab/bench/measure.py
+          mv voice-lab/bench/out/measure.json voice-lab/bench/out/measure_maya_svara.json; rm -f voice-lab/bench/out/*.wav
+      - name: Save
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add voice-lab/bench/out/measure_maya_svara.json; git diff --cached --quiet && exit 0
+          git commit -m "Voice bench: Maya and Svara measured"
+          for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
