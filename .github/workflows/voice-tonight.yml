@@ -1,0 +1,82 @@
+name: Voice tonight's Short with free voices (test, 11 Dec 2026)
+
+# Makes voice files only. Never touches main, the posting queue or Sarvam.
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tonight/**", ".github/workflows/voice-tonight.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  svara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "optimum-intel[openvino]>=2.4" snac soundfile numpy
+          pip uninstall -y -q torchvision torchaudio || true
+      - name: Voice
+        run: |
+          python - <<'PY'
+          import json
+          s = json.load(open("voice-lab/scripts.json", encoding="utf-8"))
+          s["tonight"] = json.load(open("voice-lab/tonight/lines.json", encoding="utf-8"))["voice"]
+          json.dump(s, open("voice-lab/scripts.json", "w", encoding="utf-8"), ensure_ascii=False)
+          PY
+          python voice-lab/run_cpu.py svara hi_male tonight
+      - name: Save
+        if: always()
+        run: |
+          git checkout voice-lab/scripts.json
+          mkdir -p voice-lab/tonight/out && cp voice-lab/out/svara_hi_male_tonight.* voice-lab/tonight/out/ 2>/dev/null; cp voice-lab/out/log*.txt voice-lab/tonight/out/svara-log.txt 2>/dev/null || true
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tonight/out; git diff --cached --quiet && exit 0
+          git commit -m "Tonight: Svara voice"
+          for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
+
+  maya:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q kaggle six
+      - name: Push the Maya 2 Native job to Kaggle (private, GPU, internet)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-tonight" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp voice-lab/tonight/run.py /tmp/k/
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/seven-club-tonight", "title": "seven-club-tonight", "code_file": "run.py",
+           "language": "python", "kernel_type": "script", "is_private": true,
+           "enable_gpu": true, "enable_internet": true,
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k
+      - name: Wait for Kaggle
+        run: |
+          for i in $(seq 1 190); do
+            s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac
+            sleep 60
+          done
+      - name: Save
+        if: always()
+        run: |
+          mkdir -p /tmp/o voice-lab/tonight/out && kaggle kernels output "$KID" -p /tmp/o --force || true
+          cp /tmp/o/*.wav voice-lab/tonight/out/ 2>/dev/null; cp /tmp/o/*.log voice-lab/tonight/out/maya-kaggle.log 2>/dev/null; cp /tmp/o/log.txt voice-lab/tonight/out/maya-log.txt 2>/dev/null || true
+          ls -la /tmp/o voice-lab/tonight/out
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tonight/out; git diff --cached --quiet && exit 0
+          git commit -m "Tonight: Maya voice"
+          for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
