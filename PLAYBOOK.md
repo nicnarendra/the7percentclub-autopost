@@ -211,4 +211,11 @@ Publishing still needs the owner's yes (`require_approval`); these checks are wh
   Keep `thumbnail.png` and `captions.srt` in the queue folder.
 - post.json youtube block: `categoryId` "27", `playlist` one of unsolved/heists/cons/cracked/escapes/shorts,
   `"synthetic": false` (illustrations, not realistic AI people). Put the first comment in post.json `"comment"`.
-- Related video on Shorts and end screens have no API: set them in Studio by hand.
+- **Linking the parts (from 17 Dec 2026):** the Shorts "Related video" field and end screens have no API, so link with
+  what the API allows, written by the producer:
+  - Part 2 and Part 3 descriptions start with "Part 1: https://youtu.be/<id>" (and Part 2's link), taken from the earlier
+    parts' `results.youtube.id`. If an earlier part isn't posted yet, the robot's seo step leaves the description as queued,
+    so also put the links in `"comment"`.
+  - post.json `"comment"` for Part 1 and 2: "Part <n+1> kal / tomorrow at 9:30 PM IST. Full episode Saturday 8:30 PM IST." plus the question.
+    Part 3 and the episode-day Short leave `"comment"` empty: the robot then links the same day's long episode itself.
+  - Episode description lists the three parts' links under "Watch the case in 3 parts".
