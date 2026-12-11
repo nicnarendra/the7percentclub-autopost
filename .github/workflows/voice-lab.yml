@@ -24,8 +24,6 @@ jobs:
       matrix:
         include:
           - {engine: svara, voice: hi_male, keys: "jane_norm jane_raw stress_norm stress_raw"}
-          - {engine: parler, voice: Rohit, keys: "jane_norm stress_norm jane_raw"}
-          - {engine: parler, voice: Aman, keys: "jane_norm"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -37,6 +35,8 @@ jobs:
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q "optimum-intel[openvino]>=2.4" snac soundfile numpy
+          pip uninstall -y -q torchvision torchaudio || true
+          python -c "from optimum.intel import OVModelForCausalLM; print('optimum-intel ok')"
       - name: Install (parler)
         if: matrix.engine == 'parler'
         run: |
