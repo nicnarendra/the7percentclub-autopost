@@ -34,5 +34,7 @@
     }
   },
   "require_approval": true,
-  "schedule_ahead": true
+  "schedule_ahead": true,
+  "youtube_embeds_off": true,
+  "youtube_embeds_off_note": "Embedding is off on these uploads, so YouTube's public oEmbed lookup answers 401 even when a video is live. The public slot board (status/watch.json) leaves out the oEmbed check URL for this channel and relies on the robot's own YouTube check."
 }

@@ -202,7 +202,7 @@ def slot_board(now):
                      "scheduled" if plats and all(v in ("scheduled", "live") for v in plats.values()) else "pending")
             row = {"channel": ch["name"], "item": d.name, "slot_ist": ist(due), "slot": due.isoformat(),
                    "slot_passed": passed, "state": state, "platforms": plats}
-            if passed and res.get("youtube", {}).get("id"):
+            if passed and res.get("youtube", {}).get("id") and not cfg.get("youtube_embeds_off"):
                 v = res["youtube"]["id"]
                 row["youtube_url"] = f"https://www.youtube.com/watch?v={v}"
                 row["youtube_check_url"] = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={v}&format=json"
