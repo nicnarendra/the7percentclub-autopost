@@ -1,3 +1,4 @@
+# Tomorrow (12 Dec SME IPO Short). Same method as tonight.
 # One voice, one pass: Svara voices the whole script in a single generation, then measures it.
 import json, os, re, sys, time, numpy as np, soundfile as sf, torch
 H = os.path.dirname(os.path.abspath(__file__)); SEED = int(sys.argv[1]); O = f"{H}/out"; os.makedirs(O, exist_ok=True)
