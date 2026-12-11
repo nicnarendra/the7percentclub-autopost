@@ -28,5 +28,17 @@
   "voice": "Maya 2 Native, Abhay (free, Apache-2.0), one whole-script take",
   "question": "Aapne kabhi SME IPO lagaya hai? Comment mein batao 👇",
   "approved": true,
-  "approved_note": "Owner approved the Abhay-voice version for 12 Dec 7 PM (chat, 11 Dec 21:01 IST)"
+  "approved_note": "Owner approved the Abhay-voice version for 12 Dec 7 PM (chat, 11 Dec 21:01 IST)",
+  "results": {
+    "youtube": {
+      "error": "YouTube upload start failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid video description.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid video description.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidDescription\",\n        \"location\": \"body.snippet.description\",\n        \"locationType\": \"other\"\n      }\n    ]\n  }\n}\n",
+      "failed_at": "2026-12-11T21:02:51.083754+05:30"
+    },
+    "facebook": {
+      "id": "29921498117463017",
+      "url": "https://www.facebook.com/reel/29921498117463017",
+      "scheduled_for": "2026-12-12T19:00:00+05:30",
+      "posted_at": "2026-12-11T21:02:57.987526+05:30"
+    }
+  }
 }
