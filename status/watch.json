@@ -1,0 +1,134 @@
+{
+ "checked_at": "2026-12-11T19:57:23.953057+05:30",
+ "checked_at_ist": "11 Dec 19:57 IST",
+ "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
+ "problems": [],
+ "slots": [
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-10-1900-ketan-parekh-jack",
+   "slot_ist": "10 Dec 19:00 IST",
+   "slot": "2026-12-10T19:00:00+05:30",
+   "slot_passed": true,
+   "state": "live",
+   "platforms": {
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=igkruz9QEVc",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=igkruz9QEVc&format=json"
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-10-1900-short-apple-stake-800",
+   "slot_ist": "11 Dec 05:30 IST",
+   "slot": "2026-12-10T19:00:00-05:00",
+   "slot_passed": true,
+   "state": "live",
+   "platforms": {
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=RCSRsHlBFG8",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=RCSRsHlBFG8&format=json"
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-10-2130-short-gardner-empty-frames",
+   "slot_ist": "10 Dec 21:30 IST",
+   "slot": "2026-12-10T21:30:00+05:30",
+   "slot_passed": true,
+   "state": "live",
+   "platforms": {
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=7syhck25CEk",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7syhck25CEk&format=json"
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-11-2030-zodiac-cipher",
+   "slot_ist": "12 Dec 01:30 IST",
+   "slot": "2026-12-11T15:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-11-1900-top-0-2-percent",
+   "slot_ist": "11 Dec 19:00 IST",
+   "slot": "2026-12-11T19:00:00+05:30",
+   "slot_passed": true,
+   "state": "live",
+   "platforms": {
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=GEuxg73dPQQ",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=GEuxg73dPQQ&format=json"
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-11-1900-short-costco-hot-dog",
+   "slot_ist": "12 Dec 05:30 IST",
+   "slot": "2026-12-11T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-12-1900-sme-ipo-8-employees",
+   "slot_ist": "12 Dec 19:00 IST",
+   "slot": "2026-12-12T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "not_posted"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-12-1900-short-bitcoin-pizza",
+   "slot_ist": "13 Dec 05:30 IST",
+   "slot": "2026-12-12T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-12-2130-short-zodiac-340",
+   "slot_ist": "13 Dec 05:30 IST",
+   "slot": "2026-12-12T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-13-1900-yes-bank-at1",
+   "slot_ist": "13 Dec 19:00 IST",
+   "slot": "2026-12-13T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "not_posted"
+   }
+  }
+ ]
+}
