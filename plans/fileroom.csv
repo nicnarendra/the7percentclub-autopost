@@ -11,12 +11,15 @@ date,slot_ist,format,slug,title,playlist,status,notes
 2026-12-14,2030,long,lufthansa-heist,The Lufthansa Heist: Why Almost Everyone Involved Died,heists,Queued,1978 JFK
 2026-12-15,2130,short,lufthansa-biggest,The biggest cash robbery in US history,shorts,Queued,
 2026-12-16,2130,short,lufthansa-goodfellas,The real story behind Goodfellas,shorts,Queued,
-2026-12-17,2030,long,somerton-man,The Somerton Man: Identified After 74 Years,cracked,Planned,Identified as Carl Webb in 2022
-2026-12-18,2130,short,somerton-poetry,A dead man with no name and a scrap of poetry,shorts,Planned,
-2026-12-19,2130,short,somerton-dna,How DNA finally named him,shorts,Planned,
-2026-12-20,2030,long,antwerp-diamond-heist,The Antwerp Diamond Heist: Beating 10 Layers of Security,heists,Planned,2003
-2026-12-21,2130,short,antwerp-vault,The vault with 100 million combinations,shorts,Planned,
-2026-12-22,2130,short,antwerp-sandwich,Caught by a half-eaten sandwich,shorts,Planned,
-2026-12-23,2030,long,hoffa,Jimmy Hoffa: Where Did He Go?,escapes,Planned,1975
-2026-12-24,2130,short,hoffa-carpark,He walked into a car park and vanished,shorts,Planned,
-2026-12-25,2130,short,hoffa-digs,Every place they dug for him,shorts,Planned,
+2026-12-17,2130,short,somerton-part1,"A dead man on a beach, and no one knew his name (Part 1)",shorts,Planned,"Somerton Man, Adelaide 1948. Part 1 ends on the poetry scrap. Victim/ordinary-person side first; no graphic detail; synthetic false (illustrated)"
+2026-12-18,2130,short,somerton-part2,The scrap of paper hidden in his trousers (Part 2),shorts,Planned,Tamam Shud; the book and the phone number. Ends on 74 years unsolved
+2026-12-19,2030,long,somerton-man,The Somerton Man: Identified After 74 Years,cracked,Planned,Saturday episode. Identified as Carl Webb in 2022 (verify Adelaide Uni / SA Police statements). Victim/ordinary-person side first; no graphic detail; synthetic false (illustrated)
+2026-12-19,2130,short,somerton-part3,How DNA from one hair finally named him (Part 3),shorts,Planned,Points to the full episode
+2026-12-20,2130,short,antwerp-part1,The vault with 100 million combinations (Part 1),shorts,Planned,Antwerp 2003; told from the diamond dealers who lost everything. Victim/ordinary-person side first; no graphic detail; synthetic false (illustrated)
+2026-12-21,2130,short,antwerp-part2,How they beat 10 layers of security (Part 2),shorts,Planned,
+2026-12-22,2130,short,antwerp-part3,Caught by a half-eaten sandwich (Part 3),shorts,Planned,Teases Saturday episode
+2026-12-23,2130,short,hoffa-part1,He walked into a car park and vanished (Part 1),shorts,Planned,"Jimmy Hoffa 1975; family's search, no violence detail. Victim/ordinary-person side first; no graphic detail; synthetic false (illustrated)"
+2026-12-24,2130,short,hoffa-part2,Every place they dug for him (Part 2),shorts,Planned,
+2026-12-25,2130,short,hoffa-part3,The theories that never closed the case (Part 3),shorts,Planned,Theories as theories; name who said what and when
+2026-12-26,2030,long,antwerp-diamond-heist,The Antwerp Diamond Heist: Beating 10 Layers of Security,heists,Planned,Saturday episode. 2003; Notarbartolo. Victim/ordinary-person side first; no graphic detail; synthetic false (illustrated)
+2026-12-26,2130,short,antwerp-recap,The one mistake that undid the perfect heist,shorts,Planned,Points to the full episode

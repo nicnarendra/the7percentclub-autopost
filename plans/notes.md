@@ -1,3 +1,14 @@
+# Growth direction (11 Dec 2026, owner approved the growth strategy and handed growth to Claude)
+Strategy doc: "Channel growth strategy: path to 1,000 subscribers" (Claude Doc). Monetisation checks: PLAYBOOK.md section
+"Monetisation and originality checks". Publishing still needs the owner's yes per video; prepare everything so it is one tap.
+- The 7% Club: from 14 Dec every Short is in a series (Asli Hisaab / Chart Seekho / Market Ki Kahani / Part 2), 28-40 s,
+  hook spoken within 1.5 s, ending teases tomorrow's 7 PM topic. Plan rows 14-27 Dec rewritten in plans/india.csv.
+- The Fileroom: from 17 Dec each case = 3 Shorts "(Part 1/2/3)" at 21:30 IST + one long episode on Saturday 20:30 IST.
+  Tell it from the victim's or ordinary person's side, no graphic detail (ad-friendly). Plan rewritten in plans/fileroom.csv.
+- The Boring Rich Club: every third Short is a life moment with a dollar number ("Got a raise? ..."); add a small
+  "MONEY MISTAKES #N" badge to mistake-type Shorts. Rest of the 9 Dec owner direction stands.
+- All channels: vary scene layouts (at least 3 new layouts vs the last 5 videos); never reuse a script skeleton with new numbers.
+
 # What's working (weekly review, 7 Dec 2026)
 
 Week 2. Samples are still small (tens to low thousands of views): EARLY SIGNALS, not rules. Full report: reports/weekly-2026-12-07.md

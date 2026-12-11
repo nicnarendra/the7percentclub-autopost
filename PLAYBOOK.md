@@ -4,9 +4,9 @@ This repo makes and posts faceless, hand-drawn stickman finance videos for two Y
 
 | Channel key | Channel | Audience | Daily output | Queue folder | Plan |
 |---|---|---|---|---|---|
-| `in` | The 7% Club (@the.7percentclub) | India, English | 2 Shorts: 08:30 and 19:30 IST | `queue/` | `plans/india.csv` |
-| `fr` | The Fileroom (@fileroomdocs) | Global, English true crime | Long-form Tue + Sat 20:30 IST, 1 Short daily 21:30 IST | `channels/fr/queue/` | Setup pack doc |
-| `us` | The Boring Rich Club (@boringrichclub) | USA | 1 long-form at 3 PM ET + 1 Short at 7 PM ET | `channels/us/queue/` | `plans/us.csv` |
+| `in` | The 7% Club (@the.7percentclub) | India, Hinglish | 1 Short daily at 19:00 IST sharp (PM rows only; AM rows are backups) | `queue/` | `plans/india.csv` |
+| `fr` | The Fileroom (@fileroomdocs) | Global, English true crime | 1 Short daily 21:30 IST (each case = 3 Shorts titled "(Part 1/2/3)"); long episode Saturdays 20:30 IST from 19 Dec | `channels/fr/queue/` | Setup pack doc |
+| `us` | The Boring Rich Club (@boringrichclub) | USA | 1 Short daily at 7 PM ET (long-form stopped, owner 9 Dec) | `channels/us/queue/` | `plans/us.csv` |
 
 The posting robot (`.github/workflows/post.yml`) runs on GitHub's servers four times a day and uploads every queue item
 whose `publish_at` has passed. **Production never uploads anything itself: it only adds finished items to the queue.**
@@ -61,7 +61,20 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
   - **Examples:** `studio/examples/in-hi-sip/` (lines, display, scene, carousel.json) and `studio/examples/in-hi-revenge/`.
     The second one uses `studio/lib/kit.mjs`, which handles timing, captions, transitions and rendering, so a new Short only needs its scene functions. Prefer it.
   - **YouTube title, description and IG/FB caption:** Hinglish in Roman script (e.g. "₹500 SIP se Crorepati? Sach jaano #Shorts"). Disclaimer: "📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi."
-  - **Ending line:** "Follow karo The 7% Club".
+  - **Brand name, spoken:** always "द सेवन परसेंट क्लब" (The Seven Percent Club), never "7%" read as a symbol.
+  - **Ending line (from 14 Dec 2026):** a teaser for tomorrow, then the follow line, e.g.
+    "कल शाम सात बजे: पंद्रह लाख पे टैक्स कम करने का तरीका। फॉलो करो द सेवन परसेंट क्लब।"
+    Take tomorrow's topic from the next PM row of `plans/india.csv`. On a "Part 2" day, line 1 refers back to Part 1.
+  - **Series (from 14 Dec 2026):** every India Short belongs to the series in the plan's Pillar column:
+    **Asli Hisaab #N** (your own ₹ question, accent green #2f9a5a), **Chart Seekho #N** (searchable chart how-to, navy #27406b),
+    **Market Ki Kahani #N** (one real market story + "iska aapke liye matlab", red #e0452f). Part 2 uses its parent's colour.
+    Show a small badge top-left for the whole video ("ASLI HISAAB #3") and put the series in the title's end
+    only if it fits in 100 characters. Weekly mix: 3 Asli Hisaab, 2 Chart Seekho, 1 Market Ki Kahani, 1 Part 2 / follow-up.
+  - **Length and pace (from 14 Dec 2026):** 28-40 s, never over 45 s. Line 1 (the hook) must be spoken within 1.5 s,
+    with no intro, logo or silence before it. Something on screen changes at least every 2-3 s.
+  - **Pronunciation:** before voicing, check `studio/pronunciation-hi.md` if it exists and add any word the voice got wrong.
+  - **IG/FB caption:** hook line, 2-3 short lines, a send line ("Yeh us dost ko bhejo jo ..."), a two-option question
+    ("A ya B? Comment mein batao"), disclaimer, 5-8 hashtags incl. #the7percentclub. Never "comment YES"-style bait.
 - **The Boring Rich Club (US) stays in English** (voice am_michael).
 
 ## Making one video
@@ -72,7 +85,7 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
    Illustrations, such as compounding at an assumed return, must say so on screen ("assumes 12% a year, not guaranteed").
 2. **Script** → `lines.json`, one sentence per item.
    - **Line 1 is the hook.** It says the title's promise in the first 2 seconds, using the plan's hook (formulas are in the sheet's "Hook formulas" tab: F1–F8 India, G1–G10 US).
-   - **Lengths:** Shorts 35–55 s, about 90–130 words. Long-form 6–10 min, about 850–1,400 words, in chapters.
+   - **Lengths:** India Shorts 28–40 s (about 70–100 words); US Shorts 35–45 s. Long-form 6–10 min, about 850–1,400 words, in chapters.
    - **Write for the ear:** short sentences, numbers as words where TTS might misread them ("thirty-three thousand dollars").
      `studio/tts.py` already fixes 401(k), IRA, HSA, ETF, S&P 500, SIP, F&O, SEBI, years and ₹.
    - **Endings:**
@@ -140,6 +153,32 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
     a link to the same day's long video (US Shorts) or the playlist, plus a question. To choose the question, put
     `"question": "..."` in post.json. To write the whole comment yourself, use `"comment": "..."`.
 12. **Update the plan:** set the row's Status in `plans/*.csv` to `Queued`.
+
+## Monetisation and originality checks (every video, every channel)
+
+YouTube reviews a channel as a whole when it applies for the Partner Programme: it samples the newest, most-viewed and
+highest-watch-time videos plus titles, thumbnails, descriptions and the About text. Reused or "inauthentic" (templated,
+mass-produced) content can get the whole channel refused. Meta deprioritises and can demonetise unoriginal Reels.
+Before queuing, the video must pass all of these:
+
+1. **Own work:** script, maths and visuals are made here. No clips, screenshots of other videos, news-channel footage,
+   or text read out from an article. A market or crime story is retold in our own words with our own analysis
+   ("iska aapke liye matlab" / why it worked, what it teaches).
+2. **Not interchangeable:** each video has its own storyline, its own worked numbers and at least 3 scene layouts not used
+   in the channel's previous 5 videos. The same series badge, intro and ending are fine; the middle must differ.
+   Never re-render an old script with new numbers.
+3. **No AI "expert":** the narrator never claims to be a person, CA, adviser or SEBI-registered expert, and never says
+   "main aapko advice deta hoon" / "as a financial advisor". No buy/sell calls, no named stock tips. Keep the disclaimer.
+4. **AI disclosure (`youtube.synthetic`):** `false` for drawn, stickman or clearly illustrated video (no disclosure needed).
+   Set `true` if any shot is a realistic AI image or video of a real person, place or event, or a realistic scene that never happened.
+5. **Advertiser-friendly:** no gore, graphic injury, weapons in use or crime-scene photos; describe violence briefly
+   and without detail, never in the first 10 s or the thumbnail. No shock words in titles ("murdered", "brutal", "dead body").
+6. **Facts:** every number has a named source in the description, checked today; assumptions are said on screen.
+7. **Clean file for Meta:** upload our own mp4 only, no other app's watermark or end card.
+8. **Not made for kids:** keep `selfDeclaredMadeForKids` false; content is for adults.
+
+Record the result in post.json as `"checks": "originality ok; layouts new; synthetic false; sources: ..."`.
+Publishing still needs the owner's yes (`require_approval`); these checks are what makes that yes quick.
 
 ## Finishing the run
 
