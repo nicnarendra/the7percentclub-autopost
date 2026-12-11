@@ -4,7 +4,7 @@ name: Voice tonight's Short with free voices (test, 11 Dec 2026)
 on:
   push:
     branches: [voice-lab]
-    paths: ["voice-lab/tonight/**", "!voice-lab/tonight/fix/**", "!voice-lab/tonight/check/**", "!voice-lab/tonight/out/**"]
+    paths: ["voice-lab/tonight/**", "!voice-lab/tonight/fix/**", "!voice-lab/tonight/check/**", "!voice-lab/tonight/single/**", "!voice-lab/tonight/out/**"]
 
 permissions:
   contents: write

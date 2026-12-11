@@ -1,0 +1,31 @@
+name: Voice tonight single pass (11 Dec 2026)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tonight/single/*.py"]
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {seed: [11, 23, 37]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "optimum-intel[openvino]>=2.4" snac soundfile numpy
+          pip uninstall -y -q torchvision torchaudio || true
+      - run: python voice-lab/tonight/single/single.py ${{ matrix.seed }}
+      - run: pip install -q faster-whisper librosa scipy webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - run: python voice-lab/tonight/single/measure.py
+      - name: Save
+        if: always()
+        run: |
+          cd voice-lab/tonight/single/out && for f in measure.json; do [ -f $f ] && mv $f measure_s${{ matrix.seed }}.json; done; cd -
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tonight/single/out; git diff --cached --quiet && exit 0
+          git commit -m "Tonight: single pass seed ${{ matrix.seed }}"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep $((RANDOM%9+3)); done
