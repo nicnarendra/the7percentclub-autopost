@@ -6,18 +6,6 @@ on:
 permissions:
   contents: write
 jobs:
-  chatterbox:
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: pip install -q chatterbox-tts soundfile
-      - run: python voice-lab/bench/chatterbox.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: {name: bench-chatterbox, path: voice-lab/bench/out/chatterbox_*.wav, if-no-files-found: ignore}
   maya:
     runs-on: ubuntu-latest
     timeout-minutes: 200
@@ -52,7 +40,7 @@ jobs:
         if: always()
         with: {name: bench-maya, path: "voice-lab/bench/out/maya*", if-no-files-found: ignore}
   measure:
-    needs: [chatterbox, maya]
+    needs: [maya]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 60

@@ -3,7 +3,7 @@ import json, os, sys, time, torch, soundfile as sf, numpy as np
 _load = torch.load
 torch.load = lambda *a, **k: _load(*a, **{**k, "map_location": "cpu"})
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-H = os.path.dirname(os.path.abspath(__file__)); O = f"{H}/out"; os.makedirs(O, exist_ok=True)
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); O = f"{H}/out"; os.makedirs(O, exist_ok=True)
 S = json.load(open(f"{H}/script.json", encoding="utf-8"))
 ref = f"{H}/ref_male.wav"
 m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")

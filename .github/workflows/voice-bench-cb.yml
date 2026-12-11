@@ -1,0 +1,33 @@
+name: Voice bench - Chatterbox Multilingual (free, MIT)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/bench/cb/**"]
+permissions:
+  contents: write
+jobs:
+  chatterbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q chatterbox-tts soundfile && pip show chatterbox-tts | head -2
+      - run: cd /tmp && python $GITHUB_WORKSPACE/voice-lab/bench/cb/cb_bench.py
+      - run: pip install -q faster-whisper librosa scipy webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - name: Measure (Chatterbox files only)
+        run: |
+          mkdir -p /tmp/keep && mv voice-lab/bench/out/svara_*.wav /tmp/keep/ 2>/dev/null || true
+          python voice-lab/bench/measure.py && mv voice-lab/bench/out/measure.json voice-lab/bench/out/measure_chatterbox.json
+          mv /tmp/keep/*.wav voice-lab/bench/out/ 2>/dev/null || true
+      - name: Save
+        if: always()
+        run: |
+          cd voice-lab/bench/out
+          for f in chatterbox_*.wav; do [ -f "$f" ] || continue; ffmpeg -loglevel error -y -i "$f" -af loudnorm=I=-14:TP=-1.5 -ar 44100 -b:a 160k "${f%.wav}.mp3" && rm "$f"; done
+          cd -; git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/bench/out/chatterbox_* voice-lab/bench/out/measure_chatterbox.json 2>/dev/null; git diff --cached --quiet && exit 0
+          git commit -m "Voice bench results: Chatterbox"
+          for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
