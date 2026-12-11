@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-11T19:57:23.953057+05:30",
- "checked_at_ist": "11 Dec 19:57 IST",
+ "checked_at": "2026-12-11T21:04:10.210263+05:30",
+ "checked_at_ist": "11 Dec 21:04 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -41,9 +41,7 @@
    "state": "live",
    "platforms": {
     "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=7syhck25CEk",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7syhck25CEk&format=json"
+   }
   },
   {
    "channel": "The Fileroom",
@@ -88,10 +86,10 @@
    "slot_ist": "12 Dec 19:00 IST",
    "slot": "2026-12-12T19:00:00+05:30",
    "slot_passed": false,
-   "state": "on_hold",
+   "state": "pending",
    "platforms": {
-    "youtube": "not_posted",
-    "facebook": "not_posted",
+    "youtube": "error",
+    "facebook": "scheduled",
     "instagram": "not_posted"
    }
   },
