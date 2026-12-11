@@ -1,597 +1,597 @@
 [
-{
-"text": "8",
-"start": 0.0,
-"end": 0.158
-},
-{
-"text": "logon",
-"start": 0.172,
-"end": 0.54
-},
-{
-"text": "ki",
-"start": 0.572,
-"end": 0.782
-},
-{
-"text": "company.",
-"start": 0.801,
-"end": 1.274
-},
-{
-"text": "Bike",
-"start": 1.316,
-"end": 1.67
-},
-{
-"text": "ke",
-"start": 1.701,
-"end": 1.938
-},
-{
-"text": "2",
-"start": 1.958,
-"end": 2.136
-},
-{
-"text": "showroom.",
-"start": 2.151,
-"end": 2.742
-},
-{
-"text": "₹12",
-"start": 2.794,
-"end": 3.083
-},
-{
-"text": "crore",
-"start": 3.108,
-"end": 3.614
-},
-{
-"text": "ka",
-"start": 3.658,
-"end": 3.947
-},
-{
-"text": "IPO.",
-"start": 3.972,
-"end": 4.334
-},
-{
-"text": "Aur",
-"start": 4.365,
-"end": 4.685
-},
-{
-"text": "bids",
-"start": 4.712,
-"end": 5.096
-},
-{
-"text": "aayi,",
-"start": 5.129,
-"end": 5.512
-},
-{
-"text": "₹4,800",
-"start": 5.545,
-"end": 6.01
-},
-{
-"text": "crore",
-"start": 6.05,
-"end": 6.592
-},
-{
-"text": "ki.",
-"start": 6.639,
-"end": 6.948
-},
-{
-"text": "Resourceful",
-"start": 7.195,
-"end": 8.086
-},
-{
-"text": "Automobile.",
-"start": 8.163,
-"end": 8.985
-},
-{
-"text": "August",
-"start": 9.057,
-"end": 10.073
-},
-{
-"text": "2024.",
-"start": 10.161,
-"end": 10.924
-},
-{
-"text": "419",
-"start": 11.21,
-"end": 11.652
-},
-{
-"text": "guna",
-"start": 11.691,
-"end": 12.221
-},
-{
-"text": "oversubscribe.",
-"start": 12.268,
-"end": 13.594
-},
-{
-"text": "Retail",
-"start": 13.71,
-"end": 14.388
-},
-{
-"text": "mein",
-"start": 14.447,
-"end": 14.956
-},
-{
-"text": "496",
-"start": 15.0,
-"end": 15.424
-},
-{
-"text": "guna.",
-"start": 15.461,
-"end": 15.97
-},
-{
-"text": "Ek",
-"start": 16.234,
-"end": 16.496
-},
-{
-"text": "SME",
-"start": 16.519,
-"end": 16.847
-},
-{
-"text": "IPO",
-"start": 16.875,
-"end": 17.203
-},
-{
-"text": "mein",
-"start": 17.231,
-"end": 17.625
-},
-{
-"text": "average",
-"start": 17.659,
-"end": 18.249
-},
-{
-"text": "retail",
-"start": 18.3,
-"end": 18.824
-},
-{
-"text": "applications?",
-"start": 18.87,
-"end": 19.788
-},
-{
-"text": "FY20",
-"start": 19.867,
-"end": 20.344
-},
-{
-"text": "mein",
-"start": 20.386,
-"end": 20.862
-},
-{
-"text": "408.",
-"start": 20.904,
-"end": 21.301
-},
-{
-"text": "FY25",
-"start": 21.335,
-"end": 21.696
-},
-{
-"text": "mein",
-"start": 21.728,
-"end": 22.088
-},
-{
-"text": "2.13",
-"start": 22.12,
-"end": 22.421
-},
-{
-"text": "lakh.",
-"start": 22.447,
-"end": 22.808
-},
-{
-"text": "Aur",
-"start": 23.059,
-"end": 23.301
-},
-{
-"text": "kuch",
-"start": 23.322,
-"end": 23.611
-},
-{
-"text": "companies",
-"start": 23.637,
-"end": 24.168
-},
-{
-"text": "ka",
-"start": 24.214,
-"end": 24.407
-},
-{
-"text": "hisaab?",
-"start": 24.424,
-"end": 24.811
-},
-{
-"text": "SEBI",
-"start": 24.844,
-"end": 25.246
-},
-{
-"text": "ki",
-"start": 25.281,
-"end": 25.549
-},
-{
-"text": "jaanch.",
-"start": 25.572,
-"end": 26.108
-},
-{
-"text": "SEBI",
-"start": 26.375,
-"end": 26.767
-},
-{
-"text": "ke",
-"start": 26.801,
-"end": 27.062
-},
-{
-"text": "order",
-"start": 27.084,
-"end": 27.541
-},
-{
-"text": "ke",
-"start": 27.581,
-"end": 27.842
-},
-{
-"text": "hisaab",
-"start": 27.865,
-"end": 28.387
-},
-{
-"text": "se,",
-"start": 28.432,
-"end": 28.693
-},
-{
-"text": "ek",
-"start": 28.716,
-"end": 28.998
-},
-{
-"text": "company",
-"start": 29.023,
-"end": 29.658
-},
-{
-"text": "ne",
-"start": 29.713,
-"end": 29.995
-},
-{
-"text": "listing",
-"start": 30.019,
-"end": 30.654
-},
-{
-"text": "ke",
-"start": 30.71,
-"end": 30.992
-},
-{
-"text": "din",
-"start": 31.016,
-"end": 31.369
-},
-{
-"text": "hi,",
-"start": 31.4,
-"end": 31.682
-},
-{
-"text": "IPO",
-"start": 31.706,
-"end": 32.047
-},
-{
-"text": "ka",
-"start": 32.077,
-"end": 32.349
-},
-{
-"text": "70%",
-"start": 32.373,
-"end": 32.645
-},
-{
-"text": "paisa",
-"start": 32.669,
-"end": 33.146
-},
-{
-"text": "bahar",
-"start": 33.187,
-"end": 33.664
-},
-{
-"text": "bheja.",
-"start": 33.706,
-"end": 34.183
-},
-{
-"text": "Aur",
-"start": 34.444,
-"end": 34.739
-},
-{
-"text": "₹9",
-"start": 34.764,
-"end": 34.941
-},
-{
-"text": "crore,",
-"start": 34.957,
-"end": 35.369
-},
-{
-"text": "cash",
-"start": 35.405,
-"end": 35.685
-},
-{
-"text": "mein",
-"start": 35.709,
-"end": 35.988
-},
-{
-"text": "nikaal",
-"start": 36.013,
-"end": 36.385
-},
-{
-"text": "liye.",
-"start": 36.417,
-"end": 36.697
-},
-{
-"text": "SEBI",
-"start": 36.941,
-"end": 37.316
-},
-{
-"text": "ne",
-"start": 37.349,
-"end": 37.599
-},
-{
-"text": "SME",
-"start": 37.621,
-"end": 37.933
-},
-{
-"text": "ke",
-"start": 37.961,
-"end": 38.211
-},
-{
-"text": "rules",
-"start": 38.233,
-"end": 38.67
-},
-{
-"text": "sakht",
-"start": 38.708,
-"end": 39.146
-},
-{
-"text": "kiye:",
-"start": 39.184,
-"end": 39.559
-},
-{
-"text": "profit",
-"start": 39.592,
-"end": 40.219
-},
-{
-"text": "ki",
-"start": 40.273,
-"end": 40.587
-},
-{
-"text": "shart,",
-"start": 40.614,
-"end": 41.163
-},
-{
-"text": "OFS",
-"start": 41.211,
-"end": 41.579
-},
-{
-"text": "pe",
-"start": 41.611,
-"end": 41.906
-},
-{
-"text": "limit.",
-"start": 41.931,
-"end": 42.447
-},
-{
-"text": "SME",
-"start": 42.712,
-"end": 43.134
-},
-{
-"text": "IPO",
-"start": 43.171,
-"end": 43.592
-},
-{
-"text": "mein",
-"start": 43.629,
-"end": 44.135
-},
-{
-"text": "minimum",
-"start": 44.179,
-"end": 44.939
-},
-{
-"text": "lot",
-"start": 45.005,
-"end": 45.426
-},
-{
-"text": "lakhon",
-"start": 45.463,
-"end": 46.138
-},
-{
-"text": "ka.",
-"start": 46.197,
-"end": 46.534
-},
-{
-"text": "Aur",
-"start": 46.564,
-"end": 46.898
-},
-{
-"text": "exit",
-"start": 46.927,
-"end": 47.328
-},
-{
-"text": "mushkil.",
-"start": 47.363,
-"end": 47.965
-},
-{
-"text": "Oversubscription",
-"start": 48.237,
-"end": 49.192
-},
-{
-"text": "quality",
-"start": 49.275,
-"end": 49.753
-},
-{
-"text": "nahi,",
-"start": 49.794,
-"end": 50.112
-},
-{
-"text": "sirf",
-"start": 50.14,
-"end": 50.454
-},
-{
-"text": "bheed",
-"start": 50.481,
-"end": 50.847
-},
-{
-"text": "batata",
-"start": 50.879,
-"end": 51.297
-},
-{
-"text": "hai.",
-"start": 51.334,
-"end": 51.595
-},
-{
-"text": "Aapne",
-"start": 51.838,
-"end": 52.354
-},
-{
-"text": "SME",
-"start": 52.399,
-"end": 52.767
-},
-{
-"text": "IPO",
-"start": 52.799,
-"end": 53.168
-},
-{
-"text": "lagaya",
-"start": 53.2,
-"end": 53.789
-},
-{
-"text": "hai?",
-"start": 53.84,
-"end": 54.209
-},
-{
-"text": "Comment",
-"start": 54.241,
-"end": 54.687
-},
-{
-"text": "karo.",
-"start": 54.726,
-"end": 55.023
-},
-{
-"text": "Follow",
-"start": 55.269,
-"end": 55.86
-},
-{
-"text": "karo",
-"start": 55.912,
-"end": 56.355
-},
-{
-"text": "The",
-"start": 56.394,
-"end": 56.763
-},
-{
-"text": "7%",
-"start": 56.795,
-"end": 57.017
-},
-{
-"text": "Club!",
-"start": 57.036,
-"end": 57.479
-}
+ {
+  "text": "8",
+  "start": 0.0,
+  "end": 0.184
+ },
+ {
+  "text": "logon",
+  "start": 0.201,
+  "end": 0.623
+ },
+ {
+  "text": "ki",
+  "start": 0.659,
+  "end": 0.898
+ },
+ {
+  "text": "company.",
+  "start": 0.92,
+  "end": 1.457
+ },
+ {
+  "text": "Bike",
+  "start": 1.505,
+  "end": 1.908
+ },
+ {
+  "text": "ke",
+  "start": 1.943,
+  "end": 2.212
+ },
+ {
+  "text": "2",
+  "start": 2.235,
+  "end": 2.437
+ },
+ {
+  "text": "showroom.",
+  "start": 2.454,
+  "end": 3.126
+ },
+ {
+  "text": "₹12",
+  "start": 3.185,
+  "end": 3.514
+ },
+ {
+  "text": "crore",
+  "start": 3.542,
+  "end": 4.118
+ },
+ {
+  "text": "ka",
+  "start": 4.168,
+  "end": 4.496
+ },
+ {
+  "text": "IPO.",
+  "start": 4.525,
+  "end": 4.936
+ },
+ {
+  "text": "Aur",
+  "start": 4.972,
+  "end": 5.335
+ },
+ {
+  "text": "bids",
+  "start": 5.366,
+  "end": 5.803
+ },
+ {
+  "text": "aayi,",
+  "start": 5.84,
+  "end": 6.276
+ },
+ {
+  "text": "₹4,800",
+  "start": 6.313,
+  "end": 6.842
+ },
+ {
+  "text": "crore",
+  "start": 6.887,
+  "end": 7.503
+ },
+ {
+  "text": "ki.",
+  "start": 7.557,
+  "end": 7.908
+ },
+ {
+  "text": "Resourceful",
+  "start": 8.189,
+  "end": 9.048
+ },
+ {
+  "text": "Automobile.",
+  "start": 9.116,
+  "end": 9.836
+ },
+ {
+  "text": "August",
+  "start": 9.899,
+  "end": 10.79
+ },
+ {
+  "text": "2024.",
+  "start": 10.867,
+  "end": 11.536
+ },
+ {
+  "text": "419",
+  "start": 11.787,
+  "end": 12.216
+ },
+ {
+  "text": "guna",
+  "start": 12.262,
+  "end": 12.882
+ },
+ {
+  "text": "oversubscribe.",
+  "start": 12.937,
+  "end": 14.489
+ },
+ {
+  "text": "Retail",
+  "start": 14.625,
+  "end": 15.418
+ },
+ {
+  "text": "mein",
+  "start": 15.487,
+  "end": 16.083
+ },
+ {
+  "text": "496",
+  "start": 16.135,
+  "end": 16.631
+ },
+ {
+  "text": "guna.",
+  "start": 16.674,
+  "end": 17.27
+ },
+ {
+  "text": "Ek",
+  "start": 17.579,
+  "end": 17.886
+ },
+ {
+  "text": "SME",
+  "start": 17.912,
+  "end": 18.394
+ },
+ {
+  "text": "IPO",
+  "start": 18.436,
+  "end": 18.922
+ },
+ {
+  "text": "mein",
+  "start": 18.964,
+  "end": 19.548
+ },
+ {
+  "text": "average",
+  "start": 19.598,
+  "end": 20.473
+ },
+ {
+  "text": "retail",
+  "start": 20.549,
+  "end": 21.326
+ },
+ {
+  "text": "applications?",
+  "start": 21.394,
+  "end": 22.755
+ },
+ {
+  "text": "FY20",
+  "start": 22.872,
+  "end": 23.579
+ },
+ {
+  "text": "mein",
+  "start": 23.642,
+  "end": 24.347
+ },
+ {
+  "text": "408.",
+  "start": 24.41,
+  "end": 24.998
+ },
+ {
+  "text": "FY25",
+  "start": 25.049,
+  "end": 25.584
+ },
+ {
+  "text": "mein",
+  "start": 25.632,
+  "end": 26.165
+ },
+ {
+  "text": "2.13",
+  "start": 26.213,
+  "end": 26.659
+ },
+ {
+  "text": "lakh.",
+  "start": 26.698,
+  "end": 27.233
+ },
+ {
+  "text": "Aur",
+  "start": 27.605,
+  "end": 27.964
+ },
+ {
+  "text": "kuch",
+  "start": 27.995,
+  "end": 28.313
+ },
+ {
+  "text": "companies",
+  "start": 28.34,
+  "end": 28.894
+ },
+ {
+  "text": "ka",
+  "start": 28.942,
+  "end": 29.144
+ },
+ {
+  "text": "hisaab?",
+  "start": 29.161,
+  "end": 29.565
+ },
+ {
+  "text": "SEBI",
+  "start": 29.599,
+  "end": 30.019
+ },
+ {
+  "text": "ki",
+  "start": 30.055,
+  "end": 30.335
+ },
+ {
+  "text": "jaanch.",
+  "start": 30.359,
+  "end": 30.918
+ },
+ {
+  "text": "SEBI",
+  "start": 31.197,
+  "end": 31.584
+ },
+ {
+  "text": "ke",
+  "start": 31.611,
+  "end": 31.822
+ },
+ {
+  "text": "order",
+  "start": 31.839,
+  "end": 32.208
+ },
+ {
+  "text": "ke",
+  "start": 32.24,
+  "end": 32.45
+ },
+ {
+  "text": "hisaab",
+  "start": 32.469,
+  "end": 32.889
+ },
+ {
+  "text": "se,",
+  "start": 32.925,
+  "end": 33.136
+ },
+ {
+  "text": "ek",
+  "start": 33.154,
+  "end": 33.381
+ },
+ {
+  "text": "company",
+  "start": 33.401,
+  "end": 33.913
+ },
+ {
+  "text": "ne",
+  "start": 33.957,
+  "end": 34.184
+ },
+ {
+  "text": "listing",
+  "start": 34.204,
+  "end": 34.715
+ },
+ {
+  "text": "ke",
+  "start": 34.76,
+  "end": 34.988
+ },
+ {
+  "text": "din",
+  "start": 35.007,
+  "end": 35.291
+ },
+ {
+  "text": "hi,",
+  "start": 35.316,
+  "end": 35.543
+ },
+ {
+  "text": "IPO",
+  "start": 35.563,
+  "end": 35.837
+ },
+ {
+  "text": "ka",
+  "start": 35.862,
+  "end": 36.081
+ },
+ {
+  "text": "70%",
+  "start": 36.1,
+  "end": 36.319
+ },
+ {
+  "text": "paisa",
+  "start": 36.338,
+  "end": 36.723
+ },
+ {
+  "text": "bahar",
+  "start": 36.756,
+  "end": 37.14
+ },
+ {
+  "text": "bheja.",
+  "start": 37.174,
+  "end": 37.558
+ },
+ {
+  "text": "Aur",
+  "start": 37.768,
+  "end": 38.006
+ },
+ {
+  "text": "₹9",
+  "start": 38.029,
+  "end": 38.198
+ },
+ {
+  "text": "crore,",
+  "start": 38.213,
+  "end": 38.606
+ },
+ {
+  "text": "cash",
+  "start": 38.64,
+  "end": 38.907
+ },
+ {
+  "text": "mein",
+  "start": 38.93,
+  "end": 39.196
+ },
+ {
+  "text": "nikaal",
+  "start": 39.22,
+  "end": 39.574
+ },
+ {
+  "text": "liye.",
+  "start": 39.605,
+  "end": 39.871
+ },
+ {
+  "text": "SEBI",
+  "start": 40.104,
+  "end": 40.461
+ },
+ {
+  "text": "ne",
+  "start": 40.492,
+  "end": 40.729
+ },
+ {
+  "text": "SME",
+  "start": 40.75,
+  "end": 41.045
+ },
+ {
+  "text": "ke",
+  "start": 41.071,
+  "end": 41.308
+ },
+ {
+  "text": "rules",
+  "start": 41.329,
+  "end": 41.742
+ },
+ {
+  "text": "sakht",
+  "start": 41.778,
+  "end": 42.192
+ },
+ {
+  "text": "kiye:",
+  "start": 42.228,
+  "end": 42.583
+ },
+ {
+  "text": "profit",
+  "start": 42.614,
+  "end": 43.208
+ },
+ {
+  "text": "ki",
+  "start": 43.259,
+  "end": 43.556
+ },
+ {
+  "text": "shart,",
+  "start": 43.581,
+  "end": 44.101
+ },
+ {
+  "text": "OFS",
+  "start": 44.146,
+  "end": 44.494
+ },
+ {
+  "text": "pe",
+  "start": 44.525,
+  "end": 44.804
+ },
+ {
+  "text": "limit.",
+  "start": 44.827,
+  "end": 45.315
+ },
+ {
+  "text": "SME",
+  "start": 45.566,
+  "end": 45.971
+ },
+ {
+  "text": "IPO",
+  "start": 46.008,
+  "end": 46.425
+ },
+ {
+  "text": "mein",
+  "start": 46.462,
+  "end": 46.964
+ },
+ {
+  "text": "minimum",
+  "start": 47.007,
+  "end": 47.761
+ },
+ {
+  "text": "lot",
+  "start": 47.827,
+  "end": 48.244
+ },
+ {
+  "text": "lakhon",
+  "start": 48.281,
+  "end": 48.951
+ },
+ {
+  "text": "ka.",
+  "start": 49.009,
+  "end": 49.343
+ },
+ {
+  "text": "Aur",
+  "start": 49.373,
+  "end": 49.704
+ },
+ {
+  "text": "exit",
+  "start": 49.733,
+  "end": 50.131
+ },
+ {
+  "text": "mushkil.",
+  "start": 50.166,
+  "end": 50.763
+ },
+ {
+  "text": "Oversubscription",
+  "start": 51.032,
+  "end": 52.13
+ },
+ {
+  "text": "quality",
+  "start": 52.232,
+  "end": 52.816
+ },
+ {
+  "text": "nahi,",
+  "start": 52.866,
+  "end": 53.254
+ },
+ {
+  "text": "sirf",
+  "start": 53.289,
+  "end": 53.672
+ },
+ {
+  "text": "bheed",
+  "start": 53.705,
+  "end": 54.153
+ },
+ {
+  "text": "batata",
+  "start": 54.192,
+  "end": 54.702
+ },
+ {
+  "text": "hai.",
+  "start": 54.748,
+  "end": 55.067
+ },
+ {
+  "text": "Aapne",
+  "start": 55.363,
+  "end": 55.948
+ },
+ {
+  "text": "SME",
+  "start": 55.993,
+  "end": 56.364
+ },
+ {
+  "text": "IPO",
+  "start": 56.397,
+  "end": 56.769
+ },
+ {
+  "text": "lagaya",
+  "start": 56.801,
+  "end": 57.395
+ },
+ {
+  "text": "hai?",
+  "start": 57.446,
+  "end": 57.819
+ },
+ {
+  "text": "Comment",
+  "start": 57.851,
+  "end": 58.301
+ },
+ {
+  "text": "karo.",
+  "start": 58.34,
+  "end": 58.639
+ },
+ {
+  "text": "Follow",
+  "start": 58.887,
+  "end": 59.488
+ },
+ {
+  "text": "karo",
+  "start": 59.541,
+  "end": 59.994
+ },
+ {
+  "text": "The",
+  "start": 60.034,
+  "end": 60.411
+ },
+ {
+  "text": "7%",
+  "start": 60.444,
+  "end": 60.671
+ },
+ {
+  "text": "Club!",
+  "start": 60.69,
+  "end": 61.143
+ }
 ]
