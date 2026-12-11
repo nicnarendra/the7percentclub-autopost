@@ -1,0 +1,49 @@
+name: Voice tomorrow Maya whole script (12 Dec 2026 SME IPO Short)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tomorrow/maya/*.py"]
+permissions:
+  contents: write
+jobs:
+  maya:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Push to Kaggle (private, GPU)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-voice-tomorrow" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp voice-lab/tomorrow/maya/maya_tomorrow.py /tmp/k/run.py
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/seven-club-voice-tomorrow", "title": "seven-club-voice-tomorrow", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k
+      - name: Wait
+        run: |
+          sleep 60; for i in $(seq 1 100); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
+      - name: Download
+        run: |
+          mkdir -p /tmp/o voice-lab/tomorrow/maya/out && kaggle kernels output "$KID" -p /tmp/o --force || true
+          cp /tmp/o/*.wav voice-lab/tomorrow/maya/out/; cp /tmp/o/*.log voice-lab/tomorrow/maya/out/kaggle.log 2>/dev/null || true; ls -la /tmp/o
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - run: python voice-lab/tomorrow/maya/measure.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tomorrow/maya/out; git diff --cached --quiet && exit 0
+          git commit -m "Tomorrow: Maya whole-script takes"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
