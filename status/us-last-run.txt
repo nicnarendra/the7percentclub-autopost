@@ -1,7 +1,2 @@
-mode=post channel=us at 2026-12-11T00:29:58Z
+mode=dry-run channel=us at 2026-12-11T10:46:26Z
 Channel: The Boring Rich Club (us)
-== 2026-12-10-1900-short-apple-stake-800: live on time (YouTube scheduled publish worked)
-Channel description, keywords, country and language updated
-2026-12-10-1900-short-apple-stake-800: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 22, views 3390
-Analytics saved to status/analytics-us.json: 19 videos with data
