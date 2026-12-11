@@ -1,0 +1,126 @@
+name: Voice lab (free Hindi voices, 11 Dec 2026)
+
+# Test only. Runs when the voice-lab branch is pushed; never touches main, the posting queue or Sarvam.
+on:
+  push:
+    branches: [voice-lab]
+    paths-ignore: ["voice-lab/out/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voice-lab
+  cancel-in-progress: true
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {engine: svara, voice: hi_male, keys: "jane_norm jane_raw stress_norm stress_raw"}
+          - {engine: parler, voice: Rohit, keys: "jane_norm stress_norm jane_raw"}
+          - {engine: parler, voice: Aman, keys: "jane_norm"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install (svara)
+        if: matrix.engine == 'svara'
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "optimum[openvino]" transformers snac soundfile numpy
+      - name: Install (parler)
+        if: matrix.engine == 'parler'
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
+      - name: Voice the scripts
+        run: python voice-lab/run_cpu.py ${{ matrix.engine }} ${{ matrix.voice }} ${{ matrix.keys }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab-${{ matrix.engine }}-${{ matrix.voice }}
+          path: voice-lab/out/
+          if-no-files-found: ignore
+
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q kaggle six
+      - name: Push the Maya 2 Native job to Kaggle (private, GPU, internet)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-voice-lab" >> $GITHUB_ENV
+          cat > voice-lab/kaggle/kernel-metadata.json <<JSON
+          {"id": "$U/seven-club-voice-lab", "title": "seven-club-voice-lab", "code_file": "run.py",
+           "language": "python", "kernel_type": "script", "is_private": true,
+           "enable_gpu": true, "enable_internet": true,
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p voice-lab/kaggle
+      - name: Wait for Kaggle
+        run: |
+          for i in $(seq 1 280); do
+            s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac
+            sleep 60
+          done
+      - name: Download
+        if: always()
+        run: |
+          mkdir -p voice-lab/out && kaggle kernels output "$KID" -p voice-lab/out --force || true
+          rm -rf voice-lab/out/scripts.json voice-lab/out/__pycache__; mv voice-lab/out/log.txt voice-lab/out/maya-log.txt 2>/dev/null || true
+          ls -la voice-lab/out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab-maya
+          path: voice-lab/out/
+          if-no-files-found: ignore
+
+  report:
+    needs: [cpu, kaggle]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with:
+          path: voice-lab/out
+          merge-multiple: true
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q faster-whisper soundfile scipy numpy
+      - name: Speech-recognition check
+        run: python voice-lab/asr.py
+      - name: Make listening copies
+        if: always()
+        run: |
+          cd voice-lab/out
+          for f in *.wav; do [ -f "$f" ] || continue
+            ffmpeg -loglevel error -y -i "$f" -af loudnorm=I=-14:TP=-1.5 -ar 44100 -b:a 160k "${f%.wav}.mp3" && rm "$f"; done
+          ls -la
+      - name: Save results on the voice-lab branch
+        if: always()
+        run: |
+          git config user.name "7club-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/out || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Voice lab results"
+          for i in 1 2 3; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 5; done
