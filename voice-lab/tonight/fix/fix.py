@@ -3,9 +3,8 @@ import json, os, re, time, unicodedata, numpy as np, soundfile as sf, torch
 from optimum.intel import OVModelForCausalLM
 from transformers import AutoTokenizer
 from snac import SNAC
-H = os.path.dirname(os.path.abspath(__file__)); O = f"{H}/out"; os.makedirs(O, exist_ok=True)
-P = json.load(open(f"{H}/parts.json", encoding="utf-8"))
-REDO = {"l04a": 4, "l04b": 5, "l08a": 5, "l08b": 4}
+H = os.path.dirname(os.path.abspath(__file__)); O = f"{H}/out2"; os.makedirs(O, exist_ok=True)
+R = json.load(open(f"{H}/redo.json", encoding="utf-8")); P = {k: v[0] for k, v in R.items()}; REDO = {k: v[1] for k, v in R.items()}
 MID = "kenpath/svara-tts-v1-openvino-int4"
 model = OVModelForCausalLM.from_pretrained(MID, device="CPU"); tok = AutoTokenizer.from_pretrained(MID)
 snac = SNAC.from_pretrained("hubertsiuzdak/snac_24khz").eval()
@@ -46,7 +45,7 @@ def cer(a, b):
 import glob
 res = {}
 for f in sorted(glob.glob(f"{O}/*.wav")):
-    k = os.path.basename(f).split("_")[0]
+    k = os.path.basename(f).rsplit("_", 1)[0]
     segs, _ = w.transcribe(f, language="hi", beam_size=5, vad_filter=False)
     txt = " ".join(s.text for s in segs).strip(); dur = sf.info(f).duration
     res[os.path.basename(f)] = {"part": k, "text": txt, "cer": round(cer(norm(txt), norm(P[k])), 3), "dur": round(dur, 2), "sec_per_char": round(dur / len(P[k]), 3)}
