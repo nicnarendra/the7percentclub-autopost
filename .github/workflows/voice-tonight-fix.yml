@@ -1,0 +1,27 @@
+name: Voice tonight fix (Svara retakes + speech check, 11 Dec 2026)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tonight/fix/*.py", "voice-lab/tonight/fix/*.json"]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "optimum-intel[openvino]>=2.4" snac soundfile numpy faster-whisper
+          pip uninstall -y -q torchvision torchaudio || true
+      - run: python voice-lab/tonight/fix/fix.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tonight/fix/out; git diff --cached --quiet && exit 0
+          git commit -m "Tonight: Svara retakes"
+          for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
