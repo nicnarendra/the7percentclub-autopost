@@ -28,5 +28,29 @@
   "voice": "svara-tts-v1 hi_male (free, Apache-2.0), one single pass",
   "question": "Aap mahine mein kitne din trade karte ho? Comment mein batao 👇",
   "approved": true,
-  "approved_note": "Owner approved the one-voice version for 11 Dec 7 PM (chat, 11 Dec 18:40 IST)"
+  "approved_note": "Owner approved the one-voice version for 11 Dec 7 PM (chat, 11 Dec 18:40 IST)",
+  "results": {
+    "youtube": {
+      "id": "GEuxg73dPQQ",
+      "url": "https://youtube.com/shorts/GEuxg73dPQQ",
+      "privacy": "public",
+      "posted_at": "2026-12-11T19:00:58.127301+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "trading-psychology",
+        "comment": true
+      }
+    },
+    "facebook": {
+      "id": "1179275661707002",
+      "url": "https://www.facebook.com/reel/1179275661707002",
+      "posted_at": "2026-12-11T19:01:05.025768+05:30"
+    },
+    "instagram": {
+      "id": "18124389008069302",
+      "url": "https://www.instagram.com/reel/Dgz12i_AGeI/",
+      "posted_at": "2026-12-11T19:01:56.618547+05:30"
+    }
+  }
 }

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-10T13:55:05.308434+00:00",
+ "generated_at": "2026-12-11T13:32:00.516315+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-12",
-   "2026-12-10"
+   "2026-11-13",
+   "2026-12-11"
   ],
   "channel": {
-   "viewCount": "1182",
+   "viewCount": "1198",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "19"
+   "videoCount": "20"
   },
   "videos": [
    {
@@ -30,7 +30,7 @@
    },
    {
     "video": "tKUve82iP7g",
-    "views": 121,
+    "views": 124,
     "estimatedMinutesWatched": 15,
     "averageViewDuration": 18,
     "averageViewPercentage": 49.39,
@@ -117,6 +117,21 @@
     "format": "short",
     "playlist": "investing-india",
     "publish_at": "2026-11-25T19:30:00+05:30"
+   },
+   {
+    "video": "hPSYvc7XsXs",
+    "views": 58,
+    "estimatedMinutesWatched": 17,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 54.16,
+    "subscribersGained": 1,
+    "likes": 2,
+    "comments": 1,
+    "shares": 1,
+    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
+    "format": "short",
+    "playlist": "options-basics",
+    "publish_at": "2026-12-07T19:00:00+05:30"
    },
    {
     "video": "akzZSGTSRsk",
@@ -225,10 +240,10 @@
    },
    {
     "video": "vX7UGKhP_x4",
-    "views": 16,
+    "views": 17,
     "estimatedMinutesWatched": 1,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 37.03,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 49.03,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -237,21 +252,6 @@
     "format": "short",
     "playlist": "tax",
     "publish_at": "2026-12-05T19:00:00+05:30"
-   },
-   {
-    "video": "hPSYvc7XsXs",
-    "views": 12,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 38,
-    "averageViewPercentage": 62.970000000000006,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 1,
-    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
-    "format": "short",
-    "playlist": "options-basics",
-    "publish_at": "2026-12-07T19:00:00+05:30"
    },
    {
     "video": "pTaT5miPq5k",
@@ -272,15 +272,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    876
+    917
    ],
    [
     "YT_SEARCH",
-    215
+    223
    ],
    [
     "YT_CHANNEL",
-    14
+    13
    ],
    [
     "EXT_URL",
@@ -656,8 +656,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-09T13:37:08+0000",
     "insights": {
-     "reach": 108,
-     "views": 124,
+     "reach": 109,
+     "views": 125,
      "saved": 0,
      "shares": 0
     }
@@ -667,9 +667,24 @@
     "title": "Phone Mein Naam 'Jack': Ketan Parekh Ka Front-Running Khel (SEBI) #Shorts",
     "id": "18417686377089105",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 2,
     "media_product_type": "REELS",
     "timestamp": "2026-12-10T13:54:53+0000",
+    "insights": {
+     "reach": 104,
+     "views": 125,
+     "saved": 0,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-12-11-1900-top-0-2-percent",
+    "title": "Share Market Ka 80% Sirf 0.2% Log Chalate Hain: NSE Data #Shorts",
+    "id": "18124389008069302",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-11T13:31:50+0000",
     "insights": {
      "reach": 0,
      "views": 0,
@@ -682,7 +697,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 1,
-   "media_count": 31
+   "media_count": 32
   }
  },
  "queue": [
@@ -1031,9 +1046,9 @@
    "format": "short",
    "title": "Share Market Ka 80% Sirf 0.2% Log Chalate Hain: NSE Data #Shorts",
    "publish_at": "2026-12-11T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "GEuxg73dPQQ",
+   "instagram_id": "18124389008069302",
+   "facebook_id": "1179275661707002",
    "playlist": "trading-psychology"
   },
   {
