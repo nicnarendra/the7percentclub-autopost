@@ -1,11 +1,2 @@
-mode=post channel=fr at 2026-12-11T13:42:15Z
+mode=dry-run channel=fr at 2026-12-11T13:48:43Z
 Channel: The Fileroom (fr)
-== 2026-12-11-2030-zodiac-cipher: publish time moved to 2026-12-11T15:00:00-05:00
-== 2026-12-12-2130-short-zodiac-340: publish time moved to 2026-12-12T19:00:00-05:00
-== 2026-12-13-2130-short-zodiac-amateurs: publish time moved to 2026-12-13T19:00:00-05:00
-== 2026-12-14-2030-lufthansa-heist: publish time moved to 2026-12-14T15:00:00-05:00
-== 2026-12-15-2130-short-lufthansa-biggest: publish time moved to 2026-12-15T19:00:00-05:00
-== 2026-12-16-2130-short-lufthansa-goodfellas: publish time moved to 2026-12-16T19:00:00-05:00
-Channel profile is managed by hand in Studio; skipped
-Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 9, views 1681
-Analytics saved to status/analytics-fr.json: 7 videos with data
