@@ -216,6 +216,6 @@ Publishing still needs the owner's yes (`require_approval`); these checks are wh
   - Part 2 and Part 3 descriptions start with "Part 1: https://youtu.be/<id>" (and Part 2's link), taken from the earlier
     parts' `results.youtube.id`. If an earlier part isn't posted yet, the robot's seo step leaves the description as queued,
     so also put the links in `"comment"`.
-  - post.json `"comment"` for Part 1 and 2: "Part <n+1> kal / tomorrow at 9:30 PM IST. Full episode Saturday 8:30 PM IST." plus the question.
+  - post.json `"comment"` for Part 1 and 2: "Part <n+1> tomorrow at 7 PM ET. Full episode Saturday 3 PM ET." (Fileroom slots are US Eastern from 11 Dec 2026: long 3 PM ET, Shorts 7 PM ET) plus the question.
     Part 3 and the episode-day Short leave `"comment"` empty: the robot then links the same day's long episode itself.
   - Episode description lists the three parts' links under "Watch the case in 3 parts".

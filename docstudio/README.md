@@ -4,9 +4,13 @@ True-crime documentaries for **The Fileroom** (@fileroomdocs, channel UCw0qaVuxQ
 English narration, global audience. The reference standard is the D.B. Cooper episode and its Shorts
 (`examples/cooper/`): match or beat that quality every time.
 
-The plan is `plans/fileroom.csv` (date, IST slot, format, slug, title, playlist, status).
-Cadence (from 8 Dec 2026): ONE post a day in a 3-day cycle. Day 1: the long episode at 20:30 IST. Day 2 and day 3:
-one Short each at 21:30 IST about that episode (no Short on episode days). Each Short links to its episode.
+The plan is `plans/fileroom.csv` (date, ET slot, format, slug, title, playlist, status).
+Posting times (from 11 Dec 2026, owner's ask: the audience is ~95% US): long episodes at **3:00 PM ET**, Shorts at
+**7:00 PM ET**, on the plan's date in US Eastern time. Write publish_at as `<date>T15:00:00-05:00` (long) or
+`<date>T19:00:00-05:00` (Short); from 14 Mar 2027 US daylight time applies, so use `-04:00`. In IST that is
+1:30 AM (long) and 5:30 AM (Short) the next morning.
+Cadence (from 8 Dec 2026): ONE post a day in a 3-day cycle. Day 1: the long episode at 3 PM ET. Day 2 and day 3:
+one Short each at 7 PM ET about that episode (no Short on episode days). Each Short links to its episode.
 When the plan runs out, add the next cases in the same 3-day rhythm.
 
 ## Non-negotiable rules (from Narendra)
@@ -66,7 +70,7 @@ a match cut, a sign-off "subscribe to The Fileroom".
 ## Queueing (posting robot)
 Folder `channels/fr/queue/<YYYY-MM-DD>-<HHMM>-<slug>/` with `post.json`:
 ```json
-{"format": "short" | "long", "publish_at": "2026-12-06T21:30:00+05:30", "platforms": ["youtube"], "approved": false,
+{"format": "short" | "long", "publish_at": "2026-12-12T19:00:00-05:00", "platforms": ["youtube"], "approved": false,
  "youtube": {"title": "...", "description": "...", "tags": [...], "categoryId": "27", "privacy": "public",
              "playlist": "shorts|unsolved|heists|cons|cracked|escapes", "synthetic": false},
  "comment": "Case file question: ... Full documentary: <link>"}
@@ -80,7 +84,7 @@ Folder `channels/fr/queue/<YYYY-MM-DD>-<HHMM>-<slug>/` with `post.json`:
 - Mark the plan row `Queued` in plans/fileroom.csv. Commit with `git pull --rebase --autostash` first.
 
 ## Approval
-Send Narendra each video (SendUserFile) with title, publish time IST, a 2-line summary, the music plan and sources.
+Send Narendra each video (SendUserFile) with title, publish time (ET and IST), a 2-line summary, the music plan and sources.
 When he approves in chat: set `"approved": true`, push, then start the robot at once
 (REST `POST /repos/nicnarendra/the7percentclub-autopost/actions/workflows/post.yml/dispatches`
 with `{"ref":"main","inputs":{"mode":"post","channel":"fr"}}`). The robot uploads it as a YouTube-scheduled

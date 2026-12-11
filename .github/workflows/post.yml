@@ -20,8 +20,9 @@ on:
     - cron: "*/10 20-21 * * *"
     # US 7 PM ET Short (00:00 UTC)
     - cron: "*/10 0-1 * * *"
-    # The Fileroom: long episode 20:30 IST (15:00 UTC, already covered by the 14-15 UTC retries above)
-    # and the daily Short 21:30 IST (16:00 UTC)
+    # The Fileroom (from 11 Dec 2026, US audience): long episode 3 PM ET and Shorts 7 PM ET, the same slots as
+    # The Boring Rich Club above (20-21 UTC and 00-01 UTC). YouTube publishes both itself (schedule-ahead);
+    # these runs only upload ahead, confirm and add the link comment. The 16-17 UTC run is kept as a spare.
     - cron: "*/10 16-17 * * *"
     # Safety sweep every 3 hours for anything still missed
     - cron: "45 */3 * * *"
