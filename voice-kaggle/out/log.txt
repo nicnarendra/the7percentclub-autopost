@@ -1,0 +1,76 @@
+$ nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
+name, memory.total [MiB], driver_version
+Tesla T4, 15360 MiB, 580.178.04
+Tesla T4, 15360 MiB, 580.178.04
+
+$ pip install -q snac soundfile librosa
+
+$ /usr/bin/python3 /kaggle/working/veena_job.py
+veena agastya 39.6 s audio in 838 s | pitch/tries per line: 212Hz/-1 126Hz/1 199Hz/-1 189Hz/-1 131Hz/6 255Hz/-1 121Hz/3 215Hz/-1 181Hz/-1 203Hz/-1 136Hz/1
+veena vinaya 38.7 s audio in 747 s | pitch/tries per line: 209Hz/-1 126Hz/1 210Hz/-1 184Hz/-1 118Hz/1 253Hz/-1 122Hz/3 207Hz/-1 181Hz/-1 206Hz/-1 136Hz/1
+veena kavya 39.1 s audio in 157 s | pitch/tries per line: 219Hz/1 258Hz/2 213Hz/1 201Hz/1 222Hz/2 289Hz/1 224Hz/1 231Hz/1 194Hz/1 197Hz/1 230Hz/2
+veena maitri 39.1 s audio in 140 s | pitch/tries per line: 223Hz/1 215Hz/1 239Hz/1 190Hz/1 243Hz/1 259Hz/2 242Hz/1 201Hz/1 215Hz/1 251Hz/1 275Hz/1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:26<00:26, 26.57s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:39<00:00, 18.45s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:39<00:00, 19.67s/it]
+
+Loading weights:   0%|          | 0/255 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/255 [00:01<08:04,  1.91s/it]
+Loading weights:  23%|██▎       | 59/255 [00:02<00:04, 40.05it/s]
+Loading weights:  34%|███▎      | 86/255 [00:02<00:03, 51.05it/s]
+Loading weights:  41%|████      | 105/255 [00:02<00:02, 58.02it/s]
+Loading weights:  47%|████▋     | 121/255 [00:02<00:02, 63.04it/s]
+Loading weights:  53%|█████▎    | 134/255 [00:02<00:01, 69.59it/s]
+Loading weights:  57%|█████▋    | 146/255 [00:02<00:01, 76.13it/s]
+Loading weights:  62%|██████▏   | 158/255 [00:03<00:01, 70.57it/s]
+Loading weights:  66%|██████▌   | 168/255 [00:03<00:01, 72.44it/s]
+Loading weights:  72%|███████▏  | 184/255 [00:03<00:00, 79.20it/s]
+Loading weights:  76%|███████▌  | 194/255 [00:03<00:00, 81.97it/s]
+Loading weights:  80%|████████  | 204/255 [00:03<00:00, 78.12it/s]
+Loading weights:  84%|████████▎ | 213/255 [00:03<00:00, 74.34it/s]
+Loading weights:  90%|████████▉ | 229/255 [00:04<00:00, 84.20it/s]
+Loading weights:  93%|█████████▎| 238/255 [00:04<00:00, 76.09it/s]
+Loading weights:  98%|█████████▊| 249/255 [00:04<00:00, 82.19it/s]
+Loading weights: 100%|██████████| 255/255 [00:04<00:00, 59.49it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+
+veena section 1970s
+$ pip install -q uv && uv venv -q /tmp/maya && uv pip install -q --python /tmp/maya/bin/python soundfile numpy librosa "maya3 @ git+https://github.com/MayaResearch/maya2-native" --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match
+
+$ /tmp/maya/bin/python /kaggle/working/maya_job.py
+maya Siddhant 45.0 s audio in 43 s | pitch/tries per line: 126Hz/1 158Hz/1 147Hz/1 123Hz/1 119Hz/1 161Hz/2 153Hz/1 138Hz/1 140Hz/3 137Hz/1 149Hz/1
+maya Akshat 47.5 s audio in 29 s | pitch/tries per line: 120Hz/1 121Hz/1 126Hz/1 117Hz/1 139Hz/1 124Hz/1 109Hz/1 117Hz/1 137Hz/1 108Hz/1 121Hz/1
+maya Satvik 43.9 s audio in 50 s | pitch/tries per line: 152Hz/1 148Hz/1 158Hz/3 130Hz/1 160Hz/4 159Hz/2 146Hz/1 163Hz/1 150Hz/1 157Hz/1 131Hz/7
+maya Ritvik 39.2 s audio in 113 s | pitch/tries per line: 159Hz/7 160Hz/3 161Hz/3 160Hz/5 153Hz/1 164Hz/7 167Hz/-1 171Hz/-1 152Hz/1 157Hz/2 158Hz/5
+maya Ahana 46.3 s audio in 28 s | pitch/tries per line: 220Hz/1 219Hz/1 256Hz/1 249Hz/1 231Hz/1 192Hz/1 213Hz/1 230Hz/1 255Hz/1 198Hz/1 252Hz/1
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 11 files:   9%|▉         | 1/11 [00:00<00:01,  8.36it/s]
+Fetching 11 files:  64%|██████▎   | 7/11 [00:00<00:00, 27.60it/s]
+Fetching 11 files:  91%|█████████ | 10/11 [00:01<00:00,  7.60it/s]
+Fetching 11 files:  91%|█████████ | 10/11 [00:20<00:00,  7.60it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:27<00:00,  4.29s/it]
+Fetching 11 files: 100%|██████████| 11/11 [00:27<00:00,  2.53s/it]
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:00,  8.47it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:03<00:00,  1.11s/it]
+Fetching 3 files: 100%|██████████| 3/3 [00:03<00:00,  1.01s/it]
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  8.72it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.37it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.57it/s]
+
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 350/350 [00:00<00:00, 3957.94it/s]
+
+maya section 476s
+ALL DONE
