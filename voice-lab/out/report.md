@@ -28,10 +28,10 @@ CER = share of letters the recogniser heard differently from the script (lower i
 | maya_Akshat_stress_norm | 0.064 | 9 |
 | maya_Shaunak_stress_norm | 0.073 | 11 |
 | maya_Akshat_stress_raw | 0.101 | 11 |
-| maya_Siddhant_stress_raw | 0.110 | 18 |
 | maya_Abhay_stress_raw | 0.116 | 10 |
 | maya_Shaunak_stress_raw | 0.125 | 10 |
 | maya_Satvik_stress_raw | 0.128 | 17 |
+| maya_Siddhant_stress_raw | 0.174 | 18 |
 
 ## Revenge-trading script (Nov 28 Kaggle set)
 
