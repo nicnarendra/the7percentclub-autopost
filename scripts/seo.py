@@ -96,7 +96,7 @@ def fix_videos(tok, playlists):
         try:
             if not done.get("metadata"):
                 call("PUT", "videos", tok, params={"part": "snippet"}, json={"id": vid, "snippet": {
-                    "title": meta["title"][:100], "description": meta["description"], "tags": meta.get("tags", []),
+                    "title": meta["title"].replace("<", "‹").replace(">", "›")[:100], "description": meta["description"].replace("<", "‹").replace(">", "›"), "tags": meta.get("tags", []),
                     "categoryId": meta.get("categoryId", "27"), "defaultLanguage": lang, "defaultAudioLanguage": lang}})
                 done["metadata"] = True; log(f"{d.name}: title/description/tags updated")
             srt = d / "captions.srt"

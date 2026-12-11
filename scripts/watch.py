@@ -174,7 +174,7 @@ def slot_board(now):
         if not q.exists():
             continue
         cfg = json.loads((ROOT / ch["config"]).read_text())
-        need_approval = cfg.get("require_approval", False)
+        need_approval = cfg.get("require_approval", False); ahead = cfg.get("schedule_ahead", False)
         for d in sorted(p for p in q.iterdir() if p.is_dir()):
             try:
                 it = json.loads((d / "post.json").read_text()); due = dt.datetime.fromisoformat(it["publish_at"])
@@ -193,13 +193,15 @@ def slot_board(now):
                     plats[p] = "scheduled"
                 elif r.get("error") or r.get("schedule_error"):
                     plats[p] = "error"
+                elif not passed and p == "instagram" and ahead:
+                    plats[p] = "posts_at_slot"  # Instagram has no scheduling API: the robot posts it at the slot
                 else:
                     plats[p] = "not_posted"
             state = ("on_hold" if it.get("hold") else
                      "waiting_approval" if need_approval and not it.get("approved") else
                      "live" if plats and all(v == "live" for v in plats.values()) else
                      "partly_live" if any(v == "live" for v in plats.values()) else
-                     "scheduled" if plats and all(v in ("scheduled", "live") for v in plats.values()) else "pending")
+                     "scheduled" if plats and all(v in ("scheduled", "live", "posts_at_slot") for v in plats.values()) else "pending")
             row = {"channel": ch["name"], "item": d.name, "slot_ist": ist(due), "slot": due.isoformat(),
                    "slot_passed": passed, "state": state, "platforms": plats}
             if passed and res.get("youtube", {}).get("id") and not cfg.get("youtube_embeds_off"):

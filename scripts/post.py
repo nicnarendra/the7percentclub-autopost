@@ -116,7 +116,9 @@ def post_youtube(item, video):
     guard_channel(tok)
     yt = item["youtube"]
     meta = {
-        "snippet": {"title": yt["title"][:100], "description": yt["description"],
+        # YouTube refuses < and > in titles and descriptions (400 invalidDescription), so swap them for look-alikes.
+        "snippet": {"title": yt["title"].replace("<", "‹").replace(">", "›")[:100],
+                    "description": yt["description"].replace("<", "‹").replace(">", "›"),
                     "tags": yt.get("tags", []), "categoryId": yt.get("categoryId", "27")},
         "status": {"privacyStatus": yt.get("privacy", "public"), "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": bool(yt.get("synthetic", False))},
