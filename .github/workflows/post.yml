@@ -148,5 +148,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -q requests
       - name: Check every post is out on time
-        env:
         run: python scripts/watch.py
