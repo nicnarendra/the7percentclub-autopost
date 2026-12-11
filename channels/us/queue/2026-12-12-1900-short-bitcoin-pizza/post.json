@@ -23,5 +23,19 @@
   },
   "question": "Would you have kept the bitcoin, or eaten the pizza?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #4"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #4",
+  "results": {
+    "youtube": {
+      "id": "eP8xH8Y5JRc",
+      "url": "https://youtube.com/shorts/eP8xH8Y5JRc",
+      "privacy": "private",
+      "scheduled_for": "2026-12-12T19:00:00-05:00",
+      "posted_at": "2026-12-11T19:21:11.827865+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }

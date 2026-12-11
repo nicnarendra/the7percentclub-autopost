@@ -1,3 +1,10 @@
-mode=dry-run channel=us at 2026-12-11T13:48:40Z
+mode=post channel=us at 2026-12-11T13:51:09Z
 Channel: The Boring Rich Club (us)
 == 2026-12-12-1900-short-bitcoin-pizza: scheduling now on youtube; they publish it themselves at 2026-12-12T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/eP8xH8Y5JRc
+Channel description, keywords, country and language updated
+2026-12-12-1900-short-bitcoin-pizza: title/description/tags updated
+2026-12-12-1900-short-bitcoin-pizza: English captions uploaded
+2026-12-12-1900-short-bitcoin-pizza: added to playlist 'Money Mistakes That Keep You Broke'
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 22, views 3407
+Analytics saved to status/analytics-us.json: 20 videos with data

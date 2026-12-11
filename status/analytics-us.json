@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:30:00.695645+00:00",
+ "generated_at": "2026-12-11T13:51:15.935508+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-11"
   ],
   "channel": {
-   "viewCount": "3390",
+   "viewCount": "3407",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "22"
@@ -150,13 +150,13 @@
    },
    {
     "video": "YgyqUB4Ve38",
-    "views": 24,
+    "views": 23,
     "estimatedMinutesWatched": 2,
     "averageViewDuration": 13,
     "averageViewPercentage": 34.11,
     "subscribersGained": 0,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Is Your Credit Score Costing You $8,000? #Shorts",
     "format": "short",
@@ -297,6 +297,21 @@
     "format": "long",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T15:00:00-05:00"
+   },
+   {
+    "video": "AALGLsbIaac",
+    "views": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
+    "format": "long",
+    "playlist": "debt",
+    "publish_at": "2026-12-06T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
@@ -579,7 +594,7 @@
    "format": "short",
    "title": "He Paid for 2 Pizzas With Bitcoin. They're Now Worth $778 Million #Shorts",
    "publish_at": "2026-12-12T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "eP8xH8Y5JRc",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
