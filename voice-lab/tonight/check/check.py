@@ -10,3 +10,4 @@ for f in sorted(glob.glob(f"{H}/*.wav")):
     res[k] = {"heard": " ".join(s.text for s in segs).strip(), "expected": E.get(k, ""), "dur": round(sf.info(f).duration, 2)}
     print(k, res[k], flush=True)
 json.dump(res, open(f"{H}/check.json", "w"), ensure_ascii=False, indent=1)
+# final check 12:41:26
