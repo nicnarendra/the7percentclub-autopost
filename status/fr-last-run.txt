@@ -1,7 +1,2 @@
-mode=post channel=fr at 2026-12-10T16:06:29Z
+mode=dry-run channel=fr at 2026-12-11T10:46:25Z
 Channel: The Fileroom (fr)
-== 2026-12-10-2130-short-gardner-empty-frames: live on time (YouTube scheduled publish worked)
-Channel profile is managed by hand in Studio; skipped
-2026-12-10-2130-short-gardner-empty-frames: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 9, views 1614
-Analytics saved to status/analytics-fr.json: 6 videos with data
