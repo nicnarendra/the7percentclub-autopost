@@ -25,8 +25,8 @@
   },
   "caption": "Har 500 mein se 1 aadmi = market ki 80% trading 😳\n\nNSE data (Oct 2026):\n• Top 0.2%: 80.3% cash turnover\n• Prop firms 33.5% vs hum jaise log 30.3%\n• 1.43 crore logon ne trade kiya, aadhe ne sirf 1 din\n\nSaamne aksar badi machine hoti hai. Speed mein nahi, time mein lado.\n\nAap mahine mein kitne din trade karte ho? 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n#nse #sharemarket #algotrading #trading #stockmarketindia #the7percentclub",
   "language": "hi",
-  "voice": "sarvam bulbul:v3 kabir",
+  "voice": "svara-tts-v1 hi_male (free, Apache-2.0), one single pass",
   "question": "Aap mahine mein kitne din trade karte ho? Comment mein batao 👇",
-  "hold": true,
-  "hold_reason": "Old voice; re-voicing with best-of-3 takes + matching captions (7 Dec). Do not approve this version."
+  "approved": true,
+  "approved_note": "Owner approved the one-voice version for 11 Dec 7 PM (chat, 11 Dec 18:40 IST)"
 }
