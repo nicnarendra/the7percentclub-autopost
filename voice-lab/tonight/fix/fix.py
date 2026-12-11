@@ -3,7 +3,7 @@ import json, os, re, time, unicodedata, numpy as np, soundfile as sf, torch
 from optimum.intel import OVModelForCausalLM
 from transformers import AutoTokenizer
 from snac import SNAC
-H = os.path.dirname(os.path.abspath(__file__)); O = f"{H}/out2"; os.makedirs(O, exist_ok=True)
+H = os.path.dirname(os.path.abspath(__file__)); O = f"{H}/out3"; os.makedirs(O, exist_ok=True)
 R = json.load(open(f"{H}/redo.json", encoding="utf-8")); P = {k: v[0] for k, v in R.items()}; REDO = {k: v[1] for k, v in R.items()}
 MID = "kenpath/svara-tts-v1-openvino-int4"
 model = OVModelForCausalLM.from_pretrained(MID, device="CPU"); tok = AutoTokenizer.from_pretrained(MID)

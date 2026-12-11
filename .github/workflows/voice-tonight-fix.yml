@@ -22,6 +22,6 @@ jobs:
         if: always()
         run: |
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
-          git add -f voice-lab/tonight/fix/out voice-lab/tonight/fix/out2; git diff --cached --quiet && exit 0
+          git add -f voice-lab/tonight/fix/out voice-lab/tonight/fix/out2 voice-lab/tonight/fix/out3; git diff --cached --quiet && exit 0
           git commit -m "Tonight: Svara retakes"
           for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
