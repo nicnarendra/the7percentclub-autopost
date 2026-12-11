@@ -45,6 +45,17 @@ _AHEAD_H = _CFG.get("schedule_ahead_hours")
 SCHEDULE_MAX_LEAD = dt.timedelta(hours=_AHEAD_H) if _AHEAD_H else None
 
 
+# Platforms whose own servers publish at the exact minute. Instagram's API has no scheduling, so
+# Instagram is always posted by the robot at the slot (started by the owner's Claude starter checks).
+AHEAD_PLATFORMS = ("youtube", "facebook")
+
+
+def ahead_todo(todo, results):
+    """Platforms of one item that can be scheduled now. A platform whose scheduling failed once
+    (schedule_error) is left for the slot, so a refused schedule never uploads again and again."""
+    return [p for p in todo if p in AHEAD_PLATFORMS and not results.get(p, {}).get("schedule_error")]
+
+
 def in_ahead_window(lead):
     return lead >= SCHEDULE_MIN_LEAD and (SCHEDULE_MAX_LEAD is None or lead <= SCHEDULE_MAX_LEAD)
 GRAPH = "https://graph.facebook.com/" + os.environ.get("META_API_VERSION", "v22.0")
@@ -191,12 +202,19 @@ def post_facebook(item, video):
                            headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)}, timeout=600)
     if r2.status_code != 200:
         raise RuntimeError(f"Facebook upload failed: {r2.status_code} {r2.text}")
-    r3 = requests.post(f"{GRAPH}/{page}/video_reels", data={
-        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-        "description": item["caption"], "access_token": tok}, timeout=60)
+    fin = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+           "description": item["caption"], "access_token": tok}
+    sched = item.get("_schedule_at")
+    if sched:  # Facebook publishes it itself at the exact minute (native scheduling)
+        fin["video_state"] = "SCHEDULED"
+        fin["scheduled_publish_time"] = str(int(dt.datetime.fromisoformat(item["publish_at"]).timestamp()))
+    r3 = requests.post(f"{GRAPH}/{page}/video_reels", data=fin, timeout=60)
     if r3.status_code != 200 or not r3.json().get("success", True):
-        raise RuntimeError(f"Facebook publish failed: {r3.status_code} {r3.text}")
-    return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+        raise RuntimeError(f"Facebook {'schedule' if sched else 'publish'} failed: {r3.status_code} {r3.text}")
+    out = {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+    if sched:
+        out["scheduled_for"] = item["publish_at"]
+    return out
 
 
 # ---------------- Instagram Reel ----------------
@@ -335,6 +353,20 @@ def unschedule(dry):
         except Exception as e:
             yt["unschedule_error"] = str(e)[:300]; log(f"== {d.name}: UNSCHEDULE FAILED {e}")
         pj.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
+    # Facebook: a replaced reel that is still only scheduled (not yet public) is removed, so it never goes out twice.
+    tok = os.environ.get("META_PAGE_TOKEN", "").strip()
+    for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()) if tok else []:
+        pj = d / "post.json"
+        if not pj.exists(): continue
+        item = json.loads(pj.read_text()); fb = item.get("results", {}).get("facebook", {})
+        if not item.get("unschedule") or not fb.get("id") or not fb.get("scheduled_for") or fb.get("live_confirmed") or fb.get("unscheduled"): continue
+        if dt.datetime.fromisoformat(fb["scheduled_for"]) <= dt.datetime.now(IST): continue
+        acted += 1
+        if dry: log(f"== {d.name}: would remove scheduled Facebook reel {fb['id']}"); continue
+        r = requests.delete(f"{GRAPH}/{fb['id']}", params={"access_token": tok}, timeout=30)
+        if r.status_code < 300: fb["unscheduled"] = dt.datetime.now(IST).isoformat(); log(f"== {d.name}: scheduled Facebook reel removed")
+        else: fb["unschedule_error"] = f"{r.status_code} {r.text[:300]}"; log(f"== {d.name}: FACEBOOK UNSCHEDULE FAILED {r.text[:200]}")
+        pj.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
     return acted
 
 
@@ -384,6 +416,37 @@ def verify_live(now, dry):
     return acted
 
 
+def verify_facebook(now, dry):
+    """A few minutes after its time, confirm a Facebook reel that was scheduled ahead is published.
+    If Facebook did not publish it, publish it now. Returns how many reels needed action."""
+    acted = 0; tok = os.environ.get("META_PAGE_TOKEN", "").strip()
+    if not tok: return 0
+    for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
+        pj = d / "post.json"
+        if not pj.exists(): continue
+        item = json.loads(pj.read_text()); fb = item.get("results", {}).get("facebook", {})
+        if not fb.get("id") or not fb.get("scheduled_for") or fb.get("live_confirmed"): continue
+        due = dt.datetime.fromisoformat(fb["scheduled_for"])
+        if now < due + dt.timedelta(minutes=2): continue
+        acted += 1
+        if dry: log(f"== {d.name}: would confirm the Facebook reel went live"); continue
+        try:
+            r = requests.get(f"{GRAPH}/{fb['id']}", params={"fields": "published,status", "access_token": tok}, timeout=30)
+            j = r.json() if r.status_code == 200 else {}
+            if not j: raise RuntimeError(f"{r.status_code} {r.text[:200]}")
+            if not j.get("published"):
+                r2 = requests.post(f"{GRAPH}/{fb['id']}", data={"published": "true", "access_token": tok}, timeout=30)
+                if r2.status_code >= 300: raise RuntimeError(f"not published and could not publish: {r2.status_code} {r2.text[:200]}")
+                fb["forced_public"] = True; log(f"== {d.name}: Facebook had not published it, published now")
+            else:
+                log(f"== {d.name}: live on Facebook on time (scheduled publish worked)")
+            fb["live_confirmed"] = dt.datetime.now(IST).isoformat(); fb.pop("live_error", None)
+        except Exception as e:
+            fb["live_error"] = str(e)[:300]; log(f"== {d.name}: FACEBOOK LIVE CHECK FAILED {e}")
+        pj.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
+    return acted
+
+
 def check():
     ok = True
     try:
@@ -425,7 +488,8 @@ def main():
             res = it.get("results", {})
             if it.get("hold") or (CFG_APPROVAL and not it.get("approved")): continue
             if not [p for p in it.get("platforms", PLATFORMS) if not res.get(p, {}).get("id")]: continue
-            if SCHEDULE_AHEAD and res.get("youtube", {}).get("id") is None and in_ahead_window(due - now): continue
+            rem = [p for p in it.get("platforms", PLATFORMS) if not res.get(p, {}).get("id")]
+            if SCHEDULE_AHEAD and in_ahead_window(due - now) and len(ahead_todo(rem, res)) == len(rem): continue
             if now < due <= now + dt.timedelta(minutes=wait_min): soon.append(due)
         if soon:
             target = min(soon); secs = (target - now).total_seconds() - 5
@@ -443,8 +507,11 @@ def main():
         if not todo:
             continue
         if due > now:
-            # Schedule-ahead: upload now (once approved) and let YouTube publish at the exact minute.
-            if not (SCHEDULE_AHEAD and todo == ["youtube"] and in_ahead_window(due - now)):
+            # Schedule-ahead: upload now (once approved) and let YouTube and Facebook publish at the exact minute.
+            if not (SCHEDULE_AHEAD and in_ahead_window(due - now)):
+                continue
+            todo = ahead_todo(todo, results)
+            if not todo:
                 continue
             item["_schedule_at"] = due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         if item.get("hold") or (CFG_APPROVAL and not item.get("approved")):
@@ -453,7 +520,7 @@ def main():
         attempted += 1
         late = (now - due).total_seconds() / 60
         if item.get("_schedule_at"):
-            log(f"== {d.name}: uploading now, YouTube will publish it at {due.isoformat()}")
+            log(f"== {d.name}: scheduling now on {', '.join(todo)}; they publish it themselves at {due.isoformat()}")
         else:
             log(f"== {d.name}: due {due.isoformat()}, posting to {', '.join(todo)}" + (f" (LATE by {late:.0f} min)" if late > 20 else ""))
         if dry:
@@ -463,6 +530,11 @@ def main():
                 results[p] = {**PLATFORMS[p](item, d / "video.mp4"), "posted_at": dt.datetime.now(IST).isoformat()}
                 log(f"   {p}: OK {results[p].get('url')}")
             except Exception as e:
+                if item.get("_schedule_at") and p == "facebook":
+                    # Scheduling refused: no alert yet, the robot posts it normally at the slot instead.
+                    results[p] = {"schedule_error": str(e)[:500], "failed_at": dt.datetime.now(IST).isoformat()}
+                    log(f"   {p}: could not schedule, will post at the slot instead: {e}")
+                    continue
                 failures += 1
                 results[p] = {"error": str(e)[:500], "failed_at": dt.datetime.now(IST).isoformat()}
                 log(f"   {p}: FAILED {e}")
@@ -471,6 +543,7 @@ def main():
         attempted += unschedule(dry)
         attempted += reschedule(dt.datetime.now(IST), dry)
         attempted += verify_live(dt.datetime.now(IST), dry)
+        attempted += verify_facebook(dt.datetime.now(IST), dry)
     if not attempted and not dry:
         sys.exit(3)  # nothing due (run.sh treats this as a quiet success)
     sys.exit(1 if failures else 0)

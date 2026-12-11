@@ -144,6 +144,9 @@ def scan(now):
             for k in ("live_error", "reschedule_error", "unschedule_error"):
                 if yt.get(k) and now - due <= LOOKBACK:
                     problems.append({"key": f"{ch['key']}/{name}/{k}", "text": f"{head}: YouTube {k.replace('_', ' ')}: {clean(yt[k])}"})
+            fbr = res.get("facebook", {})
+            if fbr.get("live_error") and now - due <= LOOKBACK:
+                problems.append({"key": f"{ch['key']}/{name}/fb_live_error", "text": f"{head}: Facebook live check: {clean(fbr['live_error'])}"})
             # Schedule-ahead upload that YouTube should have made public
             if yt.get("id") and yt.get("scheduled_for") and not yt.get("live_confirmed"):
                 sched = dt.datetime.fromisoformat(yt["scheduled_for"])

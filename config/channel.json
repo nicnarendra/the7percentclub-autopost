@@ -48,5 +48,8 @@
     }
   },
   "videoLanguage": "hi",
-  "require_approval": true
+  "require_approval": true,
+  "schedule_ahead": true,
+  "schedule_ahead_hours": 50,
+  "schedule_ahead_note": "From 11 Dec 2026 (owner's rule: every video scheduled before its time, live exactly on time): approved videos are uploaded up to 50 h ahead; YouTube and Facebook publish them themselves at publish_at. Instagram has no API scheduling, so the robot posts it at the slot. To replace a video that is already scheduled, set \"unschedule\": true and \"hold\": true on the old item and queue the new one as <name>-v2."
 }

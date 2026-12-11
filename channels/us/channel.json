@@ -54,5 +54,5 @@
   "home_shelf": "start-here",
   "require_approval": true,
   "schedule_ahead": true,
-  "schedule_ahead_hours": 30
+  "schedule_ahead_hours": 50
 }
