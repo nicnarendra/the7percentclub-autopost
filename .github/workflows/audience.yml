@@ -11,10 +11,10 @@ jobs:
       - run: pip install -q requests
       - name: The 7% Club
         env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", META_PAGE_TOKEN: "${{ secrets.META_PAGE_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}"}
-        run: python tools/audience/audience.py in YT_REFRESH_TOKEN
+        run: python tools/audience/vstatus.py YT_REFRESH_TOKEN GEuxg73dPQQ,igkruz9QEVc
       - name: The Boring Rich Club
         env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN_US: "${{ secrets.YT_REFRESH_TOKEN_US }}"}
-        run: python tools/audience/audience.py us YT_REFRESH_TOKEN_US
+        run: python tools/audience/vstatus.py YT_REFRESH_TOKEN_US RCSRsHlBFG8,oFRYAAgUP90
       - name: The Fileroom
         env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN_FR: "${{ secrets.YT_REFRESH_TOKEN_FR }}"}
-        run: python tools/audience/audience.py fr YT_REFRESH_TOKEN_FR
+        run: python tools/audience/vstatus.py YT_REFRESH_TOKEN_FR 7syhck25CEk,6788HzCJGBs
