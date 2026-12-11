@@ -12,22 +12,18 @@ A problem is any of these (skipping items with "owner_ack", "hold", pulled ones 
   - The Fileroom only: a video going live within 6 hours that is not approved yet;
   - schedule-ahead channels: an approved video due within 2 hours that is not uploaded yet.
 
-How the owner hears about it: one open GitHub issue titled "Posting alert" that @mentions him
-(GitHub emails him, and pushes to the GitHub mobile app). A new comment is added when the set of
-problems changes, and a reminder every REMIND_HOURS while a problem stays open. When everything is
-fine again the issue gets an "All clear" comment and is closed. If the NTFY_TOPIC secret is set,
-the same text is also pushed to the ntfy phone app (https://ntfy.sh, free, no account).
+How the owner hears about it: this script sends nothing itself (no issue, no email). It prints the
+problems, plus one line starting "WATCH_JSON " with the same list as JSON, into the run log and the
+run summary. Narendra's Claude check routines read that line after each slot and post an alert in
+his Claude Duet chat only when something is wrong.
 
-Usage: python scripts/watch.py [--dry-run]   (dry run prints the report and touches nothing)
+Usage: python scripts/watch.py
 """
-import datetime as dt, hashlib, json, os, re, sys, pathlib
+import datetime as dt, json, os, re, pathlib
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-OWNER = os.environ.get("ALERT_OWNER", "nicnarendra")
-TITLE = "Posting alert"
-REMIND_HOURS = float(os.environ.get("REMIND_HOURS", "3"))
 LATE_MIN = 20
 LOOKBACK = dt.timedelta(days=3)
 
@@ -166,75 +162,6 @@ def scan(now):
     return problems
 
 
-# ---------------- alerting ----------------
-def gh(method, path, **kw):
-    r = requests.request(method, f"https://api.github.com/repos/{REPO}{path}", timeout=30,
-                         headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
-                                  "Accept": "application/vnd.github+json"}, **kw)
-    if r.status_code >= 300:
-        raise RuntimeError(f"GitHub {method} {path}: {r.status_code} {r.text[:200]}")
-    return r.json() if r.text else {}
-
-
-MARK = re.compile(r"<!-- watch:(\{.*?\}) -->")
-
-
-def ntfy(title, text):
-    topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if not topic:
-        return
-    try:
-        plain = re.sub(r"[*`]", "", text)
-        requests.post(f"https://ntfy.sh/{topic}", data=plain[:3500].encode("utf-8"), timeout=15,
-                      headers={"Title": title, "Priority": "high", "Tags": "warning",
-                               "Click": f"https://github.com/{REPO}/issues"})
-    except requests.RequestException as e:
-        print("ntfy push failed:", e)
-
-
-def alert(problems, now):
-    open_issues = [i for i in gh("GET", "/issues", params={"state": "open", "per_page": 50})
-                   if i.get("title") == TITLE and "pull_request" not in i]
-    open_issues.sort(key=lambda i: i["number"])
-    issue = open_issues[0] if open_issues else None
-    for extra in open_issues[1:]:  # two runs raced: keep the oldest issue
-        gh("PATCH", f"/issues/{extra['number']}", json={"state": "closed"})
-    state = {}
-    if issue:
-        m = MARK.search(issue.get("body") or "")
-        state = json.loads(m.group(1)) if m else {}
-    if not problems:
-        if issue:
-            gh("POST", f"/issues/{issue['number']}/comments", json={"body": f"All clear at {ist(now)}: every post is out or handled."})
-            gh("PATCH", f"/issues/{issue['number']}", json={"state": "closed"})
-            ntfy("All clear", "Every post is out or handled.")
-            print("Alert issue closed: all clear")
-        return
-    digest = hashlib.sha1("\n".join(sorted(p["key"] for p in problems)).encode()).hexdigest()[:12]
-    listing = "\n".join(f"- {p['text']}" for p in problems)
-    n = len(problems)
-    headline = f"{n} post{'s' if n > 1 else ''} need{'s' if n == 1 else ''} attention"
-    body_core = f"@{OWNER} {headline} ({ist(now)}).\n\n{listing}\n"
-    if not issue:
-        body = body_core + f"\n<!-- watch:{json.dumps({'hash': digest, 'notified': now.isoformat()})} -->"
-        issue = gh("POST", "/issues", json={"title": TITLE, "body": body})
-        ntfy(headline, listing)
-        print(f"Alert issue #{issue['number']} opened")
-        return
-    notified = dt.datetime.fromisoformat(state["notified"]) if state.get("notified") else None
-    changed = state.get("hash") != digest
-    due_reminder = notified is None or (now - notified).total_seconds() >= REMIND_HOURS * 3600
-    if changed or due_reminder:
-        prefix = "Update" if changed else "Reminder, still open"
-        gh("POST", f"/issues/{issue['number']}/comments", json={"body": f"{prefix}: {body_core}"})
-        ntfy(headline if changed else f"Reminder: {headline}", listing)
-        state = {"hash": digest, "notified": now.isoformat()}
-        print(f"Alert issue #{issue['number']}: {prefix.lower()} posted")
-    else:
-        print(f"Alert issue #{issue['number']}: no change since last notice")
-    gh("PATCH", f"/issues/{issue['number']}", json={"body": body_core + f"\n<!-- watch:{json.dumps(state)} -->"})
-
-
 def main():
     now = dt.datetime.now(IST)
     if os.environ.get("WATCH_NOW"):  # for testing: pretend it is this time
@@ -247,9 +174,8 @@ def main():
     if summary:
         with open(summary, "a") as f:
             f.write("### Posting watch\n" + ("\n".join(f"- {p['text']}" for p in problems) or "All posts on time.") + "\n")
-    if "--dry-run" in sys.argv:
-        return
-    alert(problems, now)
+    print("WATCH_JSON " + json.dumps({"checked_at": now.isoformat(), "repo": REPO,
+                                      "problems": [re.sub(r"[*`]", "", p["text"]) for p in problems]}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -40,7 +40,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
 
 jobs:
   post:
@@ -131,7 +130,7 @@ jobs:
 
   # Posting watchdog: after every run, tell the owner about any post that failed, is more than
   # 20 minutes late, is still private on YouTube, or is waiting for approval close to its time.
-  # Alerts go to one "Posting alert" issue that @mentions him (email + GitHub app push). Read-only.
+  # Sends nothing itself: it prints a WATCH_JSON line that his Claude check routines read. Read-only.
   watch:
     needs: [post, post-fr]
     if: ${{ always() }}
@@ -150,6 +149,4 @@ jobs:
       - run: pip install -q requests
       - name: Check every post is out on time
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python scripts/watch.py
