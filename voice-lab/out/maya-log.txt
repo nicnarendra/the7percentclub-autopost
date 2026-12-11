@@ -1,0 +1,123 @@
+$ git clone --depth 1 -b voice-lab https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo
+Cloning into '/tmp/repo'...
+Updating files:  32% (290/889)
+Updating files:  33% (294/889)
+Updating files:  34% (303/889)
+Updating files:  35% (312/889)
+Updating files:  36% (321/889)
+Updating files:  37% (329/889)
+Updating files:  38% (338/889)
+Updating files:  39% (347/889)
+Updating files:  40% (356/889)
+Updating files:  41% (365/889)
+Updating files:  42% (374/889)
+Updating files:  43% (383/889)
+Updating files:  44% (392/889)
+Updating files:  45% (401/889)
+Updating files:  46% (409/889)
+Updating files:  47% (418/889)
+Updating files:  48% (427/889)
+Updating files:  49% (436/889)
+Updating files:  49% (443/889)
+Updating files:  50% (445/889)
+Updating files:  51% (454/889)
+Updating files:  52% (463/889)
+Updating files:  53% (472/889)
+Updating files:  54% (481/889)
+Updating files:  55% (489/889)
+Updating files:  56% (498/889)
+Updating files:  57% (507/889)
+Updating files:  58% (516/889)
+Updating files:  59% (525/889)
+Updating files:  60% (534/889)
+Updating files:  61% (543/889)
+Updating files:  62% (552/889)
+Updating files:  63% (561/889)
+Updating files:  64% (569/889)
+Updating files:  65% (578/889)
+Updating files:  66% (587/889)
+Updating files:  67% (596/889)
+Updating files:  68% (605/889)
+Updating files:  69% (614/889)
+Updating files:  70% (623/889)
+Updating files:  71% (632/889)
+Updating files:  72% (641/889)
+Updating files:  73% (649/889)
+Updating files:  74% (658/889)
+Updating files:  75% (667/889)
+Updating files:  76% (676/889)
+Updating files:  77% (685/889)
+Updating files:  78% (694/889)
+Updating files:  79% (703/889)
+Updating files:  80% (712/889)
+Updating files:  81% (721/889)
+Updating files:  82% (729/889)
+Updating files:  83% (738/889)
+Updating files:  84% (747/889)
+Updating files:  85% (756/889)
+Updating files:  86% (765/889)
+Updating files:  87% (774/889)
+Updating files:  88% (783/889)
+Updating files:  89% (792/889)
+Updating files:  90% (801/889)
+Updating files:  91% (809/889)
+Updating files:  92% (818/889)
+Updating files:  93% (827/889)
+Updating files:  94% (836/889)
+Updating files:  95% (845/889)
+Updating files:  96% (854/889)
+Updating files:  97% (863/889)
+Updating files:  98% (872/889)
+Updating files:  99% (881/889)
+Updating files: 100% (889/889)
+Updating files: 100% (889/889), done.
+
+$ nvidia-smi --query-gpu=name,memory.total --format=csv
+name, memory.total [MiB]
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+
+$ pip install -q uv && uv venv -q /tmp/maya && uv pip install -q --python /tmp/maya/bin/python soundfile numpy librosa "maya3 @ git+https://github.com/MayaResearch/maya2-native" --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match
+
+$ /tmp/maya/bin/python /kaggle/working/maya_job.py
+.1 s audio in 52 s | pitch per line [124, 123, 137, 137, 122, 136, 122]
+maya Siddhant jane_raw 55.2 s audio in 137 s | pitch per line [133, 146, 134, 127, 137, 123, 136, 141, 136, 123, 160, 131, 136]
+maya Siddhant jane_norm 56.5 s audio in 88 s | pitch per line [136, 137, 142, 131, 136, 137, 143, 142, 133, 132, 144, 151, 131]
+maya Siddhant stress_raw 32.9 s audio in 70 s | pitch per line [137, 135, 137, 137, 145, 141, 134]
+maya Siddhant stress_norm 31.2 s audio in 87 s | pitch per line [135, 150, 135, 145, 132, 125, 132]
+maya Abhay jane_raw 69.5 s audio in 267 s | pitch per line [137, 137, 144, 136, 141, 128, 131, 133, 140, 129, 151, 158, 143]
+maya Abhay jane_norm 68.3 s audio in 62 s | pitch per line [133, 128, 143, 129, 142, 147, 136, 138, 144, 128, 135, 136, 146]
+maya Abhay stress_raw 39.8 s audio in 91 s | pitch per line [136, 142, 129, 138, 138, 138, 148]
+maya Abhay stress_norm 38.9 s audio in 60 s | pitch per line [139, 140, 135, 144, 147, 132, 144]
+maya Shaunak jane_raw 57.4 s audio in 109 s | pitch per line [129, 143, 125, 136, 124, 126, 124, 125, 128, 133, 147, 144, 127]
+maya Shaunak jane_norm 56.4 s audio in 93 s | pitch per line [138, 131, 132, 127, 133, 129, 140, 123, 132, 129, 137, 120, 126]
+maya Shaunak stress_raw 33.2 s audio in 44 s | pitch per line [139, 139, 129, 128, 134, 137, 129]
+maya Shaunak stress_norm 31.8 s audio in 90 s | pitch per line [132, 136, 132, 141, 138, 146, 124]
+maya Satvik jane_raw 54.4 s audio in 217 s | pitch per line [142, 149, 147, 154, 159, 126, 129, 160, 129, 125, 174, 140, 134]
+maya Satvik jane_norm 53.8 s audio in 107 s | pitch per line [149, 134, 149, 142, 142, 144, 138, 153, 137, 132, 154, 196, 152]
+maya Satvik stress_raw 32.5 s audio in 102 s | pitch per line [144, 158, 148, 154, 162, 143, 142]
+maya Satvik stress_norm 32.6 s audio in 126 s | pitch per line [145, 158, 156, 157, 150, 168, 156]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 11 files:   9%|▉         | 1/11 [00:00<00:01,  7.43it/s]
+Fetching 11 files:  82%|████████▏ | 9/11 [00:00<00:00, 10.93it/s]
+Fetching 11 files:  91%|█████████ | 10/11 [00:01<00:00,  4.26it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:30<00:00,  4.99s/it]
+Fetching 11 files: 100%|██████████| 11/11 [00:30<00:00,  2.78s/it]
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files:  67%|██████▋   | 2/3 [00:00<00:00, 19.85it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:02<00:00,  1.03it/s]
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.95it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.94it/s]
+
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 350/350 [00:00<00:00, 3634.89it/s]
+
+maya section 2186s
+ALL DONE
