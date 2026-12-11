@@ -40,6 +40,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   post:
@@ -127,3 +128,28 @@ jobs:
           git commit -m "Record posting results (The Fileroom)"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; sleep $((i*5)); done
           exit 1
+
+  # Posting watchdog: after every run, tell the owner about any post that failed, is more than
+  # 20 minutes late, is still private on YouTube, or is waiting for approval close to its time.
+  # Alerts go to one "Posting alert" issue that @mentions him (email + GitHub app push). Read-only.
+  watch:
+    needs: [post, post-fr]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: autopost-watch
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Check every post is out on time
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python scripts/watch.py
