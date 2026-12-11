@@ -73,7 +73,11 @@ results = []
 # 1) Jane Street script: Kabir (production voice) vs lab voices
 results.append(dict(score("kabir (Sarvam, paid) | jane_raw", f"{ROOT}/voice-jobs/jane-street/voice.wav",
                           f"{ROOT}/voice-jobs/jane-street/timing.json", S["jane_raw"]), set="jane"))
-for f in sorted(glob.glob(f"{OUT}/*_jane_*.wav")) + sorted(glob.glob(f"{OUT}/*_stress_*.wav")):
+lab = {}
+for f in sorted(glob.glob(f"{OUT}/*_jane_*.mp3") + glob.glob(f"{OUT}/*_stress_*.mp3") +
+                glob.glob(f"{OUT}/*_jane_*.wav") + glob.glob(f"{OUT}/*_stress_*.wav")):
+    lab[os.path.basename(f)[:-4]] = f          # a fresh .wav wins over an older saved .mp3
+for f in lab.values():
     b = os.path.basename(f)[:-4]; k = "jane" if "_jane_" in b else "stress"
     key_ = "jane_raw" if b.endswith("jane_raw") else "jane_norm" if b.endswith("jane_norm") else "stress_raw" if b.endswith("stress_raw") else "stress_norm"
     results.append(dict(score(b, f, f[:-4] + ".json", S[key_]), set=k))

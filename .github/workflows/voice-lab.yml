@@ -11,11 +11,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: voice-lab
-  cancel-in-progress: true
+  group: voice-lab-${{ github.sha }}
+  cancel-in-progress: false
 
 jobs:
   cpu:
+    if: ${{ !contains(github.event.head_commit.message, '[report-only]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     strategy:
@@ -35,11 +36,11 @@ jobs:
         if: matrix.engine == 'svara'
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "optimum[openvino]" transformers snac soundfile numpy
+          pip install -q "optimum-intel[openvino]>=2.4" snac soundfile numpy
       - name: Install (parler)
         if: matrix.engine == 'parler'
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
       - name: Voice the scripts
         run: python voice-lab/run_cpu.py ${{ matrix.engine }} ${{ matrix.voice }} ${{ matrix.keys }}
@@ -51,6 +52,7 @@ jobs:
           if-no-files-found: ignore
 
   kaggle:
+    if: ${{ contains(github.event.head_commit.message, '[kaggle]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -100,6 +102,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
+      - name: Include results already saved by earlier lab runs
+        run: git pull -q origin voice-lab || true
       - uses: actions/download-artifact@v4
         with:
           path: voice-lab/out
