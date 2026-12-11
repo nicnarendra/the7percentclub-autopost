@@ -4,7 +4,7 @@ name: Voice lab (free Hindi voices, 11 Dec 2026)
 on:
   push:
     branches: [voice-lab]
-    paths-ignore: ["voice-lab/out/**", "voice-lab/tonight/**", ".github/workflows/voice-tonight.yml"]
+    paths-ignore: ["voice-lab/out/**", "voice-lab/tonight/**", "voice-lab/tomorrow/**", "voice-lab/bench/**", ".github/workflows/voice-*.yml"]
   workflow_dispatch:
 
 permissions:
