@@ -37,5 +37,20 @@
   "replaces": "2026-12-14-2030-lufthansa-heist",
   "notes": [
     "2026-12-13: revised episode (cut-out look, real maps, 12 archive photos, scored music); Narendra approved the swap."
-  ]
+  ],
+  "results": {
+    "youtube": {
+      "id": "oVxpY0n5zJU",
+      "url": "https://youtube.com/watch?v=oVxpY0n5zJU",
+      "privacy": "private",
+      "scheduled_for": "2026-12-14T15:00:00-05:00",
+      "thumbnail": "set",
+      "posted_at": "2026-12-13T02:40:39.886834+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "heists"
+      }
+    }
+  }
 }

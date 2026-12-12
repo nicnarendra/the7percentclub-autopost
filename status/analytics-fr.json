@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:42:38.675355+00:00",
+ "generated_at": "2026-12-12T21:10:43.219415+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-12"
   ],
   "channel": {
-   "viewCount": "1740",
+   "viewCount": "1881",
    "subscriberCount": "2",
    "hiddenSubscriberCount": false,
    "videoCount": "10"
@@ -15,10 +15,10 @@
   "videos": [
    {
     "video": "NICK10_aay4",
-    "views": 1179,
+    "views": 1178,
     "estimatedMinutesWatched": 417,
     "averageViewDuration": 38,
-    "averageViewPercentage": 68.21,
+    "averageViewPercentage": 68.27,
     "subscribersGained": 3,
     "likes": 15,
     "comments": 1,
@@ -30,13 +30,13 @@
    },
    {
     "video": "FZluVzo9suM",
-    "views": 280,
+    "views": 277,
     "estimatedMinutesWatched": 61,
     "averageViewDuration": 36,
     "averageViewPercentage": 65.33,
     "subscribersGained": 0,
     "likes": 2,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "They escaped Alcatraz on a raft made of raincoats #shorts",
     "format": "short",
@@ -44,11 +44,26 @@
     "publish_at": "2026-12-07T21:30:00+05:30"
    },
    {
+    "video": "7syhck25CEk",
+    "views": 102,
+    "estimatedMinutesWatched": 17,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 64.68,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Why these museum frames are still empty #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-10T21:30:00+05:30"
+   },
+   {
     "video": "eud_W7ovaYo",
-    "views": 57,
-    "estimatedMinutesWatched": 393,
-    "averageViewDuration": 443,
-    "averageViewPercentage": 47.67,
+    "views": 59,
+    "estimatedMinutesWatched": 424,
+    "averageViewDuration": 453,
+    "averageViewPercentage": 48.72,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -57,6 +72,21 @@
     "format": null,
     "playlist": null,
     "publish_at": null
+   },
+   {
+    "video": "70KM3MOWREw",
+    "views": 54,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 86.49,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "title": "Two fake cops stole $500 million in art #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
     "video": "mgl6vX3Y-_k",
@@ -74,21 +104,6 @@
     "publish_at": "2026-12-02T21:30:00+05:30"
    },
    {
-    "video": "70KM3MOWREw",
-    "views": 50,
-    "estimatedMinutesWatched": 10,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 88.58,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "title": "Two fake cops stole $500 million in art #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-09T21:30:00+05:30"
-   },
-   {
     "video": "dVfZ4Dfli1o",
     "views": 7,
     "estimatedMinutesWatched": 1,
@@ -104,6 +119,21 @@
     "publish_at": null
    },
    {
+    "video": "ZQb5edYnJIk",
+    "views": 5,
+    "estimatedMinutesWatched": 15,
+    "averageViewDuration": 237,
+    "averageViewPercentage": 42.95,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "format": "long",
+    "playlist": "escapes",
+    "publish_at": "2026-12-05T22:25:30+05:30"
+   },
+   {
     "video": "Sx4e0YdhkX4",
     "views": 2,
     "estimatedMinutesWatched": 12,
@@ -117,35 +147,20 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-08T20:30:00+05:30"
-   },
-   {
-    "video": "ZQb5edYnJIk",
-    "views": 2,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 381,
-    "averageViewPercentage": 69.02,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
-    "format": "long",
-    "playlist": "escapes",
-    "publish_at": "2026-12-05T22:25:30+05:30"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    1529
+    1631
    ],
    [
     "RELATED_VIDEO",
-    48
+    51
    ],
    [
     "YT_SEARCH",
-    21
+    24
    ],
    [
     "YT_CHANNEL",
@@ -156,16 +171,16 @@
     9
    ],
    [
+    "NO_LINK_OTHER",
+    4
+   ],
+   [
     "SOUND_PAGE",
     4
    ],
    [
-    "NO_LINK_OTHER",
-    2
-   ],
-   [
     "YT_OTHER_PAGE",
-    1
+    3
    ],
    [
     "PLAYLIST",
@@ -291,6 +306,16 @@
    "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
    "publish_at": "2026-12-14T15:00:00-05:00",
    "youtube_id": "44p172GzieY",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "heists"
+  },
+  {
+   "dir": "2026-12-14-2030-lufthansa-heist-v2",
+   "format": "long",
+   "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
+   "publish_at": "2026-12-14T15:00:00-05:00",
+   "youtube_id": "oVxpY0n5zJU",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "heists"
