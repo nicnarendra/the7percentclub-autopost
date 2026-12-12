@@ -1,0 +1,53 @@
+name: 14 and 15 Dec Abhay takes on Kaggle T4 (7% Club series Shorts)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tomorrow/d14/go.txt"]
+permissions:
+  contents: write
+jobs:
+  maya:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Push to Kaggle (private, GPU T4)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-voice-d14" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp voice-lab/tomorrow/d14/maya_d14.py /tmp/k/run.py
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/seven-club-voice-d14", "title": "seven-club-voice-d14", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Wait
+        run: |
+          sleep 60; for i in $(seq 1 340); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
+      - name: Download
+        run: |
+          mkdir -p /tmp/o voice-lab/tomorrow/d14/out voice-lab/tomorrow/d15/out && kaggle kernels output "$KID" -p /tmp/o --force || true
+          ls -la /tmp/o; cp /tmp/o/*.log voice-lab/tomorrow/d14/out/kaggle.log 2>/dev/null || true
+          for d in d14 d15; do for f in /tmp/o/${d}_maya_*.wav; do [ -e "$f" ] && cp "$f" "voice-lab/tomorrow/$d/out/$(basename "$f" | sed "s/^${d}_//")"; done; done
+          ls voice-lab/tomorrow/d14/out voice-lab/tomorrow/d15/out
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - run: |
+          python voice-lab/tomorrow/d14/measure.py || true
+          python voice-lab/tomorrow/d15/measure.py || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tomorrow/d14/out voice-lab/tomorrow/d15/out; git diff --cached --quiet && exit 0
+          git commit -m "14 and 15 Dec: Abhay whole-script takes"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
