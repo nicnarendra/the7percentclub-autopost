@@ -28,5 +28,25 @@
   "voice": "Maya 2 Native, Abhay (free, Apache-2.0), one whole-script take",
   "question": "Kisi ne aapko 'FD jaisa' product becha hai? Comment mein batao 👇",
   "approved": true,
-  "approved_note": "Owner handed 7% Club posting to Claude and made Abhay the standing voice (chat, 13 Dec 00:57 IST); Abhay take 2 checked line by line"
+  "approved_note": "Owner handed 7% Club posting to Claude and made Abhay the standing voice (chat, 13 Dec 00:57 IST); Abhay take 2 checked line by line",
+  "results": {
+    "youtube": {
+      "id": "i2fugX2E_l0",
+      "url": "https://youtube.com/shorts/i2fugX2E_l0",
+      "privacy": "private",
+      "scheduled_for": "2026-12-13T19:00:00+05:30",
+      "posted_at": "2026-12-13T01:15:18.392198+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-traps"
+      }
+    },
+    "facebook": {
+      "id": "1114378491566382",
+      "url": "https://www.facebook.com/reel/1114378491566382",
+      "scheduled_for": "2026-12-13T19:00:00+05:30",
+      "posted_at": "2026-12-13T01:15:26.372962+05:30"
+    }
+  }
 }
