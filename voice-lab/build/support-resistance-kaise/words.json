@@ -1,0 +1,512 @@
+[
+ {
+  "text": "Chart",
+  "start": 0.35,
+  "end": 0.678
+ },
+ {
+  "text": "par",
+  "start": 0.706,
+  "end": 0.925
+ },
+ {
+  "text": "yeh",
+  "start": 0.944,
+  "end": 1.162
+ },
+ {
+  "text": "do",
+  "start": 1.181,
+  "end": 1.345
+ },
+ {
+  "text": "lines",
+  "start": 1.36,
+  "end": 1.687
+ },
+ {
+  "text": "dikh",
+  "start": 1.716,
+  "end": 1.989
+ },
+ {
+  "text": "gayi,",
+  "start": 2.013,
+  "end": 2.341
+ },
+ {
+  "text": "toh",
+  "start": 2.369,
+  "end": 2.588
+ },
+ {
+  "text": "aadha",
+  "start": 2.607,
+  "end": 2.934
+ },
+ {
+  "text": "khel",
+  "start": 2.963,
+  "end": 3.236
+ },
+ {
+  "text": "samajh",
+  "start": 3.26,
+  "end": 3.642
+ },
+ {
+  "text": "aa",
+  "start": 3.676,
+  "end": 3.839
+ },
+ {
+  "text": "gaya.",
+  "start": 3.854,
+  "end": 4.181
+ },
+ {
+  "text": "Neeche",
+  "start": 4.26,
+  "end": 4.688
+ },
+ {
+  "text": "wali",
+  "start": 4.725,
+  "end": 5.03
+ },
+ {
+  "text": "line:",
+  "start": 5.057,
+  "end": 5.423
+ },
+ {
+  "text": "Support.",
+  "start": 5.455,
+  "end": 6.005
+ },
+ {
+  "text": "Yahan",
+  "start": 6.053,
+  "end": 6.42
+ },
+ {
+  "text": "se",
+  "start": 6.451,
+  "end": 6.635
+ },
+ {
+  "text": "daam",
+  "start": 6.651,
+  "end": 6.956
+ },
+ {
+  "text": "baar-baar",
+  "start": 6.983,
+  "end": 7.594
+ },
+ {
+  "text": "upar",
+  "start": 7.647,
+  "end": 7.952
+ },
+ {
+  "text": "uchhla.",
+  "start": 7.979,
+  "end": 8.468
+ },
+ {
+  "text": "Upar",
+  "start": 8.56,
+  "end": 8.886
+ },
+ {
+  "text": "wali",
+  "start": 8.914,
+  "end": 9.24
+ },
+ {
+  "text": "line:",
+  "start": 9.268,
+  "end": 9.659
+ },
+ {
+  "text": "Resistance.",
+  "start": 9.693,
+  "end": 10.475
+ },
+ {
+  "text": "Yahan",
+  "start": 10.543,
+  "end": 10.934
+ },
+ {
+  "text": "aakar",
+  "start": 10.968,
+  "end": 11.359
+ },
+ {
+  "text": "daam",
+  "start": 11.393,
+  "end": 11.719
+ },
+ {
+  "text": "baar-baar",
+  "start": 11.747,
+  "end": 12.398
+ },
+ {
+  "text": "ruka.",
+  "start": 12.455,
+  "end": 12.846
+ },
+ {
+  "text": "Kaise",
+  "start": 12.93,
+  "end": 13.308
+ },
+ {
+  "text": "kheenchein?",
+  "start": 13.341,
+  "end": 14.098
+ },
+ {
+  "text": "Jahan",
+  "start": 14.164,
+  "end": 14.542
+ },
+ {
+  "text": "daam",
+  "start": 14.575,
+  "end": 14.89
+ },
+ {
+  "text": "kam",
+  "start": 14.917,
+  "end": 15.17
+ },
+ {
+  "text": "se",
+  "start": 15.191,
+  "end": 15.381
+ },
+ {
+  "text": "kam",
+  "start": 15.397,
+  "end": 15.649
+ },
+ {
+  "text": "2-3",
+  "start": 15.671,
+  "end": 15.923
+ },
+ {
+  "text": "baar",
+  "start": 15.945,
+  "end": 16.261
+ },
+ {
+  "text": "palta,",
+  "start": 16.288,
+  "end": 16.729
+ },
+ {
+  "text": "wahin",
+  "start": 16.768,
+  "end": 17.146
+ },
+ {
+  "text": "line.",
+  "start": 17.179,
+  "end": 17.557
+ },
+ {
+  "text": "Jitni",
+  "start": 17.64,
+  "end": 18.004
+ },
+ {
+  "text": "baar",
+  "start": 18.036,
+  "end": 18.339
+ },
+ {
+  "text": "line",
+  "start": 18.365,
+  "end": 18.669
+ },
+ {
+  "text": "chhui",
+  "start": 18.695,
+  "end": 19.059
+ },
+ {
+  "text": "gayi,",
+  "start": 19.091,
+  "end": 19.455
+ },
+ {
+  "text": "utni",
+  "start": 19.487,
+  "end": 19.79
+ },
+ {
+  "text": "mazboot.",
+  "start": 19.816,
+  "end": 20.363
+ },
+ {
+  "text": "Par",
+  "start": 20.46,
+  "end": 20.708
+ },
+ {
+  "text": "yaad",
+  "start": 20.729,
+  "end": 21.039
+ },
+ {
+  "text": "rakho,",
+  "start": 21.066,
+  "end": 21.499
+ },
+ {
+  "text": "line",
+  "start": 21.537,
+  "end": 21.847
+ },
+ {
+  "text": "toot",
+  "start": 21.874,
+  "end": 22.183
+ },
+ {
+  "text": "bhi",
+  "start": 22.21,
+  "end": 22.458
+ },
+ {
+  "text": "sakti",
+  "start": 22.48,
+  "end": 22.851
+ },
+ {
+  "text": "hai.",
+  "start": 22.883,
+  "end": 23.193
+ },
+ {
+  "text": "Resistance",
+  "start": 23.27,
+  "end": 23.995
+ },
+ {
+  "text": "toota,",
+  "start": 24.058,
+  "end": 24.519
+ },
+ {
+  "text": "toh",
+  "start": 24.56,
+  "end": 24.823
+ },
+ {
+  "text": "aksar",
+  "start": 24.846,
+  "end": 25.242
+ },
+ {
+  "text": "wahi",
+  "start": 25.276,
+  "end": 25.605
+ },
+ {
+  "text": "agla",
+  "start": 25.634,
+  "end": 25.964
+ },
+ {
+  "text": "support",
+  "start": 25.992,
+  "end": 26.52
+ },
+ {
+  "text": "ban",
+  "start": 26.565,
+  "end": 26.829
+ },
+ {
+  "text": "jaata",
+  "start": 26.852,
+  "end": 27.247
+ },
+ {
+  "text": "hai.",
+  "start": 27.282,
+  "end": 27.611
+ },
+ {
+  "text": "Yeh",
+  "start": 27.69,
+  "end": 27.933
+ },
+ {
+  "text": "seekhne",
+  "start": 27.954,
+  "end": 28.44
+ },
+ {
+  "text": "ke",
+  "start": 28.482,
+  "end": 28.664
+ },
+ {
+  "text": "liye",
+  "start": 28.68,
+  "end": 28.984
+ },
+ {
+  "text": "hai,",
+  "start": 29.01,
+  "end": 29.314
+ },
+ {
+  "text": "tip",
+  "start": 29.34,
+  "end": 29.583
+ },
+ {
+  "text": "nahi.",
+  "start": 29.604,
+  "end": 29.968
+ },
+ {
+  "text": "Aap",
+  "start": 30.05,
+  "end": 30.343
+ },
+ {
+  "text": "chart",
+  "start": 30.368,
+  "end": 30.808
+ },
+ {
+  "text": "dekhte",
+  "start": 30.846,
+  "end": 31.358
+ },
+ {
+  "text": "ho,",
+  "start": 31.403,
+  "end": 31.696
+ },
+ {
+  "text": "ya",
+  "start": 31.721,
+  "end": 31.941
+ },
+ {
+  "text": "sirf",
+  "start": 31.96,
+  "end": 32.326
+ },
+ {
+  "text": "news?",
+  "start": 32.358,
+  "end": 32.798
+ },
+ {
+  "text": "Comment",
+  "start": 32.836,
+  "end": 33.422
+ },
+ {
+  "text": "karo.",
+  "start": 33.472,
+  "end": 33.912
+ },
+ {
+  "text": "Kal",
+  "start": 34.0,
+  "end": 34.279
+ },
+ {
+  "text": "shaam",
+  "start": 34.304,
+  "end": 34.723
+ },
+ {
+  "text": "7",
+  "start": 34.759,
+  "end": 34.899
+ },
+ {
+  "text": "baje:",
+  "start": 34.911,
+  "end": 35.33
+ },
+ {
+  "text": "Pagaar",
+  "start": 35.367,
+  "end": 35.856
+ },
+ {
+  "text": "double,",
+  "start": 35.898,
+  "end": 36.457
+ },
+ {
+  "text": "phir",
+  "start": 36.506,
+  "end": 36.855
+ },
+ {
+  "text": "bhi",
+  "start": 36.886,
+  "end": 37.165
+ },
+ {
+  "text": "saving",
+  "start": 37.189,
+  "end": 37.678
+ },
+ {
+  "text": "zero",
+  "start": 37.721,
+  "end": 38.07
+ },
+ {
+  "text": "kyun?",
+  "start": 38.101,
+  "end": 38.52
+ },
+ {
+  "text": "Follow",
+  "start": 38.556,
+  "end": 39.045
+ },
+ {
+  "text": "karo",
+  "start": 39.088,
+  "end": 39.437
+ },
+ {
+  "text": "The",
+  "start": 39.468,
+  "end": 39.747
+ },
+ {
+  "text": "Seven",
+  "start": 39.771,
+  "end": 40.19
+ },
+ {
+  "text": "Percent",
+  "start": 40.227,
+  "end": 40.786
+ },
+ {
+  "text": "Club.",
+  "start": 40.834,
+  "end": 41.254
+ }
+]
