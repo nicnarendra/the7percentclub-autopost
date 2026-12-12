@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-12T19:54:19.497262+05:30",
- "checked_at_ist": "12 Dec 19:54 IST",
+ "checked_at": "2026-12-12T23:25:18.681020+05:30",
+ "checked_at_ist": "12 Dec 23:25 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -113,6 +113,19 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-14-1900-tax-15-lakh-new-regime",
+   "slot_ist": "14 Dec 19:00 IST",
+   "slot": "2026-12-14T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
    }
   }
  ]
