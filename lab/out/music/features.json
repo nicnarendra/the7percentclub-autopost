@@ -1,0 +1,450 @@
+{
+ "Achilles": {
+  "tempo": 112,
+  "energy": -18.0,
+  "dyn": 71.6,
+  "bright": 1014,
+  "mode": "minor",
+  "sec": 64
+ },
+ "Ambler": {
+  "tempo": 83,
+  "energy": -15.0,
+  "dyn": 3.5,
+  "bright": 1670,
+  "mode": "major",
+  "sec": 46
+ },
+ "Bushwick Tarantella": {
+  "tempo": 144,
+  "energy": -17.7,
+  "dyn": 7.9,
+  "bright": 1822,
+  "mode": "major",
+  "sec": 204
+ },
+ "Carefree": {
+  "tempo": 96,
+  "energy": -24.3,
+  "dyn": 2.3,
+  "bright": 1773,
+  "mode": "major",
+  "sec": 205
+ },
+ "Clean Soul": {
+  "tempo": 161,
+  "energy": -31.7,
+  "dyn": 3.8,
+  "bright": 296,
+  "mode": "major",
+  "sec": 307
+ },
+ "Comfortable Mystery": {
+  "tempo": 136,
+  "energy": -37.6,
+  "dyn": 3.4,
+  "bright": 715,
+  "mode": "minor",
+  "sec": 236
+ },
+ "Covert Affair": {
+  "tempo": 68,
+  "energy": -17.7,
+  "dyn": 5.7,
+  "bright": 629,
+  "mode": "minor",
+  "sec": 194
+ },
+ "Dark Hallway": {
+  "tempo": 161,
+  "energy": -28.4,
+  "dyn": 17.0,
+  "bright": 759,
+  "mode": "major",
+  "sec": 49
+ },
+ "Deliberate Thought": {
+  "tempo": 136,
+  "energy": -22.5,
+  "dyn": 2.7,
+  "bright": 384,
+  "mode": "major",
+  "sec": 181
+ },
+ "Despair and Triumph": {
+  "tempo": 72,
+  "energy": -32.6,
+  "dyn": 3.4,
+  "bright": 419,
+  "mode": "minor",
+  "sec": 286
+ },
+ "Dreamer": {
+  "tempo": 99,
+  "energy": -22.9,
+  "dyn": 6.2,
+  "bright": 1636,
+  "mode": "minor",
+  "sec": 204
+ },
+ "Easy Lemon": {
+  "tempo": 81,
+  "energy": -18.4,
+  "dyn": 4.1,
+  "bright": 696,
+  "mode": "major",
+  "sec": 126
+ },
+ "Echoes of Time v2": {
+  "tempo": 96,
+  "energy": -21.7,
+  "dyn": 4.1,
+  "bright": 335,
+  "mode": "minor",
+  "sec": 285
+ },
+ "Fretless": {
+  "tempo": 99,
+  "energy": -20.7,
+  "dyn": 3.7,
+  "bright": 1997,
+  "mode": "major",
+  "sec": 336
+ },
+ "Funky Chunk": {
+  "tempo": 117,
+  "energy": -16.4,
+  "dyn": 3.7,
+  "bright": 2061,
+  "mode": "major",
+  "sec": 239
+ },
+ "Heartwarming": {
+  "tempo": 161,
+  "energy": -24.5,
+  "dyn": 21.2,
+  "bright": 724,
+  "mode": "major",
+  "sec": 74
+ },
+ "Heavy Interlude": {
+  "tempo": 199,
+  "energy": -12.8,
+  "dyn": 57.0,
+  "bright": 799,
+  "mode": "minor",
+  "sec": 55
+ },
+ "Hidden Agenda": {
+  "tempo": 129,
+  "energy": -26.6,
+  "dyn": 5.7,
+  "bright": 938,
+  "mode": "minor",
+  "sec": 135
+ },
+ "Hitman": {
+  "tempo": 152,
+  "energy": -17.3,
+  "dyn": 11.9,
+  "bright": 1886,
+  "mode": "minor",
+  "sec": 201
+ },
+ "Hyperfun": {
+  "tempo": 99,
+  "energy": -25.1,
+  "dyn": 2.2,
+  "bright": 1446,
+  "mode": "minor",
+  "sec": 233
+ },
+ "Inspired": {
+  "tempo": 117,
+  "energy": -14.7,
+  "dyn": 2.3,
+  "bright": 622,
+  "mode": "major",
+  "sec": 286
+ },
+ "Life of Riley": {
+  "tempo": 103,
+  "energy": -21.0,
+  "dyn": 3.0,
+  "bright": 2167,
+  "mode": "minor",
+  "sec": 235
+ },
+ "Lightless Dawn": {
+  "tempo": 52,
+  "energy": -31.6,
+  "dyn": 3.2,
+  "bright": 580,
+  "mode": "minor",
+  "sec": 380
+ },
+ "Local Forecast - Elevator": {
+  "tempo": 108,
+  "energy": -27.1,
+  "dyn": 5.0,
+  "bright": 2566,
+  "mode": "major",
+  "sec": 189
+ },
+ "Long Road Ahead B": {
+  "tempo": 103,
+  "energy": -26.0,
+  "dyn": 6.0,
+  "bright": 942,
+  "mode": "major",
+  "sec": 106
+ },
+ "Lost Time": {
+  "tempo": 108,
+  "energy": -22.7,
+  "dyn": 2.0,
+  "bright": 743,
+  "mode": "minor",
+  "sec": 227
+ },
+ "Mesmerize": {
+  "tempo": 152,
+  "energy": -34.4,
+  "dyn": 10.0,
+  "bright": 343,
+  "mode": "major",
+  "sec": 424
+ },
+ "Monkeys Spinning Monkeys": {
+  "tempo": 144,
+  "energy": -23.9,
+  "dyn": 3.5,
+  "bright": 870,
+  "mode": "major",
+  "sec": 125
+ },
+ "Movement Proposition": {
+  "tempo": 83,
+  "energy": -14.8,
+  "dyn": 4.0,
+  "bright": 2056,
+  "mode": "minor",
+  "sec": 141
+ },
+ "Ossuary 1 - A Beginning": {
+  "tempo": 144,
+  "energy": -24.9,
+  "dyn": 2.7,
+  "bright": 1116,
+  "mode": "minor",
+  "sec": 188
+ },
+ "Pamgaea": {
+  "tempo": 96,
+  "energy": -17.6,
+  "dyn": 2.1,
+  "bright": 691,
+  "mode": "major",
+  "sec": 169
+ },
+ "Prelude and Action": {
+  "tempo": 129,
+  "energy": -17.6,
+  "dyn": 3.1,
+  "bright": 1119,
+  "mode": "minor",
+  "sec": 99
+ },
+ "Rising Tide": {
+  "tempo": 108,
+  "energy": -27.5,
+  "dyn": 4.2,
+  "bright": 658,
+  "mode": "minor",
+  "sec": 277
+ },
+ "Sincerely": {
+  "tempo": 72,
+  "energy": -14.4,
+  "dyn": 2.8,
+  "bright": 435,
+  "mode": "minor",
+  "sec": 376
+ },
+ "Sneaky Snitch": {
+  "tempo": 86,
+  "energy": -22.0,
+  "dyn": 6.6,
+  "bright": 775,
+  "mode": "major",
+  "sec": 137
+ },
+ "Thinking Music": {
+  "tempo": 129,
+  "energy": -26.6,
+  "dyn": 17.4,
+  "bright": 568,
+  "mode": "major",
+  "sec": 196
+ },
+ "Tranquility": {
+  "tempo": 72,
+  "energy": -19.4,
+  "dyn": 17.9,
+  "bright": 451,
+  "mode": "major",
+  "sec": 989
+ },
+ "Wallpaper": {
+  "tempo": 92,
+  "energy": -12.5,
+  "dyn": 5.2,
+  "bright": 1092,
+  "mode": "major",
+  "sec": 220
+ },
+ "Wholesome": {
+  "tempo": 129,
+  "energy": -20.6,
+  "dyn": 3.5,
+  "bright": 554,
+  "mode": "major",
+  "sec": 364
+ },
+ "Crypto": {
+  "tempo": 161,
+  "energy": -19.8,
+  "dyn": 2.2,
+  "bright": 521,
+  "mode": "major",
+  "sec": 204
+ },
+ "Dark Fog": {
+  "tempo": 72,
+  "energy": -18.2,
+  "dyn": 6.7,
+  "bright": 773,
+  "mode": "minor",
+  "sec": 239
+ },
+ "Dark Times": {
+  "tempo": 144,
+  "energy": -30.2,
+  "dyn": 5.1,
+  "bright": 1140,
+  "mode": "minor",
+  "sec": 184
+ },
+ "Dark Walk": {
+  "tempo": 185,
+  "energy": -23.6,
+  "dyn": 30.3,
+  "bright": 873,
+  "mode": "major",
+  "sec": 88
+ },
+ "Darkling": {
+  "tempo": 70,
+  "energy": -14.1,
+  "dyn": 2.3,
+  "bright": 1604,
+  "mode": "major",
+  "sec": 170
+ },
+ "Ether Vox": {
+  "tempo": 81,
+  "energy": -17.0,
+  "dyn": 2.7,
+  "bright": 626,
+  "mode": "minor",
+  "sec": 206
+ },
+ "Gathering Darkness": {
+  "tempo": 129,
+  "energy": -19.3,
+  "dyn": 2.5,
+  "bright": 682,
+  "mode": "major",
+  "sec": 265
+ },
+ "Ghost Story": {
+  "tempo": 89,
+  "energy": -23.3,
+  "dyn": 15.7,
+  "bright": 1031,
+  "mode": "minor",
+  "sec": 320
+ },
+ "Intended Force": {
+  "tempo": 144,
+  "energy": -26.2,
+  "dyn": 5.2,
+  "bright": 1178,
+  "mode": "minor",
+  "sec": 114
+ },
+ "Investigations": {
+  "tempo": 96,
+  "energy": -25.0,
+  "dyn": 32.0,
+  "bright": 776,
+  "mode": "major",
+  "sec": 94
+ },
+ "Long Note Four": {
+  "tempo": 96,
+  "energy": -29.7,
+  "dyn": 4.1,
+  "bright": 675,
+  "mode": "minor",
+  "sec": 605
+ },
+ "Night Vigil": {
+  "tempo": 152,
+  "energy": -22.7,
+  "dyn": 7.2,
+  "bright": 1000,
+  "mode": "minor",
+  "sec": 288
+ },
+ "Oppressive Gloom": {
+  "tempo": 59,
+  "energy": -22.5,
+  "dyn": 2.7,
+  "bright": 712,
+  "mode": "major",
+  "sec": 199
+ },
+ "Ossuary 6 - Air": {
+  "tempo": 108,
+  "energy": -32.3,
+  "dyn": 5.6,
+  "bright": 967,
+  "mode": "minor",
+  "sec": 250
+ },
+ "The Descent": {
+  "tempo": 103,
+  "energy": -19.4,
+  "dyn": 2.6,
+  "bright": 959,
+  "mode": "minor",
+  "sec": 192
+ },
+ "Unseen Horrors": {
+  "tempo": 136,
+  "energy": -32.8,
+  "dyn": 1.7,
+  "bright": 1274,
+  "mode": "major",
+  "sec": 251
+ },
+ "Volatile Reaction": {
+  "tempo": 152,
+  "energy": -10.2,
+  "dyn": 2.3,
+  "bright": 1153,
+  "mode": "minor",
+  "sec": 165
+ }
+}
