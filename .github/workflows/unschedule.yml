@@ -1,9 +1,10 @@
-name: Unschedule one item (keep private, no publish)
+name: Unschedule one item (keep private, no publish) or fix its Facebook caption
 on:
   workflow_dispatch:
     inputs:
       item: {description: "Queue folder name", required: true}
       channel: {description: "Channel", default: "in"}
+      action: {description: "unschedule or fbcaption", default: "unschedule"}
 permissions:
   contents: write
 concurrency: {group: autopost, cancel-in-progress: false}
@@ -26,7 +27,7 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python scripts/unschedule.py
+        run: python scripts/${{ github.event.inputs.action == 'fbcaption' && 'fb_caption.py' || 'unschedule.py' }}
       - name: Save
         if: always()
         run: |
