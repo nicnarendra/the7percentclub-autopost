@@ -1,0 +1,9 @@
+{
+ "note": "One line per long Fileroom episode, newest last. tools/repeat_check.py reads it: a new episode may not reuse the look of any of the last 3, and appends itself here once it passes.",
+ "episodes": [
+  {"date": "2026-12-05", "case": "alcatraz", "look": "classic", "prefix": "a_"},
+  {"date": "2026-12-08", "case": "gardner", "look": "classic", "prefix": "g_"},
+  {"date": "2026-12-11", "case": "zodiac", "look": "classic", "prefix": "z_"},
+  {"date": "2026-12-14", "case": "lufthansa", "look": "classic", "prefix": "l_"}
+ ]
+}

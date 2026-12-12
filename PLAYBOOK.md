@@ -194,6 +194,9 @@ Publishing still needs the owner's yes (`require_approval`); these checks are wh
 - Upload to YouTube or Meta directly, or change channel settings by hand.
 - Overwrite a queue item that has already been posted (`enqueue.py` refuses).
 
+
+**Fileroom look and archive (from 19 Dec 2026):** every long episode gets its own look and characters (no look reused within 3 episodes, no scene borrowed from an earlier case, at least 10 different actions) and, for true cases, at least 12 real archive shots under a free licence with credits in the description. Rules 7 and 8 in `docstudio/README.md`; `docstudio/tools/repeat_check.py` must pass before render.
+
 ## The Fileroom (`fr`)
 
 - Made with the documentary pipeline (not the stickman studio) and the documentary-retention-editing skill.

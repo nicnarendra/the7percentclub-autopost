@@ -32,6 +32,30 @@ When the plan runs out, add the next cases in the same 3-day rhythm.
 5. **Every video waits for approval** (`"approved": false`). Never set approved yourself.
 6. Never queue a broken video: check stills, voice QA and loudness first. If blocked, report and stop.
 
+7. **A fresh look and fresh action for every long episode** (owner, 12 Dec 2026: the last episodes reused the same figure
+   doing the same moves). From the Somerton Man episode (19 Dec 2026) on:
+   - Pick one look per case in `fast/<case>.mjs` with `setLook('<look>')` (`LOOKS` in `fast/actors.mjs`: noir, cutout,
+     sketch, painted, woodcut; add a new one rather than repeat). Never a look used by any of the last 3 long episodes
+     (`docstudio/looks.json`). Choose it for the story: noir for night cases and the 1940s-60s, woodcut for historic
+     cases, cutout for heists, sketch for codes and investigations, painted for human stories and loss.
+     Preview any look with `node docstudio/tools/look_sheet.mjs /tmp/looks.png`.
+   - Dress the real people of the case in their own `STYLES` (era clothes, hair, build); do not reuse guard/agent/officer
+     as the main characters.
+   - Build every scene new for the case (`<first letter>_` prefix). Never call another case's scenes (`a_`, `g_`, `z_`,
+     `l_` ...) and never paste one in. Use at least 10 different actions (the newer POSES include lookBack, phone, carry,
+     headInHands, argue, shrug, peek, read, type, drive, dig, handshake, slump, wave); no action over 25% of the actor shots.
+   - Run `python docstudio/tools/repeat_check.py <case> <script>` before rendering. It must print OK.
+     After the episode is queued, run it again with `--record <date>` so the next episode can't reuse this look.
+8. **Real archive material for true cases.** Where free material exists, use at least 12 real shots per long episode
+   (photos, newspaper pages, police and FBI files, court records, maps, film stills), shown with the `photo`, `evidence`
+   or `archive` scenes; Shorts use 2-3 of them. Sources, in this order: Wikimedia Commons; Library of Congress and its
+   Chronicling America newspaper pages; FBI Vault; US National Archives (NARA); Internet Archive (incl. Prelinger films).
+   List every item in `examples/<case>/photos.json` and fetch with `tools/fetch_photos.py`: it accepts only public
+   domain, CC0, CC BY and CC BY-SA and leaves anything else out. Paste `credits.txt` into the description.
+   Never use TV news footage, press-agency photos, stills from films or documentaries, or any image you can't show a free
+   licence for. No photos of victims' bodies or injuries. Label each shot with what it is and its year.
+   For film clips, pull the few frames you need with ffmpeg and show them as stills.
+
 ## Setup
 ```bash
 bash docstudio/setup.sh          # npm canvas, kokoro-onnx + model, faster-whisper, ffmpeg
@@ -60,6 +84,7 @@ a cold-open hook, an open loop before every chapter break, `sfx`/`amb` cues, pho
 a match cut, a sign-off "subscribe to The Fileroom".
 - Photos: list Commons files in photos.json, `python docstudio/tools/fetch_photos.py photos.json <dir>`;
   credits.md gives author + licence for the description. Prefer public domain / CC BY / CC BY-SA.
+- Variety check first: `python docstudio/tools/repeat_check.py <case> examples/<case>/build_ep.py` must print OK (rule 7).
 - Voice: `python docstudio/tools/tts.py episode.json /tmp/fr/<slug>/e` (episode mode).
 - Mix: `python docstudio/tools/mix_episode.py e_timings.json e_narr.wav e_mix.wav` (set `intro_music` and
   `drone_chapters` in the timings when needed; chapter `music` must fit each chapter's mood).

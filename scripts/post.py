@@ -494,9 +494,17 @@ def main():
             if SCHEDULE_AHEAD and in_ahead_window(due - now) and len(ahead_todo(rem, res)) == len(rem): continue
             if now < due <= now + dt.timedelta(minutes=wait_min): soon.append(due)
         if soon:
-            target = min(soon); secs = (target - now).total_seconds() + 5  # wake just after the slot; waking early skipped the post (12 Dec)
-            log(f"Early start: waiting {secs/60:.1f} min to post at {target.isoformat()}")
-            time.sleep(max(0, secs)); now = dt.datetime.now(IST)
+            target = min(soon)
+            # Wake just after the slot. 'now' above is taken before the queue scan, so it can be seconds old;
+            # on 12 Dec the run woke 5 s before 19:00, found "nothing due" and Instagram went out 52 min late.
+            # Re-read the clock and keep sleeping until the slot has really passed.
+            first = True
+            while True:
+                secs = (target - dt.datetime.now(IST)).total_seconds() + 5
+                if secs <= 0: break
+                if first: log(f"Early start: waiting {secs/60:.1f} min to post at {target.isoformat()}"); first = False
+                time.sleep(secs)
+            now = dt.datetime.now(IST)
     for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
         pj = d / "post.json"
         if not pj.exists():

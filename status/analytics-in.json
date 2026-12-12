@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:23:05.823540+00:00",
+ "generated_at": "2026-12-12T19:55:46.118735+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-12"
   ],
   "channel": {
-   "viewCount": "1214",
+   "viewCount": "1219",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
    "videoCount": "21"
@@ -716,8 +716,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-12T14:22:55+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
+     "reach": 127,
+     "views": 143,
      "saved": 0,
      "shares": 0
     }
@@ -1096,10 +1096,30 @@
    "format": "short",
    "title": "'Super FD' Bola, ₹8,415 Crore Zero Ho Gaya: Yes Bank AT1 Bonds #Shorts",
    "publish_at": "2026-12-13T19:00:00+05:30",
+   "youtube_id": "i2fugX2E_l0",
+   "instagram_id": null,
+   "facebook_id": "2134938440559002",
+   "playlist": "money-traps"
+  },
+  {
+   "dir": "2026-12-14-1900-tax-15-lakh-new-regime",
+   "format": "short",
+   "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
+   "publish_at": "2026-12-14T19:00:00+05:30",
+   "youtube_id": "SLgtFDjZqPM",
+   "instagram_id": null,
+   "facebook_id": "4457217374516641",
+   "playlist": "tax"
+  },
+  {
+   "dir": "2026-12-15-1900-support-resistance-kaise",
+   "format": "short",
+   "title": "Support Aur Resistance Kaise Pehchanein? Chart Seekho #1 #Shorts",
+   "publish_at": "2026-12-15T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
-   "playlist": "money-traps"
+   "playlist": "trading-psychology"
   }
  ]
 }
