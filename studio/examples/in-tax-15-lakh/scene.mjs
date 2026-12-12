@@ -59,11 +59,12 @@ function s4(ctx, t) { // Bache ₹14 lakh 25 hazaar.
 }
 const STEPS = [['₹0-4L', '0%', '₹0', GRN], ['₹4-8L', '5%', '₹20,000', BLUE], ['₹8-12L', '10%', '₹40,000', BLUE], ['₹12-14.25L', '15%', '₹33,750', BLUE]];
 function stairs(ctx, t, upto, times, climb) {
-  STEPS.forEach(([lab, p, amt, c], i) => { if (i > upto) return; const t0 = times[i]; const x = 140 + i * 210, y = 1180 - i * 170;
+  STEPS.forEach(([lab, p, amt, c], i) => { if (i > upto) return; const t0 = times[i]; const x = 120 + i * 210, y = 1180 - i * 170;
     strokePath(ctx, [[x, y + 170], [x, y], [x + 210, y]], { w: 8, c: CH, seed: 20 + i, prog: ss(clamp((t - t0) / 0.3)) });
-    w(ctx, p, x + 105, y - 25, t0 + 0.1, t, { size: 66, c, dur: 0.2 }); w(ctx, lab, x + 105, y + 60, t0 + 0.15, t, { size: 34, c: DIM, dur: 0.2 });
-    if (i) w(ctx, amt, x + 105, y + 115, t0 + 0.25, t, { size: 40, c: YEL, dur: 0.25 }); });
-  const st = clamp(climb); const i = Math.min(upto, Math.floor(st * (upto + 1) - 0.001)); man(ctx, t, 245 + Math.max(0, i) * 210, 1180 - Math.max(0, i) * 170 + 90, 'neutral', [[-80, -60], [80, -60]], 25, 0.45);
+    w(ctx, p, x + 105, y + 62, t0 + 0.1, t, { size: 58, c, dur: 0.2 }); w(ctx, lab, x + 105, y + 108, t0 + 0.15, t, { size: 30, c: DIM, dur: 0.2 });
+    if (i) w(ctx, amt, x + 105, y + 150, t0 + 0.25, t, { size: 34, c: YEL, dur: 0.25 }); });
+  const i = Math.max(0, Math.min(upto, Math.floor(clamp(climb) * (upto + 1) - 0.001)));
+  man(ctx, t, 225 + i * 210, 1180 - i * 170 + 18, 'neutral', [[-80, -60], [80, -60]], 25, 0.45);
 }
 function s5(ctx, t) { // Pehle ₹4 lakh par, zero tax.
   text(ctx, 'STEP 2: SLABS', 540, 230, { size: 64, c: DIM }); stairs(ctx, t, 0, [S(5) + 0.2], 0.5);
