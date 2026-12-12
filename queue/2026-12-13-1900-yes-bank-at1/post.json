@@ -27,7 +27,7 @@
   "language": "hi",
   "voice": "Maya 2 Native, Abhay (free, Apache-2.0), one whole-script take",
   "question": "Kisi ne aapko 'FD jaisa' product becha hai? Comment mein batao 👇",
-  "approved": false,
+  "approved": true,
   "results": {
     "youtube": {
       "id": "i2fugX2E_l0",
@@ -39,12 +39,11 @@
         "captions": true,
         "playlist": "money-traps"
       },
-      "unscheduled": "2026-12-13T01:21:49.637870+05:30"
+      "scheduled_for": "2026-12-20T19:00:00+05:30"
     }
   },
-  "hold": true,
-  "hold_reason": "Abhay version ready; owner's yes to post publicly not given yet (13 Dec 01:19 IST). Do not post or reschedule until he says yes.",
   "notes": [
     "2026-12-13T01:20:25.722847+05:30: scheduled Facebook upload 1114378491566382 removed (unscheduled); re-upload on approval"
-  ]
+  ],
+  "approved_note": "Owner said yes to scheduling (chat, 13 Dec 01:22 IST: 'For other channels yes you can schedule the videos')"
 }
