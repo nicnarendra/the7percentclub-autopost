@@ -1,0 +1,19 @@
+{
+ "id": "lh_nj",
+ "zoom": 10,
+ "center": [
+  40.69,
+  -74.05
+ ],
+ "pins_px": {
+  "canarsie": [
+   1064.9,
+   587.8
+  ],
+  "nj": [
+   814.4,
+   496.8
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

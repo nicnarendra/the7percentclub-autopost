@@ -1,0 +1,19 @@
+{
+ "id": "lh_jfk",
+ "zoom": 13,
+ "center": [
+  40.652,
+  -73.79
+ ],
+ "pins_px": {
+  "jfk": [
+   1029.3,
+   622.2
+  ],
+  "cargo": [
+   957.1,
+   480.1
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
