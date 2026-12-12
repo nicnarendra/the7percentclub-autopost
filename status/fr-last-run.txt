@@ -1,2 +1,7 @@
-mode=dry-run channel=fr at 2026-12-11T13:48:43Z
+mode=post channel=fr at 2026-12-12T00:42:36Z
 Channel: The Fileroom (fr)
+== 2026-12-11-2030-zodiac-cipher: live on time (YouTube scheduled publish worked)
+Channel profile is managed by hand in Studio; skipped
+2026-12-11-2030-zodiac-cipher: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 10, views 1740
+Analytics saved to status/analytics-fr.json: 8 videos with data

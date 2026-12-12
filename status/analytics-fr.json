@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-11T13:42:22.365119+00:00",
+ "generated_at": "2026-12-12T00:42:38.675355+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-13",
-   "2026-12-11"
+   "2026-11-14",
+   "2026-12-12"
   ],
   "channel": {
-   "viewCount": "1681",
+   "viewCount": "1740",
    "subscriberCount": "2",
    "hiddenSubscriberCount": false,
-   "videoCount": "9"
+   "videoCount": "10"
   },
   "videos": [
    {
     "video": "NICK10_aay4",
-    "views": 1178,
+    "views": 1179,
     "estimatedMinutesWatched": 417,
     "averageViewDuration": 38,
     "averageViewPercentage": 68.21,
@@ -30,10 +30,10 @@
    },
    {
     "video": "FZluVzo9suM",
-    "views": 228,
-    "estimatedMinutesWatched": 42,
-    "averageViewDuration": 31,
-    "averageViewPercentage": 55.88999999999999,
+    "views": 280,
+    "estimatedMinutesWatched": 61,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 65.33,
     "subscribersGained": 0,
     "likes": 2,
     "comments": 0,
@@ -45,10 +45,10 @@
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 56,
+    "views": 57,
     "estimatedMinutesWatched": 393,
-    "averageViewDuration": 452,
-    "averageViewPercentage": 48.62,
+    "averageViewDuration": 443,
+    "averageViewPercentage": 47.67,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -72,6 +72,21 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-02T21:30:00+05:30"
+   },
+   {
+    "video": "70KM3MOWREw",
+    "views": 50,
+    "estimatedMinutesWatched": 10,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 88.58,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "title": "Two fake cops stole $500 million in art #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -105,7 +120,7 @@
    },
    {
     "video": "ZQb5edYnJIk",
-    "views": 1,
+    "views": 2,
     "estimatedMinutesWatched": 6,
     "averageViewDuration": 381,
     "averageViewPercentage": 69.02,
@@ -122,7 +137,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1429
+    1529
    ],
    [
     "RELATED_VIDEO",
@@ -130,7 +145,7 @@
    ],
    [
     "YT_SEARCH",
-    18
+    21
    ],
    [
     "YT_CHANNEL",
@@ -138,7 +153,7 @@
    ],
    [
     "SUBSCRIBER",
-    7
+    9
    ],
    [
     "SOUND_PAGE",
