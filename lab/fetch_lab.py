@@ -5,13 +5,16 @@
 import json, os, re, sys, time, math, io, urllib.request, urllib.parse
 sys.path.insert(0, "docstudio/tools")
 UA = "TheFileroomDocs/1.0 (YouTube documentary research; contact via github.com/nicnarendra) python-urllib"
-W = json.load(open("lab/want.json")); OUT = "lab/out"
-def get(u, tries=5):
+W = json.load(open("lab/want.json")); OUT = "lab/out"; PART = sys.argv[1] if len(sys.argv) > 1 else "all"
+for k in ("commons", "maps", "music"):
+    if PART not in ("all", k): W.pop(k, None)
+def get(u, tries=3):
     for a in range(tries):
-        try: return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60).read()
+        try: return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=25).read()
         except Exception as e:
+            print("  retry", u[:90], e, flush=True)
             if a == tries - 1: raise
-            time.sleep(8 * (a + 1))
+            time.sleep(4 * (a + 1))
 OK = re.compile(r"public domain|^pd|cc0|cc[ -]?by(-sa)?[ -]?\d|cc by|no known", re.I); BAD = re.compile(r"nc|nd|fair use|copyright", re.I)
 from PIL import Image, ImageDraw, ImageFont
 def sheet(items, path):
@@ -30,7 +33,7 @@ if W.get("commons"):
     os.makedirs(f"{OUT}/commons", exist_ok=True)
     for q in W["commons"]:
         slug = re.sub(r"\W+", "-", q.lower()).strip("-")[:50]
-        p = {"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": 25, "prop": "imageinfo",
+        p = {"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": 15, "prop": "imageinfo",
              "iiprop": "url|size|extmetadata", "iiurlwidth": 400, "format": "json"}
         try: pages = json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))).get("query", {}).get("pages", {})
         except Exception as e: print("search failed", q, e); continue
