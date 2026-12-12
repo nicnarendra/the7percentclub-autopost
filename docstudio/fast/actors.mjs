@@ -40,22 +40,23 @@ function limb(c, x, y, a1, a2, l1, l2, w, col, f) {
 function drawActor(c, x, y, h, pose = {}, style = STYLES.prisoner, o = {}) {
   const K = o._col, G = o._grow || 0; if (K) { const m = {}; for (const k in style) m[k] = K; style = m; }
   const f = o.face === 'left' ? -1 : 1, s = style; const lean = pose.lean || 0, drop = (pose.drop || 0) * h;
-  const th = h * 0.25, sh = h * 0.24, to = h * 0.31, ua = h * 0.16, fa = h * 0.15, r = h * 0.072;
+  const P = LOOK.prop || {}, PW = P.w || 1, PT = P.torso || 1;
+  const th = h * 0.25 * (P.leg || 1), sh = h * 0.24 * (P.leg || 1), to = h * 0.31 * (P.body || 1), ua = h * 0.16, fa = h * 0.15, r = h * 0.072 * (P.head || 1);
   const hipX = x, hipY = y - th - sh + drop;
   const shX = hipX + Math.sin(lean) * to * f, shY = hipY - Math.cos(lean) * to;
   const L = (p, d) => p || d;
   c.save(); if (o.alpha != null) c.globalAlpha *= o.alpha; GROW = G;
   // back limbs (darker)
-  limb(c, hipX, hipY, ...L(pose.rLeg, [0.08, 0]), th, sh, h * 0.085, shade(s.pants, 0.75), f);
-  const bh = limb(c, shX, shY + h * 0.02, ...L(pose.rArm, [0.12, 0.15]), ua, fa, h * 0.065, shade(s.jacket || s.shirt, 0.75), f);
+  limb(c, hipX, hipY, ...L(pose.rLeg, [0.08, 0]), th, sh, h * 0.085 * PW, shade(s.pants, 0.75), f);
+  const bh = limb(c, shX, shY + h * 0.02, ...L(pose.rArm, [0.12, 0.15]), ua, fa, h * 0.065 * PW, shade(s.jacket || s.shirt, 0.75), f);
   // torso
-  c.save(); c.translate(hipX, hipY); c.rotate(lean * f); c.fillStyle = s.jacket || s.shirt; c.beginPath(); c.roundRect(-h * 0.085 - G / 2, -to - h * 0.01 - G / 2, h * 0.17 + G, to + h * 0.04 + G, h * 0.05); c.fill();
+  c.save(); c.translate(hipX, hipY); c.rotate(lean * f); c.fillStyle = s.jacket || s.shirt; c.beginPath(); c.roundRect(-h * 0.085 * PT - G / 2, -to - h * 0.01 - G / 2, h * 0.17 * PT + G, to + h * 0.04 + G, h * 0.05 * PT); c.fill();
   if (s.jacket) { c.fillStyle = s.shirt; c.beginPath(); c.moveTo(-h * 0.025 * f, -to); c.lineTo(h * 0.03 * f, -to); c.lineTo(0, -to + h * 0.12); c.fill(); c.fillStyle = s.tie; c.fillRect(-h * 0.008, -to + h * 0.01, h * 0.016, h * 0.11); }
   if (s === STYLES.guard || s === STYLES.officer) { c.fillStyle = '#c9a74a'; c.beginPath(); c.arc(h * 0.04 * f, -to + h * 0.08, h * 0.014, 0, 7); c.fill(); }
   c.restore();
   // front limbs
-  limb(c, hipX, hipY, ...L(pose.lLeg, [-0.08, 0]), th, sh, h * 0.085, s.pants, f);
-  const fh = limb(c, shX, shY + h * 0.02, ...L(pose.lArm, [-0.12, 0.15]), ua, fa, h * 0.065, s.jacket || s.shirt, f);
+  limb(c, hipX, hipY, ...L(pose.lLeg, [-0.08, 0]), th, sh, h * 0.085 * PW, s.pants, f);
+  const fh = limb(c, shX, shY + h * 0.02, ...L(pose.lArm, [-0.12, 0.15]), ua, fa, h * 0.065 * PW, s.jacket || s.shirt, f);
   c.fillStyle = s.skin; for (const [hx, hy] of [bh, fh]) { c.beginPath(); c.arc(hx, hy, h * 0.03, 0, 7); c.fill(); }
   // head
   const hx = shX + Math.sin(lean) * r * 1.3 * f, hy = shY - r * 1.25;
@@ -79,19 +80,19 @@ function drawActor(c, x, y, h, pose = {}, style = STYLES.prisoner, o = {}) {
 // every frame. docstudio/looks.json records which look each episode used; tools/repeat_check.py refuses a look that one
 // of the last 3 long episodes used. A case may add its own STYLES (clothes, hair, build) for its real people.
 const mix = (a, b, f) => { const p = (h) => { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
-  if (!/^#[0-9a-f]{6}$/i.test(a)) return a; const A = p(a), B = p(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * f)).join(',')})`; };
-const grey = (h) => { if (!/^#[0-9a-f]{6}$/i.test(h)) return h; const n = parseInt(h.slice(1), 16); const g = Math.round(((n >> 16) & 255) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11); return `rgb(${g},${g},${g})`; };
+  if (!/^#[0-9a-f]{6}$/i.test(a)) return a; const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * f).toString(16).padStart(2, '0')).join(''); };
+const grey = (h) => { if (!/^#[0-9a-f]{6}$/i.test(h)) return h; const n = parseInt(h.slice(1), 16); const g = Math.round(((n >> 16) & 255) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11).toString(16).padStart(2, '0'); return '#' + g + g + g; };
 export const LOOKS = {
   classic: {about: 'Flat colour figures (Alcatraz to Lufthansa, Dec 2026). Retired for new episodes until 3 others have run.'},
-  noir: {about: 'Black ink silhouettes with a cold rim light, heavy grain, near-monochrome rooms. Night cases, 1940s-60s.',
+  noir: {prop: {head: 0.85, w: 0.75, torso: 0.85, leg: 1.12}, about: 'Black ink silhouettes with a cold rim light, heavy grain, near-monochrome rooms. Night cases, 1940s-60s.',
     sil: '#0a0b0e', rim: 'rgba(190,210,235,0.85)', noFace: true, tint: (c) => grey(c), grain: 0.16, bars: true},
-  cutout: {about: 'Paper cut-out figures with a white cut edge and a cast shadow, kraft-paper texture. Heists, capers.',
+  cutout: {prop: {head: 1.3, w: 1.4, torso: 1.35, leg: 0.9}, about: 'Paper cut-out figures with a white cut edge and a cast shadow, kraft-paper texture. Heists, capers.',
     edge: '#f4efe4', drop: 'rgba(20,12,4,0.38)', jitter: 0.035, tint: (c) => mix(c, '#c9a66b', 0.18), paper: true},
-  sketch: {about: 'Pencil line drawing: dark outline over a pale wash, hatching in the margins. Investigations, codes, trials.',
+  sketch: {prop: {head: 1.05, w: 0.9}, about: 'Pencil line drawing: dark outline over a pale wash, hatching in the margins. Investigations, codes, trials.',
     ink: '#24211c', tint: (c) => mix(c, '#f1ece0', 0.55), hatch: true},
-  painted: {about: 'Soft gouache figures with blurred edges and warm light, canvas texture. Human stories, loss, old cases.',
+  painted: {prop: {head: 1.12, w: 1.15, torso: 1.15}, about: 'Soft gouache figures with blurred edges and warm light, canvas texture. Human stories, loss, old cases.',
     soft: 7, tint: (c) => mix(c, '#d9a46a', 0.12), canvas: true},
-  woodcut: {about: 'Two-colour print: deep red and black on cream, chunky figures, rough ink. Historic cases before 1950.',
+  woodcut: {prop: {head: 1.15, w: 1.55, torso: 1.45, leg: 0.95, body: 1.05}, about: 'Two-colour print: deep red and black on cream, chunky figures, rough ink. Historic cases before 1950.',
     edge: '#16100c', tint: (c) => { const n = /^#[0-9a-f]{6}$/i.test(c) ? parseInt(c.slice(1), 16) : 0x808080; const l = ((n >> 16) & 255) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11; return l > 150 ? '#efe4cf' : l > 70 ? '#9b2c22' : '#16100c'; }, grow: 4, paper: true},
 };
 let LOOK = LOOKS.classic, LOOK_NAME = 'classic';
