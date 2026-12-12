@@ -1,12 +1,2 @@
-mode=post channel=us at 2026-12-12T00:42:36Z
+mode=dry-run channel=us at 2026-12-12T20:13:34Z
 Channel: The Boring Rich Club (us)
-== 2026-12-13-1900-short-madoff-5-minutes: scheduling now on youtube; they publish it themselves at 2026-12-13T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/7zc5DZWGj5o
-== 2026-12-11-1900-short-costco-hot-dog: live on time (YouTube scheduled publish worked)
-Channel description, keywords, country and language updated
-2026-12-11-1900-short-costco-hot-dog: link comment posted (pin it in Studio for best results)
-2026-12-13-1900-short-madoff-5-minutes: title/description/tags updated
-2026-12-13-1900-short-madoff-5-minutes: English captions uploaded
-2026-12-13-1900-short-madoff-5-minutes: added to playlist 'Scams & Too-Good-To-Be-True Offers'
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 23, views 3654
-Analytics saved to status/analytics-us.json: 21 videos with data
