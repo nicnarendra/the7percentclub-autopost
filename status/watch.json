@@ -1,24 +1,9 @@
 {
- "checked_at": "2026-12-12T06:35:56.198575+05:30",
- "checked_at_ist": "12 Dec 06:35 IST",
+ "checked_at": "2026-12-12T09:35:21.128781+05:30",
+ "checked_at_ist": "12 Dec 09:35 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-10-1900-ketan-parekh-jack",
-   "slot_ist": "10 Dec 19:00 IST",
-   "slot": "2026-12-10T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=igkruz9QEVc",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=igkruz9QEVc&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-10-1900-short-apple-stake-800",
@@ -31,17 +16,6 @@
    },
    "youtube_url": "https://www.youtube.com/watch?v=RCSRsHlBFG8",
    "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=RCSRsHlBFG8&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-10-2130-short-gardner-empty-frames",
-   "slot_ist": "10 Dec 21:30 IST",
-   "slot": "2026-12-10T21:30:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
   },
   {
    "channel": "The Fileroom",
