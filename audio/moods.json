@@ -1,0 +1,950 @@
+{
+ "note": "Music library for every channel. moods = story moods a track fits; features measured with librosa (lab/fetch_lab.py music). tools/sound_check.py checks both.",
+ "tracks": {
+  "Achilles": {
+   "file": "audio/music/Achilles.mp3",
+   "moods": [
+    "action",
+    "urgent",
+    "tense"
+   ],
+   "features": {
+    "tempo": 112,
+    "energy": -18.0,
+    "dyn": 71.6,
+    "bright": 1014,
+    "mode": "minor"
+   },
+   "sec": 64,
+   "credit": "\"Achilles\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Ambler": {
+   "file": "audio/music/Ambler.mp3",
+   "moods": [
+    "warm"
+   ],
+   "features": {
+    "tempo": 83,
+    "energy": -15.0,
+    "dyn": 3.5,
+    "bright": 1670,
+    "mode": "major"
+   },
+   "sec": 46,
+   "credit": "\"Ambler\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Bushwick Tarantella": {
+   "file": "audio/music/Bushwick Tarantella.mp3",
+   "moods": [
+    "playful",
+    "urgent"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -17.7,
+    "dyn": 7.9,
+    "bright": 1822,
+    "mode": "major"
+   },
+   "sec": 204,
+   "credit": "\"Bushwick Tarantella\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Carefree": {
+   "file": "audio/music/Carefree.mp3",
+   "moods": [
+    "playful",
+    "uplifting",
+    "hopeful"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -24.3,
+    "dyn": 2.3,
+    "bright": 1773,
+    "mode": "major"
+   },
+   "sec": 205,
+   "credit": "\"Carefree\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Clean Soul": {
+   "file": "audio/music/Clean Soul.mp3",
+   "moods": [
+    "calm",
+    "reflective",
+    "warm"
+   ],
+   "features": {
+    "tempo": 161,
+    "energy": -31.7,
+    "dyn": 3.8,
+    "bright": 296,
+    "mode": "major"
+   },
+   "sec": 307,
+   "credit": "\"Clean Soul\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Comfortable Mystery": {
+   "file": "audio/music/Comfortable Mystery.mp3",
+   "moods": [
+    "curious",
+    "calm",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 136,
+    "energy": -37.6,
+    "dyn": 3.4,
+    "bright": 715,
+    "mode": "minor"
+   },
+   "sec": 236,
+   "credit": "\"Comfortable Mystery\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Covert Affair": {
+   "file": "audio/music/Covert Affair.mp3",
+   "moods": [
+    "suspense",
+    "curious",
+    "tense"
+   ],
+   "features": {
+    "tempo": 68,
+    "energy": -17.7,
+    "dyn": 5.7,
+    "bright": 629,
+    "mode": "minor"
+   },
+   "sec": 194,
+   "credit": "\"Covert Affair\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Dark Hallway": {
+   "file": "audio/music/Dark Hallway.mp3",
+   "moods": [
+    "eerie",
+    "suspense",
+    "dark"
+   ],
+   "features": {
+    "tempo": 161,
+    "energy": -28.4,
+    "dyn": 17.0,
+    "bright": 759,
+    "mode": "major"
+   },
+   "sec": 49,
+   "credit": "\"Dark Hallway\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Deliberate Thought": {
+   "file": "audio/music/Deliberate Thought.mp3",
+   "moods": [
+    "curious",
+    "reflective",
+    "calm"
+   ],
+   "features": {
+    "tempo": 136,
+    "energy": -22.5,
+    "dyn": 2.7,
+    "bright": 384,
+    "mode": "major"
+   },
+   "sec": 181,
+   "credit": "\"Deliberate Thought\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Despair and Triumph": {
+   "file": "audio/music/Despair and Triumph.mp3",
+   "moods": [
+    "sad",
+    "reflective"
+   ],
+   "features": {
+    "tempo": 72,
+    "energy": -32.6,
+    "dyn": 3.4,
+    "bright": 419,
+    "mode": "minor"
+   },
+   "sec": 286,
+   "credit": "\"Despair and Triumph\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Dreamer": {
+   "file": "audio/music/Dreamer.mp3",
+   "moods": [
+    "reflective"
+   ],
+   "features": {
+    "tempo": 99,
+    "energy": -22.9,
+    "dyn": 6.2,
+    "bright": 1636,
+    "mode": "minor"
+   },
+   "sec": 204,
+   "credit": "\"Dreamer\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Easy Lemon": {
+   "file": "audio/music/Easy Lemon.mp3",
+   "moods": [
+    "warm",
+    "calm",
+    "hopeful"
+   ],
+   "features": {
+    "tempo": 81,
+    "energy": -18.4,
+    "dyn": 4.1,
+    "bright": 696,
+    "mode": "major"
+   },
+   "sec": 126,
+   "credit": "\"Easy Lemon\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Echoes of Time v2": {
+   "file": "audio/music/Echoes of Time v2.mp3",
+   "moods": [
+    "reflective",
+    "sad",
+    "calm"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -21.7,
+    "dyn": 4.1,
+    "bright": 335,
+    "mode": "minor"
+   },
+   "sec": 285,
+   "credit": "\"Echoes of Time v2\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Fretless": {
+   "file": "audio/music/Fretless.mp3",
+   "moods": [
+    "calm",
+    "curious"
+   ],
+   "features": {
+    "tempo": 99,
+    "energy": -20.7,
+    "dyn": 3.7,
+    "bright": 1997,
+    "mode": "major"
+   },
+   "sec": 336,
+   "credit": "\"Fretless\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Funky Chunk": {
+   "file": "audio/music/Funky Chunk.mp3",
+   "moods": [
+    "playful",
+    "uplifting"
+   ],
+   "features": {
+    "tempo": 117,
+    "energy": -16.4,
+    "dyn": 3.7,
+    "bright": 2061,
+    "mode": "major"
+   },
+   "sec": 239,
+   "credit": "\"Funky Chunk\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Heartwarming": {
+   "file": "audio/music/Heartwarming.mp3",
+   "moods": [
+    "warm",
+    "hopeful",
+    "uplifting"
+   ],
+   "features": {
+    "tempo": 161,
+    "energy": -24.5,
+    "dyn": 21.2,
+    "bright": 724,
+    "mode": "major"
+   },
+   "sec": 74,
+   "credit": "\"Heartwarming\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Heavy Interlude": {
+   "file": "audio/music/Heavy Interlude.mp3",
+   "moods": [
+    "action",
+    "urgent",
+    "tense"
+   ],
+   "features": {
+    "tempo": 199,
+    "energy": -12.8,
+    "dyn": 57.0,
+    "bright": 799,
+    "mode": "minor"
+   },
+   "sec": 55,
+   "credit": "\"Heavy Interlude\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Hidden Agenda": {
+   "file": "audio/music/Hidden Agenda.mp3",
+   "moods": [
+    "suspense",
+    "curious",
+    "tense"
+   ],
+   "features": {
+    "tempo": 129,
+    "energy": -26.6,
+    "dyn": 5.7,
+    "bright": 938,
+    "mode": "minor"
+   },
+   "sec": 135,
+   "credit": "\"Hidden Agenda\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Hitman": {
+   "file": "audio/music/Hitman.mp3",
+   "moods": [
+    "action",
+    "urgent",
+    "tense"
+   ],
+   "features": {
+    "tempo": 152,
+    "energy": -17.3,
+    "dyn": 11.9,
+    "bright": 1886,
+    "mode": "minor"
+   },
+   "sec": 201,
+   "credit": "\"Hitman\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Hyperfun": {
+   "file": "audio/music/Hyperfun.mp3",
+   "moods": [
+    "curious"
+   ],
+   "features": {
+    "tempo": 99,
+    "energy": -25.1,
+    "dyn": 2.2,
+    "bright": 1446,
+    "mode": "minor"
+   },
+   "sec": 233,
+   "credit": "\"Hyperfun\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Inspired": {
+   "file": "audio/music/Inspired.mp3",
+   "moods": [
+    "uplifting",
+    "hopeful",
+    "triumphant"
+   ],
+   "features": {
+    "tempo": 117,
+    "energy": -14.7,
+    "dyn": 2.3,
+    "bright": 622,
+    "mode": "major"
+   },
+   "sec": 286,
+   "credit": "\"Inspired\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Life of Riley": {
+   "file": "audio/music/Life of Riley.mp3",
+   "moods": [],
+   "features": {
+    "tempo": 103,
+    "energy": -21.0,
+    "dyn": 3.0,
+    "bright": 2167,
+    "mode": "minor"
+   },
+   "sec": 235,
+   "credit": "\"Life of Riley\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Lightless Dawn": {
+   "file": "docstudio/music/Lightless Dawn.mp3",
+   "moods": [
+    "reflective",
+    "sad",
+    "dark",
+    "calm"
+   ],
+   "features": {
+    "tempo": 52,
+    "energy": -31.6,
+    "dyn": 3.2,
+    "bright": 580,
+    "mode": "minor"
+   },
+   "sec": 380,
+   "credit": "\"Lightless Dawn\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Local Forecast - Elevator": {
+   "file": "audio/music/Local Forecast - Elevator.mp3",
+   "moods": [
+    "playful",
+    "calm"
+   ],
+   "features": {
+    "tempo": 108,
+    "energy": -27.1,
+    "dyn": 5.0,
+    "bright": 2566,
+    "mode": "major"
+   },
+   "sec": 189,
+   "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Long Road Ahead B": {
+   "file": "audio/music/Long Road Ahead B.mp3",
+   "moods": [
+    "reflective",
+    "hopeful",
+    "calm"
+   ],
+   "features": {
+    "tempo": 103,
+    "energy": -26.0,
+    "dyn": 6.0,
+    "bright": 942,
+    "mode": "major"
+   },
+   "sec": 106,
+   "credit": "\"Long Road Ahead B\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Lost Time": {
+   "file": "audio/music/Lost Time.mp3",
+   "moods": [
+    "reflective",
+    "sad",
+    "calm"
+   ],
+   "features": {
+    "tempo": 108,
+    "energy": -22.7,
+    "dyn": 2.0,
+    "bright": 743,
+    "mode": "minor"
+   },
+   "sec": 227,
+   "credit": "\"Lost Time\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Mesmerize": {
+   "file": "audio/music/Mesmerize.mp3",
+   "moods": [
+    "calm",
+    "reflective",
+    "curious"
+   ],
+   "features": {
+    "tempo": 152,
+    "energy": -34.4,
+    "dyn": 10.0,
+    "bright": 343,
+    "mode": "major"
+   },
+   "sec": 424,
+   "credit": "\"Mesmerize\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Monkeys Spinning Monkeys": {
+   "file": "audio/music/Monkeys Spinning Monkeys.mp3",
+   "moods": [
+    "playful"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -23.9,
+    "dyn": 3.5,
+    "bright": 870,
+    "mode": "major"
+   },
+   "sec": 125,
+   "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Movement Proposition": {
+   "file": "audio/music/Movement Proposition.mp3",
+   "moods": [
+    "curious",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 83,
+    "energy": -14.8,
+    "dyn": 4.0,
+    "bright": 2056,
+    "mode": "minor"
+   },
+   "sec": 141,
+   "credit": "\"Movement Proposition\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Ossuary 1 - A Beginning": {
+   "file": "audio/music/Ossuary 1 - A Beginning.mp3",
+   "moods": [
+    "eerie",
+    "dark",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -24.9,
+    "dyn": 2.7,
+    "bright": 1116,
+    "mode": "minor"
+   },
+   "sec": 188,
+   "credit": "\"Ossuary 1 - A Beginning\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Pamgaea": {
+   "file": "audio/music/Pamgaea.mp3",
+   "moods": [
+    "uplifting",
+    "hopeful",
+    "warm"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -17.6,
+    "dyn": 2.1,
+    "bright": 691,
+    "mode": "major"
+   },
+   "sec": 169,
+   "credit": "\"Pamgaea\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Prelude and Action": {
+   "file": "audio/music/Prelude and Action.mp3",
+   "moods": [
+    "action",
+    "urgent",
+    "tense"
+   ],
+   "features": {
+    "tempo": 129,
+    "energy": -17.6,
+    "dyn": 3.1,
+    "bright": 1119,
+    "mode": "minor"
+   },
+   "sec": 99,
+   "credit": "\"Prelude and Action\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Rising Tide": {
+   "file": "audio/music/Rising Tide.mp3",
+   "moods": [
+    "suspense",
+    "tense"
+   ],
+   "features": {
+    "tempo": 108,
+    "energy": -27.5,
+    "dyn": 4.2,
+    "bright": 658,
+    "mode": "minor"
+   },
+   "sec": 277,
+   "credit": "\"Rising Tide\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Sincerely": {
+   "file": "audio/music/Sincerely.mp3",
+   "moods": [],
+   "features": {
+    "tempo": 72,
+    "energy": -14.4,
+    "dyn": 2.8,
+    "bright": 435,
+    "mode": "minor"
+   },
+   "sec": 376,
+   "credit": "\"Sincerely\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Sneaky Snitch": {
+   "file": "audio/music/Sneaky Snitch.mp3",
+   "moods": [
+    "curious"
+   ],
+   "features": {
+    "tempo": 86,
+    "energy": -22.0,
+    "dyn": 6.6,
+    "bright": 775,
+    "mode": "major"
+   },
+   "sec": 137,
+   "credit": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Thinking Music": {
+   "file": "audio/music/Thinking Music.mp3",
+   "moods": [
+    "curious",
+    "calm",
+    "reflective"
+   ],
+   "features": {
+    "tempo": 129,
+    "energy": -26.6,
+    "dyn": 17.4,
+    "bright": 568,
+    "mode": "major"
+   },
+   "sec": 196,
+   "credit": "\"Thinking Music\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Tranquility": {
+   "file": "audio/music/Tranquility.mp3",
+   "moods": [
+    "calm",
+    "reflective"
+   ],
+   "features": {
+    "tempo": 72,
+    "energy": -19.4,
+    "dyn": 17.9,
+    "bright": 451,
+    "mode": "major"
+   },
+   "sec": 989,
+   "credit": "\"Tranquility\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Wallpaper": {
+   "file": "audio/music/Wallpaper.mp3",
+   "moods": [
+    "playful",
+    "uplifting",
+    "warm"
+   ],
+   "features": {
+    "tempo": 92,
+    "energy": -12.5,
+    "dyn": 5.2,
+    "bright": 1092,
+    "mode": "major"
+   },
+   "sec": 220,
+   "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Wholesome": {
+   "file": "audio/music/Wholesome.mp3",
+   "moods": [
+    "warm",
+    "hopeful",
+    "uplifting"
+   ],
+   "features": {
+    "tempo": 129,
+    "energy": -20.6,
+    "dyn": 3.5,
+    "bright": 554,
+    "mode": "major"
+   },
+   "sec": 364,
+   "credit": "\"Wholesome\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Crypto": {
+   "file": "docstudio/music/Crypto.mp3",
+   "moods": [
+    "curious",
+    "suspense",
+    "tense"
+   ],
+   "features": {
+    "tempo": 161,
+    "energy": -19.8,
+    "dyn": 2.2,
+    "bright": 521,
+    "mode": "major"
+   },
+   "sec": 204,
+   "credit": "\"Crypto\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Dark Fog": {
+   "file": "docstudio/music/Dark Fog.mp3",
+   "moods": [
+    "dark",
+    "eerie",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 72,
+    "energy": -18.2,
+    "dyn": 6.7,
+    "bright": 773,
+    "mode": "minor"
+   },
+   "sec": 239,
+   "credit": "\"Dark Fog\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Dark Times": {
+   "file": "docstudio/music/Dark Times.mp3",
+   "moods": [
+    "dark",
+    "sad",
+    "eerie"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -30.2,
+    "dyn": 5.1,
+    "bright": 1140,
+    "mode": "minor"
+   },
+   "sec": 184,
+   "credit": "\"Dark Times\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Dark Walk": {
+   "file": "docstudio/music/Dark Walk.mp3",
+   "moods": [
+    "suspense",
+    "tense",
+    "dark"
+   ],
+   "features": {
+    "tempo": 185,
+    "energy": -23.6,
+    "dyn": 30.3,
+    "bright": 873,
+    "mode": "major"
+   },
+   "sec": 88,
+   "credit": "\"Dark Walk\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Darkling": {
+   "file": "docstudio/music/Darkling.mp3",
+   "moods": [
+    "eerie",
+    "dark",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 70,
+    "energy": -14.1,
+    "dyn": 2.3,
+    "bright": 1604,
+    "mode": "major"
+   },
+   "sec": 170,
+   "credit": "\"Darkling\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Ether Vox": {
+   "file": "docstudio/music/Ether Vox.mp3",
+   "moods": [
+    "eerie",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 81,
+    "energy": -17.0,
+    "dyn": 2.7,
+    "bright": 626,
+    "mode": "minor"
+   },
+   "sec": 206,
+   "credit": "\"Ether Vox\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Gathering Darkness": {
+   "file": "docstudio/music/Gathering Darkness.mp3",
+   "moods": [
+    "suspense",
+    "dark",
+    "tense"
+   ],
+   "features": {
+    "tempo": 129,
+    "energy": -19.3,
+    "dyn": 2.5,
+    "bright": 682,
+    "mode": "major"
+   },
+   "sec": 265,
+   "credit": "\"Gathering Darkness\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Ghost Story": {
+   "file": "docstudio/music/Ghost Story.mp3",
+   "moods": [
+    "eerie",
+    "suspense",
+    "dark"
+   ],
+   "features": {
+    "tempo": 89,
+    "energy": -23.3,
+    "dyn": 15.7,
+    "bright": 1031,
+    "mode": "minor"
+   },
+   "sec": 320,
+   "credit": "\"Ghost Story\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Intended Force": {
+   "file": "docstudio/music/Intended Force.mp3",
+   "moods": [
+    "action",
+    "tense",
+    "urgent"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -26.2,
+    "dyn": 5.2,
+    "bright": 1178,
+    "mode": "minor"
+   },
+   "sec": 114,
+   "credit": "\"Intended Force\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Investigations": {
+   "file": "docstudio/music/Investigations.mp3",
+   "moods": [
+    "curious",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -25.0,
+    "dyn": 32.0,
+    "bright": 776,
+    "mode": "major"
+   },
+   "sec": 94,
+   "credit": "\"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Long Note Four": {
+   "file": "docstudio/music/Long Note Four.mp3",
+   "moods": [
+    "eerie",
+    "calm",
+    "reflective",
+    "dark"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -29.7,
+    "dyn": 4.1,
+    "bright": 675,
+    "mode": "minor"
+   },
+   "sec": 605,
+   "credit": "\"Long Note Four\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Night Vigil": {
+   "file": "docstudio/music/Night Vigil.mp3",
+   "moods": [
+    "tense",
+    "suspense",
+    "dark"
+   ],
+   "features": {
+    "tempo": 152,
+    "energy": -22.7,
+    "dyn": 7.2,
+    "bright": 1000,
+    "mode": "minor"
+   },
+   "sec": 288,
+   "credit": "\"Night Vigil\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Oppressive Gloom": {
+   "file": "docstudio/music/Oppressive Gloom.mp3",
+   "moods": [
+    "dark",
+    "sad",
+    "eerie"
+   ],
+   "features": {
+    "tempo": 59,
+    "energy": -22.5,
+    "dyn": 2.7,
+    "bright": 712,
+    "mode": "major"
+   },
+   "sec": 199,
+   "credit": "\"Oppressive Gloom\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Ossuary 6 - Air": {
+   "file": "docstudio/music/Ossuary 6 - Air.mp3",
+   "moods": [
+    "eerie",
+    "dark",
+    "reflective"
+   ],
+   "features": {
+    "tempo": 108,
+    "energy": -32.3,
+    "dyn": 5.6,
+    "bright": 967,
+    "mode": "minor"
+   },
+   "sec": 250,
+   "credit": "\"Ossuary 6 - Air\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "The Descent": {
+   "file": "docstudio/music/The Descent.mp3",
+   "moods": [
+    "tense",
+    "dark",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 103,
+    "energy": -19.4,
+    "dyn": 2.6,
+    "bright": 959,
+    "mode": "minor"
+   },
+   "sec": 192,
+   "credit": "\"The Descent\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Unseen Horrors": {
+   "file": "docstudio/music/Unseen Horrors.mp3",
+   "moods": [
+    "eerie",
+    "dark",
+    "tense"
+   ],
+   "features": {
+    "tempo": 136,
+    "energy": -32.8,
+    "dyn": 1.7,
+    "bright": 1274,
+    "mode": "major"
+   },
+   "sec": 251,
+   "credit": "\"Unseen Horrors\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Volatile Reaction": {
+   "file": "docstudio/music/Volatile Reaction.mp3",
+   "moods": [
+    "action",
+    "urgent",
+    "tense"
+   ],
+   "features": {
+    "tempo": 152,
+    "energy": -10.2,
+    "dyn": 2.3,
+    "bright": 1153,
+    "mode": "minor"
+   },
+   "sec": 165,
+   "credit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "bgm-decisions": {
+   "file": "studio/assets/audio/audio/music/bgm-decisions.mp3",
+   "moods": [
+    "reflective",
+    "calm",
+    "curious"
+   ],
+   "credit": "Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "note": "legacy 7% Club bed; not measured"
+  },
+  "bgm-investigations": {
+   "file": "studio/assets/audio/audio/music/bgm-investigations.mp3",
+   "moods": [
+    "curious",
+    "suspense"
+   ],
+   "credit": "Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "note": "legacy 7% Club bed; not measured"
+  }
+ }
+}

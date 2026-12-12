@@ -121,7 +121,11 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
    (Shorts burn captions at y≈1580, so keep content above y≈1480).
 6. **Render and mix:**
    - `node scene.mjs`, which writes `picture.mp4`.
-   - Then `python studio/mix.py studio/work/<slug> --lead <LEAD>` (for long-form also pass `--chapters i,j,k`).
+   - Then `python studio/mix.py studio/work/<slug> --lead <LEAD> --score score.json` (for long-form also pass `--chapters i,j,k`).
+     `score.json` scores the story scene by scene: which line starts each story section, its mood and a track from
+     `audio/moods.json` that fits it; the turns get a hit. Never one generic bed under the whole video (owner, 12 Dec 2026:
+     "background sound should match with the scripts and storyline").
+   - Sound check, before anything is queued: `python tools/sound_check.py studio/work/<slug>/sound.json` must print OK.
    - Check the loudness is about −14 LUFS: `ffmpeg -i final.mp4 -af ebur128 -f null -`.
 7. **Long-form extras:**
    - A 1280×720 `thumbnail.png`: big 2–4 word text, one emotion figure. See `thumb.mjs` in the long-form examples.

@@ -29,6 +29,12 @@ When the plan runs out, add the next cases in the same 3-day rhythm.
 4. **Facts checked today** against primary or reputable sources (FBI, court records, museum/agency pages, major
    newspapers). No guesswork presented as fact; say "believed", "the FBI thinks" where it is a theory.
    No gore, no real victims' photos used for shock.
+   **Sound check before anything is queued (owner, 12 Dec 2026: "background sound should match with the scripts and
+   storyline").** Give every chapter (and the intro) its `music` and `mood` (one of the moods in `tools/sound_check.py`);
+   `mix_episode.py` writes `<mix>.sound.json`, then `python tools/sound_check.py <mix>.sound.json` must print OK.
+   It checks that each track is tagged and measures for its mood (`audio/moods.json`, features from librosa), that the
+   music changes when the mood turns, that no track runs over 30% of an episode, that turns get a sound cue, that the
+   music sits 12 dB+ under the voice and that loudness is -14 LUFS.
 5. **Every video waits for approval** (`"approved": false`). Never set approved yourself.
 6. Never queue a broken video: check stills, voice QA and loudness first. If blocked, report and stop.
 
@@ -55,6 +61,12 @@ When the plan runs out, add the next cases in the same 3-day rhythm.
    Never use TV news footage, press-agency photos, stills from films or documentaries, or any image you can't show a free
    licence for. No photos of victims' bodies or injuries. Label each shot with what it is and its year.
    For film clips, pull the few frames you need with ffmpeg and show them as stills.
+
+9. **Real maps, never dots on a dark background (owner, 12 Dec 2026).** Whenever the script names a place or a route,
+   show a real map (`realmap` scene, OpenStreetMap, credit "© OpenStreetMap contributors" in the description) or a real
+   photo of the place. Make the map in `lab/want.json` (`maps`: id, center, zoom, pins) on the look-lab branch, copy
+   `lab/out/maps/<id>.png/.json` to `fast/assets/maps/`, then `A("realmap", map=..., pins={...}, route=[...])`.
+   `repeat_check.py` fails any other "...map" scene.
 
 ## Setup
 ```bash

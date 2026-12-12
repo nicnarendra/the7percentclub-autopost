@@ -10,7 +10,7 @@ ep = json.load(open(src)); SR = 24000; SPD = ep.get("speed", 1.0 if SHORT else 0
 out, t, tl = [np.zeros(int(SR * LEAD), np.float32)], LEAD, []
 for i, b in enumerate(ep["beats"]):
     if "chapter" in b:
-        tl.append({"i": i, "chapter": b["chapter"], "title": b["title"], "start": t, "end": t + CH, "music": b.get("music")})
+        tl.append({"i": i, "chapter": b["chapter"], "title": b["title"], "start": t, "end": t + CH, "music": b.get("music"), "mood": b.get("mood", "")})
         out.append(np.zeros(int(SR * CH), np.float32)); t += CH; continue
     segs, sents, tt = [], [], 0.0
     for s in re.split(r"(?<=[.?!:])\s+", b["say"]):
@@ -28,7 +28,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{prefix}_raw.wav", "-af",
                 "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,aecho=0.8:0.85:28:0.12",
                 "-ar", "24000", f"{prefix}_narr.wav"], check=True)
 tm = {"total": t, "beats": tl}
-for key in ("head", "score", "fx"):
+for key in ("head", "score", "fx", "intro_music", "intro_mood", "drone_chapters"):
     if key in ep: tm[key] = ep[key]
 json.dump(tm, open(f"{prefix}_timings.json", "w"), indent=1)
 print("total %.1f s = %.1f min" % (t, t / 60))

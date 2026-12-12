@@ -1,4 +1,7 @@
 # usage: python mix_episode.py <timings.json> <narr.wav> <out.wav>  (chapter beats carry "music"; first entry = tm['intro_music'])
+# Score scene by scene (owner's rule, 12 Dec 2026): every chapter carries "music" and "mood"; any beat can start a new cue with
+# music=..., mood=... where the story turns. tm['intro_mood'] scores the cold open. Writes <out>.sound.json for
+# python tools/sound_check.py (moods in audio/moods.json); a failure there means re-score, don't render.
 import json, os, sys, subprocess, numpy as np, soundfile as sf
 HERE=os.path.dirname(os.path.abspath(__file__)); MUSIC=os.path.join(HERE,'..','music'); SFXD=os.path.join(HERE,'..','public','sfx')+'/'
 SR=48000
@@ -15,9 +18,9 @@ from scipy.ndimage import maximum_filter1d, uniform_filter1d
 env=uniform_filter1d(maximum_filter1d(env[::480],60),40); env=np.repeat(env,480)[:N]
 gain=(1-0.55*env).astype(np.float32)
 # music sections
-secs=[(0.0,tm.get('intro_music','Gathering Darkness'))]+[(b['start'],b['music']) for b in B if b.get('chapter')]
+secs=[(0.0,tm.get('intro_music','Gathering Darkness'),tm.get('intro_mood','suspense'),'cold open')]+[(b['start'],b['music'],b.get('mood',''),b.get('title') or b.get('story') or (b.get('say') or '')[:60]) for b in B if b.get('music')]
 bed=np.zeros((N,2),np.float32); F=int(1.5*SR)
-for j,(s,name) in enumerate(secs):
+for j,(s,name,_m,_st) in enumerate(secs):
     e=secs[j+1][0]+1.5 if j+1<len(secs) else TOT
     a=int(s*SR); L=int(e*SR)-a; m=load(f'{MUSIC}/{name}.mp3')
     m=np.tile(m,(L//len(m)+1,1))[:L]; ramp=np.ones(L,np.float32); ramp[:F]=np.linspace(0,1,F); FO=int(4*SR) if j+1<len(secs) else F; ramp[-FO:]=np.minimum(ramp[-FO:],np.linspace(1,0,FO))
@@ -74,6 +77,17 @@ for j,b in enumerate(B):
         fx[a:a+L]+=x*r[:,None]*0.06
 mix=voice+bed+fx
 OUT=sys.argv[3]
+spk=env>0.25; db=lambda y: float(20*np.log10(np.sqrt(np.mean(y**2))+1e-9))
+turns=sorted({round(t,2) for t in drops}|{round(b['start'],2) for b in B if b.get('sfx') in ('boom','thud')})
+cues=[{'t':round(t,2),'sfx':'tick','why':'transition'} for t,_ in ticks]+[{'t':round(t,2),'sfx':'thud','why':'hit'} for t in hits if t]
+cues+=[{'t':round(t,2),'sfx':'drop','why':'turn'} for t in drops]+[{'t':round(b['start']+0.05,2),'sfx':b['sfx'],'why':'hit'} for b in B if b.get('sfx')]
+cues+=[{'t':round(b['start'],2),'sfx':'whoosh','why':'transition'} for b in B if b.get('chapter')]
+SND={'kind':'episode','duration':round(tm['total'],2),'sections':[{'start':round(a,2),'end':round(secs[j+1][0] if j+1<len(secs) else tm['total'],2),'story':st,'mood':m,'music':n} for j,(a,n,m,st) in enumerate(secs)],
+     'cues':cues,'turns':turns,'speech':{'voice_db':round(db(voice[:,0][spk]),1),'music_db':round(db(bed[:,0][spk]),1)}}
 sf.write(OUT+'.raw.wav',mix,SR,subtype='FLOAT')
 subprocess.run(['ffmpeg','-v','error','-y','-i',OUT+'.raw.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar','48000','-c:a','pcm_s16le',OUT],check=True)
+import re
+ln=subprocess.run(['ffmpeg','-nostats','-i',OUT,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
+SND['loudness']={'I':float(re.findall(r'I:\s+(-?[\d.]+) LUFS',ln)[-1]),'TP':float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',ln)[-1])}
+json.dump(SND,open(OUT+'.sound.json','w'),indent=1); print('sound sheet',OUT+'.sound.json')
 print('ok',TOT)

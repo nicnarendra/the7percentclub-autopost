@@ -1,0 +1,23 @@
+{
+ "id": "lh_queens",
+ "zoom": 12,
+ "center": [
+  40.68,
+  -73.84
+ ],
+ "pins_px": {
+  "jfk": [
+   1140.3,
+   688.6
+  ],
+  "lounge": [
+   1018.3,
+   540.0
+  ],
+  "howardbeach": [
+   951.3,
+   627.9
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

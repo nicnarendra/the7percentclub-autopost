@@ -1,0 +1,19 @@
+{
+ "id": "lh_canarsie",
+ "zoom": 12,
+ "center": [
+  40.65,
+  -73.845
+ ],
+ "pins_px": {
+  "jfk": [
+   1154.9,
+   573.4
+  ],
+  "canarsie": [
+   782.3,
+   577.6
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

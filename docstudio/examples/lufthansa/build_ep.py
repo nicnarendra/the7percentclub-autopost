@@ -8,12 +8,14 @@ def b(say, v, cap=None, **k):
     x = {"say": say, "v": v}
     if cap: x["cap"] = cap
     x.update(k); B.append(x)
-def ch(n, title, music): B.append({"chapter": n, "title": title, "music": music})
+def ch(n, title, music, mood): B.append({"chapter": n, "title": title, "music": music, "mood": mood})
 DIM = lambda t, **k: A(t, dim=1, **k)
+P = lambda img, label, **k: A("photo", img=img, label=label, **k)  # real archive photo (photos.json, credited)
+AR = lambda img, tag, **k: A("archive", img=img, tag=tag, **k)
 
 # ---------------- COLD OPEN ----------------
 b("Three o'clock in the morning. December eleventh, nineteen seventy-eight. John F. Kennedy Airport, New York.",
-  [A("l_airport", caption="JFK AIRPORT · 3:00 AM"), A("clock", time="3:00 AM", label="MONDAY, DECEMBER 11, 1978")],
+  [P("LH01", "NEW YORK · 1970s"), A("l_airport", caption="JFK AIRPORT · 3:00 AM"), A("clock", time="3:00 AM", label="MONDAY, DECEMBER 11, 1978")],
   cap="3:00 a.m. December 11, 1978. John F. Kennedy Airport, New York.", amb="wind")
 b("A black van rolls up to the Lufthansa cargo terminal. Inside are six men in ski masks.",
   [A("l_van", caption="BUILDING 261 · LUFTHANSA CARGO"), A("l_van", stop=True, crew=True, caption="SIX MEN IN SKI MASKS")])
@@ -34,13 +36,13 @@ b("This is the story of the Lufthansa heist, and why almost everyone involved in
   A("big", text="THE LUFTHANSA", text2="HEIST", sub="JFK AIRPORT · 1978", bg=A("l_vault", open=1, glow=True)), pause=0.8)
 
 # ---------------- CH1 ----------------
-ch(1, "The Tip", "Dark Walk")
+ch(1, "The Tip", "Dark Walk", "suspense")
 b("In the nineteen seventies, Kennedy Airport was one of the busiest airports in the world.",
-  [A("l_airport", plane=True, caption="JFK · 1970s")], cap="In the 1970s, Kennedy Airport was one of the busiest airports in the world.")
+  [P("LH02", "JFK AIRPORT · JULY 1970"), P("LH03", "QUEENS, NEW YORK · 1973")], cap="In the 1970s, Kennedy Airport was one of the busiest airports in the world.")
 b("Cargo of every kind came through it. And sometimes, shipments of American cash.",
-  [A("l_cargo", caption="CARGO OF EVERY KIND"), A("l_cargo", cash=True, caption="AND SOMETIMES, CASH")])
+  [P("LH05", "A 747 AT JFK · 1973"), A("l_cargo", cash=True, caption="AND SOMETIMES, CASH")])
 b("For organised crime in New York, the airport was a gold mine. Trucks were hijacked. Cargo went missing.",
-  [A("l_map", route="jfk", caption="NEW YORK'S AIRPORT"), A("l_truck", caption="TRUCKS HIJACKED"), A("l_cargo", missing=True, caption="CARGO WENT MISSING")])
+  [A("realmap", map="lh_jfk", pins={"jfk": "JFK AIRPORT", "cargo": "CARGO AREA"}, caption="NEW YORK'S AIRPORT"), P("LH04", "NEW YORK · 1973"), A("l_truck", caption="TRUCKS HIJACKED"), A("l_cargo", missing=True, caption="CARGO WENT MISSING")])
 b("One of the men who worked in the Lufthansa cargo terminal was Louis Werner.",
   A("l_cargo", who="LOUIS WERNER", caption="LOUIS WERNER · LUFTHANSA CARGO"))
 b("Werner was a cargo supervisor. He was also a gambler, and he was losing.",
@@ -54,13 +56,13 @@ b("He knew exactly when the cash shipments came in, where they were kept, and ho
 b("The idea did not start with him alone. Investigators said a co-worker, Peter Gruenwald, had worked on the plan too.",
   [A("l_chain", n=2, names=["PETER GRUENWALD", "LOUIS WERNER"], caption="TWO CARGO WORKERS")])
 b("Two years earlier, the pair had already stolen about twenty-two thousand dollars in foreign currency from Lufthansa, and got away with it.",
-  A("l_cargo", cash=True, caption="1976 · ABOUT $22,000 IN FOREIGN CURRENCY"), cap="Two years earlier, the pair had already stolen about $22,000 in foreign currency from Lufthansa, and got away with it.")
+  [P("LH06", "A LUFTHANSA 747 · 1970"), A("l_cargo", cash=True, caption="1976 · ABOUT $22,000 IN FOREIGN CURRENCY")], cap="Two years earlier, the pair had already stolen about $22,000 in foreign currency from Lufthansa, and got away with it.")
 b("Krugman passed the tip to a gangster he knew, named Henry Hill.",
   [A("l_chain", n=3, names=["WERNER", "KRUGMAN", "HENRY HILL"], caption="THE TIP TRAVELS")])
 b("And Hill took it to the man he worked for. James Burke.",
   [A("l_chain", n=4, names=["WERNER", "KRUGMAN", "HILL", "JAMES BURKE"], hi=3, caption="THE MAN AT THE TOP")])
 b("They called him Jimmy the Gent. He was an associate of the Lucchese crime family, and he ran his crew out of a bar in Ozone Park, Queens, called Robert's Lounge.",
-  [A("l_bar", caption="JIMMY 'THE GENT' BURKE"), A("l_bar", sign=True, caption="ROBERT'S LOUNGE · OZONE PARK, QUEENS")])
+  [A("l_bar", caption="JIMMY 'THE GENT' BURKE"), A("realmap", map="lh_queens", pins={"lounge": "ROBERT'S LOUNGE", "jfk": "JFK"}, caption="ROBERT'S LOUNGE · OZONE PARK, QUEENS")])
 b("Burke liked the job. He picked a crew, and planned it around one simple estimate.",
   [A("l_bar", table=True, caption="HE PICKED A CREW")])
 b("They expected to find about two million dollars.",
@@ -73,7 +75,7 @@ b("Nobody planned for what would happen if there was far more.",
   A("l_vault", open=1, glow=True, caption="WHAT IF THERE WAS MORE?"), pause=0.8)
 
 # ---------------- CH2 ----------------
-ch(2, "Sixty-Four Minutes", "Intended Force")
+ch(2, "Sixty-Four Minutes", "Intended Force", "action")
 b("On the night of the robbery, the cash was sitting in the vault.",
   [A("l_airport", plane=True, land=True, caption="MONDAY, DECEMBER 11 · BEFORE DAWN")])
 b("Just after three a.m., the black Ford van pulled up to Building two sixty-one.",
@@ -133,9 +135,9 @@ b("It was the perfect crime. Except for one loose end.",
   A("l_van", parked=True, caption="ONE LOOSE END"), pause=0.8)
 
 # ---------------- CH3 ----------------
-ch(3, "The Van", "Night Vigil")
+ch(3, "The Van", "Night Vigil", "tense")
 b("The crew drove to an auto repair shop in Canarsie, Brooklyn. Burke was waiting.",
-  [A("l_map", route="canarsie", caption="JFK → CANARSIE, BROOKLYN"), A("l_garage", caption="AN AUTO REPAIR SHOP")])
+  [A("realmap", map="lh_canarsie", route=["jfk", "canarsie"], pins={"jfk": "JFK", "canarsie": "CANARSIE, BROOKLYN"}, caption="JFK → CANARSIE, BROOKLYN"), A("l_garage", caption="AN AUTO REPAIR SHOP")])
 b("The cartons went into the trunks of two cars, and the cars drove off.",
   A("l_garage", load=True, caption="INTO TWO CARS"))
 b("That left the van. It had been used in the robbery, and it could tie them all to it.",
@@ -143,7 +145,7 @@ b("That left the van. It had been used in the robbery, and it could tie them all
 b("The job of getting rid of it went to Parnell Edwards, known as Stacks. A small-time crook who ran errands for Burke's crew.",
   [A("l_bar", one="STACKS EDWARDS", caption="PARNELL 'STACKS' EDWARDS")])
 b("He was told to drive it to a junkyard in New Jersey, where it would be crushed.",
-  [A("l_map", route="nj", caption="TO A JUNKYARD IN NEW JERSEY"), A("l_crusher", caption="TO BE CRUSHED")])
+  [A("realmap", map="lh_nj", route=["canarsie", "nj"], pins={"canarsie": "CANARSIE", "nj": "NEW JERSEY"}, caption="TO A JUNKYARD IN NEW JERSEY"), A("l_crusher", caption="TO BE CRUSHED")])
 b("He never did.",
   A("big", text="HE NEVER DID", bg=A("l_crusher", idle=True)), sfx="thud", pause=0.6)
 b("Instead, Edwards drove to his girlfriend's place, and left the van parked in front of a fire hydrant.",
@@ -153,7 +155,7 @@ b("Two days after the robbery, police found it.",
 b("The plates were stolen. But inside, they found fingerprints. Edwards' fingerprints.",
   [A("l_hydrant", police=True, plates=True, caption="STOLEN PLATES"), A("l_prints", caption="FINGERPRINTS")])
 b("Within days, the FBI had a very good idea who was behind the robbery.",
-  [A("l_fbi", caption="THE FBI"), A("l_board", n=8, marks=0, caption="BURKE'S CREW", dt=2.8)])
+  [AR("LH07", "FBI SPECIAL AGENT BADGE"), A("l_board", n=8, marks=0, caption="BURKE'S CREW", dt=2.8)])
 b("Agents watched the crew, and listened in on their conversations.",
   [A("l_fbi", listen=True, caption="SURVEILLANCE"), A("l_bar", bug=True, caption="LISTENING IN")])
 b("Knowing who did it was one thing. Proving it was another. They needed someone to talk.",
@@ -169,7 +171,7 @@ b("He was the first.",
   A("big", text="THE FIRST", bg=A("l_board", n=8, marks=1)), pause=1.0)
 
 # ---------------- CH4 ----------------
-ch(4, "Loose Ends", "Oppressive Gloom")
+ch(4, "Loose Ends", "Oppressive Gloom", "dark")
 b("According to Henry Hill, Burke had warned his crew. Don't spend the money. Don't draw attention. Wait.",
   [A("l_bar", table=True, caption="THE WARNING"), A("list", title="BURKE'S RULES", items=["DON'T SPEND IT", "DON'T DRAW ATTENTION", "WAIT"], bg=A("l_bar"), at=1)])
 b("Not everyone listened. Louis Cafora, one of the robbers, is said to have bought his wife a brand new pink Cadillac.",
@@ -218,7 +220,7 @@ b("Only a handful of people could still connect Jimmy Burke to the Lufthansa hei
   A("l_board", n=8, marks=8, hill=True, caption="ONE WAS STILL ALIVE"), pause=0.8)
 
 # ---------------- CH5 ----------------
-ch(5, "The Witness", "The Descent")
+ch(5, "The Witness", "The Descent", "tense")
 b("In April nineteen eighty, Henry Hill was arrested on drug charges.",
   [A("l_arrest", caption="APRIL 1980 · NARCOTICS ARREST")], cap="In April 1980, Henry Hill was arrested on drug charges.")
 b("He was facing a long prison sentence. And he had heard enough on the street to believe Burke might have him killed.",
@@ -226,7 +228,7 @@ b("He was facing a long prison sentence. And he had heard enough on the street t
 b("So Henry Hill did the one thing men in his world swore they would never do.",
   A("big", text="HE TALKED", bg=A("l_arrest", dim=1)), sfx="thud")
 b("He became a government witness, and he and his family entered the Witness Protection Program.",
-  [A("l_fbi", hill=True, caption="A GOVERNMENT WITNESS"), A("l_witsec", caption="WITNESS PROTECTION", at=1)])
+  [A("l_fbi", hill=True, caption="A GOVERNMENT WITNESS"), P("LH08", "U.S. MARSHALS GUARD A PROTECTED WITNESS · 1994", at=1)])
 b("His testimony helped send Burke to prison. First, for fixing college basketball games, in a point-shaving scheme at Boston College.",
   [A("l_court", stamp="GUILTY", caption="JAMES BURKE"), A("l_hoops", caption="BOSTON COLLEGE POINT-SHAVING")])
 b("Then, in nineteen eighty-five, for the murder of Richard Eaton.",
@@ -249,21 +251,21 @@ b("For millions of people, that was the end of the story. It wasn't.",
   A("l_cinema", lightsup=True, caption="THE END?"), pause=0.8)
 
 # ---------------- CH6 ----------------
-ch(6, "The Last Man", "Lightless Dawn")
+ch(6, "The Last Man", "Lightless Dawn", "reflective")
 b("On January twenty-third, twenty fourteen, the FBI arrested a seventy-eight-year-old man in New York. Vincent Asaro.",
-  [A("calendar", **{"from": 1978, "to": 2014}, caption="JANUARY 23, 2014", head="36 YEARS"), A("l_raid", caption="VINCENT ASARO · AGE 78")],
+  [A("calendar", **{"from": 1978, "to": 2014}, caption="JANUARY 23, 2014", head="36 YEARS"), AR("LH09", "FEDERAL BUREAU OF INVESTIGATION"), A("l_raid", caption="VINCENT ASARO · AGE 78")],
   cap="On January 23, 2014, the FBI arrested a 78-year-old man in New York. Vincent Asaro.")
 b("Prosecutors said he was a captain in the Bonanno crime family, and that he had taken part in the Lufthansa robbery.",
   [A("letter", lines=["Bonanno family captain", "charged with participation", "in the 1978 robbery at", "the Lufthansa Terminal"], tag="PARAPHRASE · U.S. ATTORNEY, EASTERN DISTRICT OF N.Y. · 2014")])
 b("The key witness was Asaro's own cousin, Gaspare Valenti. He said he had been on the crew that night.",
   [A("l_court", witness=True, caption="GASPARE VALENTI · ASARO'S COUSIN")])
 b("In court, he described the moment the crew saw the money. We thought there was going to be two million dollars in cash, he said. And there was six million.",
-  [A("l_court", witness=True, caption="VALENTI'S TESTIMONY"), A("letter", lines=["\"We thought there was going", "to be $2 million in cash,", "and there was $6 million.\""], tag="GASPARE VALENTI · TRIAL TESTIMONY, AS REPORTED BY AP/CBS", at=1)],
+  [P("LH10", "FEDERAL COURT · BROOKLYN"), A("letter", lines=["\"We thought there was going", "to be $2 million in cash,", "and there was $6 million.\""], tag="GASPARE VALENTI · TRIAL TESTIMONY, AS REPORTED BY AP/CBS", at=1)],
   cap="In court, he described the moment the crew saw the money. \"We thought there was going to be $2 million in cash,\" he said. \"And there was $6 million.\"")
 b("The defence called the government's witnesses liars, who would say anything to save themselves.",
   A("l_court", defence=True, caption="'ACCOMPLISHED LIARS' · THE DEFENCE"))
 b("On November twelfth, twenty fifteen, the jury gave its verdict. Not guilty.",
-  [A("calendar", **{"from": 2015, "to": 2015}, caption="NOVEMBER 12, 2015", head="NOV 12"), A("l_court", stamp="NOT GUILTY", caption="VINCENT ASARO")],
+  [A("calendar", **{"from": 2015, "to": 2015}, caption="NOVEMBER 12, 2015", head="NOV 12"), P("LH11", "FEDERAL COURT · BROOKLYN"), A("l_court", stamp="NOT GUILTY", caption="VINCENT ASARO")],
   cap="On November 12, 2015, the jury gave its verdict. Not guilty.", sfx="boom", pause=0.8)
 b("Vincent Asaro, by then eighty years old, walked out of court a free man.",
   A("l_court", defence=True, caption="FREE AT 80"))
@@ -282,11 +284,11 @@ b("Burke took the answer with him when he died. So did most of the men who carri
   [A("l_prison", old=True, caption="1996"), A("l_cartons", n=72, carry=True, ghost=True, caption="BUILDING 261")],
   cap="Burke took the answer with him when he died. So did most of the men who carried those cartons out of Building 261.")
 b("They pulled off the biggest cash robbery America had ever seen. And for most of them, it was the last job they ever did.",
-  [A("l_van", leave=True, caption="THE BIGGEST CASH ROBBERY OF ITS TIME"), A("l_airport", caption="THE LAST JOB", at=1)], pause=0.8)
+  [A("l_van", leave=True, caption="THE BIGGEST CASH ROBBERY OF ITS TIME"), P("LH12", "JFK AIRPORT FROM ABOVE · 1994", at=1)], pause=0.8)
 b("So where do you think the Lufthansa money went? Tell us in the comments. And for more cases like this, subscribe to The Fileroom.",
   A("end"))
 
-ep = {"voice": "am_michael", "beats": B, "intro_music": "Gathering Darkness", "drone_chapters": [3, 4]}
+ep = {"voice": "am_michael", "beats": B, "intro_music": "Gathering Darkness", "intro_mood": "suspense", "drone_chapters": [3, 4]}
 os.makedirs('/tmp/fr/lufthansa-heist', exist_ok=True)
 json.dump(ep, open('/tmp/fr/lufthansa-heist/episode.json', 'w'), indent=1)
 words = sum(len(x['say'].split()) for x in B if 'say' in x)

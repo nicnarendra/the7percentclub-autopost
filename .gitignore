@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 *.download.mp4
 *.download.part
+
+# free music library (fetched by tools/get_music.py, ~300 MB)
+audio/music/

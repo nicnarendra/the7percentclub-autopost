@@ -9,6 +9,8 @@ Checks (owner's ask, 12 Dec 2026: no two recent episodes should look or move ali
      and no scene copied word for word from an earlier case's file.
   4. A true case has real archive material: at least 12 photo/evidence/archive shots, each listed in photos.json
      with a licence that tools/fetch_photos.py accepts.
+  5. Places are shown for real (owner's rule, 12 Dec 2026): no dark dot maps ('map', '<x>_map', 'baymap' ...). Every place,
+     location or route uses realmap (a real OpenStreetMap map from fast/assets/maps) or a real photo of the place.
 --record DATE appends the episode to looks.json once all checks pass."""
 import json, re, sys, os, hashlib, collections
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -48,6 +50,11 @@ for e in eps:
     if e["case"] != case and os.path.exists(f): older |= {h(b) for k, b in scenes(open(f).read()).items() if k.startswith(e["prefix"])}
 copied = sorted(k for k, b in mine.items() if h(b) in older)
 if copied: fails.append("scenes copied word for word from an earlier case: " + ", ".join(copied))
+# 5. real maps only
+dots = sorted(t for t in used if t != "realmap" and t.endswith("map"))
+if dots: fails.append("drawn dot maps used (" + ", ".join(dots) + "); show places with realmap (real map) or a real photo")
+for mid in re.findall(r'A\("realmap"[^)]*map="(\w+)"', txt) + re.findall(r'"t":\s*"realmap"[^}]*"map":\s*"(\w+)"', txt):
+    if not os.path.exists(f"{R}/fast/assets/maps/{mid}.png"): fails.append(f"real map '{mid}' isn't in fast/assets/maps (fetch it with lab/fetch_lab.py)")
 # 4. archive
 arch = used["photo"] + used["evidence"] + used["archive"]
 pj = os.path.join(os.path.dirname(script), "photos.json")
