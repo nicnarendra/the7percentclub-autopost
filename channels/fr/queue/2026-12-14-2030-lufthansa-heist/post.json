@@ -47,5 +47,10 @@
         "playlist": "heists"
       }
     }
-  }
+  },
+  "unschedule": true,
+  "replaced_by": "2026-12-14-2030-lufthansa-heist-v2",
+  "notes": [
+    "2026-12-13: replaced by the revised episode (v2); kept private, not deleted."
+  ]
 }
