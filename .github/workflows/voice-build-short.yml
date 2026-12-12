@@ -1,0 +1,29 @@
+name: Build a 7% Club Short from Abhay takes (lab only, not posted)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/build/*.go"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: cd studio && npm ci --silent || npm install --silent
+      - name: Build every requested Short
+        run: |
+          for g in voice-lab/build/*.go; do read day ex slug < "$g"; echo "== $day $ex $slug"; python voice-lab/build/build.py "$day" "$ex" "$slug" || echo "FAILED $slug"; done
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/build; git diff --cached --quiet && exit 0
+          git commit -m "Built 7% Club Short(s) from Abhay takes (lab only)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
