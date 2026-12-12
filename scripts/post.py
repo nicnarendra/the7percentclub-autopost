@@ -494,7 +494,7 @@ def main():
             if SCHEDULE_AHEAD and in_ahead_window(due - now) and len(ahead_todo(rem, res)) == len(rem): continue
             if now < due <= now + dt.timedelta(minutes=wait_min): soon.append(due)
         if soon:
-            target = min(soon); secs = (target - now).total_seconds() - 5
+            target = min(soon); secs = (target - now).total_seconds() + 5  # wake just after the slot; waking early skipped the post (12 Dec)
             log(f"Early start: waiting {secs/60:.1f} min to post at {target.isoformat()}")
             time.sleep(max(0, secs)); now = dt.datetime.now(IST)
     for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
