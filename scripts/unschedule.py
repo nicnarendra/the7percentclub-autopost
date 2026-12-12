@@ -18,6 +18,13 @@ if yt.get("id"):
     print("youtube update:", r.status_code, r.text[:300] if r.status_code >= 300 else "")
     st = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status", "id": yt["id"]}, headers=H, timeout=30).json()["items"][0]["status"]
     print("youtube after:", {k: st.get(k) for k in ("privacyStatus", "publishAt")})
+    def put(status):
+        b = {"id": yt["id"], "status": {**body["status"], **status}}
+        r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"}, headers=H, json=b, timeout=30)
+        s2 = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status", "id": yt["id"]}, headers=H, timeout=30).json()["items"][0]["status"]
+        print("youtube", status, "->", r.status_code, r.text[:200] if r.status_code >= 300 else "", {k: s2.get(k) for k in ("privacyStatus", "publishAt")}); return s2
+    if st.get("publishAt"): st = put({"publishAt": None})
+    if st.get("publishAt"): put({"privacyStatus": "unlisted"}); st = put({"privacyStatus": "private"})
     if st.get("privacyStatus") == "private" and not st.get("publishAt"):
         yt["unscheduled"] = now; yt.pop("scheduled_for", None); yt["privacy"] = "private"
     else: ok = False
