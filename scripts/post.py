@@ -524,6 +524,11 @@ def main():
             if not todo:
                 continue
             item["_schedule_at"] = due.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        # Owner's rule (13 Dec 2026): the Abhay voice is only for The 7% Club and Hindi voiceovers.
+        if "abhay" in str(item.get("voice", "")).lower() and CH_KEY != "in" and item.get("language") != "hi":
+            failures += 1
+            log(f"== {d.name}: BLOCKED, Abhay voice is only for The 7% Club / Hindi videos; re-voice before posting")
+            continue
         if item.get("hold") or (CFG_APPROVAL and not item.get("approved")):
             log(f"== {d.name}: waiting for owner approval, skipped")
             continue
