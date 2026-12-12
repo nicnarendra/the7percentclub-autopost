@@ -47,7 +47,7 @@
       "scheduled_for": "2026-12-14T19:00:00+05:30",
       "posted_at": "2026-12-13T01:25:34.228874+05:30",
       "seo": {
-        "metadata": false,
+        "metadata": true,
         "captions": true,
         "playlist": "tax"
       }
