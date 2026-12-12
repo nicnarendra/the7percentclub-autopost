@@ -1,0 +1,6 @@
+jane_norm line 0 done 111s
+jane_norm line 1 done 166s
+jane_norm line 2 done 259s
+jane_norm line 3 done 342s
+jane_norm line 4 done 435s
+jane_norm line 5 done 491s
