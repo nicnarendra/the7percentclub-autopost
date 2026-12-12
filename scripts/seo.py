@@ -92,6 +92,7 @@ def fix_videos(tok, playlists):
         vid = yt.get("id")
         lang = item.get("language") or CFG.get("videoLanguage", "en")
         if not vid: continue
+        if item.get("unschedule") or yt.get("unscheduled"): continue  # replaced upload, kept private
         meta = item["youtube"]; done = yt.setdefault("seo", {})
         try:
             if not done.get("metadata"):
