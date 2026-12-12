@@ -1,0 +1,42 @@
+{
+  "day": 20,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-14T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
+    "description": "₹15 lakh salary pe 30% yaani ₹4.5 lakh tax? Nahi. New regime (FY 2026-27) mein asli hisaab kareeb ₹97,500 aata hai, yaani mahine ke kareeb ₹8,125.\n\nHisaab:\n• ₹15,00,000 − ₹75,000 standard deduction = ₹14,25,000\n• ₹0-4 lakh: 0%\n• ₹4-8 lakh: 5% = ₹20,000\n• ₹8-12 lakh: 10% = ₹40,000\n• ₹12-14.25 lakh: 15% = ₹33,750\n• Total ₹93,750 + 4% cess ₹3,750 = ₹97,500\n• 87A rebate sirf ₹12 lakh taxable income tak; 30% slab sirf ₹24 lakh ke upar wale hisse par\n\nMaan ke chala: poori ₹15 lakh taxable salary, koi aur deduction nahi. Sources: Income Tax new regime slabs FY 2026-27 (Business Today, 1 Apr 2026; Bajaj Finserv FY 2026-27 slab table).\n\nAsli Hisaab series: roz ek paise ka sawaal, poora hisaab.\n\nAapki salary par kitna katta hai? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n#incometax #newtaxregime #salary #personalfinance #aslihisaab",
+    "tags": [
+      "income tax 15 lakh salary",
+      "new tax regime 2026-27",
+      "tax calculation",
+      "standard deduction 75000",
+      "asli hisaab",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "tax"
+  },
+  "caption": "₹15 lakh salary = ₹4.5 lakh tax? Nahi! 😮\n\nAsli hisaab: kareeb ₹97,500 (FY 2026-27, new regime)\n• ₹75,000 standard deduction\n• 0 / 5 / 10 / 15% ki seedhi\n• 4% cess\n\nYeh us dost ko bhejo jo 30% soch ke dara hua hai.\n\nAapki salary ₹12 lakh se kam ya zyada? A ya B, comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n#incometax #newtaxregime #salary #taxsaving #personalfinance #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 5 whole-script takes: maya_Abhay_2.wav)",
+  "question": "Aapki salary par kitna katta hai? Comment mein batao 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": true
+  },
+  "hold": true,
+  "hold_reason": "Built 12 Dec in the Abhay voice; waiting for the owner's yes before it can go out."
+}
