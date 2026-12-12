@@ -33,20 +33,28 @@
     "youtube": {
       "id": "bxWI4B5MJpU",
       "url": "https://youtube.com/shorts/bxWI4B5MJpU",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-12T19:00:00+05:30",
       "posted_at": "2026-12-11T21:05:12.310134+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "investing-india"
-      }
+        "playlist": "investing-india",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-12T19:53:01.980684+05:30"
     },
     "facebook": {
       "id": "29921498117463017",
       "url": "https://www.facebook.com/reel/29921498117463017",
       "scheduled_for": "2026-12-12T19:00:00+05:30",
-      "posted_at": "2026-12-11T21:02:57.987526+05:30"
+      "posted_at": "2026-12-11T21:02:57.987526+05:30",
+      "live_confirmed": "2026-12-12T19:53:02.382465+05:30"
+    },
+    "instagram": {
+      "id": "17962032393073307",
+      "url": "https://www.instagram.com/reel/Dg2gfdtIqir/",
+      "posted_at": "2026-12-12T19:53:01.672743+05:30"
     }
   }
 }

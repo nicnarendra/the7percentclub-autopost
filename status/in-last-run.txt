@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-11T15:35:09Z
+mode=post channel=in at 2026-12-12T14:22:08Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -9,12 +9,12 @@ Channel: The 7% Club (in)
 == 2026-12-02-1900-genz-cant-save: waiting for owner approval, skipped
 == 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
 == 2026-12-08-1900-jane-street: waiting for owner approval, skipped
-== 2026-12-12-1900-sme-ipo-8-employees: scheduling now on youtube; they publish it themselves at 2026-12-12T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/bxWI4B5MJpU
+== 2026-12-12-1900-sme-ipo-8-employees: due 2026-12-12T19:00:00+05:30, posting to instagram (LATE by 52 min)
+   instagram: OK https://www.instagram.com/reel/Dg2gfdtIqir/
 == 2026-12-13-1900-yes-bank-at1: waiting for owner approval, skipped
+== 2026-12-12-1900-sme-ipo-8-employees: live on time (YouTube scheduled publish worked)
+== 2026-12-12-1900-sme-ipo-8-employees: live on Facebook on time (scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-12-1900-sme-ipo-8-employees: title/description/tags updated
-2026-12-12-1900-sme-ipo-8-employees: English captions uploaded
-2026-12-12-1900-sme-ipo-8-employees: added to playlist 'Investing in India: SIP, Mutual Funds & Index Funds'
-Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 20, views 1198
-Analytics saved to status/analytics-in.json: 17 videos with data
+2026-12-12-1900-sme-ipo-8-employees: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 21, views 1214
+Analytics saved to status/analytics-in.json: 18 videos with data
