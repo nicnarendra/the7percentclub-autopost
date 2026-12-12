@@ -38,11 +38,11 @@ b("This is the story of the Lufthansa heist, and why almost everyone involved in
 # ---------------- CH1 ----------------
 ch(1, "The Tip", "Dark Walk", "suspense")
 b("In the nineteen seventies, Kennedy Airport was one of the busiest airports in the world.",
-  [P("LH02", "JFK AIRPORT · JULY 1970"), P("LH03", "QUEENS, NEW YORK · 1973")], cap="In the 1970s, Kennedy Airport was one of the busiest airports in the world.")
+  [P("LH02", "JFK AIRPORT · JULY 1970"), P("LH03", "QUEENS, NEW YORK · 1973", dt=2.8)], cap="In the 1970s, Kennedy Airport was one of the busiest airports in the world.")
 b("Cargo of every kind came through it. And sometimes, shipments of American cash.",
   [P("LH05", "A 747 AT JFK · 1973"), A("l_cargo", cash=True, caption="AND SOMETIMES, CASH")])
 b("For organised crime in New York, the airport was a gold mine. Trucks were hijacked. Cargo went missing.",
-  [A("realmap", map="lh_jfk", pins={"jfk": "JFK AIRPORT", "cargo": "CARGO AREA"}, caption="NEW YORK'S AIRPORT"), P("LH04", "NEW YORK · 1973"), A("l_truck", caption="TRUCKS HIJACKED"), A("l_cargo", missing=True, caption="CARGO WENT MISSING")])
+  [A("realmap", map="lh_jfk", pins={"jfk": "JFK AIRPORT", "cargo": "CARGO AREA"}, caption="NEW YORK'S AIRPORT"), P("LH04", "NEW YORK · 1973", dt=2.2), A("l_truck", caption="TRUCKS HIJACKED", dt=4.4), A("l_cargo", missing=True, caption="CARGO WENT MISSING", dt=6.0)])
 b("One of the men who worked in the Lufthansa cargo terminal was Louis Werner.",
   A("l_cargo", who="LOUIS WERNER", caption="LOUIS WERNER · LUFTHANSA CARGO"))
 b("Werner was a cargo supervisor. He was also a gambler, and he was losing.",
@@ -56,7 +56,7 @@ b("He knew exactly when the cash shipments came in, where they were kept, and ho
 b("The idea did not start with him alone. Investigators said a co-worker, Peter Gruenwald, had worked on the plan too.",
   [A("l_chain", n=2, names=["PETER GRUENWALD", "LOUIS WERNER"], caption="TWO CARGO WORKERS")])
 b("Two years earlier, the pair had already stolen about twenty-two thousand dollars in foreign currency from Lufthansa, and got away with it.",
-  [P("LH06", "A LUFTHANSA 747 · 1970"), A("l_cargo", cash=True, caption="1976 · ABOUT $22,000 IN FOREIGN CURRENCY")], cap="Two years earlier, the pair had already stolen about $22,000 in foreign currency from Lufthansa, and got away with it.")
+  [P("LH06", "A LUFTHANSA 747 · 1970"), A("l_cargo", cash=True, caption="1976 · ABOUT $22,000 IN FOREIGN CURRENCY", dt=4.3)], cap="Two years earlier, the pair had already stolen about $22,000 in foreign currency from Lufthansa, and got away with it.")
 b("Krugman passed the tip to a gangster he knew, named Henry Hill.",
   [A("l_chain", n=3, names=["WERNER", "KRUGMAN", "HENRY HILL"], caption="THE TIP TRAVELS")])
 b("And Hill took it to the man he worked for. James Burke.",
@@ -253,7 +253,7 @@ b("For millions of people, that was the end of the story. It wasn't.",
 # ---------------- CH6 ----------------
 ch(6, "The Last Man", "Lightless Dawn", "reflective")
 b("On January twenty-third, twenty fourteen, the FBI arrested a seventy-eight-year-old man in New York. Vincent Asaro.",
-  [A("calendar", **{"from": 1978, "to": 2014}, caption="JANUARY 23, 2014", head="36 YEARS"), AR("LH09", "FEDERAL BUREAU OF INVESTIGATION"), A("l_raid", caption="VINCENT ASARO · AGE 78")],
+  [A("calendar", **{"from": 1978, "to": 2014}, caption="JANUARY 23, 2014", head="36 YEARS"), AR("LH09", "FEDERAL BUREAU OF INVESTIGATION", dt=2.6), A("l_raid", caption="VINCENT ASARO · AGE 78", dt=5.2)],
   cap="On January 23, 2014, the FBI arrested a 78-year-old man in New York. Vincent Asaro.")
 b("Prosecutors said he was a captain in the Bonanno crime family, and that he had taken part in the Lufthansa robbery.",
   [A("letter", lines=["Bonanno family captain", "charged with participation", "in the 1978 robbery at", "the Lufthansa Terminal"], tag="PARAPHRASE · U.S. ATTORNEY, EASTERN DISTRICT OF N.Y. · 2014")])
@@ -265,7 +265,7 @@ b("In court, he described the moment the crew saw the money. We thought there wa
 b("The defence called the government's witnesses liars, who would say anything to save themselves.",
   A("l_court", defence=True, caption="'ACCOMPLISHED LIARS' · THE DEFENCE"))
 b("On November twelfth, twenty fifteen, the jury gave its verdict. Not guilty.",
-  [A("calendar", **{"from": 2015, "to": 2015}, caption="NOVEMBER 12, 2015", head="NOV 12"), P("LH11", "FEDERAL COURT · BROOKLYN"), A("l_court", stamp="NOT GUILTY", caption="VINCENT ASARO")],
+  [A("calendar", **{"from": 2015, "to": 2015}, caption="NOVEMBER 12, 2015", head="NOV 12"), P("LH11", "FEDERAL COURT · BROOKLYN", dt=1.8), A("l_court", stamp="NOT GUILTY", caption="VINCENT ASARO", dt=4.3)],
   cap="On November 12, 2015, the jury gave its verdict. Not guilty.", sfx="boom", pause=0.8)
 b("Vincent Asaro, by then eighty years old, walked out of court a free man.",
   A("l_court", defence=True, caption="FREE AT 80"))
