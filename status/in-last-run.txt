@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-12T19:53:48Z
+mode=post channel=in at 2026-12-12T19:55:23Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -10,10 +10,10 @@ Channel: The 7% Club (in)
 == 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
 == 2026-12-08-1900-jane-street: waiting for owner approval, skipped
 == 2026-12-13-1900-yes-bank-at1: scheduling now on facebook; they publish it themselves at 2026-12-13T19:00:00+05:30
-   facebook: OK https://www.facebook.com/reel/1137389995784879
+   facebook: OK https://www.facebook.com/reel/2134938440559002
 == 2026-12-14-1900-tax-15-lakh-new-regime: scheduling now on youtube, facebook; they publish it themselves at 2026-12-14T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/k9SVHdHbaXI
-   facebook: OK https://www.facebook.com/reel/2780197125759230
+   youtube: OK https://youtube.com/shorts/SLgtFDjZqPM
+   facebook: OK https://www.facebook.com/reel/4457217374516641
 == 2026-12-13-1900-yes-bank-at1: publish time moved to 2026-12-13T19:00:00+05:30
 Channel description, keywords, country and language updated
 2026-12-14-1900-tax-15-lakh-new-regime: title/description/tags updated
