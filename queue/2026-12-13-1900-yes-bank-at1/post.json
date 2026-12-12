@@ -40,14 +40,11 @@
         "captions": true,
         "playlist": "money-traps"
       }
-    },
-    "facebook": {
-      "id": "1114378491566382",
-      "url": "https://www.facebook.com/reel/1114378491566382",
-      "scheduled_for": "2026-12-13T19:00:00+05:30",
-      "posted_at": "2026-12-13T01:15:26.372962+05:30"
     }
   },
   "hold": true,
-  "hold_reason": "Abhay version ready; owner's yes to post publicly not given yet (13 Dec 01:19 IST). Do not post or reschedule until he says yes."
+  "hold_reason": "Abhay version ready; owner's yes to post publicly not given yet (13 Dec 01:19 IST). Do not post or reschedule until he says yes.",
+  "notes": [
+    "2026-12-13T01:20:25.722847+05:30: scheduled Facebook upload 1114378491566382 removed (unscheduled); re-upload on approval"
+  ]
 }
