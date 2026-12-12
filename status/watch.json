@@ -1,22 +1,9 @@
 {
- "checked_at": "2026-12-12T15:59:21.935229+05:30",
- "checked_at_ist": "12 Dec 15:59 IST",
+ "checked_at": "2026-12-12T19:00:24.487605+05:30",
+ "checked_at_ist": "12 Dec 19:00 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-10-1900-short-apple-stake-800",
-   "slot_ist": "11 Dec 05:30 IST",
-   "slot": "2026-12-10T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=RCSRsHlBFG8",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=RCSRsHlBFG8&format=json"
-  },
   {
    "channel": "The Fileroom",
    "item": "2026-12-11-2030-zodiac-cipher",
@@ -61,13 +48,15 @@
    "item": "2026-12-12-1900-sme-ipo-8-employees",
    "slot_ist": "12 Dec 19:00 IST",
    "slot": "2026-12-12T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "pending",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "not_posted"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=bxWI4B5MJpU",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=bxWI4B5MJpU&format=json"
   },
   {
    "channel": "The Boring Rich Club",
