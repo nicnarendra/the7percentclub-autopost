@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-13T02:41:51.199169+05:30",
- "checked_at_ist": "13 Dec 02:41 IST",
+ "checked_at": "2026-12-13T02:43:59.287351+05:30",
+ "checked_at_ist": "13 Dec 02:43 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -109,17 +109,6 @@
    "item": "2026-12-13-2130-short-zodiac-amateurs",
    "slot_ist": "14 Dec 05:30 IST",
    "slot": "2026-12-13T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
-   "platforms": {
-    "youtube": "scheduled"
-   }
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-14-2030-lufthansa-heist",
-   "slot_ist": "15 Dec 01:30 IST",
-   "slot": "2026-12-14T15:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
