@@ -20,7 +20,7 @@ jobs:
       - name: List
         run: |
           U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]')
-          { date -u; kaggle kernels list --mine --page-size 40 --sort-by dateRun 2>&1 | sed "s/$U/USER/g";
+          { date -u; kaggle --version; kaggle quota 2>&1; kaggle kernels list --mine --page-size 40 --sort-by dateRun 2>&1 | sed "s/$U/USER/g";
             for k in $(kaggle kernels list --mine --page-size 40 --csv 2>/dev/null | tail -n +2 | cut -d, -f1); do
               kaggle kernels status "$k" 2>&1 | tail -1 | sed "s/$U/USER/g"; done; } > /tmp/ks.txt; cat /tmp/ks.txt
           mkdir -p voice-lab/tomorrow/out-status && cp /tmp/ks.txt voice-lab/tomorrow/out-status/kaggle.txt
