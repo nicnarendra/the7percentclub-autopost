@@ -23,5 +23,19 @@
   },
   "question": "What would you buy today and never sell? Comment it",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #6"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #6",
+  "results": {
+    "youtube": {
+      "id": "ZHSF6b_0MdU",
+      "url": "https://youtube.com/shorts/ZHSF6b_0MdU",
+      "privacy": "private",
+      "scheduled_for": "2026-12-14T19:00:00-05:00",
+      "posted_at": "2026-12-13T04:13:31.826997+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "index-funds"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:42:44.664402+00:00",
+ "generated_at": "2026-12-12T22:43:34.434728+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-12"
   ],
   "channel": {
-   "viewCount": "3654",
+   "viewCount": "4611",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "23"
@@ -45,10 +45,10 @@
    },
    {
     "video": "48dZwfxvAFY",
-    "views": 395,
+    "views": 396,
     "estimatedMinutesWatched": 97,
     "averageViewDuration": 26,
-    "averageViewPercentage": 66.2,
+    "averageViewPercentage": 65.9,
     "subscribersGained": 0,
     "likes": 2,
     "comments": 2,
@@ -104,11 +104,26 @@
     "publish_at": "2026-11-25T19:00:00-05:00"
    },
    {
+    "video": "RCSRsHlBFG8",
+    "views": 221,
+    "estimatedMinutesWatched": 55,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 62.53999999999999,
+    "subscribersGained": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "title": "He Owned 10% of Apple. He Sold It for $800 #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-10T19:00:00-05:00"
+   },
+   {
     "video": "tsLnFrBlq_Y",
-    "views": 67,
-    "estimatedMinutesWatched": 19,
+    "views": 69,
+    "estimatedMinutesWatched": 21,
     "averageViewDuration": 37,
-    "averageViewPercentage": 91.21,
+    "averageViewPercentage": 91.53,
     "subscribersGained": 1,
     "likes": 1,
     "comments": 1,
@@ -120,10 +135,10 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 58,
+    "views": 63,
     "estimatedMinutesWatched": 83,
-    "averageViewDuration": 206,
-    "averageViewPercentage": 54.7,
+    "averageViewDuration": 198,
+    "averageViewPercentage": 52.68999999999999,
     "subscribersGained": 1,
     "likes": 2,
     "comments": 2,
@@ -132,6 +147,21 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
+    "video": "PpOUWqdA5j4",
+    "views": 58,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 53.400000000000006,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0,
+    "title": "A Janitor Died With $8 Million. Nobody Knew Until They Read His Will #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-09T19:00:00-05:00"
    },
    {
     "video": "m2WiM33Cc_4",
@@ -147,21 +177,6 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-12-05T19:00:00-05:00"
-   },
-   {
-    "video": "PpOUWqdA5j4",
-    "views": 36,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 55.279999999999994,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 1,
-    "shares": 0,
-    "title": "A Janitor Died With $8 Million. Nobody Knew Until They Read His Will #Shorts",
-    "format": "short",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-12-09T19:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
@@ -195,10 +210,10 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 9,
-    "estimatedMinutesWatched": 20,
-    "averageViewDuration": 241,
-    "averageViewPercentage": 64.8,
+    "views": 11,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 276,
+    "averageViewPercentage": 74.36,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -332,15 +347,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3127
+    3363
    ],
    [
     "YT_OTHER_PAGE",
-    100
+    104
    ],
    [
     "YT_SEARCH",
-    74
+    86
    ],
    [
     "SUBSCRIBER",
@@ -348,7 +363,7 @@
    ],
    [
     "RELATED_VIDEO",
-    24
+    25
    ],
    [
     "YT_CHANNEL",
@@ -629,7 +644,7 @@
    "format": "short",
    "title": "She Bought 3 Shares for $180 in 1935. She Died With $7 Million #Shorts",
    "publish_at": "2026-12-14T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "ZHSF6b_0MdU",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "index-funds"
