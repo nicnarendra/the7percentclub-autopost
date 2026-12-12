@@ -1,0 +1,29 @@
+name: Kaggle status (read-only list of our kernels)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tomorrow/kstatus.txt"]
+permissions:
+  contents: write
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: List
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]')
+          { date -u; kaggle kernels list --mine --page-size 40 --sort-by dateRun 2>&1 | sed "s/$U/USER/g";
+            for k in $(kaggle kernels list --mine --page-size 40 --csv 2>/dev/null | tail -n +2 | cut -d, -f1); do
+              kaggle kernels status "$k" 2>&1 | tail -1 | sed "s/$U/USER/g"; done; } > /tmp/ks.txt; cat /tmp/ks.txt
+          mkdir -p voice-lab/tomorrow/out-status && cp /tmp/ks.txt voice-lab/tomorrow/out-status/kaggle.txt
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tomorrow/out-status; git commit -qm "Kaggle status" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
