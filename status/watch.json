@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-12T00:44:26.646413+05:30",
- "checked_at_ist": "12 Dec 00:44 IST",
+ "checked_at": "2026-12-12T06:13:43.101338+05:30",
+ "checked_at_ist": "12 Dec 06:13 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -48,10 +48,10 @@
    "item": "2026-12-11-2030-zodiac-cipher",
    "slot_ist": "12 Dec 01:30 IST",
    "slot": "2026-12-11T15:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    }
   },
   {
@@ -74,11 +74,13 @@
    "item": "2026-12-11-1900-short-costco-hot-dog",
    "slot_ist": "12 Dec 05:30 IST",
    "slot": "2026-12-11T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=oFRYAAgUP90",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=oFRYAAgUP90&format=json"
   },
   {
    "channel": "The 7% Club",
@@ -126,6 +128,28 @@
     "youtube": "not_posted",
     "facebook": "not_posted",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-13-1900-short-madoff-5-minutes",
+   "slot_ist": "14 Dec 05:30 IST",
+   "slot": "2026-12-13T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-13-2130-short-zodiac-amateurs",
+   "slot_ist": "14 Dec 05:30 IST",
+   "slot": "2026-12-13T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
