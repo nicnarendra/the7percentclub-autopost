@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-13T02:49:04.561843+05:30",
- "checked_at_ist": "13 Dec 02:49 IST",
+ "checked_at": "2026-12-13T04:14:57.909978+05:30",
+ "checked_at_ist": "13 Dec 04:14 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -126,6 +126,28 @@
     "youtube": "scheduled",
     "facebook": "scheduled",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-14-1900-short-secretary-180",
+   "slot_ist": "15 Dec 05:30 IST",
+   "slot": "2026-12-14T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-14-2030-lufthansa-heist-v2",
+   "slot_ist": "15 Dec 05:30 IST",
+   "slot": "2026-12-14T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
