@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-13T01:44:43.335791+05:30",
- "checked_at_ist": "13 Dec 01:44 IST",
+ "checked_at": "2026-12-13T02:41:51.199169+05:30",
+ "checked_at_ist": "13 Dec 02:41 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -118,6 +118,17 @@
   {
    "channel": "The Fileroom",
    "item": "2026-12-14-2030-lufthansa-heist",
+   "slot_ist": "15 Dec 01:30 IST",
+   "slot": "2026-12-14T15:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-14-2030-lufthansa-heist-v2",
    "slot_ist": "15 Dec 01:30 IST",
    "slot": "2026-12-14T15:00:00-05:00",
    "slot_passed": false,
