@@ -1,6 +1,15 @@
-mode=post channel=fr at 2026-12-12T21:12:57Z
+mode=post channel=fr at 2026-12-12T21:17:56Z
 Channel: The Fileroom (fr)
-== 2026-12-14-2030-lufthansa-heist: taken off the schedule, kept private (44p172GzieY)
+== 2026-12-14-2030-lufthansa-heist-v2: publish time moved to 2026-12-14T19:00:00-05:00
 Channel profile is managed by hand in Studio; skipped
+2026-12-14-2030-lufthansa-heist: SEO step FAILED - POST commentThreads failed: 403 {
+  "error": {
+    "code": 403,
+    "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
+    "errors": [
+      {
+        "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
+        "domain": "youtube.commentThread",
+        "reason": "forb
 Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 10, views 1881
 Analytics saved to status/analytics-fr.json: 9 videos with data
