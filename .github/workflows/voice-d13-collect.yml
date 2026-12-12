@@ -1,0 +1,41 @@
+name: Collect 13 Dec Abhay takes (waits for the queued Kaggle run, no new push)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tomorrow/d13/collect.txt"]
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Wait for the kernel already queued on Kaggle
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); KID="$U/seven-club-voice-d13"; echo "KID=$KID" >> $GITHUB_ENV
+          for i in $(seq 1 400); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
+      - name: Download
+        run: |
+          mkdir -p /tmp/o voice-lab/tomorrow/d13/out && kaggle kernels output "$KID" -p /tmp/o --force || true
+          ls -la /tmp/o; cp /tmp/o/*.log voice-lab/tomorrow/d13/out/kaggle.log 2>/dev/null || true
+          cp /tmp/o/*.wav voice-lab/tomorrow/d13/out/
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - run: python voice-lab/tomorrow/d13/measure.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/tomorrow/d13/out; git diff --cached --quiet && exit 0
+          git commit -m "13 Dec: Abhay whole-script takes"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
