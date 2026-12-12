@@ -22,5 +22,19 @@
   },
   "question": "Would you have trusted Madoff's returns?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #5"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #5",
+  "results": {
+    "youtube": {
+      "id": "7zc5DZWGj5o",
+      "url": "https://youtube.com/shorts/7zc5DZWGj5o",
+      "privacy": "private",
+      "scheduled_for": "2026-12-13T19:00:00-05:00",
+      "posted_at": "2026-12-12T06:12:39.693977+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "scams"
+      }
+    }
+  }
 }

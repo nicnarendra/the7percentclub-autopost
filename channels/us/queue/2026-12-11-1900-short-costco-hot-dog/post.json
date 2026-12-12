@@ -28,14 +28,16 @@
     "youtube": {
       "id": "oFRYAAgUP90",
       "url": "https://youtube.com/shorts/oFRYAAgUP90",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-11T19:00:00-05:00",
       "posted_at": "2026-12-11T00:25:31.808044+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "money-mistakes"
-      }
+        "playlist": "money-mistakes",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-12T06:12:39.926592+05:30"
     }
   }
 }

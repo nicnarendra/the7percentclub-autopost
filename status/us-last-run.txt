@@ -1,10 +1,12 @@
-mode=post channel=us at 2026-12-11T13:51:09Z
+mode=post channel=us at 2026-12-12T00:42:36Z
 Channel: The Boring Rich Club (us)
-== 2026-12-12-1900-short-bitcoin-pizza: scheduling now on youtube; they publish it themselves at 2026-12-12T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/eP8xH8Y5JRc
+== 2026-12-13-1900-short-madoff-5-minutes: scheduling now on youtube; they publish it themselves at 2026-12-13T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/7zc5DZWGj5o
+== 2026-12-11-1900-short-costco-hot-dog: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-12-1900-short-bitcoin-pizza: title/description/tags updated
-2026-12-12-1900-short-bitcoin-pizza: English captions uploaded
-2026-12-12-1900-short-bitcoin-pizza: added to playlist 'Money Mistakes That Keep You Broke'
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 22, views 3407
-Analytics saved to status/analytics-us.json: 20 videos with data
+2026-12-11-1900-short-costco-hot-dog: link comment posted (pin it in Studio for best results)
+2026-12-13-1900-short-madoff-5-minutes: title/description/tags updated
+2026-12-13-1900-short-madoff-5-minutes: English captions uploaded
+2026-12-13-1900-short-madoff-5-minutes: added to playlist 'Scams & Too-Good-To-Be-True Offers'
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 23, views 3654
+Analytics saved to status/analytics-us.json: 21 videos with data
