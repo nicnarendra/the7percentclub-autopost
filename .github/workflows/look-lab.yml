@@ -1,0 +1,19 @@
+name: Fileroom look preview (lab only)
+on:
+  push:
+    branches: [look-lab]
+    paths: ["docstudio/fast/actors.mjs", "docstudio/tools/look_sheet.mjs", "docstudio/looklab.go"]
+permissions:
+  contents: write
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: cd docstudio && (npm ci --silent || npm install --silent)
+      - run: mkdir -p docstudio/looklab && node docstudio/tools/look_sheet.mjs docstudio/looklab/looks.png
+      - run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f docstudio/looklab; git commit -m "Look preview" && git push origin HEAD:look-lab || true
