@@ -1,13 +1,6 @@
-mode=post channel=fr at 2026-12-12T21:10:19Z
+mode=post channel=fr at 2026-12-12T21:12:57Z
 Channel: The Fileroom (fr)
-== 2026-12-14-2030-lufthansa-heist-v2: scheduling now on youtube; they publish it themselves at 2026-12-14T15:00:00-05:00
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-14-2030-lufthansa-heist-v2/part00
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-14-2030-lufthansa-heist-v2/part01
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-14-2030-lufthansa-heist-v2/part02
-   youtube: OK https://youtube.com/watch?v=oVxpY0n5zJU
+== 2026-12-14-2030-lufthansa-heist: taken off the schedule, kept private (44p172GzieY)
 Channel profile is managed by hand in Studio; skipped
-2026-12-14-2030-lufthansa-heist-v2: title/description/tags updated
-2026-12-14-2030-lufthansa-heist-v2: English captions uploaded
-2026-12-14-2030-lufthansa-heist-v2: added to playlist 'The Greatest Heists'
 Profile picture saved to status/fr-avatar.jpg; subscribers 2, videos 10, views 1881
 Analytics saved to status/analytics-fr.json: 9 videos with data
