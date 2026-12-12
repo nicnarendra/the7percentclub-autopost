@@ -68,11 +68,15 @@ if W.get("music"):
     for name in W["music"]:
         f = f"{OUT}/music/{name}.mp3"
         if not os.path.exists(f):
-            try: open(f, "wb").write(get("https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(name) + ".mp3"))
+            try: data = get("https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(name) + ".mp3", tries=1)
             except Exception as e: print("music failed", name, e); continue
+            open(f, "wb").write(data); print("got", name, len(data), flush=True)
     for f in sorted(os.listdir(f"{OUT}/music")) + [f"../../../docstudio/music/{x}" for x in sorted(os.listdir("docstudio/music"))]:
         if not f.endswith(".mp3"): continue
-        p = os.path.normpath(f"{OUT}/music/{f}"); y, sr = librosa.load(p, sr=22050, mono=True, duration=90)
+        p = os.path.normpath(f"{OUT}/music/{f}")
+        if not os.path.isfile(p) or os.path.getsize(p) < 20000: continue
+        try: y, sr = librosa.load(p, sr=22050, mono=True, duration=90)
+        except Exception as e: print("can't read", p, e); continue
         tempo = float(np.atleast_1d(librosa.beat.beat_track(y=y, sr=sr)[0])[0]); rms = librosa.feature.rms(y=y)[0]
         chroma = librosa.feature.chroma_cqt(y=y, sr=sr).mean(1)
         maj = np.array([6.35,2.23,3.48,2.33,4.38,4.09,2.52,5.19,2.39,3.66,2.29,2.88]); mn = np.array([6.33,2.68,3.52,5.38,2.60,3.53,2.54,4.75,3.98,2.69,3.34,3.17])
