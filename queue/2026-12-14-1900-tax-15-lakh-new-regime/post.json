@@ -38,5 +38,25 @@
     "length_under_45s": true
   },
   "approved": true,
-  "approved_note": "Owner said yes to scheduling the 14 and 15 Dec Shorts at 7 PM on YouTube, Facebook and Instagram (chat, 13 Dec 01:22 IST)"
+  "approved_note": "Owner said yes to scheduling the 14 and 15 Dec Shorts at 7 PM on YouTube, Facebook and Instagram (chat, 13 Dec 01:22 IST)",
+  "results": {
+    "youtube": {
+      "id": "k9SVHdHbaXI",
+      "url": "https://youtube.com/shorts/k9SVHdHbaXI",
+      "privacy": "private",
+      "scheduled_for": "2026-12-14T19:00:00+05:30",
+      "posted_at": "2026-12-13T01:24:00.739045+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "tax"
+      }
+    },
+    "facebook": {
+      "id": "2780197125759230",
+      "url": "https://www.facebook.com/reel/2780197125759230",
+      "scheduled_for": "2026-12-14T19:00:00+05:30",
+      "posted_at": "2026-12-13T01:24:09.788062+05:30"
+    }
+  }
 }
