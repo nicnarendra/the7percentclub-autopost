@@ -21,7 +21,7 @@ jobs:
         run: |
           U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); KID=$U/kahani-wala-stills-02
           mkdir -p kahaniwala/style-stills/out /tmp/o
-          kaggle kernels status "$KID" 2>&1 | tail -1 | sed "s/$U/USER/g" | tee kahaniwala/style-stills/out/status.txt
+          { kaggle kernels status "$KID" 2>&1 | tail -1; kaggle quota 2>&1 | tail -5; kaggle kernels list --mine --page-size 15 --sort-by dateRun 2>&1; for k in $(kaggle kernels list --mine --page-size 8 --sort-by dateRun --csv 2>/dev/null | tail -n +2 | cut -d, -f1); do kaggle kernels status "$k" 2>&1 | tail -1; done; } | sed "s/$U/USER/g" | tee kahaniwala/style-stills/out/status.txt
           kaggle kernels output "$KID" -p /tmp/o --force 2>&1 | tail -3 || true
           ls -la /tmp/o; cp /tmp/o/*.log kahaniwala/style-stills/out/ 2>/dev/null || true
           for f in /tmp/o/*.jpg /tmp/o/done.json; do [ -e "$f" ] && cp "$f" kahaniwala/style-stills/out/; done; ls kahaniwala/style-stills/out
