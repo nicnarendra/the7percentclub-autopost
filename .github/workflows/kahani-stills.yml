@@ -19,10 +19,10 @@ jobs:
       - run: pip install -q kaggle six
       - name: Push to Kaggle (private, GPU T4)
         run: |
-          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/kahani-wala-stills-01" >> $GITHUB_ENV
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/kahani-wala-stills-02" >> $GITHUB_ENV
           mkdir -p /tmp/k && cp kahaniwala/style-stills/gen.py /tmp/k/run.py
           cat > /tmp/k/kernel-metadata.json <<JSON
-          {"id": "$U/kahani-wala-stills-01", "title": "kahani-wala-stills-01", "code_file": "run.py", "language": "python",
+          {"id": "$U/kahani-wala-stills-02", "title": "kahani-wala-stills-02", "code_file": "run.py", "language": "python",
            "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON

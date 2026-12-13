@@ -6,28 +6,17 @@ OUT="/kaggle/working"; log=open(f"{OUT}/gen.log","a")
 def L(*a):
     s=" ".join(str(x) for x in a); print(s,flush=True); log.write(s+"\n"); log.flush()
 
-SCENE_TAGS=("2girls, little girl, old woman, grandmother and granddaughter, indian, holding hands, looking up, "
- "little girl with black hair in two braided pigtails with red ribbons, pink frock, big expressive eyes, "
- "grandmother with white hair in a bun, round glasses, maroon sari with gold border, kind smile, "
- "outdoors, night, small village house with terracotta tiled roof, glowing window, oil lamp on windowsill, "
- "full moon with a gentle smiling face, starry sky, deep blue sky, wide shot, full body")
-SCENE_NL=("A little Indian girl about six years old, black hair in two pigtails tied with red ribbons, pink frock, "
- "holding hands with her elderly Indian grandmother, white hair in a bun, round glasses, maroon sari with a gold border, kind smile, "
- "standing in front of their small whitewashed village house with a terracotta tiled roof and a warm glowing window with a lit clay oil lamp on the sill, "
- "both looking up at a big full moon with a gentle smiling face in a deep blue starry night sky. Wide shot, both characters clearly visible, expressive faces.")
+CH_T="night, moonlight, 2girls, indian little girl and her grandmother holding hands, looking up at huge full moon with smiling face, starry sky, small indian village hut, glowing window, oil lamp, girl with two pigtails red ribbons pink dress, old woman with white hair bun, glasses, maroon sari"
+CH_N="Night. A small Indian girl, age 6, two pigtails with red ribbons, pink dress, holds hands with her white-haired grandmother in a maroon sari and round glasses outside their small village hut, both looking up at a huge full moon with a smiling face."
 STY={
- "489":("cinematic anime","anime screencap, anime coloring, cinematic lighting, detailed painted background, soft glow, depth of field, film still",
-        "Cinematic anime feature film still, soft painted backgrounds, expressive anime characters, cinematic lighting."),
- "475":("hand-inked cel","retro artstyle, 1990s (style), cel shading, thick outlines, flat color, traditional media, hand-drawn animation",
-        "Classic hand-inked cel animation frame, bold black ink outlines of varying width, flat cel colours, one hard shadow tone, hand-drawn cartoon."),
- "519":("golden age cel","retro artstyle, 1940s (style), 1950s (style), watercolor background, cel shading, classic animation, storybook",
-        "1940s golden age hand-drawn animated feature film still, clean ink lines, two-tone painted characters, lush watercolour painted background, storybook charm."),
- "529":("kinetic action anime","dynamic angle, from below, motion lines, vivid colors, wind, glowing, dramatic lighting, sharp lines, anime screencap",
-        "Kinetic action anime key frame, dynamic low angle, wind blowing hair and sari, vivid saturated colours, sharp cel shading, dramatic moon glow."),
+ "489":("cinematic anime","anime screencap, cinematic lighting, painted background","Cinematic anime film still, painted background."),
+ "475":("hand-inked cel","retro artstyle, 1990s (style), cel shading, thick outlines, flat color","Classic hand-inked cel cartoon, bold ink outlines, flat colours."),
+ "519":("golden age cel","retro artstyle, 1940s (style), watercolor background, classic animation","1940s hand-drawn animated film still, watercolour background."),
+ "529":("kinetic action anime","dynamic angle, from below, wind, vivid colors, dramatic lighting","Dynamic action anime key frame, low angle, wind, vivid colours."),
 }
-QUAL="masterpiece, high score, great score, absurdres"
-NEG="lowres, bad anatomy, bad hands, extra fingers, missing fingers, text, watermark, signature, logo, blurry, jpeg artifacts, worst quality, low quality, nsfw, scary, deformed face"
-SEEDS=[11,22,33,44]
+QUAL="masterpiece, high score"
+NEG="lowres, bad anatomy, bad hands, text, watermark, signature, frame, border, daytime, japanese architecture, old man, beard, adult girl, worst quality, low quality, nsfw, deformed face"
+SEEDS={'ani':[5,6,7,8,9,10],'sdxl':[5,6,7,8]}
 dev=torch.device("cuda:0")
 vae=AutoencoderKL.from_pretrained("madebyollin/sdxl-vae-fp16-fix",torch_dtype=torch.float16)
 from PIL import Image
@@ -39,8 +28,9 @@ for mid,tag in [("cagliostrolab/animagine-xl-4.0","ani"),("stabilityai/stable-di
     p.scheduler=EulerAncestralDiscreteScheduler.from_config(p.scheduler.config)
     L("loaded",mid,round(time.time()-t))
     for n,(name,stag,snl) in STY.items():
-        prompt = f"{SCENE_TAGS}, {stag}, {QUAL}" if tag=="ani" else f"{snl} {SCENE_NL}"
-        for s in SEEDS:
+        prompt = f"{stag}, {CH_T}, {QUAL}" if tag=="ani" else f"{snl} {CH_N}"
+        L(n,tag,"tokens",len(p.tokenizer(prompt).input_ids))
+        for s in SEEDS[tag]:
             t=time.time()
             g=torch.Generator(device=dev).manual_seed(s)
             im=p(prompt=prompt,negative_prompt=NEG,width=1344,height=768,num_inference_steps=28,
