@@ -12,11 +12,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {path: /tmp/a, pattern: "still-*", merge-multiple: true, run-id: "49103289672", github-token: "${{ github.token }}"}
+        with: {path: /tmp/a, pattern: "scene-*", merge-multiple: true, run-id: "49108141999", github-token: "${{ github.token }}"}
       - run: |
-          mkdir -p kahaniwala/style-stills/cpu-out && cp /tmp/a/*.jpg kahaniwala/style-stills/cpu-out/ || true
-          ls kahaniwala/style-stills/cpu-out
+          mkdir -p kahaniwala/bedtime-475/scenes && cp /tmp/a/*.jpg kahaniwala/bedtime-475/scenes/ || true
+          ls kahaniwala/bedtime-475/scenes
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
-          git add -f kahaniwala/style-stills/cpu-out; git diff --cached --quiet && exit 0
+          git add -f kahaniwala/bedtime-475/scenes; git diff --cached --quiet && exit 0
           git commit -m "Kahani Wala style stills (CPU, collected)"
           for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-twqjy5 && git push origin HEAD:claude/project-thread-twqjy5 && break; sleep 7; done
