@@ -1,0 +1,24 @@
+Sun Dec 13 13:57:59 UTC 2026
+Kaggle CLI 2.2.5
+usage: kaggle kernels [-h]
+                      {list,files,get,init,push,pull,output,status,logs,update,delete,topics} ...
+
+options:
+  -h, --help            show this help message and exit
+
+commands:
+  {list,files,get,init,push,pull,output,status,logs,update,delete,topics}
+    list                List available kernels. By default, shows 20 results sorted by hotness
+    files               List kernel output files
+    init                Initialize metadata file for a kernel
+    push (update)       Push new code to a kernel and run the kernel
+    pull (get)          Pull down code from a kernel
+    output              Get data output from the latest kernel run
+    status              Display the status of the latest kernel run
+    logs                Print the execution logs from the latest kernel run
+    delete              Delete a kernel
+    topics              List discussion topics for a kernel
+--- delete stills-02
+Kernel USER/kahani-wala-stills-02 deleted successfully
+Cannot access kernel 'USER/kahani-wala-stills-02' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
+USER/kahani-wala-anim-01 has status "KernelWorkerStatus.QUEUED"
