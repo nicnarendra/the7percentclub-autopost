@@ -31,8 +31,18 @@ sch.set_timesteps = types.MethodType(set_timesteps, sch); sch.step = types.Metho
 emb = torch.load("emb.pt"); T0 = [time.time()]
 def cb(p, i, ts, kw):
     log("step", i, round(time.time() - T0[0])); return kw
-out = pipe(image=im, prompt_embeds=emb[k].float(), height=H, width=W, num_frames=NF, num_inference_steps=len(STEPS),
-           guidance_scale=1.0, generator=torch.Generator().manual_seed(1000 + k), output_type="np", callback_on_step_end=cb).frames[0]
+lat = pipe(image=im, prompt_embeds=emb[k].float(), height=H, width=W, num_frames=NF, num_inference_steps=len(STEPS),
+           guidance_scale=1.0, generator=torch.Generator().manual_seed(1000 + k), output_type="latent", callback_on_step_end=cb).frames
+torch.save(lat, f"out/lat_s{k:02d}.pt"); log("latents saved")
+import gc; pipe.transformer = None; del tr; gc.collect()
+v = pipe.vae
+try: v.enable_tiling()
+except Exception as e: log("no tiling", e)
+mean = torch.tensor(v.config.latents_mean).view(1, v.config.z_dim, 1, 1, 1)
+std = torch.tensor(v.config.latents_std).view(1, v.config.z_dim, 1, 1, 1)
+with torch.no_grad():
+    vid = v.decode(lat.float() * std + mean, return_dict=False)[0]
+out = pipe.video_processor.postprocess_video(vid, output_type="np")[0]
 log("done", round(time.time() - T0[0]), float(np.nan_to_num(out).std()))
 fr = (np.clip(np.nan_to_num(out), 0, 1) * 255).astype(np.uint8)
 import imageio
