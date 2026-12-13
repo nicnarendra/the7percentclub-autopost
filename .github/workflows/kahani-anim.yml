@@ -1,0 +1,46 @@
+name: Kahani Wala 475 animation (Kaggle 2x T4, Wan2.2 TI2V-5B image-to-video)
+on:
+  push:
+    branches: [claude/project-thread-twqjy5]
+    paths: ["kahaniwala/bedtime-475/anim/go.txt"]
+permissions:
+  contents: write
+jobs:
+  anim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Push to Kaggle (private, GPU T4)
+        run: |
+          SLUG=$(cat kahaniwala/bedtime-475/anim/go.txt | head -1 | tr -d '[:space:]')
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/$SLUG" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp kahaniwala/bedtime-475/anim/run.py /tmp/k/run.py
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/$SLUG", "title": "$SLUG", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Wait
+        run: |
+          sleep 60; for i in $(seq 1 480); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 40; done
+      - name: Download
+        if: always()
+        run: |
+          mkdir -p /tmp/o kahaniwala/bedtime-475/anim/out && kaggle kernels output "$KID" -p /tmp/o --force || true
+          ls -la /tmp/o; for f in /tmp/o/*.log /tmp/o/*.mp4 /tmp/o/done.json /tmp/o/in_*.jpg; do [ -e "$f" ] && cp "$f" kahaniwala/bedtime-475/anim/out/; done; ls -la kahaniwala/bedtime-475/anim/out
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/bedtime-475/anim/out; git diff --cached --quiet && exit 0
+          git commit -m "Kahani Wala 475 animation clips"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-twqjy5 && git push origin HEAD:claude/project-thread-twqjy5 && break; sleep 7; done
