@@ -1,0 +1,2 @@
+16:04:01 image kahaniwala/bedtime-475/anim/in/s02.jpg
+16:05:55 loaded 704 384 81 [1000, 757, 522]
