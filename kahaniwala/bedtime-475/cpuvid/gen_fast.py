@@ -36,7 +36,8 @@ lat = pipe(image=im, prompt_embeds=emb[k].float(), height=H, width=W, num_frames
 torch.save(lat, f"out/lat_s{k:02d}.pt"); log("latents saved")
 import gc; pipe.transformer = None; del tr; gc.collect()
 v = pipe.vae
-try: v.enable_tiling()
+try:
+    if os.environ.get("TILE","1")=="1": v.enable_tiling()
 except Exception as e: log("no tiling", e)
 mean = torch.tensor(v.config.latents_mean).view(1, v.config.z_dim, 1, 1, 1)
 std = torch.tensor(v.config.latents_std).view(1, v.config.z_dim, 1, 1, 1)

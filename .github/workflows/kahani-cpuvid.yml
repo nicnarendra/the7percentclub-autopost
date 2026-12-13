@@ -37,7 +37,7 @@ jobs:
         with: {name: emb, run-id: "49118836657", github-token: "${{ github.token }}"}
       - run: git pull -q origin claude/project-thread-twqjy5 || true
       - name: Animate
-        env: {VW: "704", VH: "384", NF: "81"}
+        env: {VW: "704", VH: "384", NF: "81", TILE: "0"}
         run: |
           K=${{ matrix.scene }}; F=$(printf "log_s%02d.txt" $K)
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
