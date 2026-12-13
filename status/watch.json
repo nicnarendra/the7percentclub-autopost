@@ -1,20 +1,9 @@
 {
- "checked_at": "2026-12-13T11:40:18.684609+05:30",
- "checked_at_ist": "13 Dec 11:40 IST",
+ "checked_at": "2026-12-13T13:56:40.407725+05:30",
+ "checked_at_ist": "13 Dec 13:56 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-11-2030-zodiac-cipher",
-   "slot_ist": "12 Dec 01:30 IST",
-   "slot": "2026-12-11T15:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-11-1900-short-costco-hot-dog",
