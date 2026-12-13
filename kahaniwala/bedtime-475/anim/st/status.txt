@@ -1,5 +1,11 @@
-Sun Dec 13 13:45:17 UTC 2026
+Sun Dec 13 13:46:56 UTC 2026
 USER/kahani-wala-anim-01 has status "KernelWorkerStatus.QUEUED"
+404 Client Error: Not Found for url: https://api.kaggle.com/v1/kernels.KernelsApiService/GetKernelSessionStatus
+
+The resource was not found. Check the spelling of the reference you passed.
+References are usually '<owner>/<slug>', which you can find in the resource's URL.
+To search for one, try 'kaggle search <query>'.
+Cannot access kernel 'USER/kahani-wala-anim-03' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
 USER/kahani-wala-stills-02 has status "KernelWorkerStatus.QUEUED"
 resource  used   remaining  total   refreshAt                  
 --------  -----  ---------  ------  -------------------------  
