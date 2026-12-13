@@ -6,6 +6,13 @@ on:
 permissions:
   contents: write
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {scenes: "${{ steps.p.outputs.scenes }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "scenes=$(cat kahaniwala/bedtime-475/cpuvid/scenes.json 2>/dev/null || echo '[1,2,3,4,5,6,7,8,9,10,11,12]')" >> $GITHUB_OUTPUT
   embed:
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -21,13 +28,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: emb, path: emb.pt}
   clip:
-    needs: embed
+    needs: [plan, embed]
     runs-on: ubuntu-latest
     timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix:
-        scene: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        scene: ${{ fromJSON(needs.plan.outputs.scenes) }}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk
