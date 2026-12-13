@@ -38,5 +38,25 @@
     "length_under_45s": true
   },
   "approved": true,
-  "approved_note": "Owner said yes to scheduling the 14 and 15 Dec Shorts at 7 PM on YouTube, Facebook and Instagram (chat, 13 Dec 01:22 IST)"
+  "approved_note": "Owner said yes to scheduling the 14 and 15 Dec Shorts at 7 PM on YouTube, Facebook and Instagram (chat, 13 Dec 01:22 IST)",
+  "results": {
+    "youtube": {
+      "id": "s5OIGHQqS2c",
+      "url": "https://youtube.com/shorts/s5OIGHQqS2c",
+      "privacy": "private",
+      "scheduled_for": "2026-12-15T19:00:00+05:30",
+      "posted_at": "2026-12-13T19:24:02.250968+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "trading-psychology"
+      }
+    },
+    "facebook": {
+      "id": "1496553865915890",
+      "url": "https://www.facebook.com/reel/1496553865915890",
+      "scheduled_for": "2026-12-15T19:00:00+05:30",
+      "posted_at": "2026-12-13T19:24:08.807674+05:30"
+    }
+  }
 }

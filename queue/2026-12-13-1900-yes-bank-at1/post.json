@@ -32,20 +32,28 @@
     "youtube": {
       "id": "i2fugX2E_l0",
       "url": "https://youtube.com/shorts/i2fugX2E_l0",
-      "privacy": "private",
+      "privacy": "public",
       "posted_at": "2026-12-13T01:15:18.392198+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "money-traps"
+        "playlist": "money-traps",
+        "comment": true
       },
-      "scheduled_for": "2026-12-13T19:00:00+05:30"
+      "scheduled_for": "2026-12-13T19:00:00+05:30",
+      "live_confirmed": "2026-12-13T19:24:09.003654+05:30"
     },
     "facebook": {
       "id": "2134938440559002",
       "url": "https://www.facebook.com/reel/2134938440559002",
       "scheduled_for": "2026-12-13T19:00:00+05:30",
-      "posted_at": "2026-12-13T01:25:32.052575+05:30"
+      "posted_at": "2026-12-13T01:25:32.052575+05:30",
+      "live_confirmed": "2026-12-13T19:24:09.430810+05:30"
+    },
+    "instagram": {
+      "id": "17977166802196930",
+      "url": "https://www.instagram.com/reel/Dg5B8jwKtBA/",
+      "posted_at": "2026-12-13T19:23:59.215647+05:30"
     }
   },
   "notes": [
