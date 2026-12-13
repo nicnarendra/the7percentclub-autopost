@@ -12,8 +12,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scene: [8,10,11]
-        seed: [6]
+        scene: [8]
+        seed: [7, 9, 11]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
