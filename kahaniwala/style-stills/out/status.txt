@@ -1,1 +1,27 @@
 USER/kahani-wala-stills-02 has status "KernelWorkerStatus.QUEUED"
+resource  used   remaining  total   refreshAt                  
+--------  -----  ---------  ------  -------------------------  
+GPU       0.80h  29.20h     30.00h  2026-12-19T00:00:00+00:00  
+TPU       0.00h  20.00h     20.00h  2026-12-19T00:00:00+00:00  
+ref                                         title                      author          lastRunTime                 totalVotes  
+------------------------------------------  -------------------------  --------------  --------------------------  ----------  
+USER/kahani-wala-stills-02      kahani-wala-stills-02      Narendra Singh  2026-12-13 09:47:46.177000           0  
+USER/kahani-wala-stills-01      kahani-wala-stills-01      Narendra Singh  2026-12-13 09:27:42.253000           0  
+USER/kahani-wala-voice-01       kahani-wala-voice-01       Narendra Singh  2026-12-13 08:14:44.193000           0  
+USER/seven-club-voice-d14       seven-club-voice-d14       Narendra Singh  2026-12-12 14:47:47.800000           0  
+USER/seven-club-voice-d13       seven-club-voice-d13       Narendra Singh  2026-12-12 10:45:02.770000           0  
+USER/seven-club-voice-d13b      seven-club-voice-d13b      Narendra Singh  2026-12-12 08:45:20.037000           0  
+USER/seven-club-voice-tomorrow  seven-club-voice-tomorrow  Narendra Singh  2026-12-11 15:02:11.510000           0  
+USER/seven-club-voice-bench     seven-club-voice-bench     Narendra Singh  2026-12-11 13:58:40.813000           0  
+                                            [Private Notebook]                         2010-04-01 00:00:00                  0  
+USER/seven-club-voice-lab       seven-club-voice-lab       Narendra Singh  2026-12-11 11:02:42.673000           0  
+USER/seven-club-voice-test      seven-club-voice-test      Narendra Singh  2026-11-30 01:46:05.317000           0  
+USER/video-gen-runner           video-gen-runner           Narendra Singh  2026-11-25 11:28:53.577000           0  
+USER/kahani-wala-stills-02 has status "KernelWorkerStatus.QUEUED"
+USER/kahani-wala-stills-01 has status "KernelWorkerStatus.COMPLETE"
+USER/kahani-wala-voice-01 has status "KernelWorkerStatus.COMPLETE"
+USER/seven-club-voice-d14 has status "KernelWorkerStatus.COMPLETE"
+USER/seven-club-voice-d13 has status "KernelWorkerStatus.COMPLETE"
+USER/seven-club-voice-d13b has status "KernelWorkerStatus.COMPLETE"
+USER/seven-club-voice-tomorrow has status "KernelWorkerStatus.COMPLETE"
+USER/seven-club-voice-bench has status "KernelWorkerStatus.COMPLETE"
