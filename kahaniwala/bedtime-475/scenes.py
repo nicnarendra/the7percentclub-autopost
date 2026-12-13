@@ -3,14 +3,14 @@ G="indian little girl, black hair, twin braids, red hair ribbons, pink dress"
 N="indian old woman, wrinkled face, white hair bun, round glasses, maroon sari"
 S={
  1:f"{STY}, 1girl, {G}, smiling, standing outside small indian mud house with thatched roof, village, evening, warm sky",
- 2:f"{STY}, 1girl, {G}, lying in bed, eyes open, awake, dark room, night, family sleeping, moonlight through window",
- 3:f"{STY}, no humans, window, night sky, full moon with cute face, smiling moon, lonely moon, few stars, indian village rooftops",
+ 2:f"{STY}, 1girl, {G}, lying in bed, wide open eyes, looking at ceiling, awake, sleepless, dark room, night, family sleeping, moonlight through window",
+ 3:f"{STY}, no humans, night sky, big full moon, lonely moon, dark blue sky, few stars, thatched roof huts, palm trees, indian village, scenery",
  4:f"{STY}, 1girl, {G}, at window, looking up at moon with face, thoughtful, night, moonlight, from behind",
  5:f"{STY}, 2girls, {G}, walking quietly to {N}, grandmother sitting on wooden cot, night, indoors, dim",
  6:f"{STY}, 2girls, {N}, smiling, lighting small clay oil lamp, diya, {G}, watching, night, warm glow, indoors",
  7:f"{STY}, 1girl, {G}, placing small clay oil lamp on windowsill, diya, full moon with face outside, night",
  8:f"{STY}, 1girl, {G}, looking up, night sky, full moon with cute face, stars appearing, twinkling stars, sparkle",
- 9:f"{STY}, no humans, night sky full of stars, starry sky, full moon with smiling face, indian village below, beautiful",
+ 9:f"{STY}, no humans, scenery, starry sky, countless stars, milky way, big full moon, thatched roof huts, palm trees, indian village, night",
  10:f"{STY}, 1girl, {G}, happy smile, at window, oil lamp on windowsill, full moon with smiling face, starry sky",
  11:f"{STY}, 1girl, {G}, sleeping in bed, closed eyes, peaceful, blanket, dreamy, stars, moonlight, night",
  12:f"{STY}, no humans, small indian village house at night, glowing window, oil lamp, full moon with smiling face, starry sky, peaceful",
