@@ -45,4 +45,4 @@ jobs:
           python kahaniwala/bedtime-475/cpuvid/gen_fast.py $K
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: "fclip-${{ matrix.scene }}", path: out/*}
+        with: {name: "gclip-${{ matrix.scene }}", path: out/*}
