@@ -20,14 +20,15 @@ jobs:
       - name: Push to Kaggle (private, GPU T4)
         run: |
           SLUG=$(cat kahaniwala/bedtime-475/anim/go.txt | head -1 | tr -d '[:space:]')
+          ACC=$(sed -n 2p kahaniwala/bedtime-475/anim/go.txt | tr -d '[:space:]'); [ -z "$ACC" ] && ACC=NvidiaTeslaT4
           U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/$SLUG" >> $GITHUB_ENV
           mkdir -p /tmp/k && cp kahaniwala/bedtime-475/anim/run.py /tmp/k/run.py
           cat > /tmp/k/kernel-metadata.json <<JSON
           {"id": "$U/$SLUG", "title": "$SLUG", "code_file": "run.py", "language": "python",
-           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "$ACC",
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON
-          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+          kaggle kernels push -p /tmp/k --accelerator $ACC
       - name: Wait
         run: |
           sleep 60; for i in $(seq 1 480); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
