@@ -1,0 +1,25 @@
+name: Kahani Wala free Kaggle slot (remove obsolete queued stills-02)
+on:
+  push:
+    branches: [claude/project-thread-twqjy5]
+    paths: ["kahaniwala/bedtime-475/anim/free.txt"]
+permissions:
+  contents: write
+jobs:
+  free:
+    runs-on: ubuntu-latest
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U kaggle six
+      - run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); mkdir -p kahaniwala/bedtime-475/anim/st
+          { date -u; kaggle --version; kaggle kernels -h 2>&1 | head -30;
+            echo "--- delete stills-02"; kaggle kernels delete "$U/kahani-wala-stills-02" -y 2>&1 || echo "delete failed";
+            sleep 20; kaggle kernels status "$U/kahani-wala-stills-02" 2>&1 | head -2; kaggle kernels status "$U/kahani-wala-anim-01" 2>&1 | head -2; } 2>&1 | sed "s/$U/USER/g" > kahaniwala/bedtime-475/anim/st/free.txt
+          cat kahaniwala/bedtime-475/anim/st/free.txt
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/bedtime-475/anim/st; git commit -qm "kaggle free" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/project-thread-twqjy5 && git push -q origin HEAD:claude/project-thread-twqjy5 && break; sleep 6; done
