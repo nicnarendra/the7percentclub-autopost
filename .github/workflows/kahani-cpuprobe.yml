@@ -1,0 +1,27 @@
+name: Kahani Wala CPU speed probe
+on:
+  push:
+    branches: [claude/project-thread-twqjy5]
+    paths: ["kahaniwala/bedtime-475/cpuvid/probe.txt"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "diffusers>=0.35.1" "transformers>=4.51" accelerate ftfy imageio imageio-ffmpeg huggingface_hub
+      - run: python -c "from huggingface_hub import snapshot_download as s; s('Wan-AI/Wan2.2-TI2V-5B-Diffusers', allow_patterns=['transformer/*','vae/*','scheduler/*','model_index.json'])"
+      - uses: actions/download-artifact@v4
+        with: {name: emb, run-id: "49118836657", github-token: "${{ github.token }}"}
+      - name: Probe
+        run: |
+          ( while true; do sleep 120; mkdir -p kahaniwala/bedtime-475/cpuvid/probe; cp out/log_s06.txt kahaniwala/bedtime-475/cpuvid/probe/ 2>/dev/null; git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"; git add -f kahaniwala/bedtime-475/cpuvid/probe 2>/dev/null; git commit -qm "probe log" 2>/dev/null && for i in 1 2 3; do git pull -q --rebase origin claude/project-thread-twqjy5 && git push -q origin HEAD:claude/project-thread-twqjy5 && break; sleep 5; done; done ) &
+          lscpu | grep -i "model name"; STEPS=20 NF=65 VW=640 VH=352 timeout 3000 python kahaniwala/bedtime-475/cpuvid/gen.py 6 || true
+    permissions:
+      actions: read
+      contents: write
