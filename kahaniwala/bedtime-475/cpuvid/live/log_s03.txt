@@ -1,5 +1,2 @@
-15:12:59 image kahaniwala/bedtime-475/anim/in/s03.jpg
-15:14:31 loaded 704 384 81 [1000, 757, 522]
-15:25:14 step 0 643
-15:35:57 step 1 1286
-15:46:51 step 2 1940
+16:04:35 image kahaniwala/bedtime-475/anim/in/s03.jpg
+16:06:09 loaded 704 384 81 [1000, 757, 522]
