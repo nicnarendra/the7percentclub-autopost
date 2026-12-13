@@ -1,0 +1,22 @@
+name: YouTube video status (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "YouTube video ids, space separated"
+        required: true
+permissions:
+  contents: read
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - env:
+          VIDEO_IDS: ${{ github.event.inputs.ids }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/yt_status.py
