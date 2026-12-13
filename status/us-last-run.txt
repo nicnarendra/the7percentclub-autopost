@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-13T02:42:09Z
+mode=post channel=us at 2026-12-13T22:59:17Z
 Channel: The Boring Rich Club (us)
-== 2026-12-12-1900-short-bitcoin-pizza: live on time (YouTube scheduled publish worked)
+== 2026-12-15-1900-short-debt-collector: scheduling now on youtube; they publish it themselves at 2026-12-15T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/N22-yT9R9rc
 Channel description, keywords, country and language updated
-2026-12-12-1900-short-bitcoin-pizza: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 24, views 4622
-Analytics saved to status/analytics-us.json: 22 videos with data
+2026-12-15-1900-short-debt-collector: title/description/tags updated
+2026-12-15-1900-short-debt-collector: English captions uploaded
+2026-12-15-1900-short-debt-collector: added to playlist 'Debt, Credit Cards & Credit Scores'
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 24, views 4701
+Analytics saved to status/analytics-us.json: 23 videos with data

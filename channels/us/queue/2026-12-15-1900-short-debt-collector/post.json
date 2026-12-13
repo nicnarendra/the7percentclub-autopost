@@ -23,5 +23,19 @@
   },
   "question": "Have you been getting debt collector calls?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #7"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #7",
+  "results": {
+    "youtube": {
+      "id": "N22-yT9R9rc",
+      "url": "https://youtube.com/shorts/N22-yT9R9rc",
+      "privacy": "private",
+      "scheduled_for": "2026-12-15T19:00:00-05:00",
+      "posted_at": "2026-12-14T04:29:19.553173+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "debt"
+      }
+    }
+  }
 }

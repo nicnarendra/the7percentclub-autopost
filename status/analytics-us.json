@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:42:11.782550+00:00",
+ "generated_at": "2026-12-13T22:59:24.161678+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-13"
   ],
   "channel": {
-   "viewCount": "4622",
+   "viewCount": "4701",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "24"
@@ -27,6 +27,21 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-28T19:00:00-05:00"
+   },
+   {
+    "video": "oFRYAAgUP90",
+    "views": 951,
+    "estimatedMinutesWatched": 187,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 61.5,
+    "subscribersGained": 0,
+    "likes": 16,
+    "comments": 1,
+    "shares": 1,
+    "title": "Costco's Founder Threatened the CEO Over a $1.50 Hot Dog #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-11T19:00:00-05:00"
    },
    {
     "video": "_KSIlstwdG4",
@@ -105,12 +120,12 @@
    },
    {
     "video": "RCSRsHlBFG8",
-    "views": 221,
-    "estimatedMinutesWatched": 55,
-    "averageViewDuration": 31,
-    "averageViewPercentage": 62.53999999999999,
+    "views": 243,
+    "estimatedMinutesWatched": 59,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 60.94,
     "subscribersGained": 0,
-    "likes": 3,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "title": "He Owned 10% of Apple. He Sold It for $800 #Shorts",
@@ -135,7 +150,7 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 63,
+    "views": 64,
     "estimatedMinutesWatched": 83,
     "averageViewDuration": 198,
     "averageViewPercentage": 52.68999999999999,
@@ -194,6 +209,21 @@
     "publish_at": "2026-12-06T19:00:00-05:00"
    },
    {
+    "video": "JDSeJEy4AsU",
+    "views": 12,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 276,
+    "averageViewPercentage": 74.36,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T15:00:00-05:00"
+   },
+   {
     "video": "v7iHDkJ7QN8",
     "views": 12,
     "estimatedMinutesWatched": 1,
@@ -207,21 +237,6 @@
     "format": "short",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T19:00:00-05:00"
-   },
-   {
-    "video": "JDSeJEy4AsU",
-    "views": 11,
-    "estimatedMinutesWatched": 32,
-    "averageViewDuration": 276,
-    "averageViewPercentage": 74.36,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-05T15:00:00-05:00"
    },
    {
     "video": "BqnUYXPTCLE",
@@ -347,19 +362,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3363
+    4313
    ],
    [
     "YT_OTHER_PAGE",
-    104
+    117
    ],
    [
     "YT_SEARCH",
-    86
+    94
    ],
    [
     "SUBSCRIBER",
-    42
+    43
    ],
    [
     "RELATED_VIDEO",
@@ -370,12 +385,12 @@
     12
    ],
    [
-    "NOTIFICATION",
+    "EXT_URL",
     3
    ],
    [
-    "EXT_URL",
-    1
+    "NOTIFICATION",
+    3
    ],
    [
     "PLAYLIST",
@@ -654,7 +669,7 @@
    "format": "short",
    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
    "publish_at": "2026-12-15T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "N22-yT9R9rc",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "debt"
