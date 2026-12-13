@@ -1,0 +1,46 @@
+name: Kahani Wala 475 animation on CPU (Wan2.2 TI2V-5B, bf16)
+on:
+  push:
+    branches: [claude/project-thread-twqjy5]
+    paths: ["kahaniwala/bedtime-475/cpuvid/go.txt"]
+permissions:
+  contents: write
+jobs:
+  embed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost; df -h / | tail -1
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers>=4.51" sentencepiece protobuf accelerate huggingface_hub
+      - run: python -c "from huggingface_hub import snapshot_download as s; s('Wan-AI/Wan2.2-TI2V-5B-Diffusers', allow_patterns=['text_encoder/*','tokenizer/*'])"
+      - run: python kahaniwala/bedtime-475/cpuvid/embed.py
+      - uses: actions/upload-artifact@v4
+        with: {name: emb, path: emb.pt}
+  clip:
+    needs: embed
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        scene: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost; df -h / | tail -1; nproc; free -g | head -2; lscpu | grep -i "model name\|flags" | cut -c1-200
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "diffusers>=0.35.1" "transformers>=4.51" accelerate ftfy imageio imageio-ffmpeg huggingface_hub
+      - run: python -c "from huggingface_hub import snapshot_download as s; s('Wan-AI/Wan2.2-TI2V-5B-Diffusers', allow_patterns=['transformer/*','vae/*','scheduler/*','model_index.json'])"; df -h / | tail -1
+      - uses: actions/download-artifact@v4
+        with: {name: emb}
+      - run: git pull -q origin claude/project-thread-twqjy5 || true
+      - run: python kahaniwala/bedtime-475/cpuvid/gen.py ${{ matrix.scene }}
+        env: {VW: "640", VH: "352", NF: "65", STEPS: "20"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "clip-${{ matrix.scene }}", path: out/*}
