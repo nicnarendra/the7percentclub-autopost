@@ -17,7 +17,7 @@ jobs:
       - run: |
           U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); SLUG=$(head -1 kahaniwala/bedtime-475/anim/go.txt | tr -d '[:space:]')
           mkdir -p kahaniwala/bedtime-475/anim/st
-          { date -u; for K in kahani-wala-anim-01 kahani-wala-anim-02 kahani-wala-anim-03; do kaggle kernels status "$U/$K" 2>&1 | sed "s/$U/USER/g"; done; kaggle kernels status "$U/kahani-wala-stills-02" 2>&1 | sed "s/$U/USER/g"; kaggle quota 2>&1 | head -3; } > kahaniwala/bedtime-475/anim/st/status.txt
+          { date -u; for K in kahani-wala-anim-01 kahani-wala-anim-02 kahani-wala-stills-01 kahani-wala-voice-01 seven-club-voice-d14 seven-club-voice-d13 seven-club-voice-d13b video-gen-runner seven-club-voice-lab seven-club-voice-tomorrow; do kaggle kernels status "$U/$K" 2>&1 | grep -i status | sed "s/$U/USER/g"; done; kaggle kernels status "$U/kahani-wala-stills-02" 2>&1 | sed "s/$U/USER/g"; kaggle quota 2>&1 | head -3; } > kahaniwala/bedtime-475/anim/st/status.txt
           cat kahaniwala/bedtime-475/anim/st/status.txt
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
           git add -f kahaniwala/bedtime-475/anim/st; git commit -qm "anim status" || exit 0
