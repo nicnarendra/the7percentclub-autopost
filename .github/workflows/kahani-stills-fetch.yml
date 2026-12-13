@@ -1,0 +1,34 @@
+name: Kahani Wala style stills fetch (status and download only)
+on:
+  push:
+    branches: [claude/project-thread-twqjy5]
+    paths: ["kahaniwala/style-stills/fetch.txt"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Status and download
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); KID=$U/kahani-wala-stills-02
+          mkdir -p kahaniwala/style-stills/out /tmp/o
+          kaggle kernels status "$KID" 2>&1 | tail -1 | sed "s/$U/USER/g" | tee kahaniwala/style-stills/out/status.txt
+          kaggle kernels output "$KID" -p /tmp/o --force 2>&1 | tail -3 || true
+          ls -la /tmp/o; cp /tmp/o/*.log kahaniwala/style-stills/out/ 2>/dev/null || true
+          for f in /tmp/o/*.jpg /tmp/o/done.json; do [ -e "$f" ] && cp "$f" kahaniwala/style-stills/out/; done; ls kahaniwala/style-stills/out
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/style-stills/out; git diff --cached --quiet && exit 0
+          git commit -m "Kahani Wala style stills (fetch)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-twqjy5 && git push origin HEAD:claude/project-thread-twqjy5 && break; sleep 7; done
