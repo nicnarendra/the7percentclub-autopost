@@ -1,7 +1,8 @@
-15:12:59 image kahaniwala/bedtime-475/anim/in/s03.jpg
-15:14:31 loaded 704 384 81 [1000, 757, 522]
-15:25:14 step 0 643
-15:35:57 step 1 1286
-15:46:51 step 2 1940
-16:23:02 done 4111 0.3027091324329376
-16:23:05 saved
+16:04:35 image kahaniwala/bedtime-475/anim/in/s03.jpg
+16:06:09 loaded 704 384 81 [1000, 757, 522]
+16:15:36 step 0 567
+16:24:54 step 1 1124
+16:34:21 step 2 1692
+16:34:21 latents saved
+17:26:39 done 4830 0.30264315009117126
+17:26:40 saved
