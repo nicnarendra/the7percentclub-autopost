@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-14T14:27:27.865308+05:30",
- "checked_at_ist": "14 Dec 14:27 IST",
+ "checked_at": "2026-12-14T19:02:38.735564+05:30",
+ "checked_at_ist": "14 Dec 19:02 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-12-1900-short-bitcoin-pizza",
-   "slot_ist": "13 Dec 05:30 IST",
-   "slot": "2026-12-12T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=eP8xH8Y5JRc",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=eP8xH8Y5JRc&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-12-2130-short-zodiac-340",
-   "slot_ist": "13 Dec 05:30 IST",
-   "slot": "2026-12-12T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-13-1900-yes-bank-at1",
@@ -72,13 +48,15 @@
    "item": "2026-12-14-1900-tax-15-lakh-new-regime",
    "slot_ist": "14 Dec 19:00 IST",
    "slot": "2026-12-14T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "partly_live",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=SLgtFDjZqPM",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=SLgtFDjZqPM&format=json"
   },
   {
    "channel": "The Boring Rich Club",
