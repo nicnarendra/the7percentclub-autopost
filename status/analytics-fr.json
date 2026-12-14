@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:25:31.126144+00:00",
+ "generated_at": "2026-12-14T06:00:01.940011+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -167,11 +167,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1754
+    1752
    ],
    [
     "RELATED_VIDEO",
-    52
+    53
    ],
    [
     "YT_SEARCH",
@@ -187,7 +187,7 @@
    ],
    [
     "NO_LINK_OTHER",
-    6
+    5
    ],
    [
     "YT_OTHER_PAGE",
@@ -351,6 +351,26 @@
    "title": "The real heist behind Goodfellas #shorts",
    "publish_at": "2026-12-16T19:00:00-05:00",
    "youtube_id": "u4-kEjMicXM",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-17-1900-short-somerton-part1",
+   "format": "short",
+   "title": "A dead man on a beach, and no one knew his name (Part 1) #shorts",
+   "publish_at": "2026-12-17T19:00:00-05:00",
+   "youtube_id": "2TbHn4tm1jY",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-18-1900-short-somerton-part2",
+   "format": "short",
+   "title": "The scrap of paper hidden in his trousers (Part 2) #shorts",
+   "publish_at": "2026-12-18T19:00:00-05:00",
+   "youtube_id": "XnbiAR8bPFo",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"

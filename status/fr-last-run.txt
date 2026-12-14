@@ -1,7 +1,13 @@
-mode=post channel=fr at 2026-12-14T02:25:28Z
+mode=post channel=fr at 2026-12-14T05:59:54Z
 Channel: The Fileroom (fr)
-== 2026-12-13-2130-short-zodiac-amateurs: live on time (YouTube scheduled publish worked)
+== 2026-12-17-1900-short-somerton-part1: scheduling now on youtube; they publish it themselves at 2026-12-17T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/2TbHn4tm1jY
+== 2026-12-18-1900-short-somerton-part2: scheduling now on youtube; they publish it themselves at 2026-12-18T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/XnbiAR8bPFo
 Channel profile is managed by hand in Studio; skipped
-2026-12-13-2130-short-zodiac-amateurs: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 3, videos 12, views 1951
+2026-12-17-1900-short-somerton-part1: title/description/tags updated
+2026-12-17-1900-short-somerton-part1: added to playlist 'Case Files in 60 Seconds'
+2026-12-18-1900-short-somerton-part2: title/description/tags updated
+2026-12-18-1900-short-somerton-part2: added to playlist 'Case Files in 60 Seconds'
+Profile picture saved to status/fr-avatar.jpg; subscribers 3, videos 12, views 1961
 Analytics saved to status/analytics-fr.json: 10 videos with data
