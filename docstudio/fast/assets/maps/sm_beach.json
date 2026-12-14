@@ -1,0 +1,19 @@
+{
+ "id": "sm_beach",
+ "zoom": 15,
+ "center": [
+  -34.9885,
+  138.5135
+ ],
+ "pins_px": {
+  "somerton": [
+   948.3,
+   767.5
+  ],
+  "jettyrd": [
+   1006.6,
+   321.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

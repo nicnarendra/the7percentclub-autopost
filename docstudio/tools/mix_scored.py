@@ -35,4 +35,20 @@ for f in tm.get('fx',[]):  # {name, at, vol, dur(optional, for loops), fade}
 mix=voice+bed+fx
 sf.write(out+'.raw.wav',mix,SR,subtype='FLOAT')
 subprocess.run(['ffmpeg','-v','error','-y','-i',out+'.raw.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar','48000','-c:a','pcm_s16le',out],check=True)
+# Sound sheet for tools/sound_check.py (owner's rule 12 Dec 2026): each score cue may carry "mood" and "story", each fx cue
+# a "why" (reveal|turn|hit|transition|ambience); tm["turns"] lists story turns (seconds). Writes <out>.sound.json.
+if all(c.get('mood') for c in tm['score']):
+    import re
+    spk=env>0.25; db=lambda y: float(20*np.log10(np.sqrt(np.mean(y**2))+1e-9))
+    sc=sorted(tm['score'],key=lambda c:c['from']); secs=[]
+    for j,c in enumerate(sc):
+        end=sc[j+1]['from'] if j+1<len(sc) else tm['total']
+        secs.append({'start':round(c['from'],2),'end':round(end,2),'story':c.get('story',''),'mood':c['mood'],'music':c['track']})
+    if secs: secs[0]['start']=0.0
+    ln=subprocess.run(['ffmpeg','-nostats','-i',out,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
+    SND={'kind':tm.get('kind','short'),'duration':round(tm['total'],2),'sections':secs,
+         'cues':[{'t':round(f['at'],2),'sfx':f['name'],'why':f.get('why','hit')} for f in tm.get('fx',[])],'turns':tm.get('turns',[]),
+         'speech':{'voice_db':round(db(voice[:,0][spk]),1),'music_db':round(db(bed[:,0][spk]),1)},
+         'loudness':{'I':float(re.findall(r'I:\s+(-?[\d.]+) LUFS',ln)[-1]),'TP':float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',ln)[-1])}}
+    json.dump(SND,open(out+'.sound.json','w'),indent=1); print('sound sheet',out+'.sound.json')
 print('ok',TOT)

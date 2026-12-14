@@ -1,0 +1,23 @@
+{
+ "id": "sm_adelaide",
+ "zoom": 13,
+ "center": [
+  -34.958,
+  138.553
+ ],
+ "pins_px": {
+  "station": [
+   1209.9,
+   277.1
+  ],
+  "somerton": [
+   727.0,
+   813.7
+  ],
+  "glenelg": [
+   720.0,
+   700.7
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
