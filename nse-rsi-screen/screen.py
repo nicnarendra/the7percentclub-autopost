@@ -93,6 +93,30 @@ def bse_list(today):
     raise RuntimeError("could not load a BSE bhavcopy for the last 10 days")
 
 
+def bhav_closes(day):
+    """{isin: close} from NSE and BSE bhavcopies of one trading day (unadjusted closes)."""
+    out = {}
+    try:
+        import zipfile
+        url = ("https://nsearchives.nseindia.com/content/cm/"
+               f"BhavCopy_NSE_CM_0_0_0_{day:%Y%m%d}_F_0000.csv.zip")
+        z = zipfile.ZipFile(io.BytesIO(get(url, {"Referer": "https://www.nseindia.com/"}, tries=2).content))
+        df = pd.read_csv(z.open(z.namelist()[0]))
+        df.columns = [c.strip() for c in df.columns]
+        out.update({("NSE", i.strip()): float(c) for i, c in zip(df["ISIN"].astype(str), df["ClsPric"])})
+    except Exception as e:  # noqa
+        print("NSE bhavcopy", day, "not available:", e, file=sys.stderr)
+    try:
+        url = ("https://www.bseindia.com/download/BhavCopy/Equity/"
+               f"BhavCopy_BSE_CM_0_0_0_{day:%Y%m%d}_F_0000.CSV")
+        df = pd.read_csv(io.BytesIO(get(url, {"Referer": "https://www.bseindia.com/"}, tries=2).content))
+        df.columns = [c.strip() for c in df.columns]
+        out.update({("BSE", i.strip()): float(c) for i, c in zip(df["ISIN"].astype(str), df["ClsPric"])})
+    except Exception as e:  # noqa
+        print("BSE bhavcopy", day, "not available:", e, file=sys.stderr)
+    return out
+
+
 def rsi_last(close, n=14):
     """Wilder RSI of the last bar; NaN if fewer than n+1 closes."""
     c = close.dropna().to_numpy(dtype=float)
@@ -135,7 +159,7 @@ def _batch(tickers, chunk, pause):
     for i in range(0, len(tickers), chunk):
         part = tickers[i:i + chunk]
         got = {}
-        for kw in ({"start": "1995-01-01", "end": tomorrow}, {"period": "1mo"}):
+        for kw in ({"start": "1995-01-01", "end": tomorrow},):
             for attempt in range(3):
                 try:
                     data = yf.download(part, interval="1d", auto_adjust=False, group_by="ticker",
@@ -162,7 +186,7 @@ def _batch(tickers, chunk, pause):
     return out
 
 
-def download(cands, chunk=150, pause=1.0):
+def download(cands, chunk=100, pause=3.0):
     """cands: {key: [ticker, alternative ticker, ...]} -> ({key: rsi tuple}, {key: ticker used}, [failed keys])"""
     res, used = {}, {}
     todo = dict(cands)
@@ -173,11 +197,9 @@ def download(cands, chunk=150, pause=1.0):
             break
         series = _batch(sorted(set(tick.values())), chunk, pause)
         for k, t in tick.items():
-            if t in series:
-                r = three_rsi(series[t])
-                if r:
-                    res[k], used[k] = r, t
-                    todo.pop(k)
+            if t in series and not series[t].empty:
+                res[k], used[k] = series[t], t
+                todo.pop(k)
         level += 1
     return res, used, sorted(todo)
 
@@ -210,6 +232,28 @@ def main():
     cands = {i: [t for t in (r.ticker, r.alt) if isinstance(t, str) and t] for i, r in uni.iterrows()}
     res, used, failed_keys = download(cands)
     failed = [uni.at[k, "ticker"] for k in failed_keys]
+
+    # Yahoo often lacks the latest sessions for Indian stocks: add them from the
+    # exchanges' own bhavcopies (matched by ISIN) for any trading day it misses.
+    days = sorted(d for d in (now.date() - dt.timedelta(days=b) for b in range(0, 8)) if d.weekday() < 5)
+    topped = 0
+    for day in days:
+        closes = bhav_closes(day)
+        if not closes:
+            continue
+        ts = pd.Timestamp(day)
+        for k, sr in list(res.items()):
+            c = closes.get((uni.at[k, "exchange"], uni.at[k, "isin"]))
+            if c is None or c <= 0 or ts in sr.index:
+                continue
+            prev = sr[sr.index < ts]
+            if len(prev) and not (0.6 < c / prev.iloc[-1] < 1.6):
+                continue  # likely a split or bonus not yet in Yahoo's adjusted history
+            res[k] = pd.concat([sr, pd.Series([c], index=[ts])]).sort_index()
+            topped += 1
+    print(f"Added {topped} latest-session closes from bhavcopies for {days}", file=sys.stderr)
+    res = {k: three_rsi(sr) for k, sr in res.items()}
+    res = {k: v for k, v in res.items() if v}
     rows = []
     for i, r in uni.iterrows():
         v = res.get(i)
