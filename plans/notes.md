@@ -1,72 +1,54 @@
-# Growth direction (11 Dec 2026, owner approved the growth strategy and handed growth to Claude)
-Strategy doc: "Channel growth strategy: path to 1,000 subscribers" (Claude Doc). Monetisation checks: PLAYBOOK.md section
-"Monetisation and originality checks". Publishing still needs the owner's yes per video; prepare everything so it is one tap.
-- The 7% Club: from 14 Dec every Short is in a series (Asli Hisaab / Chart Seekho / Market Ki Kahani / Part 2), 28-40 s,
-  hook spoken within 1.5 s, ending teases tomorrow's 7 PM topic. Plan rows 14-27 Dec rewritten in plans/india.csv.
-- The Fileroom: from 17 Dec each case = 3 Shorts "(Part 1/2/3)" at 21:30 IST + one long episode on Saturday 20:30 IST.
-  Tell it from the victim's or ordinary person's side, no graphic detail (ad-friendly). Plan rewritten in plans/fileroom.csv.
-- The Boring Rich Club: every third Short is a life moment with a dollar number ("Got a raise? ..."); add a small
-  "MONEY MISTAKES #N" badge to mistake-type Shorts. Rest of the 9 Dec owner direction stands.
-- All channels: vary scene layouts (at least 3 new layouts vs the last 5 videos); never reuse a script skeleton with new numbers.
+# Growth notes (weekly review 14 Dec 2026, week 3). Full report: reports/weekly-2026-12-14.md
+Still EARLY SIGNALS: most videos have under 400 views. YouTube analytics lag 2-3 days (11-13 Dec India, 12-13 Dec US have no data yet).
 
-# What's working (weekly review, 7 Dec 2026)
+## Owner directions in force (do not change)
+- 11 Dec growth strategy: publishing needs the owner's yes per video; prepare everything so it is one tap. Vary scene layouts
+  (3+ new vs the last 5 videos); never reuse a script skeleton with new numbers. Monetisation checks: PLAYBOOK.md.
+- India from 14 Dec: every Short in a series (Asli Hisaab / Chart Seekho / Market Ki Kahani / Part 2), 28-40 s, hook spoken
+  within 1.5 s, ending teases tomorrow's 7 PM topic. Weekly mix 3 AH, 2 CS, 1 MKK, 1 Part 2. AM rows are backups only.
+  "Backlog (moved: investing cap)" rows stay in backlog until the owner says otherwise.
+- US (9 Dec): ONE Short a day at 7 PM ET, true money stories (named person or famous brand + shock $ + held-back ending + one
+  lesson + comment question). Long-form STOPPED. Every third Short is a life moment with a $ number; "MONEY MISTAKES #N"
+  badge on mistake-type Shorts. (2 Dec) No "where do you stand / median by age" videos; check the last 10 titles first.
 
-Week 2. Samples are still small (tens to low thousands of views): EARLY SIGNALS, not rules. Full report: reports/weekly-2026-12-07.md
-India analytics last refreshed 5 Dec (no India post since), so 3-5 Dec videos have little or no YouTube data yet.
 ## The 7% Club (India)
-Schedule: 1 Short daily 19:00 IST. AM rows are backups, held unless the owner approves. 8-13 Dec = owner-approved scam/market-story week (plans/scripts/approved-week-2026-12-08.md), reviewed 14 Dec. Don't change it.
 Working:
-- Salary/money question with a ₹ figure, aimed at "you": "₹12 Lakh CTC, Haath Mein Kitna?" = 712 IG views (5x baseline), 2nd breakout after "₹5,000 SIP se ₹50 Lakh?" (1,043).
-- Searchable how-to titles on YouTube: "Candlestick Chart Kaise Padhein?" = 380 views, 64% retention, 3 of 5 channel subs. YouTube search jumped from 11 to 183 views (20% of traffic).
-- Short, tight tax/salary explainers hold: "₹12.75 Lakh Salary, ₹0 Tax?" 74% retention at ~32 s.
+- Searchable "Kaise" how-to: Candlestick Chart Kaise Padhein = 388 YT views, 64%, 3 of 5 subs. Search = 20% of YT views.
+- Your-own-₹ questions: "₹12 Lakh CTC, Haath Mein Kitna?" 712 IG + 128 YT (still growing). "₹5,000 SIP se ₹50 Lakh?" 1,043 IG.
+- Short and tight holds: ₹0-tax 32 s = 74%. News-hook "Closing auction 3:30" 59.5% and 1 sub.
 Weaker:
-- Trading-psychology / SEBI-stat Shorts that run 53-59 s: intraday SEBI 37%, Telegram pump-dump 34%. Long = drop-off.
-- ₹500 SIP crorepati: 4 YT views, 31%. Insurance room-rent reel 114 IG views (lowest PM reel).
-- IG followers still 0; carousels still report 0 reach (API or real, unresolved).
+- Market-story week on YouTube: NSE "Himalayan yogi" 68 s = 10 views, 44%; Ketan Parekh 3 views so far. On IG stories were
+  average (SME IPO 149, Ketan 127, NSE 125); "0.2% of traders" 81; closing auction only 8 IG views.
+- Anything 50 s+ (intraday SEBI 37%, Telegram 32%), insurance room-rent 31%, ₹500 SIP 4 views. IG followers: 1.
 Do more:
-- "₹X salary/CTC/loan: asli hisaab" questions people ask about their own pay: tax, in-hand, EMI, CIBIL, emergency fund.
-- One searchable "Kaise ..." explainer a week (title = what people type into YouTube, in Hinglish).
-- Keep Shorts 32-45 s. Every line > 12 words gets split or cut. Over 50 s only if the owner approved the script.
-Do less:
-- Abstract trading psychology with no ₹ number. Lists ("3 traps", "5 lines").
-Investing basics rows marked "Backlog (moved: investing cap)" stay in backlog until the owner says otherwise.
-
-Hooks and titles (India):
-- Line 1 = the title's promise with a ₹ number, under 2 s: "₹12 lakh CTC. Matlab ₹1 lakh mahina? Bilkul nahi!"
-- Title: Roman Hinglish question, ₹ figure in the first 3 words, ≤ 60 chars before #Shorts. Or "X Kaise ...?" for how-tos.
-- Name the source in shock-stat titles (SEBI, RBI, NSE). End the caption on a question (comments are still 0-1).
+- Asli Hisaab salary/CTC/tax/loan questions with a ₹ figure (CTC Part 2 on 21 Dec). One "Kaise ..." title per Chart Seekho.
+- Market Ki Kahani: open on the viewer's own money ("IPO hype mein aap bhi phanse?"), not on the villain. Max 40 s.
+Do less: stories over 40 s, abstract psychology with no ₹, lists, two inflation topics in one week.
+Hooks/titles (India):
+- Line 1 = title's promise with a ₹ number, under 1.5 s. Don't reuse a hook shape from the last 7 days (14/15 Dec used "do lines").
+- Title: Roman Hinglish question, ₹ figure in the first 3 words, or "X Kaise ...?" (what people type). Series badge at the end if it fits.
+- Caption ends on an A-or-B question; comments are still ~0.
 
 ## The Boring Rich Club (US)
-OWNER DIRECTION (9 Dec 2026, overrides the slot rules below): ONE video per day only, a Short at 7:00 PM ET. Long-form is STOPPED
-until a Short clearly wins. Format = true money stories with a named person or famous company + a shock dollar number + a held-back
-ending + one lesson + a comment question (see plans/scripts/us-viral-stories-top10-2026-12-09.md). Never plan 2 videos on one day.
-OWNER DIRECTION (2 Dec, still in force): no more "where do you stand / median by age" videos. Every video gives a usable
-move with a dollar payoff. Check the last 10 US titles before picking an angle.
 Working:
-- "Got a Raise? Watch Where It Goes in 6 Months" Short: 1,310 views (3x any other), 60% retention, 17 likes, 2 subs.
-  Pattern: a life moment the viewer is in right now + "watch what happens" + a time frame. Relatable beats informational.
-- Question Shorts with one clear decision: "Roth IRA or 401(k)? One Question Decides It" 395 views, 66%.
-- All Shorts are ~37-42 s. Retention 53-71% at that length is good; keep it.
+- Famous brand + tiny $ + quote: "Costco's Founder Threatened the CEO Over a $1.50 Hot Dog" = 951 views in ~3 days, 61.5%, 16 likes.
+- Life moment: "Got a Raise? Watch Where It Goes in 6 Months" 1,310 views, 60%, 2 subs (best sub-getter).
+- "He Owned 10% of Apple. He Sold It for $800" 243 views, 61% (49 s, longest Short that still held).
 Weaker:
-- "Can a Fund That Does Nothing Beat the Pros?" Short: 12 views, 31%. Vague riddle title, no dollar figure, no "you".
-- Long videos: 2-6 views each except "How Much House Can You Really Afford?" (44 views, 47%, 3 min avg, 1 sub).
-- Shorts -> long funnel still weak: 3,179 Short views vs 67 long views (~2%). Related-video traffic 21 views.
-Do more:
-- Life-moment hooks: raise, first paycheck, tax refund, new car, bonus, year-end. "Got X? Do this before Y."
-- Dollar number in the Short title or first line ("$8,000", "$250 a month"). One decision per Short.
-- Long-form: practical, with numbers for 2-3 example salaries (the house video's format), payoff in the first 15 s.
-Do less:
-- Riddle titles that hide the topic. "N steps / N rules" Shorts. Generic comparisons.
-
-Hooks and titles (US):
-- Short line 1 puts the viewer in the moment: "Got a raise? Change this one number before your first bigger paycheck."
-- Short end: name the long video's concrete payoff ("The full math for $60K, $100K and $150K is on our channel").
-- Long titles: "How Much X Can You Really Afford? ($60K, $100K, $150K)" style (specific salaries) beats abstract.
+- Unknown person stories: Janitor $8M 57 views, 53%. Savings/credit-score explainers 23-48 views, 34-45%.
+- Riddle titles with no $ ("Can a Fund That Does Nothing...") 12 views. Long videos: 107 views total; funnel paused with long-form.
+Do more: brands everyone has used (Costco, Starbucks, Arizona, Kodak) + a price everyone knows; life moments in season
+  (bonus, gift cards, tax refund in Jan-Feb). Planned 19-24 Dec rows follow this.
+Do less: obscure people unless the $ twist is huge; explainers without a story; list Shorts.
+Hooks/titles (US):
+- Title = brand or "Got a X?" + a $ figure + a twist ("Threatened the CEO", "On Purpose", "Then It Went Bankrupt").
+- Line 1 = the shock fact; hold the payoff for the last 10 s; one lesson; a comment question people argue about.
+- Keep 38-45 s. No "full guide on our channel" endings while long-form is stopped.
 
 ## Topic ideas that follow the winners
-India: ₹15L new-regime tax | Salary ₹40k se ₹80k, savings zero | CIBIL kaise badhayein | Form 16 kaise padhein |
-  Pehli salary ka pehla mahina | Support/resistance kaise pehchanein (chart part 2) | ₹20L home loan EMI by CIBIL.
-US: Raise follow-up (bump 401(k) %) | Paycheck smaller than salary | Tax refund = W-4 fix | Year-end bonus: what to do |
-  How much car can you afford ($60K/$100K/$150K) | Cut your car insurance | 401(k) match you're leaving behind.
+India: ₹8 Lakh CTC in-hand | Form 16 Kaise Padhein | Pehli salary ka pehla mahina | RSI Kaise Padhein | Car loan ₹10 lakh asli cost |
+  Credit card annual fee waiver | Market Ki Kahani: LIC IPO, Zomato listing (open on "aapke paise").
+US: McDonald's $1 menu story | Southwest "bags fly free" | Walmart vs Kmart | Ford refusing bailout 2008 | Got a tax refund? (Feb) |
+  Got a new car? first-year depreciation | Christmas debt in January ("Got a credit card bill in January?").
 
-All rules in PLAYBOOK.md still apply: verify every number on the day, state assumptions on screen, no tips, no guarantees.
+All PLAYBOOK.md rules still apply: verify every number on the day, state assumptions on screen, no tips, no guarantees.
