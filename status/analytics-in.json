@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-13T13:54:15.001976+00:00",
+ "generated_at": "2026-12-14T13:31:01.656690+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-15",
-   "2026-12-13"
+   "2026-11-16",
+   "2026-12-14"
   ],
   "channel": {
-   "viewCount": "1239",
+   "viewCount": "1296",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "22"
+   "videoCount": "24"
   },
   "videos": [
    {
@@ -74,6 +74,21 @@
     "publish_at": "2026-11-27T19:30:00+05:30"
    },
    {
+    "video": "hPSYvc7XsXs",
+    "views": 65,
+    "estimatedMinutesWatched": 22,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 61.1,
+    "subscribersGained": 1,
+    "likes": 2,
+    "comments": 1,
+    "shares": 1,
+    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
+    "format": "short",
+    "playlist": "options-basics",
+    "publish_at": "2026-12-07T19:00:00+05:30"
+   },
+   {
     "video": "LzDHoKfWxao",
     "views": 64,
     "estimatedMinutesWatched": 9,
@@ -117,21 +132,6 @@
     "format": "short",
     "playlist": "investing-india",
     "publish_at": "2026-11-25T19:30:00+05:30"
-   },
-   {
-    "video": "hPSYvc7XsXs",
-    "views": 61,
-    "estimatedMinutesWatched": 20,
-    "averageViewDuration": 36,
-    "averageViewPercentage": 59.45,
-    "subscribersGained": 1,
-    "likes": 2,
-    "comments": 1,
-    "shares": 1,
-    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
-    "format": "short",
-    "playlist": "options-basics",
-    "publish_at": "2026-12-07T19:00:00+05:30"
    },
    {
     "video": "akzZSGTSRsk",
@@ -254,8 +254,23 @@
     "publish_at": "2026-12-05T19:00:00+05:30"
    },
    {
+    "video": "GEuxg73dPQQ",
+    "views": 14,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 50.97999999999999,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Share Market Ka 80% Sirf 0.2% Log Chalate Hain: NSE Data #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-12-11T19:00:00+05:30"
+   },
+   {
     "video": "HtenfUEBcNU",
-    "views": 10,
+    "views": 11,
     "estimatedMinutesWatched": 1,
     "averageViewDuration": 30,
     "averageViewPercentage": 43.96,
@@ -267,6 +282,21 @@
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-12-09T19:00:00+05:30"
+   },
+   {
+    "video": "igkruz9QEVc",
+    "views": 4,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Phone Mein Naam 'Jack': Ketan Parekh Ka Front-Running Khel (SEBI) #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-12-10T19:00:00+05:30"
    },
    {
     "video": "pTaT5miPq5k",
@@ -282,31 +312,16 @@
     "format": "short",
     "playlist": "investing-india",
     "publish_at": "2026-11-26T19:30:00+05:30"
-   },
-   {
-    "video": "igkruz9QEVc",
-    "views": 3,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Phone Mein Naam 'Jack': Ketan Parekh Ka Front-Running Khel (SEBI) #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-12-10T19:00:00+05:30"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    926
+    942
    ],
    [
     "YT_SEARCH",
-    237
+    240
    ],
    [
     "YT_CHANNEL",
@@ -322,7 +337,7 @@
    ],
    [
     "NOTIFICATION",
-    3
+    4
    ],
    [
     "NO_LINK_OTHER",
@@ -742,9 +757,24 @@
     "title": "'Super FD' Bola, ₹8,415 Crore Zero Ho Gaya: Yes Bank AT1 Bonds #Shorts",
     "id": "17977166802196930",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 11,
     "media_product_type": "REELS",
     "timestamp": "2026-12-13T13:53:53+0000",
+    "insights": {
+     "reach": 1108,
+     "views": 1260,
+     "saved": 7,
+     "shares": 1
+    }
+   },
+   {
+    "dir": "2026-12-14-1900-tax-15-lakh-new-regime",
+    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
+    "id": "18420369088093643",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-14T13:30:52+0000",
     "insights": {
      "reach": 0,
      "views": 0,
@@ -757,7 +787,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 1,
-   "media_count": 34
+   "media_count": 35
   }
  },
  "queue": [
@@ -1137,7 +1167,7 @@
    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
    "publish_at": "2026-12-14T19:00:00+05:30",
    "youtube_id": "SLgtFDjZqPM",
-   "instagram_id": null,
+   "instagram_id": "18420369088093643",
    "facebook_id": "4457217374516641",
    "playlist": "tax"
   },
