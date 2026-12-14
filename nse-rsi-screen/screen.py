@@ -78,6 +78,7 @@ def bse_list(today):
         df.columns = [c.strip() for c in df.columns]
         if "FinInstrmTp" in df.columns:
             df = df[df["FinInstrmTp"].astype(str).str.strip() == "STK"]
+        df = df[df["ISIN"].astype(str).str.strip().str.startswith("INE")]  # company shares only (no bonds, ETFs, funds)
         out = pd.DataFrame({
             "exchange": "BSE",
             "symbol": df["TckrSymb"].astype(str).str.strip(),
@@ -232,6 +233,23 @@ def main():
     cands = {i: [t for t in (r.ticker, r.alt) if isinstance(t, str) and t] for i, r in uni.iterrows()}
     res, used, failed_keys = download(cands)
     failed = [uni.at[k, "ticker"] for k in failed_keys]
+
+    # Yahoo's NSE history is cut short for some old stocks: use the same company's
+    # BSE history (same ISIN) when it is longer. Latest closes still come from NSE.
+    bse_by_isin = {r.isin: [r.ticker, r.alt] for r in bse_all.itertuples()}
+    shortk = {k: bse_by_isin[uni.at[k, "isin"]] for k, sr in res.items()
+              if uni.at[k, "exchange"] == "NSE" and uni.at[k, "isin"] in bse_by_isin
+              and (sr.index[-1] - sr.index[0]).days < 470}
+    if shortk:
+        print(f"{len(shortk)} NSE stocks with short Yahoo history: trying their BSE history", file=sys.stderr)
+        alt, _, _ = download(shortk)
+        better = 0
+        for k, sr in alt.items():
+            cur = res[k]
+            if sr.index[0] < cur.index[0] - pd.Timedelta(days=60):
+                res[k] = pd.concat([sr[sr.index < cur.index[0]], cur]).sort_index()
+                better += 1
+        print(f"  longer history found for {better}", file=sys.stderr)
 
     # Yahoo often lacks the latest sessions for Indian stocks: add them from the
     # exchanges' own bhavcopies (matched by ISIN) for any trading day it misses.

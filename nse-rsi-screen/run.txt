@@ -1,1 +1,1 @@
-rerun 2026-12-15 02:25 IST: bhavcopy top-up for latest sessions, fewer Yahoo requests
+rerun 2026-12-15 02:45 IST: BSE history fallback for short NSE histories, shares only
