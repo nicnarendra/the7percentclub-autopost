@@ -43,20 +43,23 @@
     "youtube": {
       "id": "SLgtFDjZqPM",
       "url": "https://youtube.com/shorts/SLgtFDjZqPM",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-14T19:00:00+05:30",
       "posted_at": "2026-12-13T01:25:34.228874+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "tax"
-      }
+        "playlist": "tax",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-15T00:22:12.512511+05:30"
     },
     "facebook": {
       "id": "4457217374516641",
       "url": "https://www.facebook.com/reel/4457217374516641",
       "scheduled_for": "2026-12-14T19:00:00+05:30",
-      "posted_at": "2026-12-13T01:25:41.666564+05:30"
+      "posted_at": "2026-12-13T01:25:41.666564+05:30",
+      "live_confirmed": "2026-12-15T00:22:13.671804+05:30"
     },
     "instagram": {
       "id": "18420369088093643",
