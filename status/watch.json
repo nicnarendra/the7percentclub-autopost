@@ -1,24 +1,9 @@
 {
- "checked_at": "2026-12-14T04:56:58.487224+05:30",
- "checked_at_ist": "14 Dec 04:56 IST",
+ "checked_at": "2026-12-14T07:57:14.856375+05:30",
+ "checked_at_ist": "14 Dec 07:57 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-12-1900-sme-ipo-8-employees",
-   "slot_ist": "12 Dec 19:00 IST",
-   "slot": "2026-12-12T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=bxWI4B5MJpU",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=bxWI4B5MJpU&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-12-1900-short-bitcoin-pizza",
@@ -63,21 +48,23 @@
    "item": "2026-12-13-1900-short-madoff-5-minutes",
    "slot_ist": "14 Dec 05:30 IST",
    "slot": "2026-12-13T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=7zc5DZWGj5o",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7zc5DZWGj5o&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-13-2130-short-zodiac-amateurs",
    "slot_ist": "14 Dec 05:30 IST",
    "slot": "2026-12-13T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    }
   },
   {
