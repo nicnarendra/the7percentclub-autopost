@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-13T22:59:17Z
+mode=post channel=us at 2026-12-14T02:25:34Z
 Channel: The Boring Rich Club (us)
-== 2026-12-15-1900-short-debt-collector: scheduling now on youtube; they publish it themselves at 2026-12-15T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/N22-yT9R9rc
+== 2026-12-13-1900-short-madoff-5-minutes: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-15-1900-short-debt-collector: title/description/tags updated
-2026-12-15-1900-short-debt-collector: English captions uploaded
-2026-12-15-1900-short-debt-collector: added to playlist 'Debt, Credit Cards & Credit Scores'
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 24, views 4701
+2026-12-13-1900-short-madoff-5-minutes: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 25, views 4725
 Analytics saved to status/analytics-us.json: 23 videos with data

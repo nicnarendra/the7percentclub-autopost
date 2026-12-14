@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-13T22:59:24.161678+00:00",
+ "generated_at": "2026-12-14T02:25:38.612471+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-15",
-   "2026-12-13"
+   "2026-11-16",
+   "2026-12-14"
   ],
   "channel": {
-   "viewCount": "4701",
+   "viewCount": "4725",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "24"
+   "videoCount": "25"
   },
   "videos": [
    {
@@ -165,7 +165,7 @@
    },
    {
     "video": "PpOUWqdA5j4",
-    "views": 58,
+    "views": 57,
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 27,
     "averageViewPercentage": 53.400000000000006,
