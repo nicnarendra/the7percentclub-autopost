@@ -86,7 +86,8 @@ def bse_list(today):
             "series": df["SctySrs"].astype(str).str.strip(),
             "code": df["FinInstrmId"].astype(str).str.strip(),
         })
-        out["ticker"] = out["code"] + ".BO"
+        out["ticker"] = out["symbol"] + ".BO"
+        out["alt"] = out["code"] + ".BO"
         print(f"BSE list from bhavcopy of {d}: {len(out)} stocks", file=sys.stderr)
         return out.drop(columns="code"), str(d)
     raise RuntimeError("could not load a BSE bhavcopy for the last 10 days")
@@ -115,52 +116,70 @@ def three_rsi(s):
         return None
     wk = s.resample("W-FRI").last().dropna()
     mo = s.resample("ME").last().dropna()
-    return rsi_last(s), rsi_last(wk), rsi_last(mo), float(s.iloc[-1]), s.index[-1].date()
+    return rsi_last(s), rsi_last(wk), rsi_last(mo), float(s.iloc[-1]), s.index[-1].date(), len(mo)
 
 
-def download(tickers, chunk=150, pause=2.0):
+def _closes(data, t):
+    s = data[t]["Close"] if isinstance(data.columns, pd.MultiIndex) else data["Close"]
+    s = s.dropna()
+    s.index = pd.to_datetime(s.index).tz_localize(None).normalize()
+    return s[~s.index.duplicated(keep="last")]
+
+
+def _batch(tickers, chunk, pause):
+    """Full daily history per ticker; recent bars fetched separately because
+    Yahoo's long-range daily series often lacks the latest session."""
     import yfinance as yf
-    res, failed = {}, []
+    out = {}
+    tomorrow = (dt.datetime.now(IST).date() + dt.timedelta(days=1)).isoformat()
     for i in range(0, len(tickers), chunk):
         part = tickers[i:i + chunk]
-        for attempt in range(3):
-            try:
-                data = yf.download(part, period="max", interval="1d", auto_adjust=False,
-                                   group_by="ticker", threads=True, progress=False)
-                break
-            except Exception as e:  # noqa
-                print("download error, retrying:", e, file=sys.stderr)
-                time.sleep(10 * (attempt + 1))
-        else:
-            failed += part
-            continue
-        for t in part:
-            try:
-                s = data[t]["Close"] if isinstance(data.columns, pd.MultiIndex) else data["Close"]
-                s = s.dropna()
+        got = {}
+        for kw in ({"start": "1995-01-01", "end": tomorrow}, {"period": "1mo"}):
+            for attempt in range(3):
+                try:
+                    data = yf.download(part, interval="1d", auto_adjust=False, group_by="ticker",
+                                       threads=True, progress=False, **kw)
+                    break
+                except Exception as e:  # noqa
+                    print("download error, retrying:", e, file=sys.stderr)
+                    time.sleep(10 * (attempt + 1))
+            else:
+                continue
+            for t in part:
+                try:
+                    s = _closes(data, t)
+                except Exception:  # noqa
+                    continue
                 if s.empty:
-                    raise ValueError
-                s.index = pd.to_datetime(s.index).tz_localize(None)
-                res[t] = three_rsi(s)
-            except Exception:  # noqa
-                failed.append(t)
-        print(f"  {min(i + chunk, len(tickers))}/{len(tickers)} downloaded, {len(failed)} failed so far",
+                    continue
+                got[t] = s.combine_first(got[t]) if t in got else s
+            time.sleep(pause)
+        for t, s in got.items():
+            out[t] = s
+        print(f"  {min(i + chunk, len(tickers))}/{len(tickers)} downloaded, {len(out)} with data",
               file=sys.stderr, flush=True)
-        time.sleep(pause)
-    # second pass for failures, one by one
-    retry, failed = failed, []
-    for t in retry:
-        try:
-            import yfinance as yf
-            s = yf.Ticker(t).history(period="max", auto_adjust=False)["Close"].dropna()
-            if s.empty:
-                raise ValueError
-            s.index = pd.to_datetime(s.index).tz_localize(None)
-            res[t] = three_rsi(s)
-        except Exception:  # noqa
-            failed.append(t)
-        time.sleep(0.3)
-    return res, failed
+    return out
+
+
+def download(cands, chunk=150, pause=1.0):
+    """cands: {key: [ticker, alternative ticker, ...]} -> ({key: rsi tuple}, {key: ticker used}, [failed keys])"""
+    res, used = {}, {}
+    todo = dict(cands)
+    level = 0
+    while todo:
+        tick = {k: v[level] for k, v in todo.items() if len(v) > level}
+        if not tick:
+            break
+        series = _batch(sorted(set(tick.values())), chunk, pause)
+        for k, t in tick.items():
+            if t in series:
+                r = three_rsi(series[t])
+                if r:
+                    res[k], used[k] = r, t
+                    todo.pop(k)
+        level += 1
+    return res, used, sorted(todo)
 
 
 def main():
@@ -185,15 +204,20 @@ def main():
     uni = pd.concat([nse, bse], ignore_index=True)
     print(f"Universe: {len(nse)} NSE + {len(bse)} BSE-only = {len(uni)}", file=sys.stderr)
 
-    res, failed = download(uni["ticker"].tolist())
+    if "alt" not in uni:
+        uni["alt"] = None
+    uni = uni.reset_index(drop=True)
+    cands = {i: [t for t in (r.ticker, r.alt) if isinstance(t, str) and t] for i, r in uni.iterrows()}
+    res, used, failed_keys = download(cands)
+    failed = [uni.at[k, "ticker"] for k in failed_keys]
     rows = []
-    for _, r in uni.iterrows():
-        v = res.get(r["ticker"])
+    for i, r in uni.iterrows():
+        v = res.get(i)
         if not v:
             continue
-        d, w, m, close, last = v
-        rows.append({**r.to_dict(), "monthly_rsi": m, "weekly_rsi": w, "daily_rsi": d,
-                     "close": close, "last_date": last})
+        d, w, m, close, last, months = v
+        rows.append({**r.drop(labels=["alt"]).to_dict(), "ticker": used[i], "monthly_rsi": m,
+                     "weekly_rsi": w, "daily_rsi": d, "close": close, "last_date": last, "months": months})
     allr = pd.DataFrame(rows)
     data_date = allr["last_date"].max()
     stale = allr["last_date"] < (data_date - dt.timedelta(days=a.stale_days))
@@ -217,7 +241,7 @@ def main():
     hits.to_csv(os.path.join(a.out, f"rsi-screen-{tag}.csv"), index=False)
     near.to_csv(os.path.join(a.out, f"near-misses-{tag}.csv"), index=False)
     with gzip.open(os.path.join(a.out, f"all-rsi-{tag}.csv.gz"), "wt") as f:
-        allr[cols + ["series"]].round(2).to_csv(f, index=False)
+        allr[cols + ["series", "ticker", "months"]].round(2).to_csv(f, index=False)
 
     summary = {
         "run_at_ist": now.strftime("%Y-%m-%d %H:%M"), "data_date": tag, "bse_bhavcopy_date": bse_day,
@@ -226,6 +250,7 @@ def main():
         "scanned_ok": int(len(ok)), "no_price_data": len(failed),
         "skipped_stale": int(stale.sum()), "skipped_short_history": int((short & ~stale).sum()),
         "passing_monthly_weekly": int(strong.sum()), "matches": int(len(hits)), "near_misses": int(len(near)),
+        "stocks_on_data_date": int((allr["last_date"] == data_date).sum()),
         "failed_tickers": failed,
     }
     with open(os.path.join(a.out, f"summary-{tag}.json"), "w") as f:
