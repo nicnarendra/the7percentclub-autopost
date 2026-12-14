@@ -1,0 +1,8 @@
+{"sections": [
+  {"line": 0, "story": "hook: salary doubled, saving still zero, where did the money go", "mood": "suspense", "music": "Covert Affair"},
+  {"line": 2, "story": "money sneaks away: bigger flat, car EMI, eating out, shopping, subscriptions", "mood": "curious", "music": "Sneaky Snitch"},
+  {"line": 5, "story": "the name of the problem: lifestyle inflation, expenses rise as fast as salary", "mood": "tense", "music": "Rising Tide"},
+  {"line": 6, "story": "the fix: auto-transfer half the raise on salary day, Rs 20,000 a month, Rs 2.4 lakh a year", "mood": "uplifting", "music": "Inspired"},
+  {"line": 9, "story": "ask for comments, tease tomorrow's CIBIL video, follow", "mood": "playful", "music": "Funky Chunk"}],
+ "turns": [2, 5, 6],
+ "transitions": [2, 5, 6, 9]}

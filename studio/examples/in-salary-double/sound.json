@@ -1,0 +1,111 @@
+{
+ "kind": "short",
+ "duration": 45.2,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.12,
+   "story": "hook: salary doubled, saving still zero, where did the money go",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 5.12,
+   "end": 16.23,
+   "story": "money sneaks away: bigger flat, car EMI, eating out, shopping, subscriptions",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 16.23,
+   "end": 22.08,
+   "story": "the name of the problem: lifestyle inflation, expenses rise as fast as salary",
+   "mood": "tense",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 22.08,
+   "end": 35.16,
+   "story": "the fix: auto-transfer half the raise on salary day, Rs 20,000 a month, Rs 2.4 lakh a year",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 35.16,
+   "end": 45.2,
+   "story": "ask for comments, tease tomorrow's CIBIL video, follow",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.32,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 16.43,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 22.28,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 35.36,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.77,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 16.88,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 22.73,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 35.81,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.42,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 16.53,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 22.38,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.47,
+  16.58,
+  22.43
+ ],
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -43.1
+ },
+ "loudness": {
+  "I": -15.0,
+  "TP": -1.2
+ }
+}

@@ -1,0 +1,512 @@
+[
+ {
+  "text": "Salary",
+  "start": 0.175,
+  "end": 0.617
+ },
+ {
+  "text": "₹40,000",
+  "start": 0.655,
+  "end": 1.16
+ },
+ {
+  "text": "se",
+  "start": 1.204,
+  "end": 1.394
+ },
+ {
+  "text": "₹80,000",
+  "start": 1.41,
+  "end": 1.915
+ },
+ {
+  "text": "ho",
+  "start": 1.959,
+  "end": 2.149
+ },
+ {
+  "text": "gayi.",
+  "start": 2.165,
+  "end": 2.544
+ },
+ {
+  "text": "Saving?",
+  "start": 2.577,
+  "end": 3.082
+ },
+ {
+  "text": "Ab",
+  "start": 3.126,
+  "end": 3.315
+ },
+ {
+  "text": "bhi",
+  "start": 3.332,
+  "end": 3.584
+ },
+ {
+  "text": "zero.",
+  "start": 3.606,
+  "end": 3.985
+ },
+ {
+  "text": "Paisa",
+  "start": 4.068,
+  "end": 4.392
+ },
+ {
+  "text": "gaya",
+  "start": 4.42,
+  "end": 4.69
+ },
+ {
+  "text": "kahan?",
+  "start": 4.714,
+  "end": 5.092
+ },
+ {
+  "text": "₹40,000",
+  "start": 5.175,
+  "end": 5.757
+ },
+ {
+  "text": "par,",
+  "start": 5.808,
+  "end": 6.172
+ },
+ {
+  "text": "kiraya",
+  "start": 6.204,
+  "end": 6.713
+ },
+ {
+  "text": "₹12,000",
+  "start": 6.757,
+  "end": 7.34
+ },
+ {
+  "text": "tha.",
+  "start": 7.39,
+  "end": 7.754
+ },
+ {
+  "text": "₹80,000",
+  "start": 7.786,
+  "end": 8.368
+ },
+ {
+  "text": "par,",
+  "start": 8.419,
+  "end": 8.783
+ },
+ {
+  "text": "naya",
+  "start": 8.815,
+  "end": 9.179
+ },
+ {
+  "text": "flat,",
+  "start": 9.21,
+  "end": 9.647
+ },
+ {
+  "text": "₹25,000.",
+  "start": 9.685,
+  "end": 10.34
+ },
+ {
+  "text": "Bike",
+  "start": 10.447,
+  "end": 10.859
+ },
+ {
+  "text": "ki",
+  "start": 10.895,
+  "end": 11.143
+ },
+ {
+  "text": "jagah",
+  "start": 11.164,
+  "end": 11.659
+ },
+ {
+  "text": "car.",
+  "start": 11.702,
+  "end": 12.115
+ },
+ {
+  "text": "EMI,",
+  "start": 12.151,
+  "end": 12.563
+ },
+ {
+  "text": "₹15,000.",
+  "start": 12.599,
+  "end": 13.341
+ },
+ {
+  "text": "Bahar",
+  "start": 13.456,
+  "end": 13.745
+ },
+ {
+  "text": "khana,",
+  "start": 13.77,
+  "end": 14.108
+ },
+ {
+  "text": "shopping,",
+  "start": 14.137,
+  "end": 14.619
+ },
+ {
+  "text": "subscriptions.",
+  "start": 14.661,
+  "end": 15.383
+ },
+ {
+  "text": "Sab",
+  "start": 15.446,
+  "end": 15.639
+ },
+ {
+  "text": "badh",
+  "start": 15.656,
+  "end": 15.897
+ },
+ {
+  "text": "gaye.",
+  "start": 15.918,
+  "end": 16.207
+ },
+ {
+  "text": "Ise",
+  "start": 16.282,
+  "end": 16.559
+ },
+ {
+  "text": "kehte",
+  "start": 16.583,
+  "end": 16.998
+ },
+ {
+  "text": "hain",
+  "start": 17.034,
+  "end": 17.381
+ },
+ {
+  "text": "lifestyle",
+  "start": 17.411,
+  "end": 18.103
+ },
+ {
+  "text": "inflation.",
+  "start": 18.163,
+  "end": 18.925
+ },
+ {
+  "text": "Salary",
+  "start": 18.991,
+  "end": 19.475
+ },
+ {
+  "text": "jitni",
+  "start": 19.518,
+  "end": 19.933
+ },
+ {
+  "text": "badhi,",
+  "start": 19.969,
+  "end": 20.454
+ },
+ {
+  "text": "kharche",
+  "start": 20.496,
+  "end": 21.05
+ },
+ {
+  "text": "bhi",
+  "start": 21.098,
+  "end": 21.375
+ },
+ {
+  "text": "utne",
+  "start": 21.399,
+  "end": 21.745
+ },
+ {
+  "text": "hi.",
+  "start": 21.775,
+  "end": 22.052
+ },
+ {
+  "text": "Hal?",
+  "start": 22.126,
+  "end": 22.435
+ },
+ {
+  "text": "Badhat",
+  "start": 22.462,
+  "end": 22.895
+ },
+ {
+  "text": "ka",
+  "start": 22.933,
+  "end": 23.119
+ },
+ {
+  "text": "aadha,",
+  "start": 23.135,
+  "end": 23.568
+ },
+ {
+  "text": "salary",
+  "start": 23.605,
+  "end": 24.038
+ },
+ {
+  "text": "wale",
+  "start": 24.076,
+  "end": 24.385
+ },
+ {
+  "text": "din",
+  "start": 24.412,
+  "end": 24.66
+ },
+ {
+  "text": "hi,",
+  "start": 24.681,
+  "end": 24.929
+ },
+ {
+  "text": "saving",
+  "start": 24.95,
+  "end": 25.383
+ },
+ {
+  "text": "mein",
+  "start": 25.421,
+  "end": 25.73
+ },
+ {
+  "text": "auto-transfer.",
+  "start": 25.757,
+  "end": 26.685
+ },
+ {
+  "text": "₹40,000",
+  "start": 26.816,
+  "end": 27.319
+ },
+ {
+  "text": "ki",
+  "start": 27.363,
+  "end": 27.551
+ },
+ {
+  "text": "badhat",
+  "start": 27.568,
+  "end": 28.008
+ },
+ {
+  "text": "ka",
+  "start": 28.046,
+  "end": 28.234
+ },
+ {
+  "text": "aadha,",
+  "start": 28.251,
+  "end": 28.691
+ },
+ {
+  "text": "yaani",
+  "start": 28.729,
+  "end": 29.106
+ },
+ {
+  "text": "₹20,000",
+  "start": 29.139,
+  "end": 29.642
+ },
+ {
+  "text": "mahina.",
+  "start": 29.685,
+  "end": 30.188
+ },
+ {
+  "text": "Saal",
+  "start": 30.282,
+  "end": 30.603
+ },
+ {
+  "text": "ke",
+  "start": 30.631,
+  "end": 30.823
+ },
+ {
+  "text": "₹2",
+  "start": 30.84,
+  "end": 31.032
+ },
+ {
+  "text": "lakh",
+  "start": 31.049,
+  "end": 31.37
+ },
+ {
+  "text": "40",
+  "start": 31.398,
+  "end": 31.59
+ },
+ {
+  "text": "hazaar.",
+  "start": 31.607,
+  "end": 32.12
+ },
+ {
+  "text": "Aur",
+  "start": 32.165,
+  "end": 32.422
+ },
+ {
+  "text": "baaki",
+  "start": 32.444,
+  "end": 32.829
+ },
+ {
+  "text": "aadhe",
+  "start": 32.862,
+  "end": 33.247
+ },
+ {
+  "text": "se,",
+  "start": 33.281,
+  "end": 33.538
+ },
+ {
+  "text": "zindagi",
+  "start": 33.56,
+  "end": 34.073
+ },
+ {
+  "text": "bhi",
+  "start": 34.118,
+  "end": 34.375
+ },
+ {
+  "text": "maze",
+  "start": 34.397,
+  "end": 34.718
+ },
+ {
+  "text": "mein.",
+  "start": 34.746,
+  "end": 35.131
+ },
+ {
+  "text": "Aapki",
+  "start": 35.214,
+  "end": 35.514
+ },
+ {
+  "text": "pichhli",
+  "start": 35.54,
+  "end": 35.94
+ },
+ {
+  "text": "increment",
+  "start": 35.975,
+  "end": 36.475
+ },
+ {
+  "text": "kahan",
+  "start": 36.518,
+  "end": 36.818
+ },
+ {
+  "text": "gayi?",
+  "start": 36.844,
+  "end": 37.144
+ },
+ {
+  "text": "Comment",
+  "start": 37.17,
+  "end": 37.57
+ },
+ {
+  "text": "karo.",
+  "start": 37.605,
+  "end": 37.905
+ },
+ {
+  "text": "Kal",
+  "start": 37.981,
+  "end": 38.206
+ },
+ {
+  "text": "shaam",
+  "start": 38.226,
+  "end": 38.563
+ },
+ {
+  "text": "7",
+  "start": 38.593,
+  "end": 38.705
+ },
+ {
+  "text": "baje:",
+  "start": 38.715,
+  "end": 39.052
+ },
+ {
+  "text": "CIBIL",
+  "start": 39.082,
+  "end": 39.419
+ },
+ {
+  "text": "score",
+  "start": 39.449,
+  "end": 39.786
+ },
+ {
+  "text": "kaise",
+  "start": 39.816,
+  "end": 40.153
+ },
+ {
+  "text": "badhayein.",
+  "start": 40.183,
+  "end": 40.802
+ },
+ {
+  "text": "Follow",
+  "start": 40.855,
+  "end": 41.249
+ },
+ {
+  "text": "karo",
+  "start": 41.283,
+  "end": 41.565
+ },
+ {
+  "text": "The",
+  "start": 41.589,
+  "end": 41.814
+ },
+ {
+  "text": "Seven",
+  "start": 41.834,
+  "end": 42.171
+ },
+ {
+  "text": "Percent",
+  "start": 42.201,
+  "end": 42.651
+ },
+ {
+  "text": "Club.",
+  "start": 42.69,
+  "end": 43.028
+ }
+]
