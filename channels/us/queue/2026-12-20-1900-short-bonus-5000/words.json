@@ -1,0 +1,637 @@
+[
+{
+"text": "Your",
+"start": 0.0,
+"end": 0.377
+},
+{
+"text": "boss",
+"start": 0.41,
+"end": 0.787
+},
+{
+"text": "says",
+"start": 0.82,
+"end": 1.198
+},
+{
+"text": "$5,000",
+"start": 1.23,
+"end": 1.608
+},
+{
+"text": "bonus.",
+"start": 1.64,
+"end": 2.081
+},
+{
+"text": "Your",
+"start": 2.119,
+"end": 2.496
+},
+{
+"text": "bank",
+"start": 2.529,
+"end": 2.906
+},
+{
+"text": "says",
+"start": 2.939,
+"end": 3.316
+},
+{
+"text": "about",
+"start": 3.349,
+"end": 3.789
+},
+{
+"text": "$3,500.",
+"start": 3.828,
+"end": 4.205
+},
+{
+"text": "Where",
+"start": 4.238,
+"end": 4.678
+},
+{
+"text": "did",
+"start": 4.716,
+"end": 5.031
+},
+{
+"text": "the",
+"start": 5.058,
+"end": 5.373
+},
+{
+"text": "rest",
+"start": 5.4,
+"end": 5.777
+},
+{
+"text": "go?",
+"start": 5.81,
+"end": 6.062
+},
+{
+"text": "First,",
+"start": 6.303,
+"end": 6.797
+},
+{
+"text": "the",
+"start": 6.84,
+"end": 7.193
+},
+{
+"text": "IRS",
+"start": 7.223,
+"end": 7.576
+},
+{
+"text": "takes",
+"start": 7.607,
+"end": 8.1
+},
+{
+"text": "a",
+"start": 8.143,
+"end": 8.355
+},
+{
+"text": "flat",
+"start": 8.373,
+"end": 8.796
+},
+{
+"text": "22%",
+"start": 8.833,
+"end": 9.115
+},
+{
+"text": "for",
+"start": 9.14,
+"end": 9.492
+},
+{
+"text": "federal",
+"start": 9.523,
+"end": 10.158
+},
+{
+"text": "income",
+"start": 10.213,
+"end": 10.777
+},
+{
+"text": "tax.",
+"start": 10.826,
+"end": 11.179
+},
+{
+"text": "That's",
+"start": 11.209,
+"end": 11.703
+},
+{
+"text": "$1,100.",
+"start": 11.746,
+"end": 12.169
+},
+{
+"text": "Then",
+"start": 12.426,
+"end": 13.007
+},
+{
+"text": "Social",
+"start": 13.057,
+"end": 13.832
+},
+{
+"text": "Security,",
+"start": 13.899,
+"end": 14.867
+},
+{
+"text": "6.2%.",
+"start": 14.951,
+"end": 15.338
+},
+{
+"text": "$310",
+"start": 15.372,
+"end": 15.856
+},
+{
+"text": "more.",
+"start": 15.898,
+"end": 16.479
+},
+{
+"text": "Then",
+"start": 16.749,
+"end": 17.505
+},
+{
+"text": "Medicare,",
+"start": 17.57,
+"end": 18.829
+},
+{
+"text": "1.45%.",
+"start": 18.939,
+"end": 19.568
+},
+{
+"text": "$72.50.",
+"start": 19.623,
+"end": 20.378
+},
+{
+"text": "That",
+"start": 20.664,
+"end": 20.995
+},
+{
+"text": "leaves",
+"start": 21.023,
+"end": 21.464
+},
+{
+"text": "about",
+"start": 21.503,
+"end": 21.889
+},
+{
+"text": "$3,500.",
+"start": 21.922,
+"end": 22.253
+},
+{
+"text": "And",
+"start": 22.282,
+"end": 22.557
+},
+{
+"text": "that's",
+"start": 22.581,
+"end": 22.967
+},
+{
+"text": "before",
+"start": 23.001,
+"end": 23.442
+},
+{
+"text": "state",
+"start": 23.48,
+"end": 23.866
+},
+{
+"text": "tax.",
+"start": 23.9,
+"end": 24.175
+},
+{
+"text": "But",
+"start": 24.419,
+"end": 24.603
+},
+{
+"text": "here's",
+"start": 24.619,
+"end": 24.875
+},
+{
+"text": "what",
+"start": 24.898,
+"end": 25.118
+},
+{
+"text": "most",
+"start": 25.137,
+"end": 25.357
+},
+{
+"text": "people",
+"start": 25.376,
+"end": 25.67
+},
+{
+"text": "miss.",
+"start": 25.695,
+"end": 25.915
+},
+{
+"text": "That",
+"start": 26.155,
+"end": 26.499
+},
+{
+"text": "22%",
+"start": 26.529,
+"end": 26.758
+},
+{
+"text": "is",
+"start": 26.778,
+"end": 27.007
+},
+{
+"text": "not",
+"start": 27.027,
+"end": 27.314
+},
+{
+"text": "your",
+"start": 27.339,
+"end": 27.683
+},
+{
+"text": "real",
+"start": 27.713,
+"end": 28.057
+},
+{
+"text": "tax.",
+"start": 28.087,
+"end": 28.374
+},
+{
+"text": "It's",
+"start": 28.399,
+"end": 28.685
+},
+{
+"text": "a",
+"start": 28.71,
+"end": 28.882
+},
+{
+"text": "prepayment.",
+"start": 28.897,
+"end": 29.585
+},
+{
+"text": "Your",
+"start": 29.865,
+"end": 30.098
+},
+{
+"text": "actual",
+"start": 30.118,
+"end": 30.429
+},
+{
+"text": "tax",
+"start": 30.456,
+"end": 30.65
+},
+{
+"text": "gets",
+"start": 30.667,
+"end": 30.9
+},
+{
+"text": "worked",
+"start": 30.92,
+"end": 31.231
+},
+{
+"text": "out",
+"start": 31.258,
+"end": 31.452
+},
+{
+"text": "when",
+"start": 31.469,
+"end": 31.702
+},
+{
+"text": "you",
+"start": 31.722,
+"end": 31.916
+},
+{
+"text": "file",
+"start": 31.933,
+"end": 32.166
+},
+{
+"text": "in",
+"start": 32.186,
+"end": 32.341
+},
+{
+"text": "April.",
+"start": 32.355,
+"end": 32.627
+},
+{
+"text": "If",
+"start": 32.87,
+"end": 33.108
+},
+{
+"text": "your",
+"start": 33.129,
+"end": 33.486
+},
+{
+"text": "top",
+"start": 33.517,
+"end": 33.815
+},
+{
+"text": "bracket",
+"start": 33.841,
+"end": 34.376
+},
+{
+"text": "is",
+"start": 34.423,
+"end": 34.661
+},
+{
+"text": "12%,",
+"start": 34.682,
+"end": 34.92
+},
+{
+"text": "you",
+"start": 34.94,
+"end": 35.238
+},
+{
+"text": "only",
+"start": 35.264,
+"end": 35.621
+},
+{
+"text": "owed",
+"start": 35.652,
+"end": 36.009
+},
+{
+"text": "about",
+"start": 36.04,
+"end": 36.457
+},
+{
+"text": "$600.",
+"start": 36.493,
+"end": 36.79
+},
+{
+"text": "So",
+"start": 36.816,
+"end": 37.054
+},
+{
+"text": "roughly",
+"start": 37.075,
+"end": 37.611
+},
+{
+"text": "$500",
+"start": 37.657,
+"end": 37.955
+},
+{
+"text": "comes",
+"start": 37.981,
+"end": 38.397
+},
+{
+"text": "back",
+"start": 38.433,
+"end": 38.79
+},
+{
+"text": "as",
+"start": 38.821,
+"end": 39.06
+},
+{
+"text": "a",
+"start": 39.08,
+"end": 39.259
+},
+{
+"text": "refund.",
+"start": 39.274,
+"end": 39.75
+},
+{
+"text": "Better",
+"start": 40.012,
+"end": 40.444
+},
+{
+"text": "move:",
+"start": 40.481,
+"end": 40.806
+},
+{
+"text": "ask",
+"start": 40.834,
+"end": 41.104
+},
+{
+"text": "HR",
+"start": 41.127,
+"end": 41.343
+},
+{
+"text": "if",
+"start": 41.362,
+"end": 41.578
+},
+{
+"text": "your",
+"start": 41.597,
+"end": 41.921
+},
+{
+"text": "401(k)",
+"start": 41.949,
+"end": 42.273
+},
+{
+"text": "can",
+"start": 42.302,
+"end": 42.572
+},
+{
+"text": "take",
+"start": 42.595,
+"end": 42.919
+},
+{
+"text": "part",
+"start": 42.948,
+"end": 43.272
+},
+{
+"text": "of",
+"start": 43.3,
+"end": 43.516
+},
+{
+"text": "the",
+"start": 43.535,
+"end": 43.805
+},
+{
+"text": "bonus.",
+"start": 43.828,
+"end": 44.206
+},
+{
+"text": "That",
+"start": 44.239,
+"end": 44.563
+},
+{
+"text": "part",
+"start": 44.592,
+"end": 44.916
+},
+{
+"text": "skips",
+"start": 44.944,
+"end": 45.322
+},
+{
+"text": "income",
+"start": 45.355,
+"end": 45.787
+},
+{
+"text": "tax",
+"start": 45.825,
+"end": 46.095
+},
+{
+"text": "withholding",
+"start": 46.118,
+"end": 46.82
+},
+{
+"text": "now.",
+"start": 46.881,
+"end": 47.152
+},
+{
+"text": "Would",
+"start": 47.395,
+"end": 47.667
+},
+{
+"text": "you",
+"start": 47.69,
+"end": 47.884
+},
+{
+"text": "rather",
+"start": 47.901,
+"end": 48.212
+},
+{
+"text": "have",
+"start": 48.239,
+"end": 48.471
+},
+{
+"text": "the",
+"start": 48.492,
+"end": 48.686
+},
+{
+"text": "cash",
+"start": 48.703,
+"end": 48.935
+},
+{
+"text": "now,",
+"start": 48.956,
+"end": 49.15
+},
+{
+"text": "or",
+"start": 49.167,
+"end": 49.322
+},
+{
+"text": "the",
+"start": 49.335,
+"end": 49.529
+},
+{
+"text": "refund",
+"start": 49.546,
+"end": 49.857
+},
+{
+"text": "later?",
+"start": 49.884,
+"end": 50.155
+},
+{
+"text": "Tell",
+"start": 50.179,
+"end": 50.412
+},
+{
+"text": "me",
+"start": 50.432,
+"end": 50.587
+},
+{
+"text": "below.",
+"start": 50.601,
+"end": 50.872
+}
+]

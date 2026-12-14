@@ -1,0 +1,30 @@
+{
+  "day": 62,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-19T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Costco Gives Up Millions on Its $4.99 Chicken. On Purpose #Shorts",
+    "description": "Costco has kept its rotisserie chicken at $4.99 for years, even when rivals went to $5.99. In 2015 its CFO said Costco was willing to eat $30 to $40 million a year in margin to hold the price. Here's where the chicken sits in the store, where Costco really makes its money, and the one shopping move that keeps about $720 a year in your pocket.\n\nNumbers in this video:\n• \"Willing to eat... $30 to $40 million a year in gross margin\" to stay at $4.99 while others went to $5.99: CFO Richard Galanti, as reported by Fortune, 29 May 2015 (a 2015 figure; today's number isn't public)\n• $450 million poultry complex in Fremont, Nebraska; chicken at the back of the store past TVs, jewelry and nuts: CNN, Oct 2019\n• Still $4.99 in 2026: Tasting Table, July 2026\n• Membership fees $5.907 billion, net income $9.226 billion, fiscal 2026 (52 weeks to 30 Aug 2026): Costco results, 24 Sep 2026\n• $720 = $30 x 2 trips a month x 12 months (illustration, not a statistic)\n\nIs the $4.99 chicken a deal, or the bait? 👇\n\nMusic:\n• \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0\n• \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0\n• \"Hidden Agenda\" Kevin MacLeod (incompetech.com), CC BY 4.0\n• \"Carefree\" Kevin MacLeod (incompetech.com), CC BY 4.0\n\n📌 Educational content only, not financial advice.\n\n#shorts #costco #money #personalfinance",
+    "tags": [
+      "costco",
+      "costco rotisserie chicken",
+      "loss leader",
+      "costco membership",
+      "save money",
+      "shopping tips",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Is the $4.99 chicken a deal, or the bait?",
+  "approved": false,
+  "script": "plans/scripts/scripts-us-2026-12-14.md",
+  "checks": "originality ok; layouts new; synthetic false; sources: Fortune 2015; CNN 2019; Tasting Table 2026; Costco FY2026 results"
+}

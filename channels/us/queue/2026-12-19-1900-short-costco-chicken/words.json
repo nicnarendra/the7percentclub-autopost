@@ -1,0 +1,732 @@
+[
+{
+"text": "Costco",
+"start": 0.0,
+"end": 0.433
+},
+{
+"text": "sells",
+"start": 0.471,
+"end": 0.85
+},
+{
+"text": "its",
+"start": 0.883,
+"end": 1.153
+},
+{
+"text": "rotisserie",
+"start": 1.177,
+"end": 1.827
+},
+{
+"text": "chicken",
+"start": 1.883,
+"end": 2.37
+},
+{
+"text": "for",
+"start": 2.413,
+"end": 2.683
+},
+{
+"text": "$4.99,",
+"start": 2.707,
+"end": 2.977
+},
+{
+"text": "even",
+"start": 3.001,
+"end": 3.326
+},
+{
+"text": "when",
+"start": 3.354,
+"end": 3.679
+},
+{
+"text": "that",
+"start": 3.707,
+"end": 4.032
+},
+{
+"text": "costs",
+"start": 4.06,
+"end": 4.439
+},
+{
+"text": "it",
+"start": 4.472,
+"end": 4.689
+},
+{
+"text": "millions.",
+"start": 4.708,
+"end": 5.249
+},
+{
+"text": "On",
+"start": 5.296,
+"end": 5.512
+},
+{
+"text": "purpose.",
+"start": 5.531,
+"end": 6.019
+},
+{
+"text": "In",
+"start": 6.281,
+"end": 6.495
+},
+{
+"text": "2015,",
+"start": 6.514,
+"end": 6.835
+},
+{
+"text": "Costco's",
+"start": 6.863,
+"end": 7.345
+},
+{
+"text": "finance",
+"start": 7.386,
+"end": 7.868
+},
+{
+"text": "chief",
+"start": 7.91,
+"end": 8.285
+},
+{
+"text": "said",
+"start": 8.317,
+"end": 8.639
+},
+{
+"text": "it",
+"start": 8.667,
+"end": 8.881
+},
+{
+"text": "out",
+"start": 8.899,
+"end": 9.167
+},
+{
+"text": "loud.",
+"start": 9.19,
+"end": 9.511
+},
+{
+"text": "When",
+"start": 9.759,
+"end": 10.106
+},
+{
+"text": "other",
+"start": 10.136,
+"end": 10.541
+},
+{
+"text": "stores",
+"start": 10.576,
+"end": 11.038
+},
+{
+"text": "raised",
+"start": 11.078,
+"end": 11.541
+},
+{
+"text": "chicken",
+"start": 11.581,
+"end": 12.101
+},
+{
+"text": "to",
+"start": 12.146,
+"end": 12.377
+},
+{
+"text": "$5.99,",
+"start": 12.397,
+"end": 12.686
+},
+{
+"text": "Costco",
+"start": 12.711,
+"end": 13.174
+},
+{
+"text": "was",
+"start": 13.214,
+"end": 13.503
+},
+{
+"text": "willing",
+"start": 13.528,
+"end": 14.048
+},
+{
+"text": "to",
+"start": 14.093,
+"end": 14.324
+},
+{
+"text": "eat",
+"start": 14.344,
+"end": 14.633
+},
+{
+"text": "$30",
+"start": 14.658,
+"end": 14.889
+},
+{
+"text": "to",
+"start": 14.91,
+"end": 15.141
+},
+{
+"text": "$40",
+"start": 15.161,
+"end": 15.392
+},
+{
+"text": "million",
+"start": 15.412,
+"end": 15.932
+},
+{
+"text": "a",
+"start": 15.977,
+"end": 16.151
+},
+{
+"text": "year",
+"start": 16.166,
+"end": 16.512
+},
+{
+"text": "to",
+"start": 16.543,
+"end": 16.774
+},
+{
+"text": "stay",
+"start": 16.794,
+"end": 17.141
+},
+{
+"text": "at",
+"start": 17.171,
+"end": 17.402
+},
+{
+"text": "$4.99.",
+"start": 17.422,
+"end": 17.711
+},
+{
+"text": "It",
+"start": 17.956,
+"end": 18.199
+},
+{
+"text": "even",
+"start": 18.221,
+"end": 18.586
+},
+{
+"text": "built",
+"start": 18.617,
+"end": 19.043
+},
+{
+"text": "a",
+"start": 19.08,
+"end": 19.263
+},
+{
+"text": "$450",
+"start": 19.279,
+"end": 19.583
+},
+{
+"text": "million",
+"start": 19.61,
+"end": 20.157
+},
+{
+"text": "chicken",
+"start": 20.205,
+"end": 20.753
+},
+{
+"text": "complex",
+"start": 20.8,
+"end": 21.348
+},
+{
+"text": "in",
+"start": 21.396,
+"end": 21.639
+},
+{
+"text": "Nebraska.",
+"start": 21.66,
+"end": 22.269
+},
+{
+"text": "So",
+"start": 22.542,
+"end": 22.696
+},
+{
+"text": "where",
+"start": 22.709,
+"end": 22.979
+},
+{
+"text": "does",
+"start": 23.003,
+"end": 23.234
+},
+{
+"text": "Costco",
+"start": 23.254,
+"end": 23.562
+},
+{
+"text": "make",
+"start": 23.589,
+"end": 23.82
+},
+{
+"text": "it",
+"start": 23.84,
+"end": 23.995
+},
+{
+"text": "back?",
+"start": 24.008,
+"end": 24.239
+},
+{
+"text": "Look",
+"start": 24.259,
+"end": 24.49
+},
+{
+"text": "where",
+"start": 24.511,
+"end": 24.78
+},
+{
+"text": "the",
+"start": 24.804,
+"end": 24.996
+},
+{
+"text": "chicken",
+"start": 25.013,
+"end": 25.36
+},
+{
+"text": "sits.",
+"start": 25.39,
+"end": 25.621
+},
+{
+"text": "At",
+"start": 25.861,
+"end": 26.044
+},
+{
+"text": "the",
+"start": 26.06,
+"end": 26.288
+},
+{
+"text": "very",
+"start": 26.308,
+"end": 26.581
+},
+{
+"text": "back.",
+"start": 26.605,
+"end": 26.879
+},
+{
+"text": "Past",
+"start": 26.902,
+"end": 27.176
+},
+{
+"text": "the",
+"start": 27.2,
+"end": 27.428
+},
+{
+"text": "TVs,",
+"start": 27.448,
+"end": 27.676
+},
+{
+"text": "the",
+"start": 27.695,
+"end": 27.923
+},
+{
+"text": "jewelry,",
+"start": 27.943,
+"end": 28.354
+},
+{
+"text": "the",
+"start": 28.389,
+"end": 28.617
+},
+{
+"text": "giant",
+"start": 28.637,
+"end": 28.956
+},
+{
+"text": "tubs",
+"start": 28.984,
+"end": 29.258
+},
+{
+"text": "of",
+"start": 29.281,
+"end": 29.464
+},
+{
+"text": "nuts.",
+"start": 29.48,
+"end": 29.753
+},
+{
+"text": "You",
+"start": 29.997,
+"end": 30.213
+},
+{
+"text": "came",
+"start": 30.231,
+"end": 30.49
+},
+{
+"text": "for",
+"start": 30.512,
+"end": 30.728
+},
+{
+"text": "a",
+"start": 30.746,
+"end": 30.876
+},
+{
+"text": "$5",
+"start": 30.887,
+"end": 31.016
+},
+{
+"text": "chicken.",
+"start": 31.028,
+"end": 31.415
+},
+{
+"text": "You",
+"start": 31.449,
+"end": 31.664
+},
+{
+"text": "leave",
+"start": 31.683,
+"end": 31.985
+},
+{
+"text": "with",
+"start": 32.011,
+"end": 32.27
+},
+{
+"text": "a",
+"start": 32.292,
+"end": 32.421
+},
+{
+"text": "full",
+"start": 32.433,
+"end": 32.691
+},
+{
+"text": "cart.",
+"start": 32.714,
+"end": 32.972
+},
+{
+"text": "And",
+"start": 33.215,
+"end": 33.534
+},
+{
+"text": "the",
+"start": 33.562,
+"end": 33.882
+},
+{
+"text": "real",
+"start": 33.91,
+"end": 34.294
+},
+{
+"text": "money?",
+"start": 34.327,
+"end": 34.775
+},
+{
+"text": "Membership",
+"start": 34.814,
+"end": 35.581
+},
+{
+"text": "fees.",
+"start": 35.648,
+"end": 36.032
+},
+{
+"text": "$5.9",
+"start": 36.065,
+"end": 36.321
+},
+{
+"text": "billion",
+"start": 36.343,
+"end": 36.919
+},
+{
+"text": "last",
+"start": 36.969,
+"end": 37.353
+},
+{
+"text": "year.",
+"start": 37.386,
+"end": 37.77
+},
+{
+"text": "That's",
+"start": 38.024,
+"end": 38.308
+},
+{
+"text": "about",
+"start": 38.333,
+"end": 38.617
+},
+{
+"text": "two-thirds",
+"start": 38.642,
+"end": 39.088
+},
+{
+"text": "of",
+"start": 39.127,
+"end": 39.289
+},
+{
+"text": "Costco's",
+"start": 39.304,
+"end": 39.669
+},
+{
+"text": "yearly",
+"start": 39.701,
+"end": 40.026
+},
+{
+"text": "profit.",
+"start": 40.054,
+"end": 40.379
+},
+{
+"text": "Your",
+"start": 40.627,
+"end": 40.827
+},
+{
+"text": "move:",
+"start": 40.844,
+"end": 41.045
+},
+{
+"text": "go",
+"start": 41.062,
+"end": 41.195
+},
+{
+"text": "straight",
+"start": 41.207,
+"end": 41.54
+},
+{
+"text": "to",
+"start": 41.569,
+"end": 41.703
+},
+{
+"text": "the",
+"start": 41.714,
+"end": 41.881
+},
+{
+"text": "chicken",
+"start": 41.895,
+"end": 42.195
+},
+{
+"text": "with",
+"start": 42.221,
+"end": 42.421
+},
+{
+"text": "a",
+"start": 42.439,
+"end": 42.539
+},
+{
+"text": "list.",
+"start": 42.548,
+"end": 42.748
+},
+{
+"text": "Skip",
+"start": 42.985,
+"end": 43.394
+},
+{
+"text": "one",
+"start": 43.429,
+"end": 43.77
+},
+{
+"text": "$30",
+"start": 43.8,
+"end": 44.072
+},
+{
+"text": "impulse",
+"start": 44.096,
+"end": 44.709
+},
+{
+"text": "buy,",
+"start": 44.763,
+"end": 45.103
+},
+{
+"text": "twice",
+"start": 45.133,
+"end": 45.61
+},
+{
+"text": "a",
+"start": 45.651,
+"end": 45.856
+},
+{
+"text": "month,",
+"start": 45.874,
+"end": 46.351
+},
+{
+"text": "and",
+"start": 46.392,
+"end": 46.733
+},
+{
+"text": "that's",
+"start": 46.762,
+"end": 47.239
+},
+{
+"text": "$720",
+"start": 47.281,
+"end": 47.622
+},
+{
+"text": "a",
+"start": 47.651,
+"end": 47.856
+},
+{
+"text": "year.",
+"start": 47.873,
+"end": 48.282
+},
+{
+"text": "So",
+"start": 48.538,
+"end": 48.708
+},
+{
+"text": "is",
+"start": 48.723,
+"end": 48.894
+},
+{
+"text": "the",
+"start": 48.908,
+"end": 49.122
+},
+{
+"text": "chicken",
+"start": 49.14,
+"end": 49.524
+},
+{
+"text": "a",
+"start": 49.557,
+"end": 49.685
+},
+{
+"text": "deal,",
+"start": 49.696,
+"end": 49.952
+},
+{
+"text": "or",
+"start": 49.974,
+"end": 50.145
+},
+{
+"text": "the",
+"start": 50.16,
+"end": 50.373
+},
+{
+"text": "bait?",
+"start": 50.391,
+"end": 50.647
+},
+{
+"text": "Tell",
+"start": 50.669,
+"end": 50.925
+},
+{
+"text": "me",
+"start": 50.947,
+"end": 51.118
+},
+{
+"text": "below.",
+"start": 51.133,
+"end": 51.431
+}
+]

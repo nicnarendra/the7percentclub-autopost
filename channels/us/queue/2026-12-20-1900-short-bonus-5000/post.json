@@ -1,0 +1,30 @@
+{
+  "day": 65,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-20T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
+    "description": "Got a $5,000 bonus but only about $3,500 hit your bank account? Here's where it went: 22% federal withholding, 6.2% Social Security and 1.45% Medicare, before state tax. The 22% is only a prepayment, so if your top bracket is 12% you could get about $500 back when you file. And some 401(k) plans let part of a bonus go in before income tax withholding.\n\nNumbers in this video:\n• 22% flat federal withholding on supplemental wages up to $1 million (37% above that); Social Security 6.2%; Medicare 1.45%: IRS Publication 15 (2026)\n• Employers may use the aggregate method instead, so your withholding can differ\n• 2026 401(k) employee limit $24,500: IRS news release IR-2025-111\n• $5,000 x 22% = $1,100; x 6.2% = $310; x 1.45% = $72.50; left $3,517.50 before state tax. 12% of $5,000 = $600, so about $500 back (simplified: federal only, whole bonus in the 12% bracket)\n\nCash now, or the refund later? 👇\n\nMusic:\n• \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0\n• \"Hidden Agenda\" Kevin MacLeod (incompetech.com), CC BY 4.0\n• \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0\n• \"Carefree\" Kevin MacLeod (incompetech.com), CC BY 4.0\n\n📌 Educational content only, not financial advice.\n\n#shorts #bonus #taxes #personalfinance",
+    "tags": [
+      "bonus tax",
+      "bonus withholding",
+      "supplemental wages",
+      "22 percent",
+      "tax refund",
+      "401k",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "start-here",
+    "synthetic": false
+  },
+  "question": "Cash now, or the refund later?",
+  "approved": false,
+  "script": "plans/scripts/scripts-us-2026-12-14.md",
+  "checks": "originality ok; layouts new; synthetic false; sources: IRS Pub 15 (2026); IRS IR-2025-111"
+}
