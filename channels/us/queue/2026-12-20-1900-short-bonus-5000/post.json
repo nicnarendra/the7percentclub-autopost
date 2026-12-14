@@ -24,7 +24,7 @@
     "synthetic": false
   },
   "question": "Cash now, or the refund later?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-14.md",
   "checks": "originality ok; layouts new; synthetic false; sources: IRS Pub 15 (2026); IRS IR-2025-111"
 }

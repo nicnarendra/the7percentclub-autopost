@@ -24,7 +24,7 @@
     "synthetic": false
   },
   "question": "Is the $4.99 chicken a deal, or the bait?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-14.md",
   "checks": "originality ok; layouts new; synthetic false; sources: Fortune 2015; CNN 2019; Tasting Table 2026; Costco FY2026 results"
 }
