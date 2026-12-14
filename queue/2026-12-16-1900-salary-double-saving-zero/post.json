@@ -1,0 +1,44 @@
+{
+  "day": 22,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-16T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Salary ₹40,000 Se ₹80,000, Savings Phir Bhi Zero? Asli Hisaab #2 #Shorts",
+    "description": "Salary double ho gayi, par saving wahi zero. Isse kehte hain lifestyle inflation: salary jitni badhti hai, kharche bhi utne hi badh jaate hain.\n\nExample (illustration, kisi asli insaan ka nahi):\n• Kiraya ₹12,000 se ₹25,000 (naya flat)\n• Bike ki jagah car, EMI ₹15,000\n• Bahar khana, shopping, subscriptions sab upar\n\nEk aasaan tarika: har raise ka aadha, salary wale din hi, saving mein auto-transfer. ₹40,000 ki badhat ka aadha = ₹20,000 mahina = ₹2,40,000 saal. Baaki aadha, zindagi ke maze ke liye.\n\nAsli Hisaab series: paise ka seedha hisaab, ek Short mein.\n\nAapki pichhli increment kahan gayi? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Covert Affair\", \"Sneaky Snitch\", \"Rising Tide\", \"Inspired\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#lifestyleinflation #personalfinance #salary #savingmoney #asli_hisaab",
+    "tags": [
+      "lifestyle inflation",
+      "salary badhi saving zero",
+      "saving kaise kare",
+      "personal finance hindi",
+      "asli hisaab",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-traps"
+  },
+  "caption": "Salary double ho gayi. Saving? Ab bhi zero 😬\n\n• Kiraya ₹12k se ₹25k\n• Bike ki jagah car, EMI ₹15k\n• Khana, shopping, subscriptions sab upar\n\nIsse kehte hain lifestyle inflation.\n\nHal: har raise ka aadha, salary wale din hi, saving mein auto-transfer. ₹20,000 mahina = ₹2.4 lakh saal.\n\nNumbers illustration hain. Save karo, agli increment pe kaam aayega.\n\nAapki pichhli increment kahan gayi? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Covert Affair\", \"Sneaky Snitch\", \"Rising Tide\", \"Inspired\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#lifestyleinflation #personalfinance #salary #savingmoney #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 5 whole-script takes: maya_Abhay_5.wav; long pauses trimmed to 0.32 s, then 1.03x)",
+  "question": "Aapki pichhli increment kahan gayi? Comment mein batao 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": "voice 43 s, video 45 s with end card",
+    "sound_check": "OK, 5 mood sections"
+  },
+  "approved": false,
+  "hold": true,
+  "hold_note": "Made 14 Dec on a morning-brief refresh; waits for the owner's yes before it goes out."
+}
