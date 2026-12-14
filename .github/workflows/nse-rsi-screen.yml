@@ -1,0 +1,27 @@
+name: India RSI screen (NSE + BSE-only, monthly/weekly RSI > 60, daily near 40)
+on:
+  push:
+    branches: [claude/project-thread-3b0mfm]
+    paths: ["nse-rsi-screen/screen.py", "nse-rsi-screen/run.txt", ".github/workflows/nse-rsi-screen.yml"]
+  workflow_dispatch:
+concurrency: {group: nse-rsi-screen, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yfinance pandas numpy requests
+      - run: python nse-rsi-screen/screen.py --out nse-rsi-screen/results
+      - uses: actions/upload-artifact@v4
+        with: {name: rsi-screen, path: nse-rsi-screen/results/}
+      - name: Save results on this branch
+        run: |
+          git config user.name "rsi-screen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nse-rsi-screen/results
+          git commit -m "RSI screen results $(date -u +%F)" || exit 0
+          git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
