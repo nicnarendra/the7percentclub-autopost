@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-14T06:00:01.940011+00:00",
+ "generated_at": "2026-12-15T02:41:47.461418+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-16",
-   "2026-12-14"
+   "2026-11-17",
+   "2026-12-15"
   ],
   "channel": {
-   "viewCount": "1961",
+   "viewCount": "1976",
    "subscriberCount": "3",
    "hiddenSubscriberCount": false,
-   "videoCount": "12"
+   "videoCount": "13"
   },
   "videos": [
    {
@@ -45,12 +45,12 @@
    },
    {
     "video": "7syhck25CEk",
-    "views": 229,
-    "estimatedMinutesWatched": 107,
-    "averageViewDuration": 84,
-    "averageViewPercentage": 188.01,
+    "views": 263,
+    "estimatedMinutesWatched": 112,
+    "averageViewDuration": 73,
+    "averageViewPercentage": 164.33,
     "subscribersGained": 0,
-    "likes": 2,
+    "likes": 3,
     "comments": 1,
     "shares": 0,
     "title": "Why these museum frames are still empty #shorts",
@@ -60,10 +60,10 @@
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 61,
-    "estimatedMinutesWatched": 440,
-    "averageViewDuration": 462,
-    "averageViewPercentage": 49.72,
+    "views": 63,
+    "estimatedMinutesWatched": 471,
+    "averageViewDuration": 480,
+    "averageViewPercentage": 51.62,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -104,11 +104,26 @@
     "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
+    "video": "Bca89blPdhI",
+    "views": 35,
+    "estimatedMinutesWatched": 25,
+    "averageViewDuration": 110,
+    "averageViewPercentage": 204.16,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "340 symbols nobody could read for 51 years #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-12T19:00:00-05:00"
+   },
+   {
     "video": "6788HzCJGBs",
-    "views": 7,
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 95,
-    "averageViewPercentage": 13.390000000000002,
+    "views": 11,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 82,
+    "averageViewPercentage": 11.64,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -117,6 +132,21 @@
     "format": "long",
     "playlist": "cracked",
     "publish_at": "2026-12-11T15:00:00-05:00"
+   },
+   {
+    "video": "ZQb5edYnJIk",
+    "views": 7,
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 201,
+    "averageViewPercentage": 36.44,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "format": "long",
+    "playlist": "escapes",
+    "publish_at": "2026-12-05T22:25:30+05:30"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -134,26 +164,11 @@
     "publish_at": null
    },
    {
-    "video": "ZQb5edYnJIk",
-    "views": 5,
-    "estimatedMinutesWatched": 15,
-    "averageViewDuration": 237,
-    "averageViewPercentage": 42.95,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
-    "format": "long",
-    "playlist": "escapes",
-    "publish_at": "2026-12-05T22:25:30+05:30"
-   },
-   {
     "video": "Sx4e0YdhkX4",
-    "views": 2,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 375,
-    "averageViewPercentage": 88.77,
+    "views": 4,
+    "estimatedMinutesWatched": 26,
+    "averageViewDuration": 406,
+    "averageViewPercentage": 96.18,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -162,24 +177,54 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-08T20:30:00+05:30"
+   },
+   {
+    "video": "WLI6XSZ3SqM",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 5,
+    "averageViewPercentage": 10.93,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
+    "video": "u4-kEjMicXM",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "The real heist behind Goodfellas #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-16T19:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    1752
+    1819
    ],
    [
     "RELATED_VIDEO",
-    53
+    58
    ],
    [
     "YT_SEARCH",
-    32
+    37
    ],
    [
     "YT_CHANNEL",
-    11
+    15
    ],
    [
     "SUBSCRIBER",
@@ -187,11 +232,11 @@
    ],
    [
     "NO_LINK_OTHER",
-    5
+    6
    ],
    [
     "YT_OTHER_PAGE",
-    4
+    5
    ],
    [
     "SOUND_PAGE",
