@@ -1,0 +1,31 @@
+{
+  "day": 67,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-22T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Kodak Invented the Digital Camera in 1975. Then It Went Bankrupt #Shorts",
+    "description": "Kodak built the first digital camera in 1975, and its inventor says his bosses told him not to tell anyone about it. In 1997 Kodak was worth $31 billion. In 2012 it filed for bankruptcy, the old shares went to zero, and thousands of workers had that stock in their retirement plans. Here's the one 401(k) check to do tonight.\n\nNumbers in this video:\n• First digital camera, built by Steve Sasson at Kodak in 1975: IEEE Spectrum\n• \"That's cute, but don't tell anyone about it\": Sasson's own recollection to the New York Times, as quoted by the World Economic Forum (2016)\n• $31 billion market value, February 1997: Al Jazeera (Oct 2011)\n• Chapter 11 filing, 19 January 2012: Associated Press\n• Old shares cancelled with no payout, effective 3 September 2013: FINRA notice\n• $9.7 million settlement, 21,000+ workers in Kodak's savings and stock plans: PLANADVISER. Under $500 each is a simple average before legal fees; actual payments differed\n• $10,000 in the S&P 500 from the start of 1997 to the end of 2012 = about $25,491 with dividends reinvested: NYU Stern (Damodaran) yearly returns. The Kodak figure doesn't count dividends paid along the way. Past returns are not a guarantee\n• Under 10% in any single stock, including your employer's: a rule of thumb from some experts, per FINRA (2023)\n\nKodak later earned billions from digital patents and still operates today as a smaller company.\n\nWould you bet your retirement on your boss? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Comfortable Mystery\", \"Inspired\", \"Despair and Triumph\", \"Rising Tide\", \"Long Road Ahead B\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #kodak #401k #personalfinance",
+    "tags": [
+      "kodak",
+      "digital camera",
+      "steve sasson",
+      "kodak bankruptcy",
+      "401k",
+      "employer stock",
+      "diversification",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Would you bet your retirement on your boss?",
+  "approved": false,
+  "script": "plans/scripts/scripts-us-2026-12-15.md",
+  "checks": "originality ok; layouts new; synthetic false; sources: IEEE Spectrum; WEF 2016; Al Jazeera 2011; AP 2012; FINRA; PLANADVISER; NYU Stern"
+}

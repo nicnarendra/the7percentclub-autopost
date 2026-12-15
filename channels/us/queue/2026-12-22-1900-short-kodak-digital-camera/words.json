@@ -1,0 +1,602 @@
+[
+{
+"text": "Kodak",
+"start": 0.0,
+"end": 0.342
+},
+{
+"text": "built",
+"start": 0.36,
+"end": 0.569
+},
+{
+"text": "the",
+"start": 0.58,
+"end": 0.808
+},
+{
+"text": "first",
+"start": 0.82,
+"end": 1.086
+},
+{
+"text": "digital",
+"start": 1.1,
+"end": 1.461
+},
+{
+"text": "camera",
+"start": 1.48,
+"end": 1.898
+},
+{
+"text": "in",
+"start": 1.92,
+"end": 2.167
+},
+{
+"text": "1975.",
+"start": 2.18,
+"end": 3.168
+},
+{
+"text": "Then",
+"start": 3.98,
+"end": 4.189
+},
+{
+"text": "told",
+"start": 4.2,
+"end": 4.428
+},
+{
+"text": "its",
+"start": 4.44,
+"end": 4.649
+},
+{
+"text": "inventor",
+"start": 4.66,
+"end": 5.04
+},
+{
+"text": "to",
+"start": 5.06,
+"end": 5.364
+},
+{
+"text": "keep",
+"start": 5.38,
+"end": 5.551
+},
+{
+"text": "quiet.",
+"start": 5.56,
+"end": 5.94
+},
+{
+"text": "Steve",
+"start": 6.317,
+"end": 6.564
+},
+{
+"text": "Sasson",
+"start": 6.577,
+"end": 7.071
+},
+{
+"text": "says",
+"start": 7.097,
+"end": 7.268
+},
+{
+"text": "his",
+"start": 7.277,
+"end": 7.467
+},
+{
+"text": "bosses",
+"start": 7.477,
+"end": 7.819
+},
+{
+"text": "told",
+"start": 7.837,
+"end": 8.179
+},
+{
+"text": "him:",
+"start": 8.197,
+"end": 8.444
+},
+{
+"text": "that's",
+"start": 8.837,
+"end": 9.084
+},
+{
+"text": "cute,",
+"start": 9.097,
+"end": 9.363
+},
+{
+"text": "but",
+"start": 9.777,
+"end": 9.872
+},
+{
+"text": "don't",
+"start": 9.877,
+"end": 10.105
+},
+{
+"text": "tell",
+"start": 10.117,
+"end": 10.269
+},
+{
+"text": "anyone",
+"start": 10.277,
+"end": 10.562
+},
+{
+"text": "about",
+"start": 10.577,
+"end": 10.881
+},
+{
+"text": "it.",
+"start": 10.897,
+"end": 11.049
+},
+{
+"text": "Why?",
+"start": 11.279,
+"end": 11.564
+},
+{
+"text": "Kodak",
+"start": 11.579,
+"end": 12.035
+},
+{
+"text": "made",
+"start": 12.059,
+"end": 12.249
+},
+{
+"text": "its",
+"start": 12.259,
+"end": 12.392
+},
+{
+"text": "money",
+"start": 12.399,
+"end": 12.589
+},
+{
+"text": "on",
+"start": 12.599,
+"end": 12.846
+},
+{
+"text": "film.",
+"start": 12.859,
+"end": 13.087
+},
+{
+"text": "In",
+"start": 13.443,
+"end": 13.576
+},
+{
+"text": "1997,",
+"start": 13.583,
+"end": 14.419
+},
+{
+"text": "Kodak",
+"start": 15.123,
+"end": 15.332
+},
+{
+"text": "was",
+"start": 15.343,
+"end": 15.495
+},
+{
+"text": "worth",
+"start": 15.503,
+"end": 15.731
+},
+{
+"text": "$31",
+"start": 15.743,
+"end": 16.247
+},
+{
+"text": "billion.",
+"start": 16.273,
+"end": 16.777
+},
+{
+"text": "In",
+"start": 17.664,
+"end": 17.778
+},
+{
+"text": "2012,",
+"start": 17.784,
+"end": 18.259
+},
+{
+"text": "it",
+"start": 18.424,
+"end": 18.576
+},
+{
+"text": "filed",
+"start": 18.584,
+"end": 18.888
+},
+{
+"text": "for",
+"start": 18.904,
+"end": 19.132
+},
+{
+"text": "bankruptcy.",
+"start": 19.144,
+"end": 19.619
+},
+{
+"text": "The",
+"start": 20.164,
+"end": 20.24
+},
+{
+"text": "old",
+"start": 20.244,
+"end": 20.453
+},
+{
+"text": "shares?",
+"start": 20.464,
+"end": 20.806
+},
+{
+"text": "Worth",
+"start": 20.824,
+"end": 21.242
+},
+{
+"text": "zero.",
+"start": 21.264,
+"end": 21.587
+},
+{
+"text": "The",
+"start": 22.043,
+"end": 22.138
+},
+{
+"text": "worst",
+"start": 22.143,
+"end": 22.371
+},
+{
+"text": "part?",
+"start": 22.383,
+"end": 22.801
+},
+{
+"text": "Thousands",
+"start": 23.323,
+"end": 23.532
+},
+{
+"text": "of",
+"start": 23.543,
+"end": 23.79
+},
+{
+"text": "its",
+"start": 23.803,
+"end": 23.879
+},
+{
+"text": "workers",
+"start": 23.883,
+"end": 24.263
+},
+{
+"text": "had",
+"start": 24.283,
+"end": 24.549
+},
+{
+"text": "that",
+"start": 24.563,
+"end": 24.753
+},
+{
+"text": "stock",
+"start": 24.763,
+"end": 25.105
+},
+{
+"text": "in",
+"start": 25.123,
+"end": 25.332
+},
+{
+"text": "their",
+"start": 25.343,
+"end": 25.457
+},
+{
+"text": "retirement",
+"start": 25.463,
+"end": 25.919
+},
+{
+"text": "plans.",
+"start": 25.943,
+"end": 26.38
+},
+{
+"text": "They",
+"start": 26.819,
+"end": 26.933
+},
+{
+"text": "sued,",
+"start": 26.939,
+"end": 27.262
+},
+{
+"text": "and",
+"start": 27.279,
+"end": 27.602
+},
+{
+"text": "the",
+"start": 27.619,
+"end": 27.733
+},
+{
+"text": "settlement",
+"start": 27.739,
+"end": 28.062
+},
+{
+"text": "averaged",
+"start": 28.079,
+"end": 28.516
+},
+{
+"text": "under",
+"start": 28.539,
+"end": 28.786
+},
+{
+"text": "$500",
+"start": 28.799,
+"end": 29.426
+},
+{
+"text": "each.",
+"start": 29.459,
+"end": 30.105
+},
+{
+"text": "$10,000",
+"start": 30.577,
+"end": 31.204
+},
+{
+"text": "in",
+"start": 31.237,
+"end": 31.769
+},
+{
+"text": "Kodak",
+"start": 31.797,
+"end": 32.272
+},
+{
+"text": "in",
+"start": 32.297,
+"end": 32.449
+},
+{
+"text": "1997",
+"start": 32.457,
+"end": 33.35
+},
+{
+"text": "went",
+"start": 33.397,
+"end": 34.119
+},
+{
+"text": "to",
+"start": 34.157,
+"end": 34.328
+},
+{
+"text": "zero.",
+"start": 34.337,
+"end": 34.679
+},
+{
+"text": "In",
+"start": 35.317,
+"end": 35.45
+},
+{
+"text": "the",
+"start": 35.457,
+"end": 35.571
+},
+{
+"text": "S&P",
+"start": 35.577,
+"end": 36.518
+},
+{
+"text": "500,",
+"start": 36.567,
+"end": 37.508
+},
+{
+"text": "it",
+"start": 37.557,
+"end": 37.709
+},
+{
+"text": "grew",
+"start": 37.717,
+"end": 37.888
+},
+{
+"text": "to",
+"start": 37.897,
+"end": 38.087
+},
+{
+"text": "about",
+"start": 38.097,
+"end": 38.344
+},
+{
+"text": "$25,000.",
+"start": 38.357,
+"end": 39.554
+},
+{
+"text": "So",
+"start": 39.856,
+"end": 39.989
+},
+{
+"text": "tonight,",
+"start": 39.996,
+"end": 40.281
+},
+{
+"text": "check",
+"start": 40.616,
+"end": 40.711
+},
+{
+"text": "your",
+"start": 40.716,
+"end": 40.906
+},
+{
+"text": "401(k)",
+"start": 40.916,
+"end": 41.733
+},
+{
+"text": "for",
+"start": 41.776,
+"end": 42.023
+},
+{
+"text": "your",
+"start": 42.036,
+"end": 42.15
+},
+{
+"text": "own",
+"start": 42.156,
+"end": 42.403
+},
+{
+"text": "company's",
+"start": 42.416,
+"end": 42.929
+},
+{
+"text": "stock.",
+"start": 42.956,
+"end": 43.203
+},
+{
+"text": "Some",
+"start": 43.582,
+"end": 43.753
+},
+{
+"text": "experts",
+"start": 43.762,
+"end": 44.123
+},
+{
+"text": "say:",
+"start": 44.142,
+"end": 44.503
+},
+{
+"text": "keep",
+"start": 44.782,
+"end": 44.991
+},
+{
+"text": "it",
+"start": 45.002,
+"end": 45.173
+},
+{
+"text": "under",
+"start": 45.182,
+"end": 45.353
+},
+{
+"text": "10%.",
+"start": 45.362,
+"end": 45.647
+},
+{
+"text": "Would",
+"start": 46.326,
+"end": 46.421
+},
+{
+"text": "you",
+"start": 46.426,
+"end": 46.54
+},
+{
+"text": "bet",
+"start": 46.546,
+"end": 46.698
+},
+{
+"text": "your",
+"start": 46.706,
+"end": 46.896
+},
+{
+"text": "retirement",
+"start": 46.906,
+"end": 47.362
+},
+{
+"text": "on",
+"start": 47.386,
+"end": 47.69
+},
+{
+"text": "your",
+"start": 47.706,
+"end": 47.839
+},
+{
+"text": "boss?",
+"start": 47.846,
+"end": 48.093
+}
+]
