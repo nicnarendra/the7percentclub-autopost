@@ -12,7 +12,7 @@ Every number below was checked today; sources are listed under each script.
 - **Length target:** 40–45 s
 - **Type:** True story, famous brand + a price everyone knows (follows the Costco hot-dog winner)
 - **Hook (line 1):** "This can cost ninety-nine cents in 1992. Today, it still says ninety-nine cents."
-- **Dollar payoff:** copy the "no ads" trick: move $50 a week of groceries from name brands to store brands, about 17% cheaper on average, and keep about $440 a year.
+- **Dollar payoff:** copy the "no ads" trick: move $50 a week of groceries from name brands to store brands, about 14% cheaper on average, and keep about $360 a year.
 
 | # | Narration | On screen / visual |
 |---|---|---|
@@ -26,8 +26,8 @@ Every number below was checked today; sources are listed under each script.
 | 8 | The price printed on the can? That's there to stop store markups. | Shopkeeper lifts a "$1.59" sticker, the printed 99¢ glows, shopper points at it |
 | 9 | Tariffs pushed costs up last year. The founder still said no. | Cargo crate stamped "TARIFF" lands on a scale; founder holds the 99¢ tag level; label "Don Vultaggio, 2025" |
 | 10 | Your move: stop paying for other brands' ads. | Two cereal boxes side by side: one loud with ads, one plain |
-| 11 | Store brands cost about seventeen percent less, on average. | Plain box's price slides down; "17% less per unit, Q1 2026" |
-| 12 | Switch fifty dollars of groceries a week, and keep about four hundred forty a year. | $8.50 drops into a jar each week, 52 ticks, jar reads "$442"; note "Illustration: $50 × 17% × 52" |
+| 11 | Store brands cost about fourteen percent less, on average. | Plain box's price slides down; "$4.79 vs $4.11 average per item, Q1 2026" |
+| 12 | Switch fifty dollars of groceries a week, and keep about three hundred sixty a year. | $7 drops into a jar each week, 52 ticks, jar reads "$364"; note "Illustration: $50 × 14% × 52" |
 | 13 | What price would make you riot if it went up? | Tiny crowd with blank picket signs; a pen writes "$?" |
 
 **Notes on accuracy**
@@ -35,7 +35,7 @@ Every number below was checked today; sources are listed under each script.
 - I replaced the plan's "about twice that" with the exact figure: $0.99 × 336.040 ÷ 140.3 = $2.37.
 - "Not advertising" is Fox Business's description ("no-advertising, low-price" strategy), so the line says "it's known for."
 - Cans per year differ by source (2 billion+ in 2025, about 3 billion in 2022). I used the lower one.
-- Store-brand savings also differ. Consumer Reports says typically 25–30%; I used the lower 17% from sales data. Savings vary by store and item.
+- Store-brand savings also differ. Consumer Reports says typically 25–30%; I used the lower figure from sales data. **Corrected 15 Dec, awaiting owner's OK:** PLMA's headline "17%" divides the 68-cent gap by the store-brand price; measured against the name-brand price ($4.79) it is 14%. Savings vary by store and item.
 
 **Sources**
 - Launched 1992; can narrowed at the top to use less aluminum: [Upworthy, Apr 2022](https://www.upworthy.com/arizona-iced-tea-price-to-stay-at-99-cents/)
@@ -44,7 +44,7 @@ Every number below was checked today; sources are listed under each script.
 - Still 99 cents in Sept 2026; some stores charge up to $1.59: [Chowhound via Yahoo, 16 Sep 2026](https://finance.yahoo.com/economy/policy/articles/iconic-iced-tea-brand-thats-160500771.html)
 - Price printed on the can to prevent store markups; no debt: [Quirk's, 1 Oct 2026](https://www.quirks.com/articles/what-arizona-iced-tea-teaches-us-about-price-anchoring-and-consumer-expectations)
 - CPI November 2026 = 336.040: [BLS, 10 Dec 2026](https://www.bls.gov/news.release/cpi.nr0.htm). 1992 average = 140.3: [Minneapolis Fed](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-)
-- Store brands 17% cheaper per unit, Q1 2026: [PLMA / Circana, 9 May 2026](https://www.plma.com/news/plma-newsletter-domestic/plma-e-scanner-may-9-2026). 25–30%: [Consumer Reports](https://www.consumerreports.org/money/store-private-label-brands/how-store-brand-groceries-can-help-you-save-a4379816935/)
+- Store brands $4.11 vs national brands $4.79 per unit, Q1 2026 (14% less): [PLMA / Circana, 9 May 2026](https://www.plma.com/news/plma-newsletter-domestic/plma-e-scanner-may-9-2026). 25–30%: [Consumer Reports](https://www.consumerreports.org/money/store-private-label-brands/how-store-brand-groceries-can-help-you-save-a4379816935/)
 
 ---
 
