@@ -1,0 +1,45 @@
+{
+  "day": 24,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-18T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Paytm IPO: ₹2,150 Ka Share, Pehle Din ₹1,564. 5 Saal Baad? Asli Hisaab #3 #Shorts",
+    "description": "Paytm (One 97 Communications) ka IPO, November 2021: issue price ₹2,150, size ₹18,300 crore, us waqt Bharat ka sabse bada IPO.\n\n• Listing day (18 Nov 2021): BSE par ₹1,564 par band, 27% neeche (Business Standard)\n• May 2024: closing price ₹317 tak\n• 14 Dec 2026 close: ₹1,653.50, ab bhi issue price se neeche\n\nSabak: brand bada hone se share sahi daam par nahi ho jaata. IPO se pehle dekho: company munafe mein hai? Keemat (valuation) sahi hai? IPO ke time Paytm ghaate mein thi.\n\nYeh kisi share ko khareedne ya bechne ki salah nahi hai. Purane daam, sirf seekhne ke liye.\n\nAsli Hisaab series: paise ka seedha hisaab, ek Short mein.\n\nAap kis IPO mein phanse? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Movement Proposition\", \"Despair and Triumph\", \"Thinking Music\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#paytm #ipo #stockmarketindia #investing #the7percentclub",
+    "tags": [
+      "paytm ipo",
+      "paytm share",
+      "ipo kaise chune",
+      "ipo loss",
+      "asli hisaab",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "₹2,150 ka share. Pehle hi din ₹1,564 😳\nFollow karo The 7% Club: roz shaam 7 baje, paise ka ek asli hisaab, 30 second mein.\n\nPaytm IPO, Nov 2021:\n• ₹18,300 crore, us waqt Bharat ka sabse bada IPO\n• Pehle din 27% gira\n• May 2024: ₹317 tak\n• 5 saal baad bhi issue price se neeche\n\nSabak: bada brand ≠ sahi daam.\nIPO se pehle 2 sawaal: company munafe mein hai? Keemat sahi hai?\n\nBuy/sell ki salah nahi, purane daam sirf seekhne ke liye.\n\nAap kis IPO mein phanse? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Movement Proposition\", \"Despair and Triumph\", \"Thinking Music\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#paytm #ipo #stockmarketindia #investing #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; long pauses trimmed to 0.32 s)",
+  "question": "Aap kis IPO mein phanse? Comment mein batao 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": "voice 31.76 s, video 33.53 s with end card",
+    "sound_check": "OK, 4 mood sections",
+    "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
+  },
+  "approved": false,
+  "hold": true,
+  "hold_note": "Made 15 Dec after the owner asked that every channel posts; waits for the owner's yes before it goes out."
+}

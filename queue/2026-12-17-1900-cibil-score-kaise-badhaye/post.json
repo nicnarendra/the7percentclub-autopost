@@ -1,0 +1,45 @@
+{
+  "day": 23,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-17T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "CIBIL Score Kaise Badhayein? 3 Kaam + RBI Ka Naya Rule | Kaise? #1 #Shorts",
+    "description": "CIBIL score 700 se neeche ho toh loan mehenga pad sakta hai. Score badhane ke 3 kaam:\n\n1. Har EMI aur credit card bill, due date se pehle bharo\n2. Card limit ka 30% se kam istemaal karo (₹1 lakh limit = ₹30,000 se kam)\n3. Ek saath kai loan ke liye apply mat karo\n\nRBI ka naya rule: 1 July 2026 se bank aur lenders mahine mein 4 baar (9, 16, 23 aur mahine ki aakhri tareekh) credit bureau ko report karte hain, isliye sudhaar jaldi dikhta hai. (RBI Credit Information Reporting Directions, 2025, as amended 4 Dec 2025.)\n\nApna score khud check karna soft enquiry hai, isse score nahi girta.\n\nScore range 300 se 900. RBI koi minimum score tay nahi karta; bahut se lenders 700+ ko accha maante hain.\n\nKal shaam 7 baje: Paytm IPO ka sabak.\n\nAapka score 700 se upar hai ya neeche? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Deliberate Thought\", \"Pamgaea\" and \"Wallpaper\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#cibilscore #creditscore #loan #personalfinance #the7percentclub",
+    "tags": [
+      "cibil score kaise badhaye",
+      "credit score",
+      "cibil score",
+      "rbi new rule",
+      "loan",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-traps"
+  },
+  "caption": "CIBIL score 700 se neeche? Loan mehenga pad sakta hai 😬\nFollow karo The 7% Club: roz shaam 7 baje, paise ka ek asli hisaab, 30 second mein.\n\nScore badhane ke 3 kaam:\n• Har EMI aur card bill, due date se pehle\n• Card limit ka 30% se kam istemaal\n• Ek saath kai loan apply mat karo\n\nRBI rule: July 2026 se bank mahine mein 4 baar report karte hain, sudhaar jaldi dikhega.\n\nApna score khud check karne se score nahi girta.\n\nSave karo, loan se pehle kaam aayega.\n\nAapka score 700 se upar hai ya neeche? Comment karo 👇\n\nKal shaam 7 baje: Paytm IPO ka sabak.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Deliberate Thought\", \"Pamgaea\" and \"Wallpaper\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#cibilscore #creditscore #loan #personalfinance #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; long pauses trimmed to 0.32 s)",
+  "question": "Aapka score 700 se upar hai ya neeche? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": "voice 30.82 s, video 32.6 s with end card",
+    "sound_check": "OK, 4 mood sections",
+    "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
+  },
+  "approved": false,
+  "hold": true,
+  "hold_note": "Made 15 Dec after the owner asked that every channel posts; waits for the owner's yes before it goes out."
+}
