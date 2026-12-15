@@ -1,0 +1,31 @@
+{
+  "day": 66,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-21T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Arizona Iced Tea Has Cost 99 Cents Since 1992. How? #Shorts",
+    "description": "A can of Arizona iced tea cost 99 cents in 1992, and the can still says 99 cents. With inflation it would be about $2.37. Here's how Arizona holds the price: no debt, almost no advertising, less aluminum and huge volume. Plus the grocery switch that can keep about $360 a year in your pocket.\n\nNumbers in this video:\n• 99 cents since 1992, still on the can in 2026: Chowhound (16 Sept 2026), Quirk's (1 Oct 2026). It's a suggested price; stores set their own, and some charge up to $1.59\n• $2.37 = $0.99 x 336.040 / 140.3: BLS CPI-U, November 2026 vs the 1992 average\n• Debt-free, no-advertising strategy, over 2 billion cans a year: Fox Business (Aug 2025)\n• Can narrowed at the top to use less aluminum: Upworthy (Apr 2022)\n• Price printed on the can to prevent store markups: Quirk's (1 Oct 2026)\n• Tariffs raised can costs, \"We have no plan to do it\": founder Don Vultaggio to TODAY (Aug 2025)\n• Store brands averaged $4.11 per item vs $4.79 for national brands, about 14% less, Q1 2026: PLMA / Circana\n• $50 a week x 14% x 52 weeks = $364 (illustration; savings vary by store and item)\n\nNot affiliated with or sponsored by Arizona.\n\nWhat price would make you riot if it went up? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Hyperfun\", \"Local Forecast - Elevator\", \"Covert Affair\", \"Wholesome\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #arizonaicedtea #inflation #personalfinance",
+    "tags": [
+      "arizona iced tea",
+      "99 cents",
+      "inflation",
+      "store brands",
+      "save money on groceries",
+      "don vultaggio",
+      "price increase",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "What price would make you riot if it went up?",
+  "approved": false,
+  "script": "plans/scripts/scripts-us-2026-12-15.md",
+  "checks": "originality ok; layouts new; synthetic false; sources: BLS Nov 2026; Minneapolis Fed; Fox Business 2025; TODAY 2025; Upworthy 2022; Quirks 2026; PLMA Q1 2026"
+}

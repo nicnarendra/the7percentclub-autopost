@@ -1,0 +1,577 @@
+[
+{
+"text": "This",
+"start": 0.0,
+"end": 0.133
+},
+{
+"text": "can",
+"start": 0.14,
+"end": 0.33
+},
+{
+"text": "cost",
+"start": 0.34,
+"end": 0.606
+},
+{
+"text": "99",
+"start": 0.62,
+"end": 1.133
+},
+{
+"text": "cents",
+"start": 1.16,
+"end": 1.673
+},
+{
+"text": "in",
+"start": 1.7,
+"end": 1.928
+},
+{
+"text": "1992.",
+"start": 1.94,
+"end": 2.814
+},
+{
+"text": "Today,",
+"start": 3.8,
+"end": 3.895
+},
+{
+"text": "it",
+"start": 4.26,
+"end": 4.45
+},
+{
+"text": "still",
+"start": 4.46,
+"end": 4.669
+},
+{
+"text": "says",
+"start": 4.68,
+"end": 4.984
+},
+{
+"text": "99",
+"start": 5.0,
+"end": 5.513
+},
+{
+"text": "cents.",
+"start": 5.54,
+"end": 6.053
+},
+{
+"text": "With",
+"start": 6.582,
+"end": 6.696
+},
+{
+"text": "inflation,",
+"start": 6.702,
+"end": 7.253
+},
+{
+"text": "it",
+"start": 7.762,
+"end": 7.811999999999999
+},
+{
+"text": "would",
+"start": 7.802,
+"end": 7.897
+},
+{
+"text": "be",
+"start": 7.902,
+"end": 8.035
+},
+{
+"text": "about",
+"start": 8.042,
+"end": 8.27
+},
+{
+"text": "$2.37.",
+"start": 8.282,
+"end": 9.745
+},
+{
+"text": "So",
+"start": 10.675,
+"end": 10.808
+},
+{
+"text": "how",
+"start": 10.815,
+"end": 10.986
+},
+{
+"text": "does",
+"start": 10.995,
+"end": 11.261
+},
+{
+"text": "Arizona",
+"start": 11.275,
+"end": 11.807
+},
+{
+"text": "do",
+"start": 11.835,
+"end": 12.177
+},
+{
+"text": "it?",
+"start": 12.195,
+"end": 12.326
+},
+{
+"text": "It",
+"start": 12.606,
+"end": 12.701
+},
+{
+"text": "has",
+"start": 12.706,
+"end": 12.858
+},
+{
+"text": "no",
+"start": 12.866,
+"end": 13.132
+},
+{
+"text": "debt.",
+"start": 13.146,
+"end": 13.431
+},
+{
+"text": "It's",
+"start": 13.766,
+"end": 13.956
+},
+{
+"text": "known",
+"start": 13.966,
+"end": 14.156
+},
+{
+"text": "for",
+"start": 14.166,
+"end": 14.413
+},
+{
+"text": "not",
+"start": 14.426,
+"end": 14.616
+},
+{
+"text": "advertising.",
+"start": 14.626,
+"end": 15.215
+},
+{
+"text": "It",
+"start": 15.802,
+"end": 15.897
+},
+{
+"text": "even",
+"start": 15.902,
+"end": 16.187
+},
+{
+"text": "narrowed",
+"start": 16.202,
+"end": 16.582
+},
+{
+"text": "the",
+"start": 16.602,
+"end": 16.792
+},
+{
+"text": "can's",
+"start": 16.802,
+"end": 17.163
+},
+{
+"text": "top",
+"start": 17.182,
+"end": 17.391
+},
+{
+"text": "to",
+"start": 17.402,
+"end": 17.706
+},
+{
+"text": "use",
+"start": 17.722,
+"end": 17.912
+},
+{
+"text": "less",
+"start": 17.922,
+"end": 18.169
+},
+{
+"text": "aluminum.",
+"start": 18.182,
+"end": 18.543
+},
+{
+"text": "And",
+"start": 19.037,
+"end": 19.113
+},
+{
+"text": "it",
+"start": 19.117,
+"end": 19.231
+},
+{
+"text": "sells",
+"start": 19.237,
+"end": 19.446
+},
+{
+"text": "over",
+"start": 19.457,
+"end": 19.704
+},
+{
+"text": "2",
+"start": 19.717,
+"end": 20.021
+},
+{
+"text": "billion",
+"start": 20.037,
+"end": 20.341
+},
+{
+"text": "cans",
+"start": 20.357,
+"end": 20.718
+},
+{
+"text": "a",
+"start": 20.737,
+"end": 20.946
+},
+{
+"text": "year.",
+"start": 20.957,
+"end": 21.166
+},
+{
+"text": "The",
+"start": 21.531,
+"end": 21.645
+},
+{
+"text": "price",
+"start": 21.651,
+"end": 21.879
+},
+{
+"text": "printed",
+"start": 21.891,
+"end": 22.233
+},
+{
+"text": "on",
+"start": 22.251,
+"end": 22.422
+},
+{
+"text": "the",
+"start": 22.431,
+"end": 22.564
+},
+{
+"text": "can?",
+"start": 22.571,
+"end": 22.894
+},
+{
+"text": "That's",
+"start": 23.311,
+"end": 23.577
+},
+{
+"text": "there",
+"start": 23.591,
+"end": 23.743
+},
+{
+"text": "to",
+"start": 23.751,
+"end": 23.884
+},
+{
+"text": "stop",
+"start": 23.891,
+"end": 24.157
+},
+{
+"text": "store",
+"start": 24.171,
+"end": 24.532
+},
+{
+"text": "markups.",
+"start": 24.551,
+"end": 25.026
+},
+{
+"text": "Tariffs",
+"start": 25.492,
+"end": 25.834
+},
+{
+"text": "pushed",
+"start": 25.852,
+"end": 26.08
+},
+{
+"text": "costs",
+"start": 26.092,
+"end": 26.434
+},
+{
+"text": "up",
+"start": 26.452,
+"end": 26.68
+},
+{
+"text": "last",
+"start": 26.692,
+"end": 26.92
+},
+{
+"text": "year.",
+"start": 26.932,
+"end": 27.312
+},
+{
+"text": "The",
+"start": 27.752,
+"end": 27.802
+},
+{
+"text": "founder",
+"start": 27.772,
+"end": 28.018
+},
+{
+"text": "still",
+"start": 28.032,
+"end": 28.336
+},
+{
+"text": "said",
+"start": 28.352,
+"end": 28.599
+},
+{
+"text": "no.",
+"start": 28.612,
+"end": 28.897
+},
+{
+"text": "Your",
+"start": 29.323,
+"end": 29.456
+},
+{
+"text": "move:",
+"start": 29.463,
+"end": 29.748
+},
+{
+"text": "stop",
+"start": 30.103,
+"end": 30.293
+},
+{
+"text": "paying",
+"start": 30.303,
+"end": 30.569
+},
+{
+"text": "for",
+"start": 30.583,
+"end": 30.811
+},
+{
+"text": "other",
+"start": 30.823,
+"end": 30.994
+},
+{
+"text": "brands'",
+"start": 31.003,
+"end": 31.307
+},
+{
+"text": "ads.",
+"start": 31.483,
+"end": 31.673
+},
+{
+"text": "Store",
+"start": 32.191,
+"end": 32.4
+},
+{
+"text": "brands",
+"start": 32.411,
+"end": 32.791
+},
+{
+"text": "cost",
+"start": 32.811,
+"end": 33.058
+},
+{
+"text": "about",
+"start": 33.071,
+"end": 33.318
+},
+{
+"text": "14%",
+"start": 33.331,
+"end": 33.806
+},
+{
+"text": "less,",
+"start": 34.131,
+"end": 34.454
+},
+{
+"text": "on",
+"start": 34.831,
+"end": 34.926
+},
+{
+"text": "average.",
+"start": 34.931,
+"end": 35.311
+},
+{
+"text": "Switch",
+"start": 35.825,
+"end": 36.053
+},
+{
+"text": "$50",
+"start": 36.065,
+"end": 36.502
+},
+{
+"text": "of",
+"start": 36.525,
+"end": 37.038
+},
+{
+"text": "groceries",
+"start": 37.065,
+"end": 37.502
+},
+{
+"text": "a",
+"start": 37.525,
+"end": 37.791
+},
+{
+"text": "week,",
+"start": 37.805,
+"end": 38.071
+},
+{
+"text": "and",
+"start": 38.085,
+"end": 38.617
+},
+{
+"text": "keep",
+"start": 38.645,
+"end": 38.835
+},
+{
+"text": "about",
+"start": 38.845,
+"end": 39.149
+},
+{
+"text": "$360",
+"start": 39.165,
+"end": 39.868
+},
+{
+"text": "a",
+"start": 39.905,
+"end": 40.342
+},
+{
+"text": "year.",
+"start": 40.365,
+"end": 40.631
+},
+{
+"text": "What",
+"start": 40.997,
+"end": 41.168
+},
+{
+"text": "price",
+"start": 41.177,
+"end": 41.519
+},
+{
+"text": "would",
+"start": 41.537,
+"end": 41.784
+},
+{
+"text": "make",
+"start": 41.797,
+"end": 41.987
+},
+{
+"text": "you",
+"start": 41.997,
+"end": 42.187
+},
+{
+"text": "riot",
+"start": 42.197,
+"end": 42.482
+},
+{
+"text": "if",
+"start": 42.497,
+"end": 42.706
+},
+{
+"text": "it",
+"start": 42.717,
+"end": 42.812
+},
+{
+"text": "went",
+"start": 42.817,
+"end": 42.95
+},
+{
+"text": "up?",
+"start": 42.957,
+"end": 43.147
+}
+]
