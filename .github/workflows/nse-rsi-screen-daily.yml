@@ -1,0 +1,25 @@
+name: India RSI screen daily (timer; runs the screen kept on branch claude/project-thread-3b0mfm)
+on:
+  schedule:
+    - cron: "35 10 * * 1-5"   # 4:05 PM IST, Mon-Fri; list ready before 5 PM IST
+  workflow_dispatch:
+concurrency: {group: nse-rsi-screen, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-3b0mfm}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yfinance pandas numpy requests
+      - run: python nse-rsi-screen/screen.py --out nse-rsi-screen/results
+      - name: Save results on the screen branch
+        run: |
+          git config user.name "rsi-screen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nse-rsi-screen/results
+          git commit -m "RSI screen results $(date -u +%F)" || exit 0
+          git pull --rebase -q origin claude/project-thread-3b0mfm && git push -q origin HEAD:claude/project-thread-3b0mfm
