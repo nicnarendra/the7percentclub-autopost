@@ -22,5 +22,19 @@
   },
   "question": "Try the call this week, then tell me: did it work?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #8"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #8",
+  "results": {
+    "youtube": {
+      "id": "TEn8_O-Dtr0",
+      "url": "https://youtube.com/shorts/TEn8_O-Dtr0",
+      "privacy": "private",
+      "scheduled_for": "2026-12-16T19:00:00-05:00",
+      "posted_at": "2026-12-15T08:11:52.735481+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "debt"
+      }
+    }
+  }
 }
