@@ -25,7 +25,7 @@
     "synthetic": false
   },
   "question": "What price would make you riot if it went up?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-15.md",
   "checks": "originality ok; layouts new; synthetic false; sources: BLS Nov 2026; Minneapolis Fed; Fox Business 2025; TODAY 2025; Upworthy 2022; Quirks 2026; PLMA Q1 2026"
 }
