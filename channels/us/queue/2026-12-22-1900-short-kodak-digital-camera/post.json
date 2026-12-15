@@ -25,7 +25,7 @@
     "synthetic": false
   },
   "question": "Would you bet your retirement on your boss?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-15.md",
   "checks": "originality ok; layouts new; synthetic false; sources: IEEE Spectrum; WEF 2016; Al Jazeera 2011; AP 2012; FINRA; PLANADVISER; NYU Stern"
 }

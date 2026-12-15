@@ -35,7 +35,7 @@ Every number below was checked today; sources are listed under each script.
 - I replaced the plan's "about twice that" with the exact figure: $0.99 × 336.040 ÷ 140.3 = $2.37.
 - "Not advertising" is Fox Business's description ("no-advertising, low-price" strategy), so the line says "it's known for."
 - Cans per year differ by source (2 billion+ in 2025, about 3 billion in 2022). I used the lower one.
-- Store-brand savings also differ. Consumer Reports says typically 25–30%; I used the lower figure from sales data. **Corrected 15 Dec, awaiting owner's OK:** PLMA's headline "17%" divides the 68-cent gap by the store-brand price; measured against the name-brand price ($4.79) it is 14%. Savings vary by store and item.
+- Store-brand savings also differ. Consumer Reports says typically 25–30%; I used the lower figure from sales data. **Corrected 15 Dec, owner OK'd:** PLMA's headline "17%" divides the 68-cent gap by the store-brand price; measured against the name-brand price ($4.79) it is 14%. Savings vary by store and item.
 
 **Sources**
 - Launched 1992; can narrowed at the top to use less aluminum: [Upworthy, Apr 2022](https://www.upworthy.com/arizona-iced-tea-price-to-stay-at-99-cents/)
