@@ -1,1 +1,1 @@
-rerun 2026-12-15 02:45 IST: BSE history fallback for short NSE histories, shares only
+run for 15 Dec close (waits for NSE file)
