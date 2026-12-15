@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:41:57.320721+00:00",
+ "generated_at": "2026-12-15T22:51:40.937801+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,8 +7,8 @@
    "2026-12-15"
   ],
   "channel": {
-   "viewCount": "4744",
-   "subscriberCount": "6",
+   "viewCount": "4759",
+   "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "26"
   },
@@ -30,10 +30,10 @@
    },
    {
     "video": "oFRYAAgUP90",
-    "views": 960,
-    "estimatedMinutesWatched": 190,
+    "views": 1009,
+    "estimatedMinutesWatched": 197,
     "averageViewDuration": 25,
-    "averageViewPercentage": 61.89,
+    "averageViewPercentage": 61.64999999999999,
     "subscribersGained": 0,
     "likes": 16,
     "comments": 1,
@@ -150,10 +150,10 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 65,
-    "estimatedMinutesWatched": 84,
+    "views": 67,
+    "estimatedMinutesWatched": 90,
     "averageViewDuration": 198,
-    "averageViewPercentage": 52.68999999999999,
+    "averageViewPercentage": 52.57999999999999,
     "subscribersGained": 1,
     "likes": 2,
     "comments": 2,
@@ -162,6 +162,21 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
+    "video": "eP8xH8Y5JRc",
+    "views": 59,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 36.73,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "He Paid for 2 Pizzas With Bitcoin. They're Now Worth $778 Million #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-12T19:00:00-05:00"
    },
    {
     "video": "PpOUWqdA5j4",
@@ -192,21 +207,6 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-12-05T19:00:00-05:00"
-   },
-   {
-    "video": "eP8xH8Y5JRc",
-    "views": 43,
-    "estimatedMinutesWatched": 5,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 40.35,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "He Paid for 2 Pizzas With Bitcoin. They're Now Worth $778 Million #Shorts",
-    "format": "short",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-12-12T19:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
@@ -252,6 +252,21 @@
     "format": "short",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T19:00:00-05:00"
+   },
+   {
+    "video": "7zc5DZWGj5o",
+    "views": 9,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 42,
+    "averageViewPercentage": 78.4,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
+    "format": "short",
+    "playlist": "scams",
+    "publish_at": "2026-12-13T19:00:00-05:00"
    },
    {
     "video": "BqnUYXPTCLE",
@@ -377,15 +392,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4358
+    4419
    ],
    [
     "YT_OTHER_PAGE",
-    118
+    121
    ],
    [
     "YT_SEARCH",
-    101
+    108
    ],
    [
     "SUBSCRIBER",
@@ -393,7 +408,7 @@
    ],
    [
     "RELATED_VIDEO",
-    25
+    27
    ],
    [
     "YT_CHANNEL",
@@ -704,7 +719,7 @@
    "format": "short",
    "title": "Netflix Asked Blockbuster for $50 Million. Blockbuster Said No #Shorts",
    "publish_at": "2026-12-17T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "w03o5qSMD2c",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "index-funds"
@@ -738,6 +753,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
+  },
+  {
+   "dir": "2026-12-21-1900-short-arizona-99-cents",
+   "format": "short",
+   "title": "Arizona Iced Tea Has Cost 99 Cents Since 1992. How? #Shorts",
+   "publish_at": "2026-12-21T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-22-1900-short-kodak-digital-camera",
+   "format": "short",
+   "title": "Kodak Invented the Digital Camera in 1975. Then It Went Bankrupt #Shorts",
+   "publish_at": "2026-12-22T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
   },
   {
    "dir": "2026-12-25-1900-short-day-traders",

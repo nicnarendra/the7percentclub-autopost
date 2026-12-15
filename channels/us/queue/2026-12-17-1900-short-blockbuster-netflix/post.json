@@ -23,5 +23,19 @@
   },
   "question": "Would you have bought Netflix for $50 million?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #9"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #9",
+  "results": {
+    "youtube": {
+      "id": "w03o5qSMD2c",
+      "url": "https://youtube.com/shorts/w03o5qSMD2c",
+      "privacy": "private",
+      "scheduled_for": "2026-12-17T19:00:00-05:00",
+      "posted_at": "2026-12-16T04:21:37.170003+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "index-funds"
+      }
+    }
+  }
 }

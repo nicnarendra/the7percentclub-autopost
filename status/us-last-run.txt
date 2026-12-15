@@ -1,12 +1,10 @@
-mode=post channel=us at 2026-12-15T02:41:50Z
+mode=post channel=us at 2026-12-15T22:51:35Z
 Channel: The Boring Rich Club (us)
-== 2026-12-16-1900-short-lower-apr-call: scheduling now on youtube; they publish it themselves at 2026-12-16T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/TEn8_O-Dtr0
-== 2026-12-14-1900-short-secretary-180: live on time (YouTube scheduled publish worked)
+== 2026-12-17-1900-short-blockbuster-netflix: scheduling now on youtube; they publish it themselves at 2026-12-17T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/w03o5qSMD2c
 Channel description, keywords, country and language updated
-2026-12-14-1900-short-secretary-180: link comment posted (pin it in Studio for best results)
-2026-12-16-1900-short-lower-apr-call: title/description/tags updated
-2026-12-16-1900-short-lower-apr-call: English captions uploaded
-2026-12-16-1900-short-lower-apr-call: added to playlist 'Debt, Credit Cards & Credit Scores'
-Profile picture saved to status/us-avatar.jpg; subscribers 6, videos 26, views 4744
-Analytics saved to status/analytics-us.json: 24 videos with data
+2026-12-17-1900-short-blockbuster-netflix: title/description/tags updated
+2026-12-17-1900-short-blockbuster-netflix: English captions uploaded
+2026-12-17-1900-short-blockbuster-netflix: added to playlist 'Index Funds & ETFs for Beginners'
+Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 26, views 4759
+Analytics saved to status/analytics-us.json: 25 videos with data
