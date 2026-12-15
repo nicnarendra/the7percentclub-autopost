@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-15T10:56:33Z
+mode=post channel=in at 2026-12-15T13:32:57Z
 Channel: The 7% Club (in)
 Early start: waiting 153.5 min to post at 2026-12-15T19:00:00+05:30
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
@@ -11,8 +11,17 @@ Early start: waiting 153.5 min to post at 2026-12-15T19:00:00+05:30
 == 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
 == 2026-12-08-1900-jane-street: waiting for owner approval, skipped
 == 2026-12-15-1900-support-resistance-kaise: due 2026-12-15T19:00:00+05:30, posting to instagram
-   instagram: OK https://www.instagram.com/reel/Dg-I6mSTl52/
-== 2026-12-16-1900-salary-double-saving-zero: waiting for owner approval, skipped
+   instagram: OK https://www.instagram.com/reel/Dg-JPtkTXpQ/
+== 2026-12-16-1900-salary-double-saving-zero: scheduling now on youtube, facebook; they publish it themselves at 2026-12-16T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/3EtkIzYApJA
+   facebook: OK https://www.facebook.com/reel/1444130287702286
+== 2026-12-17-1900-cibil-score-kaise-badhaye: waiting for owner approval, skipped
+== 2026-12-15-1900-support-resistance-kaise: live on time (YouTube scheduled publish worked)
+== 2026-12-15-1900-support-resistance-kaise: live on Facebook on time (scheduled publish worked)
 Channel description, keywords, country and language updated
+2026-12-15-1900-support-resistance-kaise: link comment posted (pin it in Studio for best results)
+2026-12-16-1900-salary-double-saving-zero: title/description/tags updated
+2026-12-16-1900-salary-double-saving-zero: English captions uploaded
+2026-12-16-1900-salary-double-saving-zero: added to playlist 'Money Traps: Credit Cards, EMIs & BNPL'
 Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 25, views 1369
 Analytics saved to status/analytics-in.json: 21 videos with data

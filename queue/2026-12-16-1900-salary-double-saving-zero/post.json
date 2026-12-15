@@ -40,5 +40,25 @@
   },
   "approved": true,
   "hold_note": "Made 14 Dec on a morning-brief refresh; waits for the owner's yes before it goes out.",
-  "approved_note": "Owner said \"Do it\" on 15 Dec 2026 11:36 UTC, answering: post the 7% Club salary Short on YouTube, Facebook and Instagram at 7 PM IST on 16 Dec."
+  "approved_note": "Owner said \"Do it\" on 15 Dec 2026 11:36 UTC, answering: post the 7% Club salary Short on YouTube, Facebook and Instagram at 7 PM IST on 16 Dec.",
+  "results": {
+    "youtube": {
+      "id": "3EtkIzYApJA",
+      "url": "https://youtube.com/shorts/3EtkIzYApJA",
+      "privacy": "private",
+      "scheduled_for": "2026-12-16T19:00:00+05:30",
+      "posted_at": "2026-12-15T19:03:44.954507+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-traps"
+      }
+    },
+    "facebook": {
+      "id": "1444130287702286",
+      "url": "https://www.facebook.com/reel/1444130287702286",
+      "scheduled_for": "2026-12-16T19:00:00+05:30",
+      "posted_at": "2026-12-15T19:03:55.956523+05:30"
+    }
+  }
 }

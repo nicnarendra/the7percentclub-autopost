@@ -43,25 +43,28 @@
     "youtube": {
       "id": "s5OIGHQqS2c",
       "url": "https://youtube.com/shorts/s5OIGHQqS2c",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-15T19:00:00+05:30",
       "posted_at": "2026-12-13T19:24:02.250968+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "trading-psychology"
-      }
+        "playlist": "trading-psychology",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-15T19:03:56.147912+05:30"
     },
     "facebook": {
       "id": "1496553865915890",
       "url": "https://www.facebook.com/reel/1496553865915890",
       "scheduled_for": "2026-12-15T19:00:00+05:30",
-      "posted_at": "2026-12-13T19:24:08.807674+05:30"
+      "posted_at": "2026-12-13T19:24:08.807674+05:30",
+      "live_confirmed": "2026-12-15T19:03:56.855536+05:30"
     },
     "instagram": {
-      "id": "18084940361733539",
-      "url": "https://www.instagram.com/reel/Dg-I6mSTl52/",
-      "posted_at": "2026-12-15T19:00:56.524827+05:30"
+      "id": "18041213483894738",
+      "url": "https://www.instagram.com/reel/Dg-JPtkTXpQ/",
+      "posted_at": "2026-12-15T19:03:41.264098+05:30"
     }
   }
 }
