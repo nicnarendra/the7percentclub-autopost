@@ -1,7 +1,18 @@
-mode=post channel=fr at 2026-12-15T02:41:45Z
+mode=post channel=fr at 2026-12-15T06:36:21Z
 Channel: The Fileroom (fr)
-== 2026-12-14-2030-lufthansa-heist-v2: live on time (YouTube scheduled publish worked)
+== 2026-12-19-1500-somerton-man: scheduling now on youtube; they publish it themselves at 2026-12-19T15:00:00-05:00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-19-1500-somerton-man/part00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-19-1500-somerton-man/part01
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-19-1500-somerton-man/part02
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-19-1500-somerton-man/part03
+   youtube: OK https://youtube.com/watch?v=wG25S6oC8i8
+== 2026-12-19-1900-short-somerton-part3: scheduling now on youtube; they publish it themselves at 2026-12-19T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/b54MzhxUqi0
 Channel profile is managed by hand in Studio; skipped
-2026-12-14-2030-lufthansa-heist-v2: link comment posted (pin it in Studio for best results)
+2026-12-19-1500-somerton-man: title/description/tags updated
+2026-12-19-1500-somerton-man: English captions uploaded
+2026-12-19-1500-somerton-man: added to playlist 'Cracked After Decades'
+2026-12-19-1900-short-somerton-part3: title/description/tags updated
+2026-12-19-1900-short-somerton-part3: added to playlist 'Case Files in 60 Seconds'
 Profile picture saved to status/fr-avatar.jpg; subscribers 3, videos 13, views 1976
 Analytics saved to status/analytics-fr.json: 13 videos with data

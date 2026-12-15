@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:41:47.461418+00:00",
+ "generated_at": "2026-12-15T06:36:39.165648+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-15"
   ],
   "channel": {
-   "viewCount": "1976",
+   "viewCount": "1982",
    "subscriberCount": "3",
    "hiddenSubscriberCount": false,
    "videoCount": "13"
@@ -47,8 +47,8 @@
     "video": "7syhck25CEk",
     "views": 263,
     "estimatedMinutesWatched": 112,
-    "averageViewDuration": 73,
-    "averageViewPercentage": 164.33,
+    "averageViewDuration": 74,
+    "averageViewPercentage": 166.02,
     "subscribersGained": 0,
     "likes": 3,
     "comments": 1,
@@ -212,7 +212,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1819
+    1814
    ],
    [
     "RELATED_VIDEO",
@@ -220,7 +220,7 @@
    ],
    [
     "YT_SEARCH",
-    37
+    38
    ],
    [
     "YT_CHANNEL",
@@ -416,6 +416,26 @@
    "title": "The scrap of paper hidden in his trousers (Part 2) #shorts",
    "publish_at": "2026-12-18T19:00:00-05:00",
    "youtube_id": "XnbiAR8bPFo",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-19-1500-somerton-man",
+   "format": "long",
+   "title": "The Somerton Man: A Name After 74 Years",
+   "publish_at": "2026-12-19T15:00:00-05:00",
+   "youtube_id": "wG25S6oC8i8",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "cracked"
+  },
+  {
+   "dir": "2026-12-19-1900-short-somerton-part3",
+   "format": "short",
+   "title": "How DNA from one hair finally named him (Part 3) #shorts",
+   "publish_at": "2026-12-19T19:00:00-05:00",
+   "youtube_id": "b54MzhxUqi0",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
