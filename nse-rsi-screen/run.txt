@@ -1,1 +1,1 @@
-run for 15 Dec close (waits for NSE file)
+run 15 Dec now

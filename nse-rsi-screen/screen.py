@@ -270,6 +270,20 @@ def main():
             res[k] = pd.concat([sr, pd.Series([c], index=[ts])]).sort_index()
             topped += 1
     print(f"Added {topped} latest-session closes from bhavcopies for {days}", file=sys.stderr)
+    # compact price state so a later step can add a close and recompute (last 400 daily closes,
+    # full month-end and Friday closes)
+    st = []
+    for k, sr in res.items():
+        sr = sr.dropna(); sr = sr[sr > 0]
+        if sr.empty:
+            continue
+        key = f"{uni.at[k, 'exchange']}:{uni.at[k, 'symbol']}"
+        for kind, ser in (("D", sr.iloc[-400:]), ("W", sr.resample("W-FRI").last().dropna().iloc[-400:]),
+                          ("M", sr.resample("ME").last().dropna())):
+            st.append(pd.DataFrame({"key": key, "kind": kind, "date": ser.index.strftime("%Y-%m-%d"),
+                                    "close": ser.round(4).values}))
+    if st:
+        pd.concat(st).to_csv(os.path.join(a.out, "latest-prices.csv.gz"), index=False, compression="gzip")
     res = {k: three_rsi(sr) for k, sr in res.items()}
     res = {k: v for k, v in res.items() if v}
     rows = []

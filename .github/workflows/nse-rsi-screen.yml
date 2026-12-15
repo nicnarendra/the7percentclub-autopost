@@ -16,16 +16,6 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q yfinance pandas numpy requests
-      - name: Wait for today's NSE closing-price file (weekday evenings, up to 2 hours)
-        run: |
-          d=$(TZ=Asia/Kolkata date +%Y%m%d); h=$(TZ=Asia/Kolkata date +%H); wd=$(TZ=Asia/Kolkata date +%u)
-          if [ "$wd" -le 5 ] && [ "$h" -ge 15 ] && [ "$h" -le 22 ]; then
-            u="https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_${d}_F_0000.csv.zip"
-            for i in $(seq 1 24); do
-              c=$(curl -s -o /dev/null -w "%{http_code}" -A "Mozilla/5.0" -e "https://www.nseindia.com/" "$u")
-              echo "$(TZ=Asia/Kolkata date +%H:%M) NSE file $d: $c"; [ "$c" = 200 ] && break; sleep 300
-            done
-          fi
       - run: python nse-rsi-screen/screen.py --out nse-rsi-screen/results
       - uses: actions/upload-artifact@v4
         with: {name: rsi-screen, path: nse-rsi-screen/results/}
