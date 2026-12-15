@@ -1,0 +1,88 @@
+{
+ "kind": "short",
+ "duration": 33.53,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 10.67,
+   "story": "hook: Rs 2,150 share worth Rs 1,564 on day one; India's biggest IPO at the time",
+   "mood": "suspense",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 10.67,
+   "end": 18.67,
+   "story": "the fall: 27% on day one, down to Rs 317 in 2024, still below issue price five years on",
+   "mood": "sad",
+   "music": "Despair and Triumph"
+  },
+  {
+   "start": 18.67,
+   "end": 26.84,
+   "story": "the lesson: a big brand is not a fair price; check profit and valuation before an IPO",
+   "mood": "reflective",
+   "music": "Thinking Music"
+  },
+  {
+   "start": 26.84,
+   "end": 33.53,
+   "story": "ask which IPO trapped them, follow",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 10.87,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 18.87,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 27.04,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.32,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 19.32,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 27.49,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 10.97,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 18.97,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  11.02,
+  19.02
+ ],
+ "speech": {
+  "voice_db": -27.3,
+  "music_db": -44.1
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.3
+ }
+}

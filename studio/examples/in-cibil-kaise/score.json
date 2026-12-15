@@ -1,0 +1,7 @@
+{"sections": [
+  {"line": 0, "story": "hook: score under 700 can make a loan costlier", "mood": "tense", "music": "Hidden Agenda"},
+  {"line": 1, "story": "three steps to raise the score: pay on time, use under 30% of the limit, no loan sprees", "mood": "curious", "music": "Deliberate Thought"},
+  {"line": 5, "story": "good news: lenders now report 4 times a month, so fixes show faster; checking your own score is safe", "mood": "hopeful", "music": "Pamgaea"},
+  {"line": 7, "story": "tease tomorrow's Paytm IPO lesson, follow", "mood": "playful", "music": "Wallpaper"}],
+ "turns": [1, 5],
+ "transitions": [1, 5, 7]}

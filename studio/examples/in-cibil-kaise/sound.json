@@ -1,0 +1,88 @@
+{
+ "kind": "short",
+ "duration": 32.6,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 3.78,
+   "story": "hook: score under 700 can make a loan costlier",
+   "mood": "tense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 3.78,
+   "end": 16.66,
+   "story": "three steps to raise the score: pay on time, use under 30% of the limit, no loan sprees",
+   "mood": "curious",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 16.66,
+   "end": 25.52,
+   "story": "good news: lenders now report 4 times a month, so fixes show faster; checking your own score is safe",
+   "mood": "hopeful",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 25.52,
+   "end": 32.6,
+   "story": "tease tomorrow's Paytm IPO lesson, follow",
+   "mood": "playful",
+   "music": "Wallpaper"
+  }
+ ],
+ "cues": [
+  {
+   "t": 3.98,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 16.86,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.72,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 4.43,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 17.31,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.17,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 4.08,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 16.96,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  4.13,
+  17.01
+ ],
+ "speech": {
+  "voice_db": -27.0,
+  "music_db": -45.7
+ },
+ "loudness": {
+  "I": -15.0,
+  "TP": -1.4
+ }
+}

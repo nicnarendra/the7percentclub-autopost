@@ -1,0 +1,7 @@
+{"sections": [
+  {"line": 0, "story": "hook: Rs 2,150 share worth Rs 1,564 on day one; India's biggest IPO at the time", "mood": "suspense", "music": "Movement Proposition"},
+  {"line": 3, "story": "the fall: 27% on day one, down to Rs 317 in 2024, still below issue price five years on", "mood": "sad", "music": "Despair and Triumph"},
+  {"line": 5, "story": "the lesson: a big brand is not a fair price; check profit and valuation before an IPO", "mood": "reflective", "music": "Thinking Music"},
+  {"line": 7, "story": "ask which IPO trapped them, follow", "mood": "playful", "music": "Monkeys Spinning Monkeys"}],
+ "turns": [3, 5],
+ "transitions": [3, 5, 7]}
