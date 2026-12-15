@@ -283,7 +283,7 @@ def main():
             st.append(pd.DataFrame({"key": key, "kind": kind, "date": ser.index.strftime("%Y-%m-%d"),
                                     "close": ser.round(4).values}))
     if st:
-        pd.concat(st).to_csv(os.path.join(a.out, "latest-prices.csv.gz"), index=False, compression="gzip")
+        pd.concat(st).to_csv(os.path.join(a.out, "..", "prices-state.csv.gz"), index=False, compression="gzip")
     res = {k: three_rsi(sr) for k, sr in res.items()}
     res = {k: v for k, v in res.items() if v}
     rows = []

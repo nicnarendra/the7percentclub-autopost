@@ -5,3 +5,4 @@ __pycache__/
 
 # free music library (fetched by tools/get_music.py, ~300 MB)
 audio/music/
+nse-rsi-screen/prices-state.csv.gz
