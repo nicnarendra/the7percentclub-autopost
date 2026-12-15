@@ -22,7 +22,7 @@ secs=[(0.0,tm.get('intro_music','Gathering Darkness'),tm.get('intro_mood','suspe
 bed=np.zeros((N,2),np.float32); F=int(1.5*SR)
 for j,(s,name,_m,_st) in enumerate(secs):
     e=secs[j+1][0]+1.5 if j+1<len(secs) else TOT
-    a=int(s*SR); L=int(e*SR)-a; m=load(f'{MUSIC}/{name}.mp3')
+    a=int(s*SR); L=int(e*SR)-a; m=load(next(q for q in (f'{MUSIC}/{name}.mp3',os.path.join(HERE,'..','..','audio','music',name+'.mp3')) if os.path.exists(q)))  # case tracks, then the shared library
     m=np.tile(m,(L//len(m)+1,1))[:L]; ramp=np.ones(L,np.float32); ramp[:F]=np.linspace(0,1,F); FO=int(4*SR) if j+1<len(secs) else F; ramp[-FO:]=np.minimum(ramp[-FO:],np.linspace(1,0,FO))
     m=m*ramp[:,None]; m/= (np.sqrt(np.mean(m**2))+1e-6)
     bed[a:a+L]+=m[:N-a]*0.032

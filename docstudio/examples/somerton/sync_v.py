@@ -1,6 +1,6 @@
 # copy visual fields from short.json into s_timings.json after editing build_shorts.py (no re-voicing if the text is unchanged)
 import json, sys
-for p in sys.argv[1:] or ["part1", "part2"]:
+for p in sys.argv[1:] or ["part1", "part2", "part3"]:
     d = f"/tmp/fr/somerton-{p}"; ep = json.load(open(f"{d}/short.json")); tm = json.load(open(f"{d}/s_timings.json"))
     for a, b in zip(ep["beats"], tm["beats"]):
         assert a["say"] == b["say"], (a["say"], b["say"])

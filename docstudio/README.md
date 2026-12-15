@@ -100,6 +100,8 @@ a match cut, a sign-off "subscribe to The Fileroom".
 - Voice: `python docstudio/tools/tts.py episode.json /tmp/fr/<slug>/e` (episode mode).
 - Mix: `python docstudio/tools/mix_episode.py e_timings.json e_narr.wav e_mix.wav` (set `intro_music` and
   `drone_chapters` in the timings when needed; chapter `music` must fit each chapter's mood).
+  Tracks outside `docstudio/music/` are read from `audio/music/` (not in git): copy them first with
+  `git show "origin/look-lab:lab/out/music/<track>.mp3" > "audio/music/<track>.mp3"`.
 - Render in two parallel halves: `--t0 0 --t1 <mid>` and `--t0 <mid>`, then concat (about 25 min on 2 CPUs).
 - Captions: `python docstudio/tools/make_srt.py e_timings.json captions.srt`.
 - Thumbnail: adapt `docstudio/fast/thumb.mjs` (1280x720, 3 options, big 2–4 word hook, one face/object, red stamp).

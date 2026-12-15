@@ -47,7 +47,25 @@ s2 = {"voice": "am_michael", "head": {"kicker": "THE SOMERTON MAN · PART 2", "l
    [A("archive", img="S08", tag="HIS GRAVE · ADELAIDE · 2008", focus=[0.4, 0.18, 0.22]), A("big", text="WHO WAS", text2="HE?", bg=A("s_beach", mode="empty"), at=1)],
    cap="For 74 years, no one could say who he was. The answer comes Saturday, in part 3."),
 ]}
-for name, s in (("part1", s1), ("part2", s2)):
+
+# Part 3 (Sat 19 Dec, 7 PM ET, four hours after the episode). Facts checked 15 Dec 2026 (see build_ep.py).
+s3 = {"voice": "am_michael", "head": {"kicker": "THE SOMERTON MAN · PART 3", "l1": "ONE HAIR GAVE HIM", "l2": "HIS NAME BACK"}, "beats": [
+ b("For seventy-four years, nobody knew his name. Then one hair gave it back.", [A("s_hair", mode="pull"), A("s_hair", mode="measure", at=1)],
+   cap="For 74 years, nobody knew his name. Then one hair gave it back."),
+ b("In nineteen forty-nine, before they buried him, police had a plaster cast made of his face. A few of his hairs got stuck in it.",
+   [A("archive", img="S07", tag="HIS BURIAL · ADELAIDE · JUNE 1949"), A("s_cast", mode="make", dt=2.7), A("s_cast", mode="hairs", at=1)],
+   cap="In 1949, before they buried him, police had a plaster cast made of his face. A few of his hairs got stuck in it."),
+ b("Decades later, a professor, Derek Abbott, got permission to pull them out.", [A("s_museum"), A("s_abbott", mode="night", dt=2.4)]),
+ b("A single strand gave two million DNA markers.", A("num", value=2000000, caption="DNA MARKERS", bg=A("s_dna", mode="run")), cap="A single strand gave 2 million DNA markers."),
+ b("They led to a distant cousin. So he and a genealogist, Colleen Fitzpatrick, built a family tree of four thousand people.",
+   [A("s_match", mode="one"), A("s_tree", mode="grow", at=1), A("s_tree", mode="count", dt=6.0)], cap="They led to a distant cousin. So he and a genealogist, Colleen Fitzpatrick, built a family tree of 4,000 people."),
+ b("One man in it had a birth, but no death.", A("s_cards", mode="webb"), pause=0.5),
+ b("A relative gave a sample. It matched.", [A("s_match", mode="two"), A("s_match", mode="yes", at=1)], pause=0.5),
+ b("Carl Webb. Charles, to his family. A baker's son from Melbourne.", [A("s_reveal"), A("s_family", mode="shop", at=2)]),
+ b("The coroner still has to confirm it.", A("archive", img="S08", tag="HIS GRAVE · ADELAIDE · 2008", focus=[0.4, 0.18, 0.22])),
+ b("So how did he end up on that beach? Watch the full story, on our channel now.", [A("s_beach", mode="empty"), A("s_road", mode="back", at=1)]),
+]}
+for name, s in (("part1", s1), ("part2", s2), ("part3", s3)):
     d = f"/tmp/fr/somerton-{name}"; os.makedirs(d, exist_ok=True); json.dump(s, open(f"{d}/short.json", "w"), indent=1)
     print(name, sum(len(x["say"].split()) for x in s["beats"]), "words")
 
@@ -71,6 +89,13 @@ SC = {
    C("Dark Times", 38.9, 50.9, "sad", "buried as an unknown man; 74 years without a name", off=4, lvl=0.04)],
   "fx": [F("thud", 0.25, 0.45, "hit"), F("boom", 2.95, 0.45, "reveal"), F("thud", 24.05, 0.5, "turn"), F("thud", 31.6, 0.5, "hit"),
          F("wind", 39.0, 0.10, "ambience", dur=8.0, fade=1.5), F("boom", 47.0, 0.5, "reveal")]},
+ "part3": {"kind": "short", "turns": [3.49, 19.16, 36.55, 38.09], "score": [
+   C("Gathering Darkness", 0.0, 14.1, "suspense", "a name lost for 74 years; hairs caught in the plaster", off=5, fi=0.2),
+   C("Crypto", 14.1, 31.4, "curious", "the professor, the DNA and the family tree", off=6),
+   C("Ghost Story", 31.4, 36.3, "suspense", "a birth but no death; the test", off=4, fo=0.3),
+   C("Lightless Dawn", 37.0, 52.4, "sad", "Charles Webb, a baker's son, far from home", off=20, lvl=0.042, fi=0.8)],
+  "fx": [F("wind", 0.0, 0.08, "ambience", dur=5.0, fade=1.0), F("thud", 3.5, 0.45, "reveal"), F("thud", 19.2, 0.45, "hit"), F("thud", 31.65, 0.35, "turn"),
+         F("riser", 34.4, 0.3, "turn"), F("boom", 36.6, 0.55, "reveal"), F("thud", 38.1, 0.4, "hit"), F("wind", 45.9, 0.10, "ambience", dur=6.0, fade=1.5)]},
 }
 for name, extra in SC.items():
     p = f"/tmp/fr/somerton-{name}/short.json"; s = json.load(open(p)); s.update(extra); json.dump(s, open(p, "w"), indent=1)

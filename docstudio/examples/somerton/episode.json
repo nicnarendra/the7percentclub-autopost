@@ -1,0 +1,1788 @@
+{
+ "voice": "am_michael",
+ "beats": [
+  {
+   "say": "On a summer morning in nineteen forty-eight, a man was found dead on an Australian beach.",
+   "v": [
+    {
+     "t": "s_beach",
+     "mode": "wide"
+    },
+    {
+     "t": "archive",
+     "img": "S01",
+     "tag": "WHERE HE WAS FOUND (X) \u00b7 POLICE PHOTO \u00b7 1948",
+     "focus": [
+      0.22,
+      0.91,
+      0.06
+     ],
+     "dt": 3.2
+    }
+   ],
+   "cap": "On a summer morning in 1948, a man was found dead on an Australian beach.",
+   "amb": "wind"
+  },
+  {
+   "say": "He wore a good suit, and his shoes had just been polished.",
+   "v": [
+    {
+     "t": "s_shoes"
+    }
+   ]
+  },
+  {
+   "say": "But there was no wallet. No name. And someone had cut the labels out of his clothes.",
+   "v": [
+    {
+     "t": "s_suit"
+    },
+    {
+     "t": "s_labels",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "say": "Hidden in his trousers was a tiny scrap of paper, with two printed words.",
+   "v": [
+    {
+     "t": "s_pocket",
+     "scrap": true
+    },
+    {
+     "t": "evidence",
+     "img": "S03",
+     "tag": "THE SCRAP \u00b7 POLICE PHOTO \u00b7 1949",
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Tamam Shud. It is finished.",
+   "v": [
+    {
+     "t": "s_book",
+     "mode": "words"
+    }
+   ],
+   "cap": "Tam\u00e1m Shud. It is finished.",
+   "sfx": "boom",
+   "pause": 0.9
+  },
+  {
+   "say": "Police sent his fingerprints around the world. Nobody knew him.",
+   "v": [
+    {
+     "t": "s_records",
+     "mode": "prints"
+    },
+    {
+     "t": "s_records",
+     "mode": "none",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "Some said he was a spy. Some said a jilted lover. He was buried without a name.",
+   "v": [
+    {
+     "t": "s_spy",
+     "mode": "lamp"
+    },
+    {
+     "t": "s_hotel",
+     "mode": "alone",
+     "at": 1
+    },
+    {
+     "t": "archive",
+     "img": "S07",
+     "tag": "HIS BURIAL \u00b7 WEST TERRACE CEMETERY \u00b7 JUNE 1949",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "say": "Then, seventy-four years later, a few hairs caught in a plaster mask led two researchers to a name.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "hairs"
+    },
+    {
+     "t": "s_tree",
+     "mode": "one",
+     "dt": 4.2
+    }
+   ],
+   "cap": "Then, 74 years later, a few hairs caught in a plaster mask led two researchers to a name.",
+   "sfx": "thud"
+  },
+  {
+   "say": "And the man they found was not who anyone expected.",
+   "v": [
+    {
+     "t": "s_road",
+     "mode": "back"
+    }
+   ]
+  },
+  {
+   "say": "This is the story of the Somerton Man, and of the person he may have been all along.",
+   "v": [
+    {
+     "t": "big",
+     "text": "THE SOMERTON",
+     "text2": "MAN",
+     "sub": "ADELAIDE \u00b7 1948",
+     "bg": {
+      "t": "s_beach",
+      "mode": "empty"
+     }
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "chapter": 1,
+   "title": "The Man on the Beach",
+   "music": "Dark Fog",
+   "mood": "suspense"
+  },
+  {
+   "say": "It begins the evening before. November thirtieth, nineteen forty-eight. A Tuesday, in Adelaide, South Australia.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "S15",
+     "label": "NORTH TERRACE, ADELAIDE \u00b7 1938"
+    },
+    {
+     "t": "realmap",
+     "map": "sm_adelaide",
+     "pins": {
+      "station": "ADELAIDE",
+      "somerton": "SOMERTON BEACH"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "It begins the evening before. November 30, 1948. A Tuesday, in Adelaide, South Australia."
+  },
+  {
+   "say": "On evenings like that, people went to the sea.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "S12",
+     "label": "HENLEY BEACH, ADELAIDE \u00b7 JANUARY 1948",
+     "kb": [
+      1.0,
+      1.12,
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "About seven o'clock, a jeweller named John Lyons was walking along Somerton beach with his wife.",
+   "v": [
+    {
+     "t": "s_prom",
+     "mode": "walk"
+    }
+   ]
+  },
+  {
+   "say": "They noticed a well-dressed man lying on the sand, with his head against the seawall.",
+   "v": [
+    {
+     "t": "s_beach",
+     "mode": "night"
+    }
+   ]
+  },
+  {
+   "say": "He lifted his right arm, as high as it would go. Then he let it fall.",
+   "v": [
+    {
+     "t": "s_prom",
+     "mode": "arm"
+    }
+   ]
+  },
+  {
+   "say": "They thought he was drunk, and walked on.",
+   "v": [
+    {
+     "t": "s_prom",
+     "mode": "leave"
+    }
+   ]
+  },
+  {
+   "say": "Half an hour later, another couple saw him too. He did not seem to move.",
+   "v": [
+    {
+     "t": "s_prom",
+     "mode": "lamp"
+    }
+   ]
+  },
+  {
+   "say": "The next morning, just after half past six, John Lyons came back from a swim.",
+   "v": [
+    {
+     "t": "s_swim"
+    },
+    {
+     "t": "clock",
+     "time": "6:30 AM",
+     "label": "WEDNESDAY, DECEMBER 1, 1948",
+     "dt": 3.4
+    }
+   ],
+   "cap": "The next morning, just after 6:30, John Lyons came back from a swim."
+  },
+  {
+   "say": "The man was still there. In the same place. And now he was cold.",
+   "v": [
+    {
+     "t": "s_beach",
+     "mode": "find"
+    },
+    {
+     "t": "archive",
+     "img": "S01",
+     "tag": "POLICE PHOTO \u00b7 DECEMBER 1948",
+     "focus": [
+      0.22,
+      0.91,
+      0.06
+     ],
+     "at": 1
+    }
+   ],
+   "sfx": "thud",
+   "pause": 0.7
+  },
+  {
+   "say": "There were no marks of violence. A half-smoked cigarette rested on his collar.",
+   "v": [
+    {
+     "t": "s_cop"
+    },
+    {
+     "t": "s_cig",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "In his pockets, police found a train ticket he had never used, and a bus ticket that had brought him to the coast.",
+   "v": [
+    {
+     "t": "s_pockets",
+     "n": 2
+    },
+    {
+     "t": "realmap",
+     "map": "sm_tickets",
+     "pins": {
+      "station": "ADELAIDE",
+      "henley": "HENLEY BEACH",
+      "somerton": "SOMERTON"
+     },
+     "dt": 4.6
+    }
+   ]
+  },
+  {
+   "say": "A comb. Some chewing gum. Matches. Cigarettes of one brand, inside the packet of another.",
+   "v": [
+    {
+     "t": "s_pockets",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "say": "And nothing at all to say who he was.",
+   "v": [
+    {
+     "t": "s_pockets",
+     "n": 6,
+     "empty": true
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "Doctors judged him to be in his forties, tall, and fit. They thought he had worked with his mind, and not with his hands.",
+   "v": [
+    {
+     "t": "s_exam",
+     "mode": "height"
+    },
+    {
+     "t": "s_exam",
+     "mode": "hands",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "The pathologist, John Dwyer, was convinced that the death was not natural.",
+   "v": [
+    {
+     "t": "s_exam",
+     "mode": "write"
+    }
+   ]
+  },
+  {
+   "say": "He suspected poison. But every test came back with the same answer. Nothing.",
+   "v": [
+    {
+     "t": "s_lab"
+    },
+    {
+     "t": "s_lab",
+     "stamp": true,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "say": "So now there were two questions. How did he die? And who was he?",
+   "v": [
+    {
+     "t": "list",
+     "title": "DECEMBER 1948",
+     "items": [
+      "HOW DID HE DIE?",
+      "WHO WAS HE?"
+     ],
+     "bg": {
+      "t": "s_beach",
+      "mode": "empty"
+     }
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "chapter": 2,
+   "title": "The Brown Suitcase",
+   "music": "Crypto",
+   "mood": "curious"
+  },
+  {
+   "say": "The newspapers printed his picture. People came to look at him, hoping, and dreading, that he was theirs.",
+   "v": [
+    {
+     "t": "s_news",
+     "head": "WHO IS THIS MAN?",
+     "sub": "BODY FOUND ON SOMERTON BEACH"
+    },
+    {
+     "t": "s_viewers",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "A missing husband. A brother. An old workmate. Each time, it was somebody else.",
+   "v": [
+    {
+     "t": "s_viewers",
+     "shake": true
+    }
+   ]
+  },
+  {
+   "say": "His fingerprints went out across Australia, and then overseas.",
+   "v": [
+    {
+     "t": "s_records",
+     "mode": "prints"
+    },
+    {
+     "t": "realmap",
+     "map": "sm_aus",
+     "pins": {
+      "adelaide": "ADELAIDE",
+      "melbourne": "MELBOURNE",
+      "sydney": "SYDNEY",
+      "perth": "PERTH"
+     },
+     "dt": 2.2
+    }
+   ]
+  },
+  {
+   "say": "No match, anywhere.",
+   "v": [
+    {
+     "t": "s_records",
+     "mode": "none"
+    }
+   ]
+  },
+  {
+   "say": "Then in January, six weeks later, the staff at Adelaide railway station made a discovery.",
+   "v": [
+    {
+     "t": "photo",
+     "img": "S09",
+     "label": "ADELAIDE RAILWAY STATION \u00b7 1928"
+    },
+    {
+     "t": "s_cloak",
+     "mode": "shelf",
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "A brown suitcase. It had been left in the cloakroom on the morning of November thirtieth, and nobody had ever come back for it.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "S02",
+     "tag": "THE SUITCASE \u00b7 POLICE PHOTO \u00b7 1949",
+     "rot": 1.5
+    },
+    {
+     "t": "photo",
+     "img": "S10",
+     "label": "ADELAIDE RAILWAY STATION \u00b7 1935",
+     "at": 1
+    },
+    {
+     "t": "s_cloak",
+     "mode": "drop",
+     "dt": 4.6
+    }
+   ],
+   "cap": "A brown suitcase. It had been left in the cloakroom on the morning of November 30, and nobody had ever come back for it.",
+   "sfx": "thud"
+  },
+  {
+   "say": "Detectives opened it. Pyjamas. Slippers. A dressing gown. Shaving things.",
+   "v": [
+    {
+     "t": "s_case",
+     "mode": "open"
+    }
+   ]
+  },
+  {
+   "say": "A cut-down table knife, scissors, and a stencilling brush. The tools of someone who worked with care.",
+   "v": [
+    {
+     "t": "s_case",
+     "mode": "tools"
+    }
+   ]
+  },
+  {
+   "say": "And a card of orange thread, of a kind that was not sold in Australia.",
+   "v": [
+    {
+     "t": "evidence",
+     "img": "S06",
+     "tag": "THE THREAD \u00b7 POLICE PHOTO \u00b7 1949",
+     "focus": [
+      0.5,
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "t": "archive",
+     "img": "S14",
+     "tag": "A BARBOUR THREAD CARD \u00b7 19TH CENTURY",
+     "dt": 3.4
+    }
+   ]
+  },
+  {
+   "say": "The same thread had been used to mend a pocket in the dead man's trousers.",
+   "v": [
+    {
+     "t": "s_sew"
+    }
+   ]
+  },
+  {
+   "say": "The suitcase was his.",
+   "v": [
+    {
+     "t": "big",
+     "text": "IT WAS HIS",
+     "bg": {
+      "t": "s_case",
+      "mode": "open"
+     }
+    }
+   ],
+   "sfx": "thud",
+   "pause": 0.5
+  },
+  {
+   "say": "Here, too, the labels were gone. But three pieces of clothing still carried a name. Keane.",
+   "v": [
+    {
+     "t": "s_labels"
+    },
+    {
+     "t": "s_case",
+     "mode": "names",
+     "at": 1
+    },
+    {
+     "t": "evidence",
+     "img": "S05",
+     "tag": "LAUNDRY MARKS FROM THE CLOTHES \u00b7 POLICE PHOTO \u00b7 1949",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "say": "Police searched for a missing T. Keane in Australia, and across the English-speaking world.",
+   "v": [
+    {
+     "t": "s_search2"
+    },
+    {
+     "t": "s_records",
+     "mode": "keane",
+     "dt": 3.4
+    }
+   ],
+   "cap": "Police searched for a missing T. Keane in Australia, and across the English-speaking world."
+  },
+  {
+   "say": "There wasn't one.",
+   "v": [
+    {
+     "t": "s_records",
+     "mode": "none"
+    }
+   ]
+  },
+  {
+   "say": "So they decided that the name was a false trail. It would be more than seventy years before anyone learned that it might not be.",
+   "v": [
+    {
+     "t": "s_file",
+     "mode": "close"
+    },
+    {
+     "t": "s_case",
+     "mode": "names",
+     "dim": 1,
+     "at": 1
+    }
+   ],
+   "cap": "So they decided that the name was a false trail. It would be more than 70 years before anyone learned that it might not be.",
+   "pause": 0.9
+  },
+  {
+   "chapter": 3,
+   "title": "Two Words",
+   "music": "Ghost Story",
+   "mood": "eerie"
+  },
+  {
+   "say": "The police had the body embalmed, to give them time.",
+   "v": [
+    {
+     "t": "s_exam",
+     "mode": "cover"
+    }
+   ]
+  },
+  {
+   "say": "Months after he was found, a professor named John Cleland went over the clothes again.",
+   "v": [
+    {
+     "t": "s_prof"
+    }
+   ]
+  },
+  {
+   "say": "In the waistband of the trousers he found a tiny pocket that everyone had missed.",
+   "v": [
+    {
+     "t": "s_pocket"
+    }
+   ]
+  },
+  {
+   "say": "Inside was a piece of paper, rolled up tight. Two words, in an elegant print.",
+   "v": [
+    {
+     "t": "s_pocket",
+     "scrap": true
+    },
+    {
+     "t": "evidence",
+     "img": "S03",
+     "tag": "THE SCRAP \u00b7 POLICE PHOTO \u00b7 1949",
+     "at": 1
+    }
+   ],
+   "sfx": "boom",
+   "pause": 0.6
+  },
+  {
+   "say": "A newspaper reporter knew what they were. They were Persian, and they came from a book of poems.",
+   "v": [
+    {
+     "t": "s_reporter"
+    },
+    {
+     "t": "s_book",
+     "mode": "open",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "The Rubaiyat of Omar Khayyam. Verses about living well, because life is short.",
+   "v": [
+    {
+     "t": "archive",
+     "img": "S16",
+     "tag": "AN EDITION OF THE RUBAIYAT \u00b7 1910 \u00b7 NOT HIS COPY"
+    },
+    {
+     "t": "s_poem",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "Tamam Shud are the last words on the last page.",
+   "v": [
+    {
+     "t": "s_book",
+     "mode": "open"
+    }
+   ],
+   "cap": "Tam\u00e1m Shud are the last words on the last page."
+  },
+  {
+   "say": "Somewhere, there was a copy with a hole in it.",
+   "v": [
+    {
+     "t": "s_book",
+     "mode": "torn"
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "But in June, before it was found, they had to bury him.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 1949,
+     "to": 1949,
+     "head": "JUNE 14",
+     "caption": "BURIED WITHOUT A NAME"
+    }
+   ],
+   "music": "Dark Times",
+   "mood": "sad",
+   "story": "buried as an unknown man"
+  },
+  {
+   "say": "First, they made a plaster cast of his head and shoulders, so that a face, at least, would remain.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "make"
+    }
+   ]
+  },
+  {
+   "say": "The Salvation Army held the service. Local bookmakers paid, so that he would not have a pauper's grave.",
+   "v": [
+    {
+     "t": "s_grave",
+     "mode": "service"
+    },
+    {
+     "t": "archive",
+     "img": "S07",
+     "tag": "THE BURIAL \u00b7 WEST TERRACE CEMETERY \u00b7 JUNE 14, 1949",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "His headstone said only this. Here lies the unknown man, who was found at Somerton beach.",
+   "v": [
+    {
+     "t": "archive",
+     "img": "S08",
+     "tag": "THE GRAVE \u00b7 WEST TERRACE CEMETERY \u00b7 2008",
+     "focus": [
+      0.4,
+      0.18,
+      0.22
+     ]
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "say": "A month later, a man walked into a police station with a book.",
+   "v": [
+    {
+     "t": "s_desk"
+    }
+   ],
+   "music": "Ossuary 6 - Air",
+   "mood": "eerie",
+   "story": "the torn book and the code"
+  },
+  {
+   "say": "He said he had found it in his car, parked near the beach at Glenelg, around the time the man died.",
+   "v": [
+    {
+     "t": "realmap",
+     "map": "sm_beach",
+     "pins": {
+      "jettyrd": "GLENELG",
+      "somerton": "WHERE HE WAS FOUND"
+     }
+    },
+    {
+     "t": "s_car",
+     "dt": 3.0
+    }
+   ]
+  },
+  {
+   "say": "The end of the last page was torn away. The paper matched.",
+   "v": [
+    {
+     "t": "s_book",
+     "mode": "torn"
+    },
+    {
+     "t": "s_fit",
+     "at": 1
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "And on the back cover, faint under a special light, were five lines of capital letters.",
+   "v": [
+    {
+     "t": "s_uv"
+    },
+    {
+     "t": "evidence",
+     "img": "S04",
+     "tag": "THE LETTERS \u00b7 POLICE PHOTO \u00b7 1949",
+     "dt": 4.0
+    }
+   ]
+  },
+  {
+   "say": "Navy codebreakers tried to read them. They failed. So has everyone since.",
+   "v": [
+    {
+     "t": "s_navy"
+    },
+    {
+     "t": "s_code",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "But there was something else in the back of that book. Something much easier to read.",
+   "v": [
+    {
+     "t": "s_book",
+     "mode": "closed"
+    }
+   ]
+  },
+  {
+   "say": "A telephone number.",
+   "v": [
+    {
+     "t": "s_phone"
+    }
+   ],
+   "sfx": "thud",
+   "pause": 1.0
+  },
+  {
+   "chapter": 4,
+   "title": "The Nurse",
+   "music": "Night Vigil",
+   "mood": "tense"
+  },
+  {
+   "say": "The number belonged to a young nurse. She lived in Glenelg, a short walk from where he died.",
+   "v": [
+    {
+     "t": "s_phone"
+    },
+    {
+     "t": "realmap",
+     "map": "sm_beach",
+     "pins": {
+      "somerton": "WHERE HE WAS FOUND",
+      "jettyrd": "GLENELG"
+     },
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "She told the police that she did not know him, and could not say why he had her number.",
+   "v": [
+    {
+     "t": "s_door"
+    },
+    {
+     "t": "s_door",
+     "deny": true,
+     "dt": 2.6
+    }
+   ]
+  },
+  {
+   "say": "She had once owned a copy of the same book. In nineteen forty-five, she gave it to an army lieutenant called Alf Boxall.",
+   "v": [
+    {
+     "t": "s_hotel",
+     "mode": "book"
+    },
+    {
+     "t": "s_hotel",
+     "mode": "give",
+     "at": 1
+    }
+   ],
+   "cap": "She had once owned a copy of the same book. In 1945, she gave it to an army lieutenant called Alf Boxall."
+  },
+  {
+   "say": "For a moment, detectives thought they had it. The dead man had to be Boxall.",
+   "v": [
+    {
+     "t": "s_board",
+     "mode": "boxall"
+    }
+   ]
+  },
+  {
+   "say": "Then they found Alf Boxall. He was alive and well, in Sydney. And his copy still had its last page.",
+   "v": [
+    {
+     "t": "s_boxall",
+     "mode": "door"
+    },
+    {
+     "t": "s_boxall",
+     "mode": "page",
+     "at": 2
+    }
+   ],
+   "sfx": "thud",
+   "pause": 0.6
+  },
+  {
+   "say": "So the police showed the nurse the plaster cast.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "show"
+    }
+   ]
+  },
+  {
+   "say": "The detective who was there said that she looked completely taken aback, as if she were about to faint.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "faint"
+    }
+   ]
+  },
+  {
+   "say": "The man who made the cast remembered that she looked once, then looked away, and would not look again.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "away"
+    }
+   ]
+  },
+  {
+   "say": "She said it again. She did not know him.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "deny"
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "She asked for her name to be kept out of the records, and for decades, it was.",
+   "v": [
+    {
+     "t": "s_file",
+     "mode": "black"
+    }
+   ]
+  },
+  {
+   "say": "She died in two thousand and seven. Years later, her daughter said on television that she believed her mother had known who he was.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 1949,
+     "to": 2007,
+     "head": "THE NURSE",
+     "caption": "SHE NEVER EXPLAINED"
+    },
+    {
+     "t": "s_tv",
+     "at": 1
+    }
+   ],
+   "cap": "She died in 2007. Years later, her daughter said on television that she believed her mother had known who he was."
+  },
+  {
+   "say": "If she did, she never told anyone who could prove it.",
+   "v": [
+    {
+     "t": "s_door",
+     "deny": true,
+     "shut": true
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "chapter": 5,
+   "title": "The Theories",
+   "music": "Covert Affair",
+   "mood": "suspense"
+  },
+  {
+   "say": "With no facts to hold it down, the story grew.",
+   "v": [
+    {
+     "t": "s_board",
+     "mode": "theories"
+    }
+   ]
+  },
+  {
+   "say": "It was the start of the Cold War. Rockets were being tested in the South Australian desert. So perhaps he was a spy.",
+   "v": [
+    {
+     "t": "s_spy",
+     "mode": "walk"
+    },
+    {
+     "t": "realmap",
+     "map": "sm_woomera",
+     "pins": {
+      "woomera": "WOOMERA ROCKET RANGE",
+      "adelaide": "ADELAIDE"
+     },
+     "at": 1
+    },
+    {
+     "t": "s_spy",
+     "mode": "lamp",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "say": "The letters could be a secret code. The missing labels, a professional's habit.",
+   "v": [
+    {
+     "t": "s_code"
+    },
+    {
+     "t": "s_labels",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "No evidence ever proved it.",
+   "v": [
+    {
+     "t": "s_spy",
+     "mode": "gone"
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "In nineteen seventy-eight, government codebreakers looked at the letters again. There were too few of them, they said, to ever find an answer.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 1949,
+     "to": 1978,
+     "head": "THE CODE",
+     "caption": "TRIED AGAIN"
+    },
+    {
+     "t": "s_navy",
+     "old": true,
+     "at": 1
+    }
+   ],
+   "cap": "In 1978, government codebreakers looked at the letters again. There were too few of them, they said, to ever find an answer."
+  },
+  {
+   "say": "The suitcase was thrown away in the nineteen eighties. Witnesses died. The case went cold.",
+   "v": [
+    {
+     "t": "s_bin"
+    },
+    {
+     "t": "s_file",
+     "mode": "dust",
+     "at": 1
+    },
+    {
+     "t": "archive",
+     "img": "S08",
+     "tag": "THE GRAVE \u00b7 2008",
+     "focus": [
+      0.4,
+      0.18,
+      0.22
+     ],
+     "at": 2
+    }
+   ],
+   "cap": "The suitcase was thrown away in the 1980s. Witnesses died. The case went cold."
+  },
+  {
+   "say": "Then, in the late two thousands, it caught the attention of Derek Abbott, an electrical engineer at the University of Adelaide.",
+   "v": [
+    {
+     "t": "archive",
+     "img": "S19",
+     "tag": "THE UNIVERSITY OF ADELAIDE"
+    },
+    {
+     "t": "s_abbott",
+     "mode": "read",
+     "dt": 3.6
+    }
+   ],
+   "cap": "Then, in the late 2000s, it caught the attention of Derek Abbott, an electrical engineer at the University of Adelaide.",
+   "music": "Movement Proposition",
+   "mood": "curious",
+   "story": "an engineer takes up the case"
+  },
+  {
+   "say": "He gave it about ten hours a week. For fifteen years.",
+   "v": [
+    {
+     "t": "s_abbott",
+     "mode": "night"
+    },
+    {
+     "t": "num",
+     "value": 15,
+     "caption": "YEARS",
+     "bg": {
+      "t": "s_abbott",
+      "mode": "night"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "He gave it about 10 hours a week. For 15 years."
+  },
+  {
+   "say": "His students counted the letters in that code. Their best guess was that each one was the first letter of a word. Not a cipher. A note to himself.",
+   "v": [
+    {
+     "t": "s_abbott",
+     "mode": "students"
+    },
+    {
+     "t": "s_code",
+     "hint": true,
+     "at": 1
+    },
+    {
+     "t": "s_horse",
+     "at": 3
+    }
+   ]
+  },
+  {
+   "say": "And Abbott noticed something in the photographs. The dead man had unusual ears, and he was missing two teeth that most people have.",
+   "v": [
+    {
+     "t": "s_abbott",
+     "mode": "photo"
+    },
+    {
+     "t": "s_ear",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "The nurse had a son. He had the same ears, and the same missing teeth.",
+   "v": [
+    {
+     "t": "s_boy"
+    },
+    {
+     "t": "s_ear",
+     "two": true,
+     "at": 1
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "Had Abbott found the dead man's family?",
+   "v": [
+    {
+     "t": "s_boy",
+     "q": true
+    }
+   ]
+  },
+  {
+   "say": "The son had died by then. But he had a daughter, Rachel. Abbott wrote to her, and they met. By the end of the next day, they had decided to marry.",
+   "v": [
+    {
+     "t": "s_rachel",
+     "mode": "letter",
+     "at": 1
+    },
+    {
+     "t": "s_rachel",
+     "mode": "meet",
+     "at": 3
+    }
+   ]
+  },
+  {
+   "say": "For years, it looked as if the professor had married the Somerton Man's granddaughter.",
+   "v": [
+    {
+     "t": "s_rachel",
+     "mode": "tree"
+    }
+   ]
+  },
+  {
+   "say": "To know for certain, he would need DNA. And the man had been in the ground for sixty years.",
+   "v": [
+    {
+     "t": "s_dna",
+     "mode": "idea"
+    },
+    {
+     "t": "photo",
+     "img": "S13",
+     "label": "WEST TERRACE CEMETERY \u00b7 2015",
+     "at": 1
+    }
+   ],
+   "cap": "To know for certain, he would need DNA. And the man had been in the ground for 60 years.",
+   "pause": 1.0
+  },
+  {
+   "chapter": 6,
+   "title": "Four Thousand Names",
+   "music": "Rising Tide",
+   "mood": "suspense"
+  },
+  {
+   "say": "The answer had been sitting in a police museum the whole time.",
+   "v": [
+    {
+     "t": "s_museum"
+    }
+   ]
+  },
+  {
+   "say": "When the plaster cast was made, in nineteen forty-nine, a few of the man's hairs were caught in it.",
+   "v": [
+    {
+     "t": "s_cast",
+     "mode": "make"
+    },
+    {
+     "t": "s_cast",
+     "mode": "hairs",
+     "dt": 3.0
+    }
+   ],
+   "cap": "When the plaster cast was made, in 1949, a few of the man's hairs were caught in it."
+  },
+  {
+   "say": "With permission from the police, Abbott's team drew them out, one strand at a time.",
+   "v": [
+    {
+     "t": "s_hair",
+     "mode": "pull"
+    }
+   ]
+  },
+  {
+   "say": "The first tests gave very little. The hair was old, and the DNA was in pieces.",
+   "v": [
+    {
+     "t": "s_dna",
+     "mode": "broken"
+    }
+   ]
+  },
+  {
+   "say": "It took another ten years for the science to catch up.",
+   "v": [
+    {
+     "t": "calendar",
+     "from": 2012,
+     "to": 2022,
+     "head": "WAITING",
+     "caption": "TEN YEARS OF SCIENCE"
+    }
+   ]
+  },
+  {
+   "say": "In twenty twenty-one, the police dug up the grave themselves, to run their own tests.",
+   "v": [
+    {
+     "t": "s_grave",
+     "mode": "dig"
+    },
+    {
+     "t": "archive",
+     "img": "S18",
+     "tag": "WEST TERRACE CEMETERY \u00b7 1937",
+     "dt": 3.0
+    }
+   ],
+   "cap": "In 2021, the police dug up the grave themselves, to run their own tests."
+  },
+  {
+   "say": "But Abbott already had his hairs. He was working with Colleen Fitzpatrick, an American who uses DNA and family trees to name the dead.",
+   "v": [
+    {
+     "t": "s_lab2",
+     "mode": "bench"
+    },
+    {
+     "t": "s_lab2",
+     "mode": "call",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "One strand, five centimetres long, with no root, gave them two million markers.",
+   "v": [
+    {
+     "t": "s_hair",
+     "mode": "measure"
+    },
+    {
+     "t": "num",
+     "value": 2000000,
+     "caption": "DNA MARKERS FROM ONE HAIR",
+     "bg": {
+      "t": "s_dna",
+      "mode": "run"
+     },
+     "dt": 3.4
+    }
+   ],
+   "cap": "One strand, 5 centimetres long, with no root, gave them 2 million markers.",
+   "sfx": "boom"
+  },
+  {
+   "say": "They put it into a public database, where ordinary people upload their own DNA to find lost relatives.",
+   "v": [
+    {
+     "t": "s_lab2",
+     "mode": "upload"
+    }
+   ]
+  },
+  {
+   "say": "The closest match was a distant cousin, in the state of Victoria.",
+   "v": [
+    {
+     "t": "s_match",
+     "mode": "one"
+    },
+    {
+     "t": "realmap",
+     "map": "sm_aus",
+     "pins": {
+      "adelaide": "ADELAIDE",
+      "melbourne": "VICTORIA"
+     },
+     "dt": 2.4
+    }
+   ]
+  },
+  {
+   "say": "So they began to build his family tree. Backwards, and then forwards again. Parents. Cousins. Second cousins. Four thousand people.",
+   "v": [
+    {
+     "t": "s_tree",
+     "mode": "grow"
+    },
+    {
+     "t": "s_tree",
+     "mode": "count",
+     "at": 2
+    }
+   ],
+   "cap": "So they began to build his family tree. Backwards, and then forwards again. Parents. Cousins. Second cousins. 4,000 people."
+  },
+  {
+   "say": "They looked for someone of the right age, whose life simply stopped. A birth, and no death.",
+   "v": [
+    {
+     "t": "s_cards",
+     "mode": "flip"
+    },
+    {
+     "t": "s_cards",
+     "mode": "nodeath",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "There was one man. Born in Melbourne in nineteen oh five. Last heard of in nineteen forty-seven.",
+   "v": [
+    {
+     "t": "s_tree",
+     "mode": "one"
+    },
+    {
+     "t": "s_cards",
+     "mode": "webb",
+     "at": 1
+    }
+   ],
+   "cap": "There was one man. Born in Melbourne in 1905. Last heard of in 1947."
+  },
+  {
+   "say": "To test it, they traced a relative on his mother's side, who agreed to give a sample.",
+   "v": [
+    {
+     "t": "s_match",
+     "mode": "two"
+    }
+   ]
+  },
+  {
+   "say": "In July twenty twenty-two, the result came in. It matched.",
+   "v": [
+    {
+     "t": "s_lab2",
+     "mode": "wait"
+    },
+    {
+     "t": "s_match",
+     "mode": "yes",
+     "at": 1
+    }
+   ],
+   "cap": "In July 2022, the result came in. It matched.",
+   "sfx": "boom",
+   "pause": 1.0
+  },
+  {
+   "say": "After seventy-four years, they had a name. Carl Webb. His family called him Charles.",
+   "v": [
+    {
+     "t": "s_reveal"
+    },
+    {
+     "t": "big",
+     "text": "CARL WEBB",
+     "text2": "\"CHARLES\"",
+     "sub": "THE NAME THE RESEARCHERS FOUND",
+     "bg": {
+      "t": "s_beach",
+      "mode": "wide"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "After 74 years, they had a name. Carl Webb. His family called him Charles.",
+   "pause": 1.0
+  },
+  {
+   "chapter": 7,
+   "title": "Charles",
+   "music": "Lightless Dawn",
+   "mood": "sad"
+  },
+  {
+   "say": "He was not a spy. He was a baker's son.",
+   "v": [
+    {
+     "t": "s_spy",
+     "mode": "gone"
+    },
+    {
+     "t": "s_family",
+     "mode": "shop",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "Charles Webb was born in Footscray, in Melbourne, the youngest of six children.",
+   "v": [
+    {
+     "t": "realmap",
+     "map": "sm_melb",
+     "pins": {
+      "footscray": "FOOTSCRAY",
+      "springvale": "SPRINGVALE",
+      "southyarra": "SOUTH YARRA"
+     }
+    },
+    {
+     "t": "s_family",
+     "mode": "six",
+     "dt": 3.2
+    }
+   ]
+  },
+  {
+   "say": "The family ran a bakery. He studied at a technical college, played football, and learned to make instruments.",
+   "v": [
+    {
+     "t": "s_family",
+     "mode": "bake"
+    },
+    {
+     "t": "s_football",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "He worked with small tools and steady hands, just as the suitcase had said.",
+   "v": [
+    {
+     "t": "s_bench"
+    },
+    {
+     "t": "s_case",
+     "mode": "tools",
+     "dt": 2.8
+    }
+   ]
+  },
+  {
+   "say": "And Keane? That was the name of his brother-in-law. The clothes may simply have been handed down.",
+   "v": [
+    {
+     "t": "s_case",
+     "mode": "names"
+    },
+    {
+     "t": "s_handdown",
+     "at": 1
+    }
+   ],
+   "sfx": "thud",
+   "pause": 0.6
+  },
+  {
+   "say": "The war took a brother, who died as a prisoner in Asia, and a nephew, who was lost serving with the air force.",
+   "v": [
+    {
+     "t": "s_family",
+     "mode": "gone"
+    },
+    {
+     "t": "s_telegram",
+     "dt": 3.2
+    }
+   ]
+  },
+  {
+   "say": "In nineteen forty-one, he married Dorothy, a pharmacist. They lived in a small flat in South Yarra.",
+   "v": [
+    {
+     "t": "s_wedding"
+    },
+    {
+     "t": "s_flat",
+     "mode": "home",
+     "at": 1
+    }
+   ],
+   "cap": "In 1941, he married Dorothy, a pharmacist. They lived in a small flat in South Yarra."
+  },
+  {
+   "say": "It was not a happy home. In her divorce papers, Dorothy described a man with no close friends, who was in bed by seven each night.",
+   "v": [
+    {
+     "t": "s_flat",
+     "mode": "apart"
+    },
+    {
+     "t": "s_flat",
+     "mode": "bed",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "She said that he could be moody, violent, and threatening. In nineteen forty-six, she left, with a few shillings in her purse.",
+   "v": [
+    {
+     "t": "s_flat",
+     "mode": "storm"
+    },
+    {
+     "t": "s_flat",
+     "mode": "leave",
+     "at": 1
+    }
+   ],
+   "cap": "She said that he could be moody, violent, and threatening. In 1946, she left, with a few shillings in her purse."
+  },
+  {
+   "say": "And she said one more thing. He wrote poems. Most of them were about death.",
+   "v": [
+    {
+     "t": "s_poet"
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "say": "In April nineteen forty-seven, Charles Webb moved out of the flat, and disappeared from every record.",
+   "v": [
+    {
+     "t": "s_road",
+     "mode": "fade"
+    }
+   ],
+   "cap": "In April 1947, Charles Webb moved out of the flat, and disappeared from every record."
+  },
+  {
+   "say": "Nobody knows why he went to Adelaide. Or why he had that nurse's number in his book.",
+   "v": [
+    {
+     "t": "s_train"
+    },
+    {
+     "t": "s_phone",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "But the tests did answer one question. The nurse's son was not his child. Rachel was not his granddaughter.",
+   "v": [
+    {
+     "t": "s_dna",
+     "mode": "run"
+    },
+    {
+     "t": "s_rachel",
+     "mode": "tree",
+     "cut": true,
+     "at": 1
+    }
+   ],
+   "sfx": "thud"
+  },
+  {
+   "say": "Without him, though, she and Abbott would never have met.",
+   "v": [
+    {
+     "t": "s_rachel",
+     "mode": "meet"
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "And there was one more thing to find. In the back room of a family home, Charles's relatives opened an old photo album.",
+   "v": [
+    {
+     "t": "s_album",
+     "mode": "open"
+    }
+   ],
+   "music": "Long Road Ahead B",
+   "mood": "reflective",
+   "story": "the family find his face, and he belongs to someone again"
+  },
+  {
+   "say": "Two of the pages were stuck together. They eased them apart.",
+   "v": [
+    {
+     "t": "s_album",
+     "mode": "stuck"
+    }
+   ]
+  },
+  {
+   "say": "And there, above a family in their Sunday clothes, were the names. Grandpa. Grandma. Roy. And Charlie.",
+   "v": [
+    {
+     "t": "s_album",
+     "mode": "names"
+    }
+   ],
+   "sfx": "thud",
+   "pause": 0.8
+  },
+  {
+   "say": "He had not been unknown at all. His sister left him money in her will. She believed that he was still alive.",
+   "v": [
+    {
+     "t": "s_family",
+     "mode": "six"
+    },
+    {
+     "t": "s_will",
+     "at": 1
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "The case is not closed. South Australian police are still finishing their report, and it is the coroner who will decide whether the name is right.",
+   "v": [
+    {
+     "t": "s_coroner",
+     "mode": "file"
+    },
+    {
+     "t": "s_coroner",
+     "mode": "wait",
+     "at": 1
+    }
+   ],
+   "music": "Long Note Four",
+   "mood": "reflective",
+   "story": "still officially open"
+  },
+  {
+   "say": "How he died has never been settled either. Several experts believe that he ended his own life. Nobody can say for certain.",
+   "v": [
+    {
+     "t": "s_lab",
+     "stamp": false
+    },
+    {
+     "t": "s_beach",
+     "mode": "empty",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": "Derek Abbott says he is ninety-nine point nine nine per cent sure who he was. An electrical engineer, just like the man who found his name.",
+   "v": [
+    {
+     "t": "s_abbott",
+     "mode": "sure"
+    },
+    {
+     "t": "s_bench",
+     "at": 1
+    }
+   ],
+   "cap": "Derek Abbott says he is 99.99 per cent sure who he was. An electrical engineer, just like the man who found his name."
+  },
+  {
+   "say": "For seventy-four years, people looked at that beach and saw a spy, a lover, a mystery.",
+   "v": [
+    {
+     "t": "s_beach",
+     "mode": "wide"
+    },
+    {
+     "t": "s_board",
+     "mode": "theories",
+     "dt": 3.0
+    }
+   ],
+   "cap": "For 74 years, people looked at that beach and saw a spy, a lover, a mystery."
+  },
+  {
+   "say": "It may only have been a lonely man, a long way from home, whose family never knew where he went.",
+   "v": [
+    {
+     "t": "s_road",
+     "mode": "back"
+    },
+    {
+     "t": "archive",
+     "img": "S08",
+     "tag": "WEST TERRACE CEMETERY, ADELAIDE",
+     "dt": 4.2
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "say": "So what do you think the letters in the book meant? Tell us in the comments. And for more cases like this, subscribe to The Fileroom.",
+   "v": [
+    {
+     "t": "s_code",
+     "hint": true
+    },
+    {
+     "t": "end",
+     "status": "CASE STATUS: WAITING FOR THE CORONER",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "intro_music": "Gathering Darkness",
+ "intro_mood": "suspense",
+ "drone_chapters": [
+  3
+ ]
+}

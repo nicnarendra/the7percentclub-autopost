@@ -1,0 +1,23 @@
+{
+ "id": "sm_tickets",
+ "zoom": 12,
+ "center": [
+  -34.95,
+  138.545
+ ],
+ "pins_px": {
+  "station": [
+   1108.0,
+   437.3
+  ],
+  "henley": [
+   810.0,
+   431.6
+  ],
+  "somerton": [
+   864.8,
+   684.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

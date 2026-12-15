@@ -1,0 +1,19 @@
+{
+ "id": "sm_woomera",
+ "zoom": 7,
+ "center": [
+  -33.2,
+  137.6
+ ],
+ "pins_px": {
+  "woomera": [
+   889.0,
+   324.8
+  ],
+  "adelaide": [
+   1051.0,
+   730.1
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

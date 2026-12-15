@@ -1,0 +1,27 @@
+{
+ "id": "sm_aus",
+ "zoom": 5,
+ "center": [
+  -29.5,
+  134.0
+ ],
+ "pins_px": {
+  "adelaide": [
+   1064.7,
+   686.1
+  ],
+  "melbourne": [
+   1209.4,
+   767.6
+  ],
+  "sydney": [
+   1351.6,
+   656.9
+  ],
+  "perth": [
+   547.2,
+   604.9
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
