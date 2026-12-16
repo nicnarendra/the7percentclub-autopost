@@ -79,20 +79,17 @@ def nse_deals(s, start, end, debug):
     hdr = {"Referer": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
            "Accept": "application/json, text/plain, */*", "X-Requested-With": "XMLHttpRequest"}
     for kind, opt in (("bulk", "bulk_deals"), ("block", "block_deals")):
-        got = False
-        for url in (f"https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType={opt}&from={f}&to={t}",
-                    f"https://www.nseindia.com/api/historical/{kind}-deals?from={f}&to={t}"):
-            try:
-                r = get(s, url, hdr, tries=3)
-                open(os.path.join(debug, f"nse-{kind}-api.json"), "wb").write(r.content[:3_000_000])
-                j = r.json()
-                rows = j.get("data", j) if isinstance(j, dict) else j
-                n = norm_rows(rows, "NSE", kind)
-                deals += n; got = True
-                status[f"nse_{kind}_history"] = f"ok {len(n)} rows ({url.split('/api/')[1].split('?')[0]})"
-                break
-            except Exception as e:
-                status[f"nse_{kind}_history"] = f"failed: {e}"[:300]
+        url = f"https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType={opt}&from={f}&to={t}&csv=true"
+        try:
+            r = get(s, url, {**hdr, "Accept": "text/csv,*/*"}, tries=3)
+            open(os.path.join(debug, f"nse-{kind}-history.csv"), "wb").write(r.content)
+            df = pd.read_csv(io.BytesIO(r.content), encoding="utf-8-sig", dtype=str)
+            df.columns = [c.strip() for c in df.columns]
+            n = norm_rows(df.to_dict("records"), "NSE", kind)
+            deals += n
+            status[f"nse_{kind}_history"] = f"ok {len(n)} rows, dates {sorted({x['date'] for x in n})}"
+        except Exception as e:
+            status[f"nse_{kind}_history"] = f"failed: {e}"[:300]
         for url in (f"https://nsearchives.nseindia.com/content/equities/{kind}.csv",
                     f"https://archives.nseindia.com/content/equities/{kind}.csv"):
             try:
@@ -154,9 +151,7 @@ def bse_deals(start, end, debug):
     for kind, flag in (("bulk", "1"), ("block", "2")):
         tried = []
         # JSON API variants used by bseindia.com's own pages
-        for url in (f"https://api.bseindia.com/BseIndiaAPI/api/BulknBlockDeals/w?flag={flag}&fromdate={f}&todate={t}&scripcode=",
-                    f"https://api.bseindia.com/BseIndiaAPI/api/BulkBlockDeals/w?flag={flag}&fromdate={f}&todate={t}&scripcode=",
-                    f"https://api.bseindia.com/BseIndiaAPI/api/{kind.capitalize()}DealData/w?fromdt={f}&todt={t}&scripcd="):
+        for url in (f"https://api.bseindia.com/BseIndiaAPI/api/{kind.capitalize()}DealData_ng/w?DealType={kind.capitalize()}&sc_code=&FDate={f2}&TDate={t2}",):
             try:
                 r = get(s, url, hdr, tries=2)
                 open(os.path.join(debug, f"bse-{kind}-api-{len(tried)}.txt"), "wb").write(r.content[:2_000_000])
@@ -168,16 +163,6 @@ def bse_deals(start, end, debug):
                     deals += n; break
             except Exception as e:
                 tried.append(f"{url.split('/api/')[1].split('?')[0]}: {str(e)[:120]}")
-        if not any(x["kind"] == kind for x in deals):
-            for page in (f"https://www.bseindia.com/markets/equity/EQReports/{kind}_deals.aspx",):
-                try:
-                    r = get(s, page, {"Referer": "https://www.bseindia.com/"}, tries=2)
-                    open(os.path.join(debug, f"bse-{kind}-page.html"), "wb").write(r.content[:3_000_000])
-                    n = bse_norm(bse_table_rows(r.text), kind)
-                    deals += n
-                    tried.append(f"page: {len(n)} rows")
-                except Exception as e:
-                    tried.append(f"page: {str(e)[:120]}")
         status[f"bse_{kind}"] = "; ".join(tried)
     return deals, status
 
@@ -291,6 +276,7 @@ def main():
     if allp.empty:
         raise SystemExit("no deals read from any source: " + json.dumps(status))
     allp = allp.fillna("")
+    allp = allp[allp["client"].str.strip().ne("") & allp["client"].ne("None")]
     for c in ("qty", "price"):
         allp[c] = allp[c].astype(float)
     allp = allp.drop_duplicates(subset=["date", "exchange", "kind", "symbol", "scrip_code", "client", "side", "qty", "price"])
