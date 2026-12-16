@@ -1,0 +1,642 @@
+[
+{
+"text": "Getting",
+"start": 0.0,
+"end": 0.14
+},
+{
+"text": "a",
+"start": 0.16,
+"end": 0.28
+},
+{
+"text": "gift",
+"start": 0.3,
+"end": 0.46
+},
+{
+"text": "card",
+"start": 0.48,
+"end": 0.82
+},
+{
+"text": "for",
+"start": 0.84,
+"end": 1.1
+},
+{
+"text": "Christmas?",
+"start": 1.12,
+"end": 1.66
+},
+{
+"text": "1",
+"start": 1.68,
+"end": 2.22
+},
+{
+"text": "in",
+"start": 2.24,
+"end": 2.46
+},
+{
+"text": "5",
+"start": 2.48,
+"end": 2.7
+},
+{
+"text": "Americans",
+"start": 2.72,
+"end": 3.14
+},
+{
+"text": "has",
+"start": 3.16,
+"end": 3.54
+},
+{
+"text": "let",
+"start": 3.56,
+"end": 3.78
+},
+{
+"text": "one",
+"start": 3.8,
+"end": 4.0
+},
+{
+"text": "expire.",
+"start": 4.02,
+"end": 4.704
+},
+{
+"text": "43%",
+"start": 4.944,
+"end": 5.744
+},
+{
+"text": "have",
+"start": 5.764,
+"end": 5.944
+},
+{
+"text": "at",
+"start": 5.964,
+"end": 6.064
+},
+{
+"text": "least",
+"start": 6.084,
+"end": 6.224
+},
+{
+"text": "one",
+"start": 6.244,
+"end": 6.524
+},
+{
+"text": "sitting",
+"start": 6.544,
+"end": 6.784
+},
+{
+"text": "unused.",
+"start": 6.804,
+"end": 7.601
+},
+{
+"text": "On",
+"start": 7.841,
+"end": 7.921
+},
+{
+"text": "average,",
+"start": 7.941,
+"end": 8.681
+},
+{
+"text": "that's",
+"start": 8.701,
+"end": 8.981
+},
+{
+"text": "$244",
+"start": 9.001,
+"end": 9.741
+},
+{
+"text": "each.",
+"start": 9.761,
+"end": 10.942
+},
+{
+"text": "The",
+"start": 11.182,
+"end": 11.262
+},
+{
+"text": "store",
+"start": 11.242,
+"end": 11.482
+},
+{
+"text": "already",
+"start": 11.502,
+"end": 11.902
+},
+{
+"text": "has",
+"start": 11.922,
+"end": 12.142
+},
+{
+"text": "the",
+"start": 12.162,
+"end": 12.302
+},
+{
+"text": "money.",
+"start": 12.322,
+"end": 13.062
+},
+{
+"text": "You",
+"start": 13.082,
+"end": 13.162
+},
+{
+"text": "have",
+"start": 13.102,
+"end": 13.242
+},
+{
+"text": "a",
+"start": 13.262,
+"end": 13.342
+},
+{
+"text": "piece",
+"start": 13.322,
+"end": 13.522
+},
+{
+"text": "of",
+"start": 13.542,
+"end": 13.662
+},
+{
+"text": "plastic.",
+"start": 13.682,
+"end": 14.238
+},
+{
+"text": "And",
+"start": 14.478,
+"end": 14.558
+},
+{
+"text": "the",
+"start": 14.558,
+"end": 14.638
+},
+{
+"text": "clock",
+"start": 14.618,
+"end": 14.818
+},
+{
+"text": "is",
+"start": 14.838,
+"end": 15.118
+},
+{
+"text": "running.",
+"start": 15.138,
+"end": 15.625
+},
+{
+"text": "By",
+"start": 15.865,
+"end": 15.945
+},
+{
+"text": "federal",
+"start": 15.945,
+"end": 16.185
+},
+{
+"text": "law,",
+"start": 16.205,
+"end": 16.945
+},
+{
+"text": "the",
+"start": 16.965,
+"end": 17.045
+},
+{
+"text": "money",
+"start": 17.065,
+"end": 17.225
+},
+{
+"text": "must",
+"start": 17.245,
+"end": 17.505
+},
+{
+"text": "last",
+"start": 17.525,
+"end": 17.745
+},
+{
+"text": "at",
+"start": 17.765,
+"end": 18.005
+},
+{
+"text": "least",
+"start": 18.025,
+"end": 18.245
+},
+{
+"text": "5",
+"start": 18.265,
+"end": 18.485
+},
+{
+"text": "years.",
+"start": 18.505,
+"end": 19.122
+},
+{
+"text": "But",
+"start": 19.362,
+"end": 19.442
+},
+{
+"text": "after",
+"start": 19.422,
+"end": 19.562
+},
+{
+"text": "12",
+"start": 19.582,
+"end": 19.862
+},
+{
+"text": "months",
+"start": 19.882,
+"end": 20.162
+},
+{
+"text": "unused,",
+"start": 20.182,
+"end": 21.242
+},
+{
+"text": "some",
+"start": 21.262,
+"end": 21.422
+},
+{
+"text": "cards",
+"start": 21.442,
+"end": 21.762
+},
+{
+"text": "can",
+"start": 21.782,
+"end": 22.042
+},
+{
+"text": "charge",
+"start": 22.062,
+"end": 22.342
+},
+{
+"text": "you",
+"start": 22.362,
+"end": 22.622
+},
+{
+"text": "a",
+"start": 22.642,
+"end": 22.722
+},
+{
+"text": "fee",
+"start": 22.722,
+"end": 22.922
+},
+{
+"text": "every",
+"start": 22.942,
+"end": 23.282
+},
+{
+"text": "month.",
+"start": 23.302,
+"end": 23.612
+},
+{
+"text": "So",
+"start": 23.852,
+"end": 23.952
+},
+{
+"text": "do",
+"start": 23.972,
+"end": 24.112
+},
+{
+"text": "this",
+"start": 24.132,
+"end": 24.272
+},
+{
+"text": "on",
+"start": 24.292,
+"end": 24.452
+},
+{
+"text": "Christmas",
+"start": 24.472,
+"end": 24.732
+},
+{
+"text": "Day.",
+"start": 24.752,
+"end": 25.572
+},
+{
+"text": "Load",
+"start": 25.592,
+"end": 25.772
+},
+{
+"text": "it",
+"start": 25.792,
+"end": 25.932
+},
+{
+"text": "on",
+"start": 25.952,
+"end": 26.032
+},
+{
+"text": "your",
+"start": 26.052,
+"end": 26.132
+},
+{
+"text": "phone.",
+"start": 26.152,
+"end": 26.603
+},
+{
+"text": "Then",
+"start": 26.843,
+"end": 26.923
+},
+{
+"text": "spend",
+"start": 26.923,
+"end": 27.103
+},
+{
+"text": "it",
+"start": 27.123,
+"end": 27.263
+},
+{
+"text": "on",
+"start": 27.283,
+"end": 27.363
+},
+{
+"text": "something",
+"start": 27.383,
+"end": 27.643
+},
+{
+"text": "you",
+"start": 27.663,
+"end": 27.823
+},
+{
+"text": "already",
+"start": 27.843,
+"end": 28.043
+},
+{
+"text": "buy.",
+"start": 28.063,
+"end": 28.963
+},
+{
+"text": "Groceries.",
+"start": 28.983,
+"end": 29.643
+},
+{
+"text": "Gas.",
+"start": 29.663,
+"end": 30.203
+},
+{
+"text": "Dinner.",
+"start": 30.223,
+"end": 30.584
+},
+{
+"text": "Move",
+"start": 30.824,
+"end": 30.904
+},
+{
+"text": "the",
+"start": 30.924,
+"end": 31.074
+},
+{
+"text": "cash",
+"start": 31.094,
+"end": 31.244
+},
+{
+"text": "you",
+"start": 31.264,
+"end": 31.524
+},
+{
+"text": "saved",
+"start": 31.544,
+"end": 31.724
+},
+{
+"text": "straight",
+"start": 31.744,
+"end": 32.164
+},
+{
+"text": "into",
+"start": 32.184,
+"end": 32.608
+},
+{
+"text": "savings.",
+"start": 32.628,
+"end": 33.052
+},
+{
+"text": "$3",
+"start": 33.291,
+"end": 33.511
+},
+{
+"text": "left",
+"start": 33.531,
+"end": 33.951
+},
+{
+"text": "on",
+"start": 33.971,
+"end": 34.251
+},
+{
+"text": "it?",
+"start": 34.271,
+"end": 34.691
+},
+{
+"text": "Don't",
+"start": 34.711,
+"end": 34.851
+},
+{
+"text": "toss",
+"start": 34.871,
+"end": 35.031
+},
+{
+"text": "it.",
+"start": 35.051,
+"end": 35.334
+},
+{
+"text": "14",
+"start": 35.574,
+"end": 35.834
+},
+{
+"text": "states",
+"start": 35.854,
+"end": 36.134
+},
+{
+"text": "let",
+"start": 36.154,
+"end": 36.514
+},
+{
+"text": "you",
+"start": 36.534,
+"end": 36.654
+},
+{
+"text": "swap",
+"start": 36.674,
+"end": 36.934
+},
+{
+"text": "small",
+"start": 36.954,
+"end": 37.274
+},
+{
+"text": "balances",
+"start": 37.294,
+"end": 37.694
+},
+{
+"text": "for",
+"start": 37.714,
+"end": 38.034
+},
+{
+"text": "cash.",
+"start": 38.054,
+"end": 39.094
+},
+{
+"text": "In",
+"start": 39.114,
+"end": 39.194
+},
+{
+"text": "California,",
+"start": 39.154,
+"end": 40.194
+},
+{
+"text": "it's",
+"start": 40.214,
+"end": 40.374
+},
+{
+"text": "anything",
+"start": 40.394,
+"end": 40.554
+},
+{
+"text": "under",
+"start": 40.574,
+"end": 41.014
+},
+{
+"text": "$15.",
+"start": 41.034,
+"end": 42.151
+},
+{
+"text": "How",
+"start": 42.391,
+"end": 42.491
+},
+{
+"text": "much",
+"start": 42.511,
+"end": 42.671
+},
+{
+"text": "is",
+"start": 42.691,
+"end": 42.911
+},
+{
+"text": "in",
+"start": 42.931,
+"end": 43.151
+},
+{
+"text": "your",
+"start": 43.171,
+"end": 43.331
+},
+{
+"text": "drawer",
+"start": 43.351,
+"end": 43.591
+},
+{
+"text": "right",
+"start": 43.611,
+"end": 43.951
+},
+{
+"text": "now?",
+"start": 43.971,
+"end": 44.395
+}
+]

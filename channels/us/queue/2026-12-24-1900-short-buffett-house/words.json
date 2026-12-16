@@ -1,0 +1,662 @@
+[
+{
+"text": "Warren",
+"start": 0.0,
+"end": 0.22
+},
+{
+"text": "Buffett",
+"start": 0.24,
+"end": 0.46
+},
+{
+"text": "had",
+"start": 0.48,
+"end": 0.82
+},
+{
+"text": "$157",
+"start": 0.84,
+"end": 1.76
+},
+{
+"text": "billion.",
+"start": 1.78,
+"end": 2.54
+},
+{
+"text": "And",
+"start": 2.56,
+"end": 3.66
+},
+{
+"text": "a",
+"start": 3.68,
+"end": 4.32
+},
+{
+"text": "$31,000",
+"start": 4.34,
+"end": 4.98
+},
+{
+"text": "house.",
+"start": 5.0,
+"end": 5.908
+},
+{
+"text": "He",
+"start": 6.148,
+"end": 6.228
+},
+{
+"text": "bought",
+"start": 6.148,
+"end": 6.348
+},
+{
+"text": "it",
+"start": 6.368,
+"end": 6.508
+},
+{
+"text": "in",
+"start": 6.528,
+"end": 6.628
+},
+{
+"text": "Omaha",
+"start": 6.648,
+"end": 7.028
+},
+{
+"text": "in",
+"start": 7.048,
+"end": 7.388
+},
+{
+"text": "1958,",
+"start": 7.408,
+"end": 8.368
+},
+{
+"text": "and",
+"start": 8.388,
+"end": 8.988
+},
+{
+"text": "lived",
+"start": 9.008,
+"end": 9.148
+},
+{
+"text": "there",
+"start": 9.168,
+"end": 9.408
+},
+{
+"text": "for",
+"start": 9.428,
+"end": 9.568
+},
+{
+"text": "nearly",
+"start": 9.588,
+"end": 9.768
+},
+{
+"text": "70",
+"start": 9.788,
+"end": 10.248
+},
+{
+"text": "years.",
+"start": 10.268,
+"end": 10.882
+},
+{
+"text": "He",
+"start": 11.122,
+"end": 11.202
+},
+{
+"text": "could",
+"start": 11.162,
+"end": 11.262
+},
+{
+"text": "have",
+"start": 11.282,
+"end": 11.362
+},
+{
+"text": "bought",
+"start": 11.342,
+"end": 11.522
+},
+{
+"text": "any",
+"start": 11.542,
+"end": 11.762
+},
+{
+"text": "mansion",
+"start": 11.782,
+"end": 12.102
+},
+{
+"text": "on",
+"start": 12.122,
+"end": 12.382
+},
+{
+"text": "earth.",
+"start": 12.402,
+"end": 12.869
+},
+{
+"text": "Today",
+"start": 13.109,
+"end": 13.289
+},
+{
+"text": "that",
+"start": 13.309,
+"end": 13.489
+},
+{
+"text": "house",
+"start": 13.509,
+"end": 13.789
+},
+{
+"text": "is",
+"start": 13.809,
+"end": 14.029
+},
+{
+"text": "worth",
+"start": 14.049,
+"end": 14.289
+},
+{
+"text": "about",
+"start": 14.309,
+"end": 14.959
+},
+{
+"text": "$1.5",
+"start": 14.979,
+"end": 15.629
+},
+{
+"text": "million.",
+"start": 15.649,
+"end": 16.1
+},
+{
+"text": "Sounds",
+"start": 16.34,
+"end": 16.5
+},
+{
+"text": "like",
+"start": 16.52,
+"end": 16.74
+},
+{
+"text": "a",
+"start": 16.76,
+"end": 16.84
+},
+{
+"text": "great",
+"start": 16.86,
+"end": 17.04
+},
+{
+"text": "investment.",
+"start": 17.06,
+"end": 18.2
+},
+{
+"text": "Now",
+"start": 18.22,
+"end": 18.3
+},
+{
+"text": "watch",
+"start": 18.22,
+"end": 18.54
+},
+{
+"text": "this.",
+"start": 18.56,
+"end": 19.043
+},
+{
+"text": "The",
+"start": 19.283,
+"end": 19.363
+},
+{
+"text": "same",
+"start": 19.363,
+"end": 19.543
+},
+{
+"text": "money",
+"start": 19.563,
+"end": 19.803
+},
+{
+"text": "in",
+"start": 19.823,
+"end": 20.063
+},
+{
+"text": "the",
+"start": 20.083,
+"end": 20.453
+},
+{
+"text": "S&P",
+"start": 20.473,
+"end": 20.843
+},
+{
+"text": "500?",
+"start": 20.863,
+"end": 21.363
+},
+{
+"text": "Over",
+"start": 21.383,
+"end": 22.263
+},
+{
+"text": "$26",
+"start": 22.283,
+"end": 22.723
+},
+{
+"text": "million.",
+"start": 22.743,
+"end": 23.341
+},
+{
+"text": "And",
+"start": 23.581,
+"end": 23.661
+},
+{
+"text": "Buffett",
+"start": 23.661,
+"end": 23.841
+},
+{
+"text": "knew",
+"start": 23.861,
+"end": 24.201
+},
+{
+"text": "it.",
+"start": 24.221,
+"end": 24.881
+},
+{
+"text": "He",
+"start": 24.901,
+"end": 24.981
+},
+{
+"text": "wrote",
+"start": 24.961,
+"end": 25.101
+},
+{
+"text": "that",
+"start": 25.121,
+"end": 25.341
+},
+{
+"text": "he'd",
+"start": 25.361,
+"end": 25.581
+},
+{
+"text": "have",
+"start": 25.601,
+"end": 25.681
+},
+{
+"text": "made",
+"start": 25.661,
+"end": 25.841
+},
+{
+"text": "far",
+"start": 25.861,
+"end": 26.161
+},
+{
+"text": "more",
+"start": 26.181,
+"end": 26.461
+},
+{
+"text": "money",
+"start": 26.481,
+"end": 26.841
+},
+{
+"text": "renting",
+"start": 26.861,
+"end": 27.101
+},
+{
+"text": "and",
+"start": 27.121,
+"end": 27.421
+},
+{
+"text": "buying",
+"start": 27.441,
+"end": 27.701
+},
+{
+"text": "stocks.",
+"start": 27.721,
+"end": 28.5
+},
+{
+"text": "He",
+"start": 28.74,
+"end": 28.82
+},
+{
+"text": "still",
+"start": 28.78,
+"end": 28.96
+},
+{
+"text": "called",
+"start": 28.98,
+"end": 29.18
+},
+{
+"text": "that",
+"start": 29.2,
+"end": 29.44
+},
+{
+"text": "house",
+"start": 29.46,
+"end": 29.72
+},
+{
+"text": "the",
+"start": 29.74,
+"end": 30.28
+},
+{
+"text": "third",
+"start": 30.3,
+"end": 30.56
+},
+{
+"text": "best",
+"start": 30.58,
+"end": 30.86
+},
+{
+"text": "investment",
+"start": 30.88,
+"end": 31.56
+},
+{
+"text": "he",
+"start": 31.58,
+"end": 31.74
+},
+{
+"text": "ever",
+"start": 31.76,
+"end": 31.92
+},
+{
+"text": "made.",
+"start": 31.94,
+"end": 32.44
+},
+{
+"text": "The",
+"start": 32.68,
+"end": 32.76
+},
+{
+"text": "first",
+"start": 32.74,
+"end": 32.92
+},
+{
+"text": "two?",
+"start": 32.94,
+"end": 33.24
+},
+{
+"text": "Wedding",
+"start": 33.26,
+"end": 33.66
+},
+{
+"text": "rings.",
+"start": 33.68,
+"end": 34.315
+},
+{
+"text": "A",
+"start": 34.555,
+"end": 34.635
+},
+{
+"text": "home",
+"start": 34.615,
+"end": 34.835
+},
+{
+"text": "is",
+"start": 34.855,
+"end": 35.075
+},
+{
+"text": "for",
+"start": 35.095,
+"end": 35.255
+},
+{
+"text": "living",
+"start": 35.275,
+"end": 35.475
+},
+{
+"text": "in.",
+"start": 35.495,
+"end": 36.195
+},
+{
+"text": "It's",
+"start": 36.215,
+"end": 36.335
+},
+{
+"text": "not",
+"start": 36.355,
+"end": 36.495
+},
+{
+"text": "your",
+"start": 36.515,
+"end": 36.855
+},
+{
+"text": "get-rich",
+"start": 36.875,
+"end": 37.215
+},
+{
+"text": "plan.",
+"start": 37.235,
+"end": 37.651
+},
+{
+"text": "So",
+"start": 37.891,
+"end": 37.971
+},
+{
+"text": "before",
+"start": 37.971,
+"end": 38.131
+},
+{
+"text": "you",
+"start": 38.151,
+"end": 38.351
+},
+{
+"text": "upgrade,",
+"start": 38.371,
+"end": 38.951
+},
+{
+"text": "price",
+"start": 38.971,
+"end": 39.131
+},
+{
+"text": "the",
+"start": 39.151,
+"end": 39.391
+},
+{
+"text": "difference.",
+"start": 39.411,
+"end": 39.972
+},
+{
+"text": "$500",
+"start": 40.212,
+"end": 40.732
+},
+{
+"text": "a",
+"start": 40.752,
+"end": 40.852
+},
+{
+"text": "month,",
+"start": 40.872,
+"end": 41.172
+},
+{
+"text": "invested",
+"start": 41.192,
+"end": 41.872
+},
+{
+"text": "for",
+"start": 41.892,
+"end": 42.272
+},
+{
+"text": "30",
+"start": 42.292,
+"end": 42.632
+},
+{
+"text": "years",
+"start": 42.652,
+"end": 43.012
+},
+{
+"text": "at",
+"start": 43.032,
+"end": 43.192
+},
+{
+"text": "7%,",
+"start": 43.212,
+"end": 43.992
+},
+{
+"text": "is",
+"start": 44.012,
+"end": 44.552
+},
+{
+"text": "about",
+"start": 44.572,
+"end": 45.604
+},
+{
+"text": "$600,000.",
+"start": 45.624,
+"end": 46.657
+},
+{
+"text": "Would",
+"start": 46.897,
+"end": 46.977
+},
+{
+"text": "you",
+"start": 46.977,
+"end": 47.057
+},
+{
+"text": "stay",
+"start": 47.077,
+"end": 47.277
+},
+{
+"text": "in",
+"start": 47.297,
+"end": 47.477
+},
+{
+"text": "your",
+"start": 47.497,
+"end": 47.577
+},
+{
+"text": "first",
+"start": 47.577,
+"end": 47.777
+},
+{
+"text": "house",
+"start": 47.797,
+"end": 48.217
+},
+{
+"text": "if",
+"start": 48.237,
+"end": 48.677
+},
+{
+"text": "you",
+"start": 48.697,
+"end": 48.817
+},
+{
+"text": "had",
+"start": 48.837,
+"end": 48.977
+},
+{
+"text": "billions?",
+"start": 48.997,
+"end": 49.695
+}
+]

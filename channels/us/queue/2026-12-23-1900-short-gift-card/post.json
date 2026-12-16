@@ -1,0 +1,30 @@
+{
+  "day": 68,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-23T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Got a Gift Card? 43% of Americans Are Sitting on Unspent Ones #Shorts",
+    "description": "Getting a gift card for Christmas? One in five Americans has let one expire, and 43% have at least one sitting unused. Here's how to turn a gift card into real savings, and how to get cash back for the last few dollars.\n\nNumbers in this video:\n• 43% of U.S. adults have an unused gift card, voucher or store credit; 20% have let one expire: Bankrate / YouGov survey of 2,373 adults, August 2024\n• $244 is the average unused value among people holding cards. The median is $100, because a few people hold a lot\n• Money on a gift card must last at least 5 years, and inactivity fees can't start until 12 months without use (then at most one a month): federal Regulation E, 12 CFR 1005.20. Promotional and loyalty cards are usually not covered\n• 14 states let you swap small balances for cash: National Conference of State Legislatures, May 2026. Most limits are under $5; some are lower, and rules vary\n• California's limit is under $15 since April 1, 2026: Morgan Lewis\n• The $50 card losing $3 a month is an example\n\nHow much is in your drawer right now? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Carefree\", \"Investigations\", \"Wallpaper\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #giftcards #christmas #personalfinance",
+    "tags": [
+      "gift card",
+      "christmas gift card",
+      "unused gift cards",
+      "gift card cash back",
+      "gift card expire",
+      "saving money",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "start-here",
+    "synthetic": false
+  },
+  "question": "How much is in your gift card drawer right now?",
+  "approved": false,
+  "script": "plans/scripts/scripts-us-2026-12-16.md",
+  "checks": "originality ok; layouts new; synthetic false; sources: Bankrate 2024; 12 CFR 1005.20; NCSL 2026; Morgan Lewis 2026"
+}

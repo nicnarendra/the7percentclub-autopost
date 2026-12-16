@@ -1,0 +1,31 @@
+{
+  "day": 69,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-24T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Warren Buffett Had $157 Billion. He Never Left His $31,500 House #Shorts",
+    "description": "Warren Buffett had about $157 billion, and lived for nearly 70 years in the Omaha house he bought for $31,500 in 1958. Here's what the same money would have become in the S&P 500, and why he still called that house one of his best investments. Warren Buffett died on December 1, 2026, aged 96.\n\nNumbers in this video:\n• House bought in 1958 for $31,500, lived in for nearly 70 years: Al Jazeera (Dec 2026)\n• $157.5 billion net worth (Forbes estimate) and a house worth nearly $1.5 million (Zillow estimate): Fortune, December 5, 2026\n• $31,500 in the S&P 500 from the end of 1958 to the end of 2025 = about $26.7 million with dividends reinvested: yearly returns from Slickcharts. Before taxes and fees, and he would also have paid rent. Past returns are not a guarantee\n• \"Third best investment\", after two wedding rings, and \"far more money\" renting and buying stocks: Berkshire Hathaway's 2010 shareholder letter, as quoted by Yahoo Finance and Bloomberg\n• $500 a month for 30 years at an assumed 7% a year = about $610,000, of which $180,000 is your own money. Illustration, not guaranteed\n\nWould you stay in your first house if you had billions? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Thinking Music\", \"Hidden Agenda\", \"Heartwarming\", \"Long Road Ahead B\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #warrenbuffett #investing #personalfinance",
+    "tags": [
+      "warren buffett",
+      "buffett house",
+      "omaha",
+      "rent vs buy",
+      "s&p 500",
+      "index funds",
+      "home buying",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "index-funds",
+    "synthetic": false
+  },
+  "question": "Would you stay in your first house if you had billions?",
+  "approved": false,
+  "script": "plans/scripts/scripts-us-2026-12-16.md",
+  "checks": "originality ok; layouts new; synthetic false; sources: Al Jazeera; Fortune/Forbes; Yahoo Finance; Bloomberg; Slickcharts"
+}
