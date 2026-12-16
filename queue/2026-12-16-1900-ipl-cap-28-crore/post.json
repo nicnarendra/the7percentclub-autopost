@@ -1,0 +1,45 @@
+{
+  "day": 22,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-16T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹28 Crore Ki Boli, Pathirana Ko Sirf ₹18 Crore? Baaki ₹10 Crore Kahan Gaye? #IPL2027 #Shorts",
+    "description": "IPL 2027 auction, Goa, 16 Dec: Mumbai Indians ne Matheesha Pathirana ko ₹28 crore mein liya, IPL itihaas ki sabse badi boli.\n\nPar mini auction mein videshi khiladi ki fees ek limit pe ruk jaati hai: ₹18 crore. MI ke purse se poore ₹28 crore katenge, khiladi ko milenge ₹18 crore, aur baaki ₹10 crore BCCI ke player welfare fund mein jaayenge.\n\n• Boli: ₹28 crore (base price ₹2 crore)\n• Khiladi ki fees: ₹18 crore (overseas cap)\n• BCCI player welfare fund: ₹10 crore\n\nSources: Outlook India (16 Dec 2026, 12:38 PM), The Statesman (16 Dec 2026, 2:09 PM), Business Today (16 Dec 2026).\n\nAapke hisaab se sabse zyaada faayde mein kaun: khiladi, team, ya BCCI? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Prelude and Action\", \"Investigations\", \"Thinking Music\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#IPL2027 #IPLAuction #Pathirana #MumbaiIndians #BCCI #the7percentclub",
+    "tags": [
+      "ipl 2027 auction",
+      "pathirana 28 crore",
+      "pathirana 18 crore",
+      "ipl overseas player cap",
+      "mumbai indians",
+      "bcci player welfare fund",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "₹28 crore ki record boli. Par Pathirana ko milenge sirf ₹18 crore 🤯\n\nIPL mini auction mein videshi khiladi ki fees ₹18 crore pe ruk jaati hai. MI ke purse se poore ₹28 crore kate, baaki ₹10 crore BCCI ke player welfare fund mein.\n\nAapke hisaab se sabse zyaada faayde mein kaun: khiladi, team, ya BCCI? Comment karo 👇\n\nFollow karo The 7% Club: har trending khabar ka paisa wala hisaab.\n\nSources: Outlook India, The Statesman (16 Dec 2026).\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Prelude and Action\", \"Investigations\", \"Thinking Music\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#IPL2027 #IPLAuction #Pathirana #MumbaiIndians #BCCI #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; KKR line cut on owner's word; long pauses trimmed)",
+  "question": "Aapke hisaab se sabse zyaada faayde mein kaun: khiladi, team, ya BCCI? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "IPL 2027 auction, same day",
+    "no_teaser_ending": true
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Narendra watched the preview and said \"Looks fine\" (16 Dec 2026, 16:58 IST), after \"if any changes happen before 7pm you can check if everything fine you can post it on 7pm\"."
+}

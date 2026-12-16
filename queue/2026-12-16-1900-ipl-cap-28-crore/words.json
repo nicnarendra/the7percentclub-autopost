@@ -1,0 +1,447 @@
+[
+ {
+  "text": "₹28",
+  "start": 0.4,
+  "end": 0.651
+ },
+ {
+  "text": "crore",
+  "start": 0.672,
+  "end": 1.048
+ },
+ {
+  "text": "ki",
+  "start": 1.081,
+  "end": 1.269
+ },
+ {
+  "text": "record",
+  "start": 1.285,
+  "end": 1.724
+ },
+ {
+  "text": "boli.",
+  "start": 1.762,
+  "end": 2.138
+ },
+ {
+  "text": "Par",
+  "start": 2.17,
+  "end": 2.421
+ },
+ {
+  "text": "Pathirana",
+  "start": 2.443,
+  "end": 3.069
+ },
+ {
+  "text": "ko",
+  "start": 3.124,
+  "end": 3.311
+ },
+ {
+  "text": "milenge,",
+  "start": 3.328,
+  "end": 3.892
+ },
+ {
+  "text": "sirf",
+  "start": 3.941,
+  "end": 4.254
+ },
+ {
+  "text": "₹18",
+  "start": 4.281,
+  "end": 4.532
+ },
+ {
+  "text": "crore.",
+  "start": 4.553,
+  "end": 4.992
+ },
+ {
+  "text": "Aaj",
+  "start": 5.08,
+  "end": 5.335
+ },
+ {
+  "text": "Goa",
+  "start": 5.357,
+  "end": 5.612
+ },
+ {
+  "text": "mein,",
+  "start": 5.634,
+  "end": 6.017
+ },
+ {
+  "text": "Mumbai",
+  "start": 6.05,
+  "end": 6.496
+ },
+ {
+  "text": "Indians",
+  "start": 6.535,
+  "end": 7.045
+ },
+ {
+  "text": "ne",
+  "start": 7.09,
+  "end": 7.281
+ },
+ {
+  "text": "IPL",
+  "start": 7.297,
+  "end": 7.552
+ },
+ {
+  "text": "itihaas",
+  "start": 7.575,
+  "end": 8.085
+ },
+ {
+  "text": "ki",
+  "start": 8.129,
+  "end": 8.32
+ },
+ {
+  "text": "sabse",
+  "start": 8.337,
+  "end": 8.719
+ },
+ {
+  "text": "badi",
+  "start": 8.753,
+  "end": 9.071
+ },
+ {
+  "text": "boli",
+  "start": 9.099,
+  "end": 9.418
+ },
+ {
+  "text": "lagayi.",
+  "start": 9.446,
+  "end": 9.956
+ },
+ {
+  "text": "Par",
+  "start": 10.05,
+  "end": 10.298
+ },
+ {
+  "text": "ek",
+  "start": 10.319,
+  "end": 10.505
+ },
+ {
+  "text": "niyam",
+  "start": 10.521,
+  "end": 10.892
+ },
+ {
+  "text": "hai,",
+  "start": 10.925,
+  "end": 11.234
+ },
+ {
+  "text": "jo",
+  "start": 11.261,
+  "end": 11.447
+ },
+ {
+  "text": "zyaadatar",
+  "start": 11.463,
+  "end": 12.082
+ },
+ {
+  "text": "log",
+  "start": 12.136,
+  "end": 12.384
+ },
+ {
+  "text": "nahi",
+  "start": 12.405,
+  "end": 12.715
+ },
+ {
+  "text": "jaante.",
+  "start": 12.742,
+  "end": 13.237
+ },
+ {
+  "text": "Mini",
+  "start": 13.33,
+  "end": 13.622
+ },
+ {
+  "text": "auction",
+  "start": 13.647,
+  "end": 14.113
+ },
+ {
+  "text": "mein,",
+  "start": 14.154,
+  "end": 14.504
+ },
+ {
+  "text": "videshi",
+  "start": 14.534,
+  "end": 15.001
+ },
+ {
+  "text": "khiladi",
+  "start": 15.041,
+  "end": 15.508
+ },
+ {
+  "text": "ki",
+  "start": 15.548,
+  "end": 15.723
+ },
+ {
+  "text": "fees",
+  "start": 15.738,
+  "end": 16.03
+ },
+ {
+  "text": "₹18",
+  "start": 16.055,
+  "end": 16.289
+ },
+ {
+  "text": "crore",
+  "start": 16.309,
+  "end": 16.659
+ },
+ {
+  "text": "pe",
+  "start": 16.689,
+  "end": 16.864
+ },
+ {
+  "text": "ruk",
+  "start": 16.879,
+  "end": 17.113
+ },
+ {
+  "text": "jaati",
+  "start": 17.133,
+  "end": 17.483
+ },
+ {
+  "text": "hai.",
+  "start": 17.513,
+  "end": 17.805
+ },
+ {
+  "text": "Upar",
+  "start": 17.88,
+  "end": 18.156
+ },
+ {
+  "text": "ke",
+  "start": 18.18,
+  "end": 18.346
+ },
+ {
+  "text": "₹10",
+  "start": 18.36,
+  "end": 18.581
+ },
+ {
+  "text": "crore?",
+  "start": 18.6,
+  "end": 18.986
+ },
+ {
+  "text": "Wo",
+  "start": 19.02,
+  "end": 19.186
+ },
+ {
+  "text": "BCCI",
+  "start": 19.2,
+  "end": 19.476
+ },
+ {
+  "text": "ke",
+  "start": 19.5,
+  "end": 19.666
+ },
+ {
+  "text": "paas",
+  "start": 19.68,
+  "end": 19.956
+ },
+ {
+  "text": "jaate",
+  "start": 19.98,
+  "end": 20.311
+ },
+ {
+  "text": "hain,",
+  "start": 20.34,
+  "end": 20.671
+ },
+ {
+  "text": "khiladiyon",
+  "start": 20.7,
+  "end": 21.307
+ },
+ {
+  "text": "ki",
+  "start": 21.36,
+  "end": 21.526
+ },
+ {
+  "text": "bhalai",
+  "start": 21.54,
+  "end": 21.926
+ },
+ {
+  "text": "ke",
+  "start": 21.96,
+  "end": 22.126
+ },
+ {
+  "text": "liye.",
+  "start": 22.14,
+  "end": 22.471
+ },
+ {
+  "text": "Yaani",
+  "start": 22.55,
+  "end": 22.958
+ },
+ {
+  "text": "Mumbai",
+  "start": 22.993,
+  "end": 23.469
+ },
+ {
+  "text": "ke",
+  "start": 23.51,
+  "end": 23.714
+ },
+ {
+  "text": "purse",
+  "start": 23.732,
+  "end": 24.14
+ },
+ {
+  "text": "se",
+  "start": 24.175,
+  "end": 24.379
+ },
+ {
+  "text": "₹28",
+  "start": 24.397,
+  "end": 24.669
+ },
+ {
+  "text": "crore",
+  "start": 24.693,
+  "end": 25.1
+ },
+ {
+  "text": "kate,",
+  "start": 25.136,
+  "end": 25.544
+ },
+ {
+  "text": "par",
+  "start": 25.579,
+  "end": 25.851
+ },
+ {
+  "text": "khiladi",
+  "start": 25.875,
+  "end": 26.418
+ },
+ {
+  "text": "ke",
+  "start": 26.466,
+  "end": 26.67
+ },
+ {
+  "text": "haath",
+  "start": 26.687,
+  "end": 27.095
+ },
+ {
+  "text": "₹18.",
+  "start": 27.131,
+  "end": 27.47
+ },
+ {
+  "text": "Aapke",
+  "start": 27.55,
+  "end": 27.907
+ },
+ {
+  "text": "hisaab",
+  "start": 27.938,
+  "end": 28.355
+ },
+ {
+  "text": "se",
+  "start": 28.391,
+  "end": 28.57
+ },
+ {
+  "text": "sabse",
+  "start": 28.585,
+  "end": 28.942
+ },
+ {
+  "text": "zyaada",
+  "start": 28.974,
+  "end": 29.39
+ },
+ {
+  "text": "faayde",
+  "start": 29.426,
+  "end": 29.843
+ },
+ {
+  "text": "mein",
+  "start": 29.879,
+  "end": 30.177
+ },
+ {
+  "text": "kaun?",
+  "start": 30.203,
+  "end": 30.56
+ },
+ {
+  "text": "Khiladi,",
+  "start": 30.591,
+  "end": 31.127
+ },
+ {
+  "text": "team,",
+  "start": 31.174,
+  "end": 31.531
+ },
+ {
+  "text": "ya",
+  "start": 31.562,
+  "end": 31.74
+ },
+ {
+  "text": "BCCI?",
+  "start": 31.756,
+  "end": 32.113
+ },
+ {
+  "text": "Comment",
+  "start": 32.144,
+  "end": 32.62
+ },
+ {
+  "text": "karo.",
+  "start": 32.662,
+  "end": 33.019
+ }
+]
