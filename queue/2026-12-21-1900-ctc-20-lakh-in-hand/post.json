@@ -1,0 +1,45 @@
+{
+  "day": 27,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-21T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹20 Lakh CTC = Haath Mein Kitna? ₹1.67 Lakh Nahi! Asli Hisaab #4 #Shorts",
+    "description": "₹20 lakh CTC, har mahine ₹1,67,000? Nahi. Example (FY 2026-27, new regime):\n\n• Basic = CTC ka 50% = ₹10 lakh (naye labour codes ke hisaab se)\n• Company ka PF (12%) ₹1,20,000 + gratuity (4.81%) ₹48,100 = ₹1,68,100, CTC ke andar\n• Aapka PF (12%): ₹1,20,000\n• Income tax: ₹1,57,435 (4% cess ke saath)\n• Professional tax: ₹2,500 (Karnataka)\n• Haath mein: ₹15,51,965 saal, yaani ~₹1,29,330 mahina\n\nPar ₹20,000 har mahine (₹10,000 aap + ₹10,000 company) PF mein jama hota hai. Wo bhi aapka paisa hai.\n\nSources: EPFO (PF 12%), Payment of Gratuity Act formula (15/26 = 4.81%), Budget 2026 slabs (Business Today, Moneylife), Karnataka professional tax.\n\nAsli Hisaab series: paise ka seedha hisaab, ek Short mein. Ye ek illustration hai, aapka structure alag ho sakta hai.\n\nAapka CTC aur in-hand mein kitna farq hai? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Crypto\", \"Hyperfun\", \"Dreamer\", \"Easy Lemon\" and \"Carefree\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#salary #ctc #inhandsalary #pf #incometax #the7percentclub",
+    "tags": [
+      "20 lakh ctc in hand",
+      "ctc vs in hand salary",
+      "in hand salary calculator",
+      "pf gratuity",
+      "new tax regime",
+      "asli hisaab",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "₹20 lakh CTC = ₹1.67 lakh mahina? Bilkul nahi 😅\nFollow karo The 7% Club: roz shaam 7 baje, paise ka ek asli hisaab, 30 second mein.\n\n₹20 lakh CTC, haath mein kitna?\n• Company PF + gratuity: ₹1,68,100\n• Aapka PF: ₹1,20,000\n• Income tax: ₹1,57,435 · Professional tax: ₹2,500\n• Haath mein: ~₹1,29,330 mahina\n\nPar ₹20,000 har mahine PF mein, wo bhi aapka paisa.\n\nIllustration (basic 50%, new regime FY 2026-27, Karnataka PT).\n\nAapka CTC aur in-hand mein kitna farq hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Crypto\", \"Hyperfun\", \"Dreamer\", \"Easy Lemon\" and \"Carefree\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#salary #ctc #inhandsalary #pf #incometax #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_1.wav; long pauses trimmed to 0.32 s)",
+  "question": "Aapka CTC aur in-hand mein kitna farq hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": "voice 33.05 s, video 34.83 s with end card",
+    "sound_check": "OK, 5 mood sections, -14.2 LUFS",
+    "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
+  },
+  "approved": false,
+  "hold": true
+}

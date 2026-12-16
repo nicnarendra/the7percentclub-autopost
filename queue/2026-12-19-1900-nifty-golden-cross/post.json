@@ -1,0 +1,45 @@
+{
+  "day": 25,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-19T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Nifty Mein Golden Cross! 50 DMA vs 200 DMA Ka Matlab? Chart Seekho #2 #Shorts",
+    "description": "8 December 2026 ko Nifty 50 mein golden cross bana: 50 din ka moving average (50 DMA), 200 din wale (200 DMA) ke upar gaya.\n\n• 50 DMA = pichhle 50 din ke closing daam ka ausat\n• 50 DMA, 200 DMA ke upar jaaye = golden cross; neeche jaaye = death cross\n• Nifty mein 17 March 2026 ko death cross bana tha (50 DMA 25,278 vs 200 DMA 25,304)\n• 8 Dec 2026: 50 DMA 24,016 vs 200 DMA 24,005, golden cross\n\nSabak: moving average purane daam ka ausat hai, isliye der se batata hai. Akela buy/sell signal nahi.\n\nSource: NSE Nifty 50 daily closing data (NSE bhavcopy); averages humne closing daam se nikale.\n\nChart Seekho series: chart padhna, ek Short mein.\n\nAapne kabhi DMA dekh ke trade kiya? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Covert Affair\", \"Sneaky Snitch\", \"Mesmerize\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#nifty #goldencross #movingaverage #stockmarketindia #chartseekho #the7percentclub",
+    "tags": [
+      "golden cross",
+      "death cross",
+      "50 dma 200 dma",
+      "moving average",
+      "nifty chart",
+      "chart seekho",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "Nifty mein golden cross bana 📈 Iska matlab kya hai?\nFollow karo The 7% Club: roz shaam 7 baje, paise ka ek asli hisaab, 30 second mein.\n\n8 Dec 2026: Nifty mein 50 DMA, 200 DMA ke upar gaya.\n• 50 DMA = pichhle 50 din ke closing daam ka ausat\n• 50 upar = golden cross, 50 neeche = death cross\n• 17 March 2026 ko death cross bana tha, ab ulta hua\n\nPar ye lines der se batati hain. Akela signal nahi.\n\nSource: NSE closing data. Buy/sell ki salah nahi, sirf seekhne ke liye.\n\nAapne kabhi DMA dekh ke trade kiya? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Covert Affair\", \"Sneaky Snitch\", \"Mesmerize\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#nifty #goldencross #movingaverage #stockmarketindia #chartseekho #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; long pauses trimmed to 0.32 s)",
+  "question": "Aapne kabhi DMA dekh ke trade kiya? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": "voice 33.85 s, video 35.63 s with end card",
+    "sound_check": "OK, 4 mood sections, -14.3 LUFS",
+    "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
+  },
+  "approved": false,
+  "hold": true
+}

@@ -1,0 +1,45 @@
+{
+  "day": 26,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-20T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹15 Lakh Salary Pe ₹16,000 Tax Kaise Bachao? Employer NPS. Asli Hisaab #1 Part 2 #Shorts",
+    "description": "₹15 lakh salary, new tax regime, FY 2026-27: tax ₹97,500 (4% cess ke saath). Employer NPS se ye kaise ghate:\n\n• Company aapki basic (+DA) ka 14% tak NPS mein daal sakti hai; new regime mein bhi ye hissa taxable income se bahar (Income-tax Act 2025, section 124; pehle 80CCD(2))\n• Example: basic ₹7.5 lakh (CTC ka 50% maana) → 14% = ₹1,05,000\n• Taxable income ₹13,20,000 → tax ₹81,120\n• Bachat: ₹16,380 saal ki\n\nCatch: NPS ka paisa 60 ki umar tak lock; aur ye tabhi jab company corporate NPS ka option de (CTC restructure hota hai, haath mein salary kam).\n\nSlabs: Budget 2026 mein new regime slabs same rahe (0-4L nil, 4-8L 5%, 8-12L 10%, 12-16L 15%, 16-20L 20%, 20-24L 25%, 24L+ 30%; standard deduction ₹75,000).\nSources: Business Today (Budget 2026, employer NPS 14%), Moneylife (Budget 2026 slabs), PFRDA (NPS exit rules).\n\nAsli Hisaab series: paise ka seedha hisaab, ek Short mein. Ye ek illustration hai, aapki salary structure alag ho sakti hai.\n\nAapki company corporate NPS deti hai? Comment mein batao 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Investigations\", \"Fretless\", \"Inspired\", \"Long Road Ahead B\" and \"Local Forecast - Elevator\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#nps #incometax #taxsaving #salary #aslihisaab #the7percentclub",
+    "tags": [
+      "employer nps",
+      "nps tax benefit",
+      "80ccd2",
+      "new tax regime",
+      "15 lakh salary tax",
+      "asli hisaab",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "₹15 lakh salary pe ₹97,500 tax 😮 Isse ghatao ₹16,000 tak.\nFollow karo The 7% Club: roz shaam 7 baje, paise ka ek asli hisaab, 30 second mein.\n\n₹15 lakh salary, new regime: tax ₹97,500.\n• Company basic ka 14% tak NPS mein daale, wo hissa tax se bahar\n• Basic ₹7.5 lakh → ₹1,05,000 NPS mein\n• Naya tax ₹81,120, saal ke ₹16,380 bache\n\nCatch: paisa 60 tak lock, aur company option de tabhi.\n\nIllustration hai, aapka structure alag ho sakta hai.\n\nAapki company corporate NPS deti hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment/tax advice nahi.\n\n🎵 Music: \"Investigations\", \"Fretless\", \"Inspired\", \"Long Road Ahead B\" and \"Local Forecast - Elevator\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#nps #incometax #taxsaving #salary #aslihisaab #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_4.wav; long pauses trimmed to 0.32 s)",
+  "question": "Aapki company corporate NPS deti hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "length_under_45s": "voice 33.75 s, video 35.53 s with end card",
+    "sound_check": "OK, 5 mood sections, -14.3 LUFS",
+    "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
+  },
+  "approved": false,
+  "hold": true
+}
