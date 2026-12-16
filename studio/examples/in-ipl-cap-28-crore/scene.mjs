@@ -1,7 +1,7 @@
 // 7% Club trend Short, 17 Dec 2026: IPL 2027 auction (Goa, 16 Dec). Pathirana sold to Mumbai Indians for ₹28 crore,
 // the highest bid in IPL history (Outlook India, 16 Dec). Mini-auction rule: an overseas player's fee is capped at ₹18 crore;
 // the team's purse is charged the full bid and the excess goes to the BCCI player welfare fund (ESPNcricinfo; FPJ).
-// 28 - 18 = 10 crore to BCCI. Last season KKR bought him for ₹18 crore; he played one match because of injury.
+// 28 - 18 = 10 crore to BCCI (The Statesman, 16 Dec 2026: the whole bid comes out of MI's purse). Owner cut the KKR last-season line.
 import { kit } from '../../lib/kit.mjs';
 const BADGE = '#c9752e', CH = '#1d1d1f', YEL = '#d99a00', RED = '#e0452f', GRN = '#2f9a5a', BLUE = '#1f5fae', DIM = '#8a9099', PUR = '#6b3fa0', NAVY = '#1b2a4a';
 function bg(ctx, R) {
@@ -13,7 +13,7 @@ function bg(ctx, R) {
   ctx.beginPath(); ctx.ellipse(540, 1500, 620, 130, 0, Math.PI, 0); ctx.stroke();
   ctx.fillStyle = BADGE; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(40, 40, 450, 84, 42) : ctx.rect(40, 40, 450, 84); ctx.fill();
   R.text(ctx, 'TRENDING HISAAB', 265, 98, { size: 46, c: '#ffffff' });
-  R.text(ctx, 'Source: ESPNcricinfo, Outlook India (16 Dec 2026). IPL mini-auction rule for overseas players.', 540, 1860, { size: 24, c: DIM, weight: 'normal' });
+  R.text(ctx, 'Source: Outlook India, The Statesman (16 Dec 2026). IPL mini-auction fee rule for overseas players.', 540, 1860, { size: 24, c: DIM, weight: 'normal' });
 }
 const K = await kit(import.meta.url, { lead: 0.3, bg, cap: { c: CH, num: YEL, y: 1610, size: 80 } });
 const { S, at, R } = K;
@@ -123,29 +123,15 @@ function s5(ctx, t) { // Yaani Mumbai ke purse se ₹28 crore kate, par khiladi 
   man(ctx, t, 300, 1330, 'worried', [[-20, 10], [150, -160]], 95, 0.7); sweat(ctx, 360, 1080, 1.2, t);
   man(ctx, t, 780, 1330, 'happy', [[-150, -165], [150, -165]], 96, 0.7);
 }
-function s6(ctx, t) { // Aur pichhle season? KKR ne ₹18 crore mein liya tha. Chot ki wajah se, match khele sirf ek.
-  scaleIn(ctx, pop(t, S(6), 0.4), 270, 420, () => { box(ctx, -150, -140, 300, 280, { lw: 7, seed: 101, fill: '#ffffff' }); fillPoly(ctx, [[-150, -140], [150, -140], [150, -70], [-150, -70]], RED, 102, 0.3);
-    text(ctx, 'PICHHLA', 0, -92, { size: 34, c: '#ffffff' }); text(ctx, 'SEASON', 0, 30, { size: 58, c: CH }); text(ctx, '2026', 0, 95, { size: 46, c: DIM }); });
-  scaleIn(ctx, pop(t, at(6, 'kkr'), 0.4), 760, 430, () => { box(ctx, -200, -130, 400, 260, { lw: 7, seed: 103, fill: '#3b2368' });
-    text(ctx, 'KKR', 0, -35, { size: 76, c: '#f2c14e' }); text(ctx, '₹18 CR', 0, 70, { size: 70, c: '#ffffff' }); });
-  const tc = at(6, 'chot'); const hurt = t > tc;
-  const m = man(ctx, t, 380, 1180, hurt ? 'sad' : 'happy', hurt ? [[-30, 15], [40, 0]] : [[-150, -160], [150, -160]], 104, 0.85, { legs: hurt ? [[-10, -5], [40, 40]] : undefined });
-  if (hurt) { const k = ss(clamp((t - tc) / 0.3)); ctx.save(); ctx.globalAlpha = k; // bandage and a crutch
-    strokePath(ctx, [[m.head[0] - m.r, m.head[1] - 10], [m.head[0] + m.r, m.head[1] - 22]], { w: 14, c: '#e8e8e8', seed: 105 }); strokePath(ctx, [[m.head[0] - m.r, m.head[1] - 10], [m.head[0] + m.r, m.head[1] - 22]], { w: 3, c: CH, seed: 106 });
-    strokePath(ctx, [[m.hands[1][0], m.hands[1][1] - 40], [m.hands[1][0] + 20, 1330]], { w: 10, c: '#7a5a3a', seed: 107 }); ctx.restore(); }
-  const te = at(6, 'match'); scaleIn(ctx, pop(t, te, 0.4), 780, 1020, () => { box(ctx, -200, -130, 400, 260, { lw: 8, seed: 108, fill: NAVY });
-    text(ctx, 'MATCHES', 0, -45, { size: 50, c: '#ffffff' }); text(ctx, '1', 0, 90, { size: 150, c: YEL }); });
-  text(ctx, '₹18 crore, ek match', 540, 1440, { size: 58, c: RED, alpha: ramp(t, at(6, 'sirf'), 0.3) });
-}
-function s7(ctx, t) { // Aapke hisaab se sabse zyaada faayde mein kaun? Khiladi, team, ya BCCI? Comment karo.
-  w(ctx, 'SABSE ZYAADA FAAYDA KISKO?', 540, 280, S(7), t, { size: 58, c: NAVY, dur: 0.5 });
+function s6(ctx, t) { // Aapke hisaab se sabse zyaada faayde mein kaun? Khiladi, team, ya BCCI? Comment karo.
+  w(ctx, 'SABSE ZYAADA FAAYDA KISKO?', 540, 280, S(6), t, { size: 58, c: NAVY, dur: 0.5 });
   const opts = [['KHILADI', '₹18 CR', GRN, 'khiladi', 230], ['TEAM', 'Pathirana', BLUE, 'team', 540], ['BCCI', '₹10 CR', PUR, 'bcci', 850]];
-  opts.forEach(([lab, sub, c, word, x], i) => { const k = pop(t, at(7, word), 0.35); scaleIn(ctx, k, x, 640, () => {
+  opts.forEach(([lab, sub, c, word, x], i) => { const k = pop(t, at(6, word), 0.35); scaleIn(ctx, k, x, 640, () => {
     box(ctx, -135, -150, 270, 300, { lw: 7, seed: 111 + i, fill: '#ffffff', c }); text(ctx, String(i + 1), 0, -55, { size: 90, c });
     text(ctx, lab, 0, 45, { size: 48, c: CH }); text(ctx, sub, 0, 105, { size: 34, c: DIM, weight: 'normal' }); }); });
-  const tc = at(7, 'comment'); scaleIn(ctx, pop(t, tc, 0.4), 540, 1080, () => { box(ctx, -300, -95, 600, 190, { lw: 7, seed: 120, fill: BADGE, c: BADGE });
+  const tc = at(6, 'comment'); scaleIn(ctx, pop(t, tc, 0.4), 540, 1080, () => { box(ctx, -300, -95, 600, 190, { lw: 7, seed: 120, fill: BADGE, c: BADGE });
     fillPoly(ctx, [[-180, 95], [-120, 95], [-200, 165]], BADGE, 121, 0.3); text(ctx, 'COMMENT KARO', 0, 22, { size: 70, c: '#ffffff' }); });
   man(ctx, t, 820, 1380, 'smug', [[-150, -160], [20, 10]], 122, 0.6);
 }
-await K.run([[0, s0], [S(1) - 0.12, s1], [S(2) - 0.12, s2], [S(3) - 0.12, s3], [S(4) - 0.12, s4], [S(5) - 0.12, s5], [S(6) - 0.12, s6], [S(7) - 0.12, s7]],
+await K.run([[0, s0], [S(1) - 0.12, s1], [S(2) - 0.12, s2], [S(3) - 0.12, s3], [S(4) - 0.12, s4], [S(5) - 0.12, s5], [S(6) - 0.12, s6]],
   { end: 'The 7% Club', disclaimer: 'Sirf educational content. Investment advice nahi.' });
