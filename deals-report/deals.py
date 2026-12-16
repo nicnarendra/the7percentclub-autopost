@@ -210,21 +210,42 @@ INDIAN_AMC = [r"\bHDFC\b", r"\bSBI\b", r"\bICICI\b", r"\bKOTAK\b", r"\bAXIS\b", 
               r"\bBARODA\b", r"PARAG PARIKH", r"PPFAS", r"\bLIC\b", r"\bUNION\b", r"\b360 ONE\b", r"\bSUNDARAM\b",
               r"\bMAHINDRA MANULIFE\b", r"\bNAVI\b", r"\bGROWW\b", r"\bZERODHA\b", r"\bITI\b", r"\bJM FINANCIAL\b"]
 
+INDIAN_INS = INDIAN_AMC + [r"\bBAJAJ\b", r"\bMAX\b", r"STAR UNION", r"\bPNB\b", r"NEW INDIA", r"UNITED INDIA",
+              r"ORIENTAL INSURANCE", r"NATIONAL INSURANCE", r"GO DIGIT", r"IFFCO", r"CHOLAMANDALAM", r"RELIANCE",
+              r"SHRIRAM", r"INDIAFIRST", r"AGEAS FEDERAL", r"BHARTI AXA", r"\bAVIVA LIFE", r"GENERAL INSURANCE CORPORATION",
+              r"LIFE INSURANCE CORPORATION OF INDIA", r"\bSTANDARD LIFE INSURANCE", r"\bTATA AIA\b", r"\bTATA AIG\b"]
+FOREIGN_EXTRA = [r"\bPCC\b", r"\bVCC\b", r"\bLUX\b", r"RETIREMENT", r"\bGQG\b", r"WILLIAM BLAIR", r"NATIXIS",
+                 r"EMERGING MARKETS?", r"GLOBAL OPPORTUNITIES", r"MASTER TRUST", r"GLOBAL EQUITY", r"AMERICAN FUNDS",
+                 r"SMALLCAP WORLD", r"SHARE CLASS", r"GOVERNMENT PENSION FUND GLOBAL", r"PUBLIC EMPLOYEES",
+                 r"\bSE\b", r"\bINTERNATIONAL FUNDS\b"]
+PEVC_PAT = [r"VENTURES?\b", r"TOPCO", r"\bACCEL\b", r"\bSAIF\b", r"PEAK XV", r"SEQUOIA", r"TIGER GLOBAL", r"SOFTBANK",
+            r"\bSVF\b", r"WARBURG", r"\bKKR\b", r"BLACKSTONE", r"\bBCP\b", r"CARLYLE", r"\bTPG\b", r"BAIN CAPITAL",
+            r"ADVENT", r"TEMASEK", r"CHRYSCAPITAL", r"\bPARTNERS INDIA\b", r"PARTNERS INVESTMENTS"]
+AIF_PAT = [r"\bAIF\b", r"ALTERNATIVE", r"VENTURE CAPITAL FUND", r"FUND[- ]+(?:I|II|III|IV|V|1|2|3)\b", r"\bSERIES\b",
+           r"ABSOLUTE RETURN", r"ALPHA FUND", r"STRATEGIES FUND", r"OPPORTUNITIES FUND", r"GROWTH OE FUND",
+           r"NEW INDIA FUND", r"\bSCHEME\b"]
+
 def tag_client(name):
+    """('DII'|'FII/FPI'|'Other', detail). Rule based; detail says which kind."""
     n = " " + re.sub(r"\s+", " ", str(name).upper().replace(",", " ")) + " "
-    if any(re.search(p, n) for p in OTHER_PAT) and not re.search(r"MUTUAL\s*FUND|INSURANCE", n):
+    has = lambda pats: any(re.search(p, n) for p in pats)
+    foreign = has(FII_PAT) or has(FOREIGN_EXTRA)
+    if has(OTHER_PAT) and not re.search(r"MUTUAL\s*FUND|INSURANCE", n):
         return "Other", "broker/prop or individual"
-    if re.search(r"MUTUAL\s*FUND|\bMF\b|LIFE INSURANCE|GENERAL INSURANCE|\bASSURANCE\b|\bINSURANCE\b|PENSION|"
-                 r"PROVIDENT FUND|NPS TRUST|STATE BANK OF INDIA", n) and \
-       (not any(re.search(p, n) for p in FII_PAT[:30]) or any(re.search(p, n) for p in INDIAN_AMC)):
-        kind = "MF" if re.search(r"MUTUAL\s*FUND|\bMF\b", n) else ("Insurer" if "INSUR" in n or "ASSURANCE" in n else
-               ("Pension/PF" if re.search("PENSION|PROVIDENT|NPS", n) else "Bank"))
-        return "DII", kind
-    if re.search(r"\bAIF\b|ALTERNATIVE INVESTMENT", n) and not any(re.search(p, n) for p in FII_PAT[:30]):
-        return "DII", "AIF"
-    for p in FII_PAT:
-        if re.search(p, n):
-            return "FII/FPI", re.sub(r"\\b|\\s\?|\\\.\?|\$|\(|\)|\.\*", "", p).strip()
+    if re.search(r"MUTUAL\s*FUND|\bMF\b", n) and not re.search(r"AMERICAN FUNDS|SICAV|\bPLC\b|\bLLC\b", n):
+        return "DII", "MF"
+    if re.search(r"INSURANCE|ASSURANCE", n) and has(INDIAN_INS) and not re.search(r"AMERICAN FUNDS|PRUDENTIAL ASSURANCE COMPANY LIMITED", n):
+        return "DII", "Insurer"
+    if re.search(r"NPS TRUST|EMPLOYEES PROVIDENT FUND|\bEPFO\b|COAL MINES PROVIDENT", n):
+        return "DII", "Pension/PF"
+    if re.search(r"STATE BANK OF INDIA|BANK OF BARODA|PUNJAB NATIONAL BANK|CANARA BANK|\bHDFC BANK\b|ICICI BANK|AXIS BANK", n):
+        return "DII", "Bank"
+    if has(PEVC_PAT) and (foreign or "MAURITIUS" in n):
+        return "FII/FPI", "PE/VC investor"
+    if foreign:
+        return "FII/FPI", "foreign fund"
+    if has(AIF_PAT) and re.search(r"FUND|TRUST", n):
+        return "DII", "AIF (domestic fund)"
     return "Other", ""
 
 # ---------------------------------------------------------------- main
@@ -283,6 +304,10 @@ def main():
     allp.sort_values(["date", "exchange", "kind"]).to_csv(ledger_path, index=False)
 
     df = allp[allp["date"].isin([x.isoformat() for x in report_days])].copy()
+    k = ["date", "exchange", "symbol", "scrip_code", "client", "side", "qty", "price"]
+    both = df.groupby(k)["kind"].transform("nunique") > 1
+    df.loc[both & (df["kind"] == "block"), "kind"] = "block+bulk"
+    df = df[~(both & (df["kind"] == "bulk"))]
     tags = df["client"].map(tag_client)
     df["group"] = [t[0] for t in tags]; df["type"] = [t[1] for t in tags]
     df["value_cr"] = df["qty"] * df["price"] / 1e7
@@ -332,26 +357,44 @@ def main():
     inst = inst.sort_values(["date", "value_cr"], ascending=[False, False])
     inst.to_csv(os.path.join(out, f"institutional-deals-{tag}.csv"), index=False)
 
-    # ---- markdown report
-    def fmt(r):
-        q = r["qty"] / 1e5
-        bits = [f"{r['date'][8:10]}/{r['date'][5:7]}", f"**{r['symbol'] or r['name']}** ({r['exchange']} {r['kind']})",
-                f"{r['client']} [{r['group']}{', ' + r['type'] if r['type'] else ''}]",
-                f"{q:,.2f} lakh @ ₹{r['price']:,.2f} = ₹{r['value_cr']:,.1f} cr"]
+    # ---- markdown report: one line per stock, date and side
+    def short(c):
+        c = re.sub(r"\b(COMPANY|LIMITED|LTD\.?|PRIVATE|PVT)\b", "", str(c).title(), flags=re.I)
+        return re.sub(r"\s+", " ", c).strip(" -.,")
+    def pct(v):
+        return "" if v is None or pd.isna(v) else f"{v:+.1f}%"
+    def line(g):
+        r0 = g.iloc[0]
+        d = dt.date.fromisoformat(r0["date"]).strftime("%d %b")
+        kinds = "/".join(sorted(set(g["kind"])))
+        tot = g["value_cr"].sum()
+        cl = g.sort_values("value_cr", ascending=False)
+        names = ", ".join(f"{short(c)} ₹{v:,.0f} cr" for c, v in zip(cl["client"], cl["value_cr"]))
+        groups = " + ".join(sorted(set(g["group"])))
+        verb = "bought" if r0["side"] == "BUY" else "sold"
+        avgp = (g["qty"] * g["price"]).sum() / g["qty"].sum()
         mv = []
-        if r["chg_deal_day_pct"] is not None and pd.notna(r["chg_deal_day_pct"]): mv.append(f"day close {r['chg_deal_day_pct']:+.1f}%")
-        if r["chg_next_day_pct"] is not None and pd.notna(r["chg_next_day_pct"]): mv.append(f"next day {r['chg_next_day_pct']:+.1f}%")
-        if r["chg_3_days_pct"] is not None and pd.notna(r["chg_3_days_pct"]): mv.append(f"3 days {r['chg_3_days_pct']:+.1f}%")
-        if r["chg_since_pct"] is not None and pd.notna(r["chg_since_pct"]): mv.append(f"now ₹{r['last_close']:,.2f} ({r['chg_since_pct']:+.1f}%, {r['direction']})")
-        return " | ".join(bits) + (" | " + ", ".join(mv) if mv else " | price n/a")
-    L = [f"# Institutional bulk and block deals, {report_days[0]} to {tag}", "",
-         f"Prices: closing prices from the NSE and BSE bhavcopies; last close {tag}. "
-         "Moves are vs the deal price.", ""]
-    real = inst[~inst["transfer"]]; tr = inst[inst["transfer"]]
-    for title, part in (("Buys", real[real["side"] == "BUY"]), ("Sells", real[real["side"] == "SELL"]),
-                        ("Same fund bought and sold (likely internal transfer)", tr)):
-        L += [f"## {title} ({len(part)})", ""] + [f"- {fmt(r)}" for _, r in part.iterrows()] + [""]
-    L += ["## Sources", ""] + [f"- {k}: {v}" for k, v in status.items()] + ["", "Information only, not investment advice."]
+        if pd.notna(r0["chg_next_day_pct"]): mv.append(f"next day {pct(r0['chg_next_day_pct'])}")
+        if pd.notna(r0["chg_3_days_pct"]): mv.append(f"3 days {pct(r0['chg_3_days_pct'])}")
+        if pd.notna(r0["last_close"]):
+            ch = (r0["last_close"] - avgp) / avgp * 100
+            dirn = "up" if ch > 0.5 else ("down" if ch < -0.5 else "flat")
+            mv.append(f"now ₹{r0['last_close']:,.2f}, {ch:+.1f}% since deal ({dirn})")
+        else:
+            mv.append("price not found")
+        tag = " Same fund house also on the other side, likely an internal transfer." if g["transfer"].any() else ""
+        return (f"- **{r0['symbol'] or r0['name']}** ({r0['exchange']} {kinds}, {d}): {groups} {verb} "
+                f"₹{tot:,.0f} cr at ₹{avgp:,.2f} ({names}). {'; '.join(mv)}.{tag}")
+    L = [f"# Institutional bulk and block deals, {report_days[0]:%d %b} to {sessions[-1]:%d %b %Y}", "",
+         f"Exchanges: NSE in full. BSE: {'included' if any(res['exchange'] == 'BSE') else 'not included (BSE refuses automated reads of its deal list)'}. "
+         f"Price moves are closing prices from the NSE/BSE bhavcopies vs the deal price; last close {sessions[-1]:%d %b}.", ""]
+    keys = ["date", "exchange", "symbol", "scrip_code", "side"]
+    for title, side in (("Buys", "BUY"), ("Sells", "SELL")):
+        part = inst[inst["side"] == side]
+        grp = sorted(part.groupby(keys, dropna=False), key=lambda kv: (kv[0][0], kv[1]["value_cr"].sum()), reverse=True)
+        L += [f"## {title} ({len(grp)} stock-days, {len(part)} deals)", ""] + [line(g) for _, g in grp] + [""]
+    L += ["## Sources", ""] + [f"- {k}: {v}" for k, v in status.items()] + ["",
+          "Full detail per deal: latest-institutional-deals.csv. Information only, not investment advice."]
     md = "\n".join(L)
     open(os.path.join(out, f"report-{tag}.md"), "w").write(md)
     open(os.path.join(out, "latest-report.md"), "w").write(md)
