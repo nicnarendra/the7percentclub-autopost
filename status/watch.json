@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-16T15:56:03.823962+05:30",
- "checked_at_ist": "16 Dec 15:56 IST",
+ "checked_at": "2026-12-16T16:16:58.649127+05:30",
+ "checked_at_ist": "16 Dec 16:16 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -100,19 +100,6 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
-  },
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-17-1900-cibil-score-kaise-badhaye",
-   "slot_ist": "17 Dec 19:00 IST",
-   "slot": "2026-12-17T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
-   "platforms": {
-    "youtube": "scheduled",
-    "facebook": "scheduled",
-    "instagram": "posts_at_slot"
    }
   },
   {
