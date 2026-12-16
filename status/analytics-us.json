@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:03:29.754520+00:00",
+ "generated_at": "2026-12-16T22:50:31.173304+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-16"
   ],
   "channel": {
-   "viewCount": "4766",
+   "viewCount": "4815",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "27"
@@ -31,9 +31,9 @@
    {
     "video": "oFRYAAgUP90",
     "views": 1006,
-    "estimatedMinutesWatched": 197,
+    "estimatedMinutesWatched": 196,
     "averageViewDuration": 25,
-    "averageViewPercentage": 61.64999999999999,
+    "averageViewPercentage": 61.44,
     "subscribersGained": 0,
     "likes": 16,
     "comments": 1,
@@ -150,10 +150,10 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 67,
+    "views": 69,
     "estimatedMinutesWatched": 90,
-    "averageViewDuration": 198,
-    "averageViewPercentage": 52.57999999999999,
+    "averageViewDuration": 191,
+    "averageViewPercentage": 50.72,
     "subscribersGained": 1,
     "likes": 2,
     "comments": 2,
@@ -165,13 +165,13 @@
    },
    {
     "video": "eP8xH8Y5JRc",
-    "views": 59,
+    "views": 58,
     "estimatedMinutesWatched": 8,
     "averageViewDuration": 18,
     "averageViewPercentage": 36.73,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "He Paid for 2 Pizzas With Bitcoin. They're Now Worth $778 Million #Shorts",
     "format": "short",
@@ -224,6 +224,21 @@
     "publish_at": "2026-12-06T19:00:00-05:00"
    },
    {
+    "video": "7zc5DZWGj5o",
+    "views": 16,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 70.11,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
+    "format": "short",
+    "playlist": "scams",
+    "publish_at": "2026-12-13T19:00:00-05:00"
+   },
+   {
     "video": "JDSeJEy4AsU",
     "views": 12,
     "estimatedMinutesWatched": 32,
@@ -254,21 +269,6 @@
     "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
-    "video": "7zc5DZWGj5o",
-    "views": 9,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 42,
-    "averageViewPercentage": 78.4,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
-    "format": "short",
-    "playlist": "scams",
-    "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
     "video": "BqnUYXPTCLE",
     "views": 6,
     "estimatedMinutesWatched": 7,
@@ -297,6 +297,21 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-11-26T15:00:00-05:00"
+   },
+   {
+    "video": "ZHSF6b_0MdU",
+    "views": 5,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 59.96,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "She Bought 3 Shares for $180 in 1935. She Died With $7 Million #Shorts",
+    "format": "short",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
     "video": "fqwyaz-Bo1I",
@@ -392,7 +407,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4419
+    4431
    ],
    [
     "YT_OTHER_PAGE",
@@ -400,7 +415,7 @@
    ],
    [
     "YT_SEARCH",
-    108
+    110
    ],
    [
     "SUBSCRIBER",
@@ -412,7 +427,7 @@
    ],
    [
     "YT_CHANNEL",
-    14
+    13
    ],
    [
     "EXT_URL",
@@ -729,7 +744,7 @@
    "format": "short",
    "title": "Starbucks Is Holding $1.75 Billion of Customers' Money #Shorts",
    "publish_at": "2026-12-18T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "TlbHKWS2pLQ",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
@@ -773,6 +788,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-23-1900-short-gift-card",
+   "format": "short",
+   "title": "Got a Gift Card? 43% of Americans Are Sitting on Unspent Ones #Shorts",
+   "publish_at": "2026-12-23T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "start-here"
+  },
+  {
+   "dir": "2026-12-24-1900-short-buffett-house",
+   "format": "short",
+   "title": "Warren Buffett Had $157 Billion. He Never Left His $31,500 House #Shorts",
+   "publish_at": "2026-12-24T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "index-funds"
   },
   {
    "dir": "2026-12-25-1900-short-day-traders",

@@ -23,5 +23,19 @@
   },
   "question": "How much is sitting on your coffee app right now?",
   "approved": true,
-  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #10"
+  "script": "plans/scripts/us-viral-stories-top10-2026-12-09.md #10",
+  "results": {
+    "youtube": {
+      "id": "TlbHKWS2pLQ",
+      "url": "https://youtube.com/shorts/TlbHKWS2pLQ",
+      "privacy": "private",
+      "scheduled_for": "2026-12-18T19:00:00-05:00",
+      "posted_at": "2026-12-17T04:20:27.768113+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }
