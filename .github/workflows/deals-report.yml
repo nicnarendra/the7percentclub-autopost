@@ -1,0 +1,27 @@
+name: Institutional bulk and block deals report (NSE + BSE)
+on:
+  push:
+    branches: [claude/project-thread-15rmy3]
+    paths: ["deals-report/deals.py", "deals-report/run.txt", ".github/workflows/deals-report.yml"]
+  workflow_dispatch:
+concurrency: {group: deals-report, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-15rmy3}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pandas requests lxml html5lib
+      - run: python deals-report/deals.py --out deals-report/results
+      - name: Save results on this branch
+        if: always()
+        run: |
+          git config user.name "deals-report-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals-report/results || true
+          git commit -m "Deals report $(date -u +%F)" || exit 0
+          git pull --rebase -q origin claude/project-thread-15rmy3 && git push -q origin HEAD:claude/project-thread-15rmy3
