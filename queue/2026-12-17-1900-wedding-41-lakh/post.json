@@ -1,0 +1,65 @@
+{
+  "day": 23,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-17T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
+    "description": "Wedding season chal raha hai. WedMeGood ki Annual Wedding Report 2026 ke hisaab se average Indian shaadi ka kharch ₹40.9 lakh hai, aur mehmaan kareeb 300.\n\n• Har mehmaan pe: kareeb ₹13,600 (₹40.9 lakh ÷ 300)\n• Ek parivaar ki saadhe 11 mahine ki kamaai\n• ₹50 lakh se kam saalaana kamaai walon ke liye: 12.4 mahine\n• 20% bachat karein, to jodne mein kareeb 5 saal\n• 81% couples apni bachat se kharch karte hain, 9% bank loan lete hain\n• Trend: mehmaan kam, khaane aur venue pe zyaada\n\nSources: WedMeGood Annual Wedding Report 2026; Business Today (10 Dec 2026).\n\nAapke hisaab se, shaadi pe kitna kharch sahi hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Monkeys Spinning Monkeys\", \"Covert Affair\", \"Thinking Music\", \"Easy Lemon\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#WeddingSeason #ShaadiKaKharcha #WeddingCost #IndianWedding #PersonalFinance #the7percentclub",
+    "tags": [
+      "wedding cost india",
+      "average indian wedding cost",
+      "shaadi ka kharcha",
+      "wedmegood report 2026",
+      "wedding loan",
+      "wedding season 2026",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "₹41 lakh ki ek shaadi. Har mehmaan pe kareeb ₹13,600 💸\n\nWedMeGood report 2026: average shaadi ₹40.9 lakh, yaani ek parivaar ki saadhe 11 mahine ki kamaai. 81% couples bachat se kharch karte hain, 9% bank loan lete hain.\n\nAapke hisaab se, shaadi pe kitna kharch sahi hai? Comment karo 👇\n\nFollow karo The 7% Club: har trending khabar ka paisa wala hisaab.\n\nSources: WedMeGood Annual Wedding Report 2026, Business Today (10 Dec 2026).\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Monkeys Spinning Monkeys\", \"Covert Affair\", \"Thinking Music\", \"Easy Lemon\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#WeddingSeason #ShaadiKaKharcha #WeddingCost #IndianWedding #PersonalFinance #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; long pauses trimmed)",
+  "question": "Aapke hisaab se, shaadi pe kitna kharch sahi hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Wedding season, WedMeGood report 2026",
+    "no_teaser_ending": true
+  },
+  "approved": false,
+  "hold": true,
+  "results": {
+    "youtube": {
+      "id": "xr2HhTtVeWc",
+      "url": "https://youtube.com/shorts/xr2HhTtVeWc",
+      "privacy": "private",
+      "scheduled_for": "2026-12-16T19:00:00+05:30",
+      "posted_at": "2026-12-16T17:03:42.637895+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "investing-india"
+      }
+    },
+    "facebook": {
+      "id": "2357836485059416",
+      "url": "https://www.facebook.com/reel/2357836485059416",
+      "scheduled_for": "2026-12-16T19:00:00+05:30",
+      "posted_at": "2026-12-16T17:03:51.661092+05:30"
+    }
+  },
+  "hold_note": "Waiting for Narendra's review of the preview."
+}
