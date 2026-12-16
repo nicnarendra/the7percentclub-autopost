@@ -460,7 +460,7 @@ def verify_facebook(now, dry):
         pj = d / "post.json"
         if not pj.exists(): continue
         item = json.loads(pj.read_text()); fb = item.get("results", {}).get("facebook", {})
-        if not fb.get("id") or not fb.get("scheduled_for") or fb.get("live_confirmed"): continue
+        if not fb.get("id") or not fb.get("scheduled_for") or fb.get("live_confirmed") or fb.get("unscheduled"): continue
         due = dt.datetime.fromisoformat(fb["scheduled_for"])
         if now < due + dt.timedelta(minutes=2): continue
         acted += 1
