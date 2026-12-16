@@ -1,0 +1,45 @@
+{
+ "day": 24,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-18T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "₹30,999 Ka Phone Ab ₹37,999! Phone Mehnge Kyun? Wajah Hai AI #PhonePriceHike #Shorts",
+  "description": "1 December se Samsung, Motorola, OnePlus aur POCO ne phones ke daam badhaaye. Motorola Edge 70 Fusion ₹30,999 se ₹37,999, Galaxy S25 Ultra ₹1,19,999 se ₹1,29,999.\n\n• Wajah: bade AI data centre duniya bhar ki memory chips khareed rahe hain, isliye RAM aur storage mehnge\n• ₹15,000 se saste phone ki laagat mein memory ka hissa: 20% se kam se badhkar 45% se zyaada\n• India mein 2026 mein phone average 21% mehnge, Counterpoint ke markets mein sabse zyaada\n• IDC: 2027 mein duniya bhar mein phone aur 16.5% mehnge\n\nSources: PCQuest (3 Dec 2026); Counterpoint via Business Standard (9 Sep 2026); IDC via Android Authority (3 Dec 2026).\n\nAapne apna pichhla phone kitne mein liya tha? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Prelude and Action\", \"Investigations\", \"Thinking Music\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#PhonePriceHike #SmartphonePrice #AI #Samsung #Motorola #PersonalFinance #the7percentclub",
+  "tags": [
+   "phone price hike india",
+   "smartphone price increase december 2026",
+   "why phones are expensive",
+   "ram price ai",
+   "samsung price hike",
+   "motorola edge 70 fusion price",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "investing-india"
+ },
+ "caption": "₹30,999 ka phone, ab ₹37,999 📱\n\n1 December se Samsung, Motorola, OnePlus aur POCO ne daam badhaaye. Wajah: AI data centre memory chips khareed rahe hain. India mein phone is saal average 21% mehnge hue.\n\nAapne apna pichhla phone kitne mein liya tha? Comment karo 👇\n\nFollow karo The 7% Club: har trending khabar ka paisa wala hisaab.\n\nSources: PCQuest (3 Dec 2026); Counterpoint via Business Standard (9 Sep 2026); IDC via Android Authority (3 Dec 2026).\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Prelude and Action\", \"Investigations\", \"Thinking Music\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#PhonePriceHike #SmartphonePrice #AI #Samsung #Motorola #PersonalFinance #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; long pauses trimmed)",
+ "question": "Aapne apna pichhla phone kitne mein liya tha? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Phone price hikes from 1 Dec 2026 (memory chip shortage)",
+  "no_teaser_ending": true
+ },
+ "approved": false,
+ "hold": true,
+ "hold_note": "Waiting for Narendra's yes on the preview."
+}
