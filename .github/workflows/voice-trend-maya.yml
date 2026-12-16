@@ -5,6 +5,8 @@ on:
     paths: ["voice-lab/tomorrow/trend/go.txt"]
 permissions:
   contents: write
+env:
+  TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
 jobs:
   maya:
     runs-on: ubuntu-latest

@@ -5,6 +5,8 @@ on:
     paths: ["voice-lab/tomorrow/trend/measure.txt"]
 permissions:
   contents: write
+env:
+  TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
 jobs:
   measure:
     runs-on: ubuntu-latest
