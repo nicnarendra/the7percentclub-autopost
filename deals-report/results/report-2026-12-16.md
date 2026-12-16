@@ -1,118 +1,49 @@
-# Institutional bulk and block deals, 2026-12-09 to 2026-12-16
+# Institutional bulk and block deals, 09 Dec to 16 Dec 2026
 
-Prices: closing prices from the NSE and BSE bhavcopies; last close 2026-12-16. Moves are vs the deal price.
+Exchanges: NSE in full. BSE: not included (BSE refuses automated reads of its deal list). Price moves are closing prices from the NSE/BSE bhavcopies vs the deal price; last close 16 Dec.
 
-## Buys (93)
+## Buys (20 stock-days, 98 deals)
 
-- 16/12 | **SANSERA** (NSE block) | KOTAK MAHINDRA MUTUAL FUND [DII, MF] | 10.09 lakh @ ₹5,400.00 = ₹545.0 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **SANSERA** (NSE block) | SBI MUTUAL FUND [DII, MF] | 8.79 lakh @ ₹5,400.00 = ₹474.9 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **SANSERA** (NSE block) | HDFC MUTUAL FUND [DII, MF] | 7.41 lakh @ ₹5,400.00 = ₹400.0 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **SANSERA** (NSE bulk) | KOTAK MAHINDRA MUTUAL FUND [DII, MF] | 7.41 lakh @ ₹5,400.00 = ₹400.0 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **SANSERA** (NSE bulk) | HDFC MUTUAL FUND [DII, MF] | 4.63 lakh @ ₹5,400.00 = ₹250.0 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **APLAPOLLO** (NSE bulk) | BOFA SECURITIES EUROPE SA [FII/FPI, EUROPE] | 14.92 lakh @ ₹1,581.66 = ₹236.1 cr | day close +0.5%, now ₹1,589.70 (+0.5%, up)
-- 16/12 | **SANSERA** (NSE bulk) | SBI MUTUAL FUND [DII, MF] | 3.85 lakh @ ₹5,400.00 = ₹208.2 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **SANSERA** (NSE block) | SBI MUTUAL FUND [DII, MF] | 3.24 lakh @ ₹5,400.00 = ₹175.1 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **INCRDFIN** (NSE bulk) | BLACKROCK GLOBAL FUNDS ASIAN DRAGON FUND [FII/FPI, BLACKROCK] | 56.09 lakh @ ₹129.80 = ₹72.8 cr | day close +8.7%, now ₹141.09 (+8.7%, up)
-- 16/12 | **SANSERA** (NSE block) | HDFC LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 0.74 lakh @ ₹5,400.00 = ₹40.0 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 16/12 | **SANSERA** (NSE block) | NIPPON INDIA MUTUAL FUND [DII, MF] | 0.46 lakh @ ₹5,400.00 = ₹25.0 cr | day close -2.4%, now ₹5,271.70 (-2.4%, down)
-- 14/12 | **BALUFORGE** (NSE bulk) | MORGAN STANLEY ASIA SINGAPORE PTE [FII/FPI, PTE] | 12.00 lakh @ ₹518.75 = ₹62.2 cr | day close +1.5%, next day +0.0%, now ₹513.90 (-0.9%, down)
-- 14/12 | **POONAWALLA** (NSE block) | KOTAK MAHINDRA MUTUAL FUND [DII, MF] | 10.26 lakh @ ₹505.00 = ₹51.8 cr | day close +2.5%, next day +4.0%, now ₹520.65 (+3.1%, up)
-- 14/12 | **TAC** (NSE bulk) | EBISU GLOBAL OPPORTUNITIES FUND LIMITED [FII/FPI, FUND LIMITED] | 2.50 lakh @ ₹310.04 = ₹7.8 cr | day close +1.2%, next day -3.0%, now ₹285.65 (-7.9%, down)
-- 11/12 | **SHADOWFAX** (NSE block) | SMALLCAP WORLD FUND INC [FII/FPI, INC] | 21.25 lakh @ ₹300.40 = ₹63.8 cr | day close +7.6%, next day +7.7%, 3 days +8.1%, now ₹324.65 (+8.1%, up)
-- 11/12 | **HUBTOWN** (NSE bulk) | NOMURA SINGAPORE LIMITED [FII/FPI, SINGAPORE] | 12.75 lakh @ ₹237.00 = ₹30.2 cr | day close +0.5%, next day +0.8%, 3 days +7.2%, now ₹254.08 (+7.2%, up)
-- 11/12 | **SHADOWFAX** (NSE block) | AMERICAN FUNDS INSURANCE SERIES GLOBAL SMALL CAPITALIZATION FUND [DII, Insurer] | 0.56 lakh @ ₹300.40 = ₹1.7 cr | day close +7.6%, next day +7.7%, 3 days +8.1%, now ₹324.65 (+8.1%, up)
-- 10/12 | **MPHASIS** (NSE bulk) | ICICI PRUDENTIAL MUTUAL FUND [DII, MF] | 26.73 lakh @ ₹2,450.10 = ₹654.9 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | ICICI PRUDENTIAL MUTUAL FUND [DII, MF] | 26.73 lakh @ ₹2,450.10 = ₹654.9 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | BNP PARIBAS ARBITRAGE [FII/FPI, BNP PARIBAS] | 22.51 lakh @ ₹2,450.10 = ₹551.5 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | BNP PARIBAS ARBITRAGE [FII/FPI, BNP PARIBAS] | 22.51 lakh @ ₹2,450.10 = ₹551.5 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | SOCIETE GENERALE [FII/FPI, SOCIETE GENERALE] | 21.39 lakh @ ₹2,450.10 = ₹524.1 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | SOCIETE GENERALE [FII/FPI, SOCIETE GENERALE] | 21.39 lakh @ ₹2,450.10 = ₹524.1 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | EDELWEISS MUTUAL FUND [DII, MF] | 16.30 lakh @ ₹2,450.10 = ₹399.4 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | SBI LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 16.30 lakh @ ₹2,450.10 = ₹399.4 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | EDELWEISS MUTUAL FUND [DII, MF] | 16.30 lakh @ ₹2,450.10 = ₹399.4 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | SBI LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 16.30 lakh @ ₹2,450.10 = ₹399.4 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | TATA MUTUAL FUND [DII, MF] | 14.90 lakh @ ₹2,450.10 = ₹365.1 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | TATA MUTUAL FUND [DII, MF] | 14.90 lakh @ ₹2,450.10 = ₹365.1 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | SOCIETE GENERALE - ODI [FII/FPI, ODI] | 134.74 lakh @ ₹266.51 = ₹359.1 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE bulk) | MORGAN STANLEY ASIA SINGAPORE PTE [FII/FPI, PTE] | 13.16 lakh @ ₹2,450.10 = ₹322.4 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | MORGAN STANLEY ASIA SINGAPORE PTE [FII/FPI, PTE] | 13.16 lakh @ ₹2,450.10 = ₹322.4 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | SUNDARAM MUTUAL FUND [DII, MF] | 12.20 lakh @ ₹2,450.10 = ₹298.9 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | SUNDARAM MUTUAL FUND [DII, MF] | 12.20 lakh @ ₹2,450.10 = ₹298.9 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | HDFC STANDARD LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 11.10 lakh @ ₹2,450.10 = ₹272.0 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | HDFC STANDARD LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 11.10 lakh @ ₹2,450.10 = ₹272.0 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE bulk) | GHISALLO MASTER FUND LP [FII/FPI, LP] | 9.66 lakh @ ₹2,450.10 = ₹236.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | GHISALLO MASTER FUND LP [FII/FPI, LP] | 9.66 lakh @ ₹2,450.10 = ₹236.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | BNP PARIBAS FINANCIAL MARKETS-ODI [FII/FPI, ODI] | 79.34 lakh @ ₹266.51 = ₹211.4 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | GOLDMAN SACHS BANK EUROPE SE - ODI [FII/FPI, EUROPE] | 79.34 lakh @ ₹266.51 = ₹211.4 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | VANGUARD GROUP [FII/FPI, VANGUARD] | 8.50 lakh @ ₹2,450.10 = ₹208.3 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | GOLDMAN SACHS INVESTMENTS (MAURITIUS) I LIMITED [FII/FPI, MAURITIUS] | 62.04 lakh @ ₹266.51 = ₹165.3 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | BAJAJ LIFE INSURANCE LIMITED [DII, Insurer] | 6.12 lakh @ ₹2,450.10 = ₹149.9 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | VIRIDIAN ASIA OPPORTUNITIES MASTER FUND [FII/FPI, MASTER FUND] | 5.70 lakh @ ₹2,450.10 = ₹139.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | ICICI PRUDENTIAL LIFE INSURANCECOMPANY LTD. [DII, Insurer] | 5.50 lakh @ ₹2,450.10 = ₹134.8 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | CITIGROUP GLOBAL MARKETS SINGAPORE PTE LIMITED [FII/FPI, PTE] | 5.03 lakh @ ₹2,450.10 = ₹123.2 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | MORGAN STANLEY ASIA (SINGAPORE) PTE. - ODI [FII/FPI, PTE] | 40.56 lakh @ ₹266.51 = ₹108.1 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | KOTAK MAHINDRA MUTUAL FUND [DII, MF] | 4.40 lakh @ ₹2,450.10 = ₹107.8 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | HDFC MUTUAL FUND [DII, MF] | 4.08 lakh @ ₹2,450.10 = ₹100.0 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | FIDELITY INVESTMENT TRUST : FIDELITY EMERGING MARKETS FUND [FII/FPI, FIDELITY] | 32.28 lakh @ ₹266.51 = ₹86.0 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | BAJAJ LIFE INSURANCE LIMITED [DII, Insurer] | 27.74 lakh @ ₹266.51 = ₹73.9 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL [FII/FPI, NORGES] | 2.98 lakh @ ₹2,450.10 = ₹73.0 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | VIRIDIAN ASIA OPPORTUNITIES MASTER FUND [FII/FPI, MASTER FUND] | 27.00 lakh @ ₹266.51 = ₹72.0 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | GOLDMAN SACHS BANK EUROPE SE [FII/FPI, EUROPE] | 2.31 lakh @ ₹2,450.10 = ₹56.6 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | GOVERNMENT PENSION FUND GLOBAL [DII, Pension/PF] | 19.76 lakh @ ₹266.51 = ₹52.7 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | AXIS MUTUAL FUND [DII, MF] | 18.72 lakh @ ₹266.51 = ₹49.9 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | HDFC MUTUAL FUND [DII, MF] | 18.72 lakh @ ₹266.51 = ₹49.9 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | CANARA HSBC LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 2.03 lakh @ ₹2,450.10 = ₹49.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | QUANT MUTUAL FUND [DII, MF] | 2.03 lakh @ ₹2,450.10 = ₹49.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | THE PRUDENTIAL ASSURANCE COMPANY LIMITED [DII, Insurer] | 1.62 lakh @ ₹2,450.10 = ₹39.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | FLORIDA RETIREMENT SYSTEM - WILLIAM BLAIR INVESTMENT MANAGEMENT LLC [EMERGING MARKETS] [FII/FPI, LLC] | 10.04 lakh @ ₹266.51 = ₹26.8 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MPHASIS** (NSE block) | INVESCO MUTUAL FUND [DII, MF] | 1.05 lakh @ ₹2,450.10 = ₹25.7 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MEESHO** (NSE block) | KOTAK MAHINDRA MUTUAL FUND [DII, MF] | 9.38 lakh @ ₹266.51 = ₹25.0 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | MOTILAL OSWAL MUTUAL FUND [DII, MF] | 9.38 lakh @ ₹266.51 = ₹25.0 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | FIDELITY RUTLAND SQUARE TRUST II: STRATEGIC ADVISERS FIDELITY EM MKT AS MANAGED BY FIAM LLC [FII/FPI, LLC] | 8.56 lakh @ ₹266.51 = ₹22.8 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | FIDELITY RUTLAND SQUARE TRUST II: STRATEGIC ADVISERS FIDELITY EM MKT FD AS MANAGED BY FIAM LLC [FII/FPI, LLC] | 6.05 lakh @ ₹266.51 = ₹16.1 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | WILLIAM BLAIR EMERGING MARKETS GROWTH FUND LLC [FII/FPI, LLC] | 4.59 lakh @ ₹266.51 = ₹12.2 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | FIDELITY RUTLAND SQUARE TRUST II: STRATEGIC ADVISERS EM MKT FD AS MANAGED BY FIAM LLC [FII/FPI, LLC] | 3.34 lakh @ ₹266.51 = ₹8.9 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | PUBLIC EMPLOYEES PENSION PLAN [DII, Pension/PF] | 3.10 lakh @ ₹266.51 = ₹8.3 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | OREGON PUBLIC EMPLOYEES RETIREMENT SYSTEM MANAGED THROUGH WILLIAM BLAIR AND COMPANY LLC [FII/FPI, LLC] | 3.06 lakh @ ₹266.51 = ₹8.2 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | FIDELITY EMERGING MARKETS OPPORTUNITIES FUND [FII/FPI, FIDELITY] | 1.98 lakh @ ₹266.51 = ₹5.3 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | WILLIAM BLAIR SICAV - EMERGING MARKETS GROWTH FUND [FII/FPI, SICAV] | 1.42 lakh @ ₹266.51 = ₹3.8 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | CITI RETIREMENT SAVINGS PLAN- WILLIAM BLAIR INVESTMENT MANAGEMENT LLC [FII/FPI, LLC] | 0.97 lakh @ ₹266.51 = ₹2.6 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 10/12 | **MEESHO** (NSE block) | CITIGROUP PENSION PLAN - WILLIAM BLAIR INVESTMENT MANAGEMENT LLC [FII/FPI, LLC] | 0.41 lakh @ ₹266.51 = ₹1.1 cr | day close -0.7%, next day -0.3%, 3 days -2.8%, now ₹261.90 (-1.7%, down)
-- 09/12 | **PAYTM** (NSE block) | SOCIETE GENERALE [FII/FPI, SOCIETE GENERALE] | 24.91 lakh @ ₹1,709.15 = ₹425.7 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | MORGAN STANLEY ASIA SINGAPORE PTE [FII/FPI, PTE] | 20.57 lakh @ ₹1,709.15 = ₹351.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | BNP PARIBAS FINANCIAL MARKETS [FII/FPI, BNP PARIBAS] | 16.24 lakh @ ₹1,709.15 = ₹277.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | GHISALLO MASTER FUND LP [FII/FPI, LP] | 14.62 lakh @ ₹1,709.15 = ₹249.9 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | MORGAN STANLEY ASIA SINGAPORE PTE [FII/FPI, PTE] | 10.45 lakh @ ₹1,709.15 = ₹178.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **BLACKBUCK** (NSE bulk) | SBI MUTUAL FUND [DII, MF] | 27.00 lakh @ ₹505.00 = ₹136.3 cr | day close +3.0%, next day +3.3%, 3 days +4.5%, now ₹513.25 (+1.6%, up)
-- 09/12 | **BLACKBUCK** (NSE block) | SBI MUTUAL FUND [DII, MF] | 27.00 lakh @ ₹505.00 = ₹136.3 cr | day close +3.0%, next day +3.3%, 3 days +4.5%, now ₹513.25 (+1.6%, up)
-- 09/12 | **PAYTM** (NSE block) | GOLDMAN SACHS BANK EUROPE SE [FII/FPI, EUROPE] | 5.96 lakh @ ₹1,709.15 = ₹101.8 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | EDELWEISS MUTUAL FUND [DII, MF] | 5.41 lakh @ ₹1,709.15 = ₹92.5 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | KOTAK MAHINDRA MUTUAL FUND [DII, MF] | 5.41 lakh @ ₹1,709.15 = ₹92.5 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | NORGES BANK ON ACCOUNT OF THE GOVERNMENT PENSION FUND GLOBAL [FII/FPI, NORGES] | 3.14 lakh @ ₹1,709.15 = ₹53.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | ICICI PRUDENTIAL MUTUAL FUND [DII, MF] | 2.71 lakh @ ₹1,709.15 = ₹46.3 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | UTI MUTUAL FUND [DII, MF] | 1.69 lakh @ ₹1,709.15 = ₹28.9 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | CANARA HSBC LIFE INSURANCE COMPANY LIMITED [DII, Insurer] | 1.62 lakh @ ₹1,709.15 = ₹27.8 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | ADITYA BIRLA SUN LIFE MUTUAL FUND [DII, MF] | 0.81 lakh @ ₹1,709.15 = ₹13.9 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | UTI MUTUAL FUND [DII, MF] | 0.68 lakh @ ₹1,709.15 = ₹11.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | ADITYA BIRLA SUN LIFE MUTUAL FUND [DII, MF] | 0.54 lakh @ ₹1,709.15 = ₹9.3 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | UTI MUTUAL FUND [DII, MF] | 0.34 lakh @ ₹1,709.15 = ₹5.8 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | ADITYA BIRLA SUN LIFE MUTUAL FUND [DII, MF] | 0.27 lakh @ ₹1,709.15 = ₹4.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
+- **SANSERA** (NSE block/bulk, 16 Dec): DII bought ₹2,518 cr at ₹5,400.00 (Kotak Mahindra Mutual Fund ₹545 cr, Sbi Mutual Fund ₹475 cr, Hdfc Mutual Fund ₹400 cr, Kotak Mahindra Mutual Fund ₹400 cr, Hdfc Mutual Fund ₹250 cr, Sbi Mutual Fund ₹208 cr, Sbi Mutual Fund ₹175 cr, Hdfc Life Insurance ₹40 cr, Nippon India Mutual Fund ₹25 cr). now ₹5,271.70, -2.4% since deal (down).
+- **APLAPOLLO** (NSE bulk, 16 Dec): FII/FPI bought ₹236 cr at ₹1,581.66 (Bofa Securities Europe Sa ₹236 cr). now ₹1,589.70, +0.5% since deal (up).
+- **INCRDFIN** (NSE bulk, 16 Dec): FII/FPI bought ₹73 cr at ₹129.80 (Blackrock Global Funds Asian Dragon Fund ₹73 cr). now ₹141.09, +8.7% since deal (up).
+- **YATRA** (NSE bulk, 15 Dec): DII bought ₹12 cr at ₹103.28 (Alpha Alternatives Equity Absolute Return Fund ₹12 cr). next day -1.0%; now ₹102.27, -1.0% since deal (down).
+- **TAC** (NSE bulk, 15 Dec): FII/FPI bought ₹9 cr at ₹327.18 (Venus Investments Vcc - Venus Stellar Fund ₹9 cr). next day -12.7%; now ₹285.65, -12.7% since deal (down).
+- **MEHTAHITEC** (NSE bulk, 15 Dec): DII bought ₹5 cr at ₹270.00 (Sunrise Investment Opportunities Fund ₹5 cr). next day -5.0%; now ₹256.43, -5.0% since deal (down).
+- **POONAWALLA** (NSE block, 14 Dec): DII bought ₹82 cr at ₹505.00 (Kotak Mahindra Mutual Fund ₹52 cr, Sageone-Flagship Growth Oe Fund ₹30 cr). next day +4.0%; now ₹520.65, +3.1% since deal (up).
+- **BALUFORGE** (NSE bulk, 14 Dec): FII/FPI bought ₹62 cr at ₹518.75 (Morgan Stanley Asia Singapore Pte ₹62 cr). next day +0.0%; now ₹513.90, -0.9% since deal (down).
+- **STUDDS** (NSE bulk, 14 Dec): DII bought ₹16 cr at ₹531.34 (Pgim India Equity Growth Opportunities Fund Series Ii ₹16 cr). next day -6.6%; now ₹483.80, -8.9% since deal (down).
+- **TAC** (NSE bulk, 14 Dec): FII/FPI bought ₹14 cr at ₹311.73 (Ebisu Global Opportunities Fund ₹8 cr, Venus Investments Vcc - Venus Stellar Fund ₹6 cr). next day -3.0%; now ₹285.65, -8.4% since deal (down).
+- **SFABTECH** (NSE bulk, 14 Dec): FII/FPI bought ₹4 cr at ₹77.40 (Craft Emerging Market Fund Pcc-Citadel Capital Fund ₹4 cr). next day +3.3%; now ₹77.45, +0.1% since deal (flat).
+- **YOGIRAJ** (NSE bulk, 14 Dec): FII/FPI bought ₹2 cr at ₹81.00 (Vikasa India Eif I Fund - Share Class P ₹2 cr). next day -9.7%; now ₹69.50, -14.2% since deal (down).
+- **SHADOWFAX** (NSE block, 11 Dec): FII/FPI bought ₹65 cr at ₹300.40 (Smallcap World Fund Inc ₹64 cr, American Funds Insurance Series Global Small Capitalization Fund ₹2 cr). next day +7.7%; 3 days +8.1%; now ₹324.65, +8.1% since deal (up).
+- **HUBTOWN** (NSE bulk, 11 Dec): FII/FPI bought ₹30 cr at ₹237.00 (Nomura Singapore ₹30 cr). next day +0.8%; 3 days +7.2%; now ₹254.08, +7.2% since deal (up).
+- **AHIMSA** (NSE bulk, 11 Dec): FII/FPI bought ₹0 cr at ₹28.35 (Fivex Capital Vcc - Fivex Emerging Star Fund ₹0 cr). price not found.
+- **MPHASIS** (NSE block/block+bulk, 10 Dec): DII + FII/FPI bought ₹5,243 cr at ₹2,450.10 (Icici Prudential Mutual Fund ₹655 cr, Bnp Paribas Arbitrage ₹552 cr, Societe Generale ₹524 cr, Edelweiss Mutual Fund ₹399 cr, Sbi Life Insurance ₹399 cr, Tata Mutual Fund ₹365 cr, Morgan Stanley Asia Singapore Pte ₹322 cr, Sundaram Mutual Fund ₹299 cr, Hdfc Standard Life Insurance ₹272 cr, Ghisallo Master Fund Lp ₹237 cr, Vanguard Group ₹208 cr, Bajaj Life Insurance ₹150 cr, Viridian Asia Opportunities Master Fund ₹140 cr, Icici Prudential Life Insurancecompany ₹135 cr, Citigroup Global Markets Singapore Pte ₹123 cr, Kotak Mahindra Mutual Fund ₹108 cr, Hdfc Mutual Fund ₹100 cr, Norges Bank On Account Of The Government Pension Fund Global ₹73 cr, Goldman Sachs Bank Europe Se ₹57 cr, Canara Hsbc Life Insurance ₹50 cr, Quant Mutual Fund ₹50 cr, Invesco Mutual Fund ₹26 cr). next day -2.0%; 3 days +3.0%; now ₹2,462.00, +0.5% since deal (flat).
+- **MEESHO** (NSE block, 10 Dec): DII + FII/FPI bought ₹1,811 cr at ₹266.51 (Societe Generale - Odi ₹359 cr, Bnp Paribas Financial Markets-Odi ₹211 cr, Goldman Sachs Bank Europe Se - Odi ₹211 cr, Goldman Sachs Investments (Mauritius) I ₹165 cr, Morgan Stanley Asia (Singapore) Pte. - Odi ₹108 cr, William Blair Emerging Markets Growth Collective Investment Fund ₹95 cr, Fidelity Investment Trust : Fidelity Emerging Markets Fund ₹86 cr, Bajaj Life Insurance ₹74 cr, Viridian Asia Opportunities Master Fund ₹72 cr, Government Pension Fund Global ₹53 cr, Axis Mutual Fund ₹50 cr, Hdfc Mutual Fund ₹50 cr, California State Teachers' Retirement System ₹38 cr, William Blair Emerging Markets Growth Fund ₹29 cr, Florida Retirement System - William Blair Investment Management Llc [Emerging Markets] ₹27 cr, Kotak Mahindra Mutual Fund ₹25 cr, Motilal Oswal Mutual Fund ₹25 cr, Fidelity Rutland Square Trust Ii: Strategic Advisers Fidelity Em Mkt As Managed By Fiam Llc ₹23 cr, New York State Common Retirement Fund ₹19 cr, William Blair Emerging Markets Growth Pooled Fund ₹16 cr, Fidelity Rutland Square Trust Ii: Strategic Advisers Fidelity Em Mkt Fd As Managed By Fiam Llc ₹16 cr, William Blair Emerging Markets Growth Fund Llc ₹12 cr, Fidelity Rutland Square Trust Ii: Strategic Advisers Em Mkt Fd As Managed By Fiam Llc ₹9 cr, Public Employees Pension Plan ₹8 cr, Oregon Public Employees Retirement System Managed Through William Blair And Llc ₹8 cr, The Walt Disney Retirement Plan Master Trust - William Blair & ₹6 cr, Fidelity Emerging Markets Opportunities Fund ₹5 cr, William Blair Sicav - Emerging Markets Growth Fund ₹4 cr, Citi Retirement Savings Plan- William Blair Investment Management Llc ₹3 cr, Ibm Diversified Global Equity Fund ₹2 cr, Citigroup Pension Plan - William Blair Investment Management Llc ₹1 cr). next day -0.3%; 3 days -2.8%; now ₹261.90, -1.7% since deal (down).
+- **PAYTM** (NSE block, 09 Dec): DII + FII/FPI bought ₹1,972 cr at ₹1,709.15 (Societe Generale ₹426 cr, Morgan Stanley Asia Singapore Pte ₹352 cr, Bnp Paribas Financial Markets ₹278 cr, Ghisallo Master Fund Lp ₹250 cr, Morgan Stanley Asia Singapore Pte ₹179 cr, Goldman Sachs Bank Europe Se ₹102 cr, Edelweiss Mutual Fund ₹93 cr, Kotak Mahindra Mutual Fund ₹93 cr, Norges Bank On Account Of The Government Pension Fund Global ₹54 cr, Icici Prudential Mutual Fund ₹46 cr, Uti Mutual Fund ₹29 cr, Canara Hsbc Life Insurance ₹28 cr, Aditya Birla Sun Life Mutual Fund ₹14 cr, Uti Mutual Fund ₹12 cr, Aditya Birla Sun Life Mutual Fund ₹9 cr, Uti Mutual Fund ₹6 cr, Aditya Birla Sun Life Mutual Fund ₹5 cr). next day -0.3%; 3 days -3.3%; now ₹1,650.40, -3.4% since deal (down).
+- **BLACKBUCK** (NSE block+bulk, 09 Dec): DII bought ₹136 cr at ₹505.00 (Sbi Mutual Fund ₹136 cr). next day +3.3%; 3 days +4.5%; now ₹513.25, +1.6% since deal (up).
+- **MONOMARK** (NSE bulk, 09 Dec): DII bought ₹4 cr at ₹77.00 (Holani Venture Capital Fund- I ₹4 cr). next day +0.8%; 3 days +5.7%; now ₹80.88, +5.0% since deal (up).
 
-## Sells (10)
+## Sells (17 stock-days, 18 deals)
 
-- 11/12 | **SHADOWFAX** (NSE block) | QUALCOMM VENTURES LLC [FII/FPI, LLC] | 21.80 lakh @ ₹300.40 = ₹65.5 cr | day close +7.6%, next day +7.7%, 3 days +8.1%, now ₹324.65 (+8.1%, up)
-- 11/12 | **INTEGRIS** (NSE bulk) | BNP PARIBAS FINANCIAL MARKETS [FII/FPI, BNP PARIBAS] | 6.34 lakh @ ₹486.41 = ₹30.9 cr | day close +3.5%, next day +4.8%, 3 days +0.9%, now ₹490.70 (+0.9%, up)
-- 10/12 | **MPHASIS** (NSE bulk) | BCP TOPCO IX PTE. LTD. [FII/FPI, PTE] | 226.30 lakh @ ₹2,450.10 = ₹5,544.6 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **MPHASIS** (NSE block) | BCP TOPCO IX PTE. LTD. [FII/FPI, PTE] | 226.30 lakh @ ₹2,450.10 = ₹5,544.6 cr | day close +0.4%, next day -2.0%, 3 days +3.0%, now ₹2,462.00 (+0.5%, flat)
-- 10/12 | **BALUFORGE** (NSE bulk) | MORGAN STANLEY ASIA SINGAPORE PTE [FII/FPI, PTE] | 10.00 lakh @ ₹508.50 = ₹50.9 cr | day close -0.9%, next day +1.0%, 3 days +2.0%, now ₹513.90 (+1.1%, up)
-- 09/12 | **PAYTM** (NSE bulk) | SAIF III MAURITIUS COMPANY LIMITED [FII/FPI, MAURITIUS] | 76.51 lakh @ ₹1,709.15 = ₹1,307.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **PAYTM** (NSE block) | SAIF III MAURITIUS COMPANY LIMITED [FII/FPI, MAURITIUS] | 76.51 lakh @ ₹1,709.15 = ₹1,307.6 cr | day close +0.5%, next day -0.3%, 3 days -3.3%, now ₹1,650.40 (-3.4%, down)
-- 09/12 | **BLACKBUCK** (NSE bulk) | ACCEL INDIA IV (MAURITIUS) LIMITED [FII/FPI, MAURITIUS] | 27.00 lakh @ ₹505.00 = ₹136.3 cr | day close +3.0%, next day +3.3%, 3 days +4.5%, now ₹513.25 (+1.6%, up)
-- 09/12 | **BLACKBUCK** (NSE block) | ACCEL INDIA IV (MAURITIUS) LIMITED [FII/FPI, MAURITIUS] | 27.00 lakh @ ₹505.00 = ₹136.3 cr | day close +3.0%, next day +3.3%, 3 days +4.5%, now ₹513.25 (+1.6%, up)
-- 09/12 | **NCC** (NSE bulk) | QUANT MUTUAL FUND [DII, MF] | 37.85 lakh @ ₹124.03 = ₹46.9 cr | day close +0.1%, next day -1.0%, 3 days -4.0%, now ₹117.62 (-5.2%, down)
-
-## Same fund bought and sold (likely internal transfer) (0)
-
+- **VEEGALAND** (NSE bulk, 16 Dec): DII sold ₹4 cr at ₹141.68 (Swyom India Alpha Fund ₹4 cr). now ₹143.31, +1.2% since deal (up).
+- **HUBTOWN** (NSE bulk, 15 Dec): DII sold ₹28 cr at ₹240.01 (Tiger Strategies Fund -I ₹28 cr). next day +5.9%; now ₹254.08, +5.9% since deal (up).
+- **PREMIUM** (NSE bulk, 15 Dec): DII sold ₹0 cr at ₹44.00 (Catalyst New India Fund ₹0 cr). price not found.
+- **GMRAIRPORT** (NSE bulk, 14 Dec): FII/FPI sold ₹1,095 cr at ₹93.00 (Gqg Partners Emerging Markets Equity Fund ₹1,095 cr). next day +0.9%; now ₹93.60, +0.6% since deal (up).
+- **GUJVICTORY** (NSE bulk, 14 Dec): FII/FPI sold ₹17 cr at ₹152.27 (Zeal Global Opportunities Fund ₹10 cr, Nova Global Opportunities Fund Pcc - Touchstone ₹7 cr). next day -1.1%; now ₹148.22, -2.7% since deal (down).
+- **SHADOWFAX** (NSE block, 11 Dec): FII/FPI sold ₹65 cr at ₹300.40 (Qualcomm Ventures Llc ₹65 cr). next day +7.7%; 3 days +8.1%; now ₹324.65, +8.1% since deal (up).
+- **INTEGRIS** (NSE bulk, 11 Dec): FII/FPI sold ₹31 cr at ₹486.41 (Bnp Paribas Financial Markets ₹31 cr). next day +4.8%; 3 days +0.9%; now ₹490.70, +0.9% since deal (up).
+- **AHIMSA** (NSE bulk, 11 Dec): FII/FPI sold ₹0 cr at ₹28.35 (Craft Emerging Market Fund Pcc-Elite Capital Fund ₹0 cr). price not found.
+- **MPHASIS** (NSE block+bulk, 10 Dec): FII/FPI sold ₹5,545 cr at ₹2,450.10 (Bcp Topco Ix Pte ₹5,545 cr). next day -2.0%; 3 days +3.0%; now ₹2,462.00, +0.5% since deal (flat).
+- **BALUFORGE** (NSE bulk, 10 Dec): FII/FPI sold ₹51 cr at ₹508.50 (Morgan Stanley Asia Singapore Pte ₹51 cr). next day +1.0%; 3 days +2.0%; now ₹513.90, +1.1% since deal (up).
+- **MOS** (NSE bulk, 10 Dec): DII sold ₹2 cr at ₹7.90 (Sb Opportunities Fund I ₹2 cr). next day -2.5%; 3 days -0.6%; now ₹7.70, -2.5% since deal (down).
+- **PAYTM** (NSE block+bulk, 09 Dec): FII/FPI sold ₹1,308 cr at ₹1,709.15 (Saif Iii Mauritius ₹1,308 cr). next day -0.3%; 3 days -3.3%; now ₹1,650.40, -3.4% since deal (down).
+- **BLACKBUCK** (NSE block+bulk, 09 Dec): FII/FPI sold ₹136 cr at ₹505.00 (Accel India Iv (Mauritius) ₹136 cr). next day +3.3%; 3 days +4.5%; now ₹513.25, +1.6% since deal (up).
+- **NCC** (NSE bulk, 09 Dec): DII sold ₹47 cr at ₹124.03 (Quant Mutual Fund ₹47 cr). next day -1.0%; 3 days -4.0%; now ₹117.62, -5.2% since deal (down).
+- **SWARA** (NSE bulk, 09 Dec): FII/FPI sold ₹25 cr at ₹111.47 (Natixis International Funds Lux I ₹25 cr). next day -10.4%; 3 days -16.0%; now ₹91.38, -18.0% since deal (down).
+- **MOS** (NSE bulk, 09 Dec): DII sold ₹2 cr at ₹7.99 (Sb Opportunities Fund I ₹2 cr). next day -4.3%; 3 days -1.8%; now ₹7.70, -3.6% since deal (down).
+- **NARMADA** (NSE bulk, 09 Dec): DII sold ₹1 cr at ₹11.72 (Chanakya Opportunities Fund I ₹1 cr). next day -10.8%; 3 days -12.5%; now ₹9.93, -15.3% since deal (down).
 
 ## Sources
 
@@ -123,4 +54,4 @@ Prices: closing prices from the NSE and BSE bhavcopies; last close 2026-12-16. M
 - bse_bulk: BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=08/12/2026&TDate=16/12/2026: HTT
 - bse_block: BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)
 
-Information only, not investment advice.
+Full detail per deal: latest-institutional-deals.csv. Information only, not investment advice.
