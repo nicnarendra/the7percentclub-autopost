@@ -1,0 +1,105 @@
+{
+ "kind": "short",
+ "duration": 35.53,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.46,
+   "story": "hook: Rs 97,500 tax on a Rs 15 lakh salary; today we cut it",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 4.46,
+   "end": 14.94,
+   "story": "how: company puts up to 14% of basic into NPS, outside tax; Rs 1.05 lakh on a Rs 7.5 lakh basic",
+   "mood": "curious",
+   "music": "Fretless"
+  },
+  {
+   "start": 14.94,
+   "end": 19.71,
+   "story": "result: tax falls to about Rs 81,000, about Rs 16,000 saved a year",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 19.71,
+   "end": 25.19,
+   "story": "catch: money locked till 60, and only if the company offers it",
+   "mood": "reflective",
+   "music": "Long Road Ahead B"
+  },
+  {
+   "start": 25.19,
+   "end": 35.53,
+   "story": "tease tomorrow's Rs 20 lakh CTC lesson, follow",
+   "mood": "playful",
+   "music": "Local Forecast - Elevator"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.66,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 15.14,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 19.91,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.39,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.11,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.59,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.36,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 25.84,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.24,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 20.01,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  15.29,
+  20.06
+ ],
+ "speech": {
+  "voice_db": -26.8,
+  "music_db": -45.8
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.3
+ }
+}

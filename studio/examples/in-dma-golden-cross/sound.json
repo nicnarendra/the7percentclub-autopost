@@ -1,0 +1,88 @@
+{
+ "kind": "short",
+ "duration": 35.63,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.13,
+   "story": "hook: Nifty made a golden cross on 8 Dec; what does it mean?",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 5.13,
+   "end": 22.27,
+   "story": "explainer: 50 DMA is the average of 50 closes; the 50 line turns fast, the 200 slow; golden and death cross; Nifty's March death cross has now reversed",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 22.27,
+   "end": 25.95,
+   "story": "caution: these lines tell late, never a signal on their own",
+   "mood": "reflective",
+   "music": "Mesmerize"
+  },
+  {
+   "start": 25.95,
+   "end": 35.63,
+   "story": "tease tomorrow's tax lesson, follow",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.33,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 22.47,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 26.15,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.78,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 22.92,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.6,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.43,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 22.57,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.48,
+  22.62
+ ],
+ "speech": {
+  "voice_db": -27.4,
+  "music_db": -44.5
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.3
+ }
+}

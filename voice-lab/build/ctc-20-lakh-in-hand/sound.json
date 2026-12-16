@@ -1,0 +1,105 @@
+{
+ "kind": "short",
+ "duration": 34.83,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.93,
+   "story": "hook: Rs 20 lakh CTC does not mean Rs 1.67 lakh a month",
+   "mood": "tense",
+   "music": "Crypto"
+  },
+  {
+   "start": 4.93,
+   "end": 17.36,
+   "story": "the cuts: company PF and gratuity, your PF, income tax and professional tax come off",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 17.36,
+   "end": 20.86,
+   "story": "what is left: about Rs 1.29 lakh a month in hand",
+   "mood": "reflective",
+   "music": "Dreamer"
+  },
+  {
+   "start": 20.86,
+   "end": 25.63,
+   "story": "but Rs 20,000 a month lands in your PF; that is your money too",
+   "mood": "hopeful",
+   "music": "Easy Lemon"
+  },
+  {
+   "start": 25.63,
+   "end": 34.83,
+   "story": "tease tomorrow's volume lesson, follow",
+   "mood": "playful",
+   "music": "Carefree"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.13,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 17.56,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 21.06,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.83,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.58,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 18.01,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 21.51,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.28,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.23,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 21.16,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.28,
+  21.21
+ ],
+ "speech": {
+  "voice_db": -26.9,
+  "music_db": -45.6
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.2
+ }
+}
