@@ -1,0 +1,88 @@
+{
+ "kind": "short",
+ "duration": 49.27,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 14.61,
+   "story": "hook: a Rs 30,999 phone now costs Rs 37,999, Rs 7,000 more overnight; brands raised prices from 1 Dec",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 14.61,
+   "end": 22.59,
+   "story": "the reason is not the phone, it is AI data centres buying up memory chips",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 22.59,
+   "end": 44.03,
+   "story": "memory went from under 20% to over 45% of a budget phone's cost; India up 21%, the most",
+   "mood": "reflective",
+   "music": "Thinking Music"
+  },
+  {
+   "start": 44.03,
+   "end": 49.27,
+   "story": "question to viewers: what did your last phone cost? comment",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "cues": [
+  {
+   "t": 14.81,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 22.79,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 44.23,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 15.26,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 23.24,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 44.68,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 14.91,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 22.89,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  14.96,
+  22.94
+ ],
+ "speech": {
+  "voice_db": -27.2,
+  "music_db": -44.7
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}
