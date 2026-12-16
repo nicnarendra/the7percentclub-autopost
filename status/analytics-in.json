@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:14:49.350618+00:00",
+ "generated_at": "2026-12-16T11:33:55.972935+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -999,6 +999,12 @@
     "post_video_followers": 0
    },
    {
+    "dir": "2026-12-16-1900-ipl-cap-28-crore",
+    "title": "₹28 Crore Ki Boli, Pathirana Ko Sirf ₹18 Crore? Baaki ₹10 Crore Kahan Gaye? #IPL2027 #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
     "dir": "2026-12-16-1900-salary-double-saving-zero",
     "title": "Salary ₹40,000 Se ₹80,000, Savings Phir Bhi Zero? Asli Hisaab #2 #Shorts",
     "error": "(#100) Tried accessing nonexisting field (video_insights)"
@@ -1409,6 +1415,16 @@
    "instagram_id": "18041213483894738",
    "facebook_id": "1496553865915890",
    "playlist": "trading-psychology"
+  },
+  {
+   "dir": "2026-12-16-1900-ipl-cap-28-crore",
+   "format": "short",
+   "title": "₹28 Crore Ki Boli, Pathirana Ko Sirf ₹18 Crore? Baaki ₹10 Crore Kahan Gaye? #IPL2027 #Shorts",
+   "publish_at": "2026-12-16T19:00:00+05:30",
+   "youtube_id": "xr2HhTtVeWc",
+   "instagram_id": null,
+   "facebook_id": "2357836485059416",
+   "playlist": "investing-india"
   },
   {
    "dir": "2026-12-16-1900-salary-double-saving-zero",
