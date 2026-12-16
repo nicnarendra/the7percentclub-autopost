@@ -41,25 +41,5 @@
   },
   "approved": true,
   "hold": false,
-  "results": {
-    "youtube": {
-      "id": "xr2HhTtVeWc",
-      "url": "https://youtube.com/shorts/xr2HhTtVeWc",
-      "privacy": "private",
-      "scheduled_for": "2026-12-17T19:00:00+05:30",
-      "posted_at": "2026-12-16T17:03:42.637895+05:30",
-      "seo": {
-        "metadata": true,
-        "captions": true,
-        "playlist": "investing-india"
-      }
-    },
-    "facebook": {
-      "id": "2357836485059416",
-      "url": "https://www.facebook.com/reel/2357836485059416",
-      "scheduled_for": "2026-12-16T19:00:00+05:30",
-      "posted_at": "2026-12-16T17:03:51.661092+05:30"
-    }
-  },
   "approved_note": "Narendra watched the preview and said \"Good to go\" (16 Dec 2026, 17:08 IST) to scheduling it for 7 PM IST on 17 Dec."
 }
