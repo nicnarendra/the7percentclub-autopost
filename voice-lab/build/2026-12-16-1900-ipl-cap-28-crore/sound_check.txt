@@ -1,0 +1,4 @@
+sound check: short, 35 s, 4 sections, moods curious, energetic, playful, reflective, tracks Pamgaea, Investigations, Thinking Music, Sneaky Snitch
+FAIL: section at 0.0 s has mood 'energetic', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: 0 s 'hook and the auction: Rs 28 crore record bid in Go' is energetic, but 'Pamgaea' is uplifting/hopeful/warm
+FAIL: 27 s 'question to viewers: who gains most? comment' is playful, but 'Sneaky Snitch' is curious

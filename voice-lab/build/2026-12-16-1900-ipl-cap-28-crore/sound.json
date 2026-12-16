@@ -1,0 +1,82 @@
+{
+ "kind": "short",
+ "duration": 34.9,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 9.7,
+   "story": "hook and the auction: Rs 28 crore record bid in Goa today, but the player gets Rs 18 crore",
+   "mood": "energetic",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 9.7,
+   "end": 22.2,
+   "story": "the hidden rule: overseas fee capped at Rs 18 crore, extra Rs 10 crore to BCCI welfare",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 22.2,
+   "end": 27.2,
+   "story": "the maths: MI purse pays 28, player 18",
+   "mood": "reflective",
+   "music": "Thinking Music"
+  },
+  {
+   "start": 27.2,
+   "end": 34.9,
+   "story": "question to viewers: who gains most? comment",
+   "mood": "playful",
+   "music": "Sneaky Snitch"
+  }
+ ],
+ "cues": [
+  {
+   "t": 9.9,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 22.4,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 27.4,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 10.35,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 22.85,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 27.85,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 10.0,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  10.05
+ ],
+ "speech": {
+  "voice_db": -27.5,
+  "music_db": -45.4
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.3
+ }
+}
