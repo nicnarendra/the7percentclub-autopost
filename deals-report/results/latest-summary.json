@@ -1,0 +1,58 @@
+{
+ "run_at_ist": "2026-12-16 20:14",
+ "data_date": "2026-12-16",
+ "sessions": [
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16"
+ ],
+ "deals_by_date": [
+  [
+   "2026-12-09",
+   "NSE",
+   "267"
+  ],
+  [
+   "2026-12-10",
+   "NSE",
+   "232"
+  ],
+  [
+   "2026-12-11",
+   "NSE",
+   "144"
+  ],
+  [
+   "2026-12-14",
+   "NSE",
+   "192"
+  ],
+  [
+   "2026-12-15",
+   "NSE",
+   "178"
+  ],
+  [
+   "2026-12-16",
+   "NSE",
+   "205"
+  ]
+ ],
+ "deals_total": 1218,
+ "institutional": 103,
+ "institutional_transfers": 0,
+ "sources": {
+  "nse_bulk_history": "ok 1276 rows, dates ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16']",
+  "nse_bulk_today_file": "ok 193 rows, dates ['2026-12-16']",
+  "nse_block_history": "ok 110 rows, dates ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16']",
+  "nse_block_today_file": "ok 12 rows, dates ['2026-12-16']",
+  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=08/12/2026&TDate=16/12/2026: HTT",
+  "bse_block": "BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)"
+ },
+ "log_tail": [
+  "sessions: ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16']"
+ ]
+}
