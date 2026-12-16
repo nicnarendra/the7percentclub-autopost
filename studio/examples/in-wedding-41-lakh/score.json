@@ -1,8 +1,44 @@
-{"sections": [
-  {"line": 0, "story": "hook: a Rs 41 lakh wedding works out to about Rs 13,600 a guest", "mood": "festive", "music": "Monkeys Spinning Monkeys"},
-  {"line": 2, "story": "what it costs a family: 11.5 months of income, more than 12 for those under Rs 50 lakh", "mood": "tense", "music": "Investigations"},
-  {"line": 4, "story": "five years of saving 20%; 81% pay from savings, 9% take loans", "mood": "reflective", "music": "Thinking Music"},
-  {"line": 6, "story": "the trend: fewer guests, more on food and venue", "mood": "hopeful", "music": "Easy Lemon"},
-  {"line": 7, "story": "question to viewers: how much is right? comment", "mood": "playful", "music": "Sneaky Snitch"}],
- "turns": [2, 6],
- "transitions": [2, 4, 6, 7]}
+{
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: a Rs 41 lakh wedding works out to about Rs 13,600 a guest",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  },
+  {
+   "line": 2,
+   "story": "what it costs a family: 11.5 months of income, more than 12 for those under Rs 50 lakh",
+   "mood": "tense",
+   "music": "Covert Affair"
+  },
+  {
+   "line": 4,
+   "story": "five years of saving 20%; 81% pay from savings, 9% take loans",
+   "mood": "reflective",
+   "music": "Thinking Music"
+  },
+  {
+   "line": 6,
+   "story": "the trend: fewer guests, more on food and venue",
+   "mood": "hopeful",
+   "music": "Easy Lemon"
+  },
+  {
+   "line": 7,
+   "story": "question to viewers: how much is right? comment",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "turns": [
+  2,
+  6
+ ],
+ "transitions": [
+  2,
+  4,
+  6,
+  7
+ ]
+}

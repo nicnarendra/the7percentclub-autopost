@@ -1,7 +1,36 @@
-{"sections": [
-  {"line": 0, "story": "hook and the auction: Rs 28 crore record bid in Goa today, but the player gets Rs 18 crore", "mood": "energetic", "music": "Pamgaea"},
-  {"line": 2, "story": "the hidden rule: overseas fee capped at Rs 18 crore, extra Rs 10 crore to BCCI welfare", "mood": "curious", "music": "Investigations"},
-  {"line": 5, "story": "the maths: MI purse pays 28, player 18", "mood": "reflective", "music": "Thinking Music"},
-  {"line": 6, "story": "question to viewers: who gains most? comment", "mood": "playful", "music": "Sneaky Snitch"}],
- "turns": [2],
- "transitions": [2, 5, 6]}
+{
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook and the auction: Rs 28 crore record bid in Goa today, but the player gets Rs 18 crore",
+   "mood": "action",
+   "music": "Prelude and Action"
+  },
+  {
+   "line": 2,
+   "story": "the hidden rule: overseas fee capped at Rs 18 crore, extra Rs 10 crore to BCCI welfare",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "line": 5,
+   "story": "the maths: MI purse pays 28, player 18",
+   "mood": "reflective",
+   "music": "Thinking Music"
+  },
+  {
+   "line": 6,
+   "story": "question to viewers: who gains most? comment",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "turns": [
+  2
+ ],
+ "transitions": [
+  2,
+  5,
+  6
+ ]
+}
