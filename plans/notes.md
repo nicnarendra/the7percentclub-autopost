@@ -4,8 +4,10 @@ Still EARLY SIGNALS: most videos have under 400 views. YouTube analytics lag 2-3
 ## Owner directions in force (do not change)
 - 11 Dec growth strategy: publishing needs the owner's yes per video; prepare everything so it is one tap. Vary scene layouts
   (3+ new vs the last 5 videos); never reuse a script skeleton with new numbers. Monetisation checks: PLAYBOOK.md.
-- India from 14 Dec: every Short in a series (Asli Hisaab / Chart Seekho / Market Ki Kahani / Part 2), 28-40 s, hook spoken
-  within 1.5 s, ending teases tomorrow's 7 PM topic. Weekly mix 3 AH, 2 CS, 1 MKK, 1 Part 2. AM rows are backups only.
+- India from 16 Dec (owner: "Yes, switch to trends"): every Short is TREND-LED, see PLAYBOOK.md "Trend-led Shorts":
+  one trending finance story, never repeated; ₹ stake in the first 2 s; one non-obvious insight in real rupees; every
+  figure sourced; no buy/sell advice; NO "kal shaam 7 baje" teaser or follow line at the end. Still 28-40 s, hook within 1.5 s,
+  and still badged in a series. Weekly mix 3 AH, 2 CS, 1 MKK, 1 Part 2. AM rows are backups only.
   "Backlog (moved: investing cap)" rows stay in backlog until the owner says otherwise.
 - US (9 Dec): ONE Short a day at 7 PM ET, true money stories (named person or famous brand + shock $ + held-back ending + one
   lesson + comment question). Long-form STOPPED. Every third Short is a life moment with a $ number; "MONEY MISTAKES #N"

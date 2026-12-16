@@ -62,9 +62,20 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
     The second one uses `studio/lib/kit.mjs`, which handles timing, captions, transitions and rendering, so a new Short only needs its scene functions. Prefer it.
   - **YouTube title, description and IG/FB caption:** Hinglish in Roman script (e.g. "₹500 SIP se Crorepati? Sach jaano #Shorts"). Disclaimer: "📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi."
   - **Brand name, spoken:** always "द सेवन परसेंट क्लब" (The Seven Percent Club), never "7%" read as a symbol.
-  - **Ending line (from 14 Dec 2026):** a teaser for tomorrow, then the follow line, e.g.
-    "कल शाम सात बजे: पंद्रह लाख पे टैक्स कम करने का तरीका। फॉलो करो द सेवन परसेंट क्लब।"
-    Take tomorrow's topic from the next PM row of `plans/india.csv`. On a "Part 2" day, line 1 refers back to Part 1.
+  - **Trend-led Shorts (owner's decision, 16 Dec 2026: "Yes, switch to trends").** This replaces the evergreen plan rows
+    and the 14 Dec teaser ending. Every 7% Club Short now follows these rules:
+    - **Topic:** one finance story trending that week in India (RBI move, gold or silver move, rupee, inflation print,
+      big IPO, SEBI or bank rule change, a deadline). Never repeat a topic or its core idea; check the last 30 queue
+      items first (salary, CTC and tax-on-salary ideas are used up for now).
+    - **Hook:** the first 2 seconds say what it costs or saves the viewer in ₹
+      ("Bank ne EMI nahi badhayi? Toh samjho aapka loan 4 saal lamba ho gaya.").
+    - **Value:** one thing most people don't know, worked out in real rupees for a normal salary, loan or FD.
+      Don't give the answer away in the first 7 seconds: state the stake, then build to the reveal.
+    - **Facts:** every figure checked against RBI, SEBI, NSE, the bank or a named news report before it is voiced,
+      with the source in the description. No buy or sell advice.
+    - **Ending:** no "kal shaam 7 baje" teaser or follow promo (viewers swiped away there, 14-15 Dec retention).
+      End on the payoff line plus a one-line question to comment on. The follow ask lives only in the caption.
+    - **Picture:** every sentence its own scene, no single template for most of the video; music by mood (score.json).
   - **Series (from 14 Dec 2026):** every India Short belongs to the series in the plan's Pillar column:
     **Asli Hisaab #N** (your own ₹ question, accent green #2f9a5a), **Chart Seekho #N** (searchable chart how-to, navy #27406b),
     **Market Ki Kahani #N** (one real market story + "iska aapke liye matlab", red #e0452f). Part 2 uses its parent's colour.
@@ -90,7 +101,7 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
      `studio/tts.py` already fixes 401(k), IRA, HSA, ETF, S&P 500, SIP, F&O, SEBI, years and ₹.
    - **Endings:**
      - US Short: points to the same day's long video ("The full guide is on our channel").
-     - India: ends with following The 7% Club.
+     - India: ends on the payoff and a question (see Trend-led Shorts); no follow or teaser line.
    - **Never:** stock tips, "guaranteed returns", fake urgency, or copying another creator's script.
 3. **Voice:**
    - Shorts: `python studio/tts.py studio/work/<slug> --speed 1.05 --gap 0.3`
