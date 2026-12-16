@@ -192,8 +192,41 @@ def set_thumbnail(tok, vid, path):
 
 
 # ---------------- Facebook Reel ----------------
+def fb_existing(tok, page, caption):
+    """Find a reel with this exact caption that is already scheduled, or was posted in the last 3 days.
+    A run whose results never got saved (failed push, cancelled run) used to upload the same reel twice
+    (7% Club 13 and 14 Dec, Arrow Path 6 Dec); Facebook treats repeat uploads as low-quality, so reuse it instead."""
+    key = (caption or "").strip()[:200]
+    if not key:
+        return None
+    try:
+        sp = requests.get(f"{GRAPH}/{page}/scheduled_posts", timeout=30, params={
+            "fields": "message,attachments{target{id}}", "limit": 50, "access_token": tok}).json()
+        for x in sp.get("data", []):
+            if (x.get("message") or "").strip()[:200] == key:
+                for a in (x.get("attachments") or {}).get("data", []):
+                    vid = (a.get("target") or {}).get("id")
+                    if vid:
+                        return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}", "reused": "scheduled"}
+        since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)
+        rr = requests.get(f"{GRAPH}/{page}/video_reels", timeout=30, params={
+            "fields": "id,description,created_time", "limit": 25, "access_token": tok}).json()
+        for x in rr.get("data", []):
+            made = dt.datetime.strptime(x["created_time"], "%Y-%m-%dT%H:%M:%S%z")
+            if made >= since and (x.get("description") or "").strip()[:200] == key:
+                return {"id": x["id"], "url": f"https://www.facebook.com/reel/{x['id']}", "reused": "posted"}
+    except Exception as e:  # the check must never stop a post
+        log(f"   facebook: duplicate check skipped ({str(e)[:120]})")
+    return None
+
+
 def post_facebook(item, video):
     tok, page = env("META_PAGE_TOKEN"), env("FB_PAGE_ID")
+    found = fb_existing(tok, page, item["caption"])
+    if found:
+        log(f"   facebook: this reel is already on the Page ({found['reused']}), not uploading it again")
+        if item.get("_schedule_at"): found["scheduled_for"] = item["publish_at"]
+        return found
     r = requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60)
     if r.status_code != 200:
         raise RuntimeError(f"Facebook start failed: {r.status_code} {r.text}")

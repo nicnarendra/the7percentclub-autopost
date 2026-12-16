@@ -59,6 +59,18 @@ def meta(idx):
         elif not out["notes"]:
             out["notes"].append("Instagram reach/views/saves need the instagram_manage_insights permission on the Meta key.")
         out["instagram"].append(row)
+    # Facebook reel plays, so Facebook shows up next to YouTube and Instagram in the weekly review
+    out["facebook"] = []
+    for v in idx.values():
+        if not v["facebook_id"]: continue
+        j = requests.get(f"{GRAPH}/{v['facebook_id']}/video_insights", timeout=30, params={"access_token": tok}).json()
+        keep = {d["name"]: (d.get("values") or [{}])[0].get("value") for d in j.get("data", [])
+                if d.get("name") in ("fb_reels_total_plays", "post_video_avg_time_watched", "post_video_followers")}
+        out["facebook"].append({"dir": v["dir"], "title": v["title"], **(keep or {"error": str(j.get("error", {}).get("message", ""))[:160]})})
+    page = os.environ.get("FB_PAGE_ID")
+    if page:
+        r = requests.get(f"{GRAPH}/{page}", timeout=30, params={"access_token": tok, "fields": "followers_count,fan_count"})
+        if r.status_code == 200: out["facebook_page"] = {k: v for k, v in r.json().items() if k != "id"}
     if ig:
         r = requests.get(f"{GRAPH}/{ig}", timeout=30, params={"access_token": tok, "fields": "followers_count,media_count"})
         if r.status_code == 200: out["instagram_account"] = r.json()
