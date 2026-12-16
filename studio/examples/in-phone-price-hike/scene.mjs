@@ -70,12 +70,12 @@ function s1(ctx, t) { // 1 December se Samsung, Motorola, OnePlus aur POCO ne da
 function s2(ctx, t) { // Wajah aapka phone nahi. Wajah hai, AI.
   w(ctx, 'WAJAH?', 540, 330, S(2), t, { size: 110, c: NAVY, dur: 0.35 });
   bigPhone(ctx, 300, 820, 0.6, 31); const tn = at(2, 'nahi'); crossMark(ctx, 300, 820, clamp((t - tn) / 0.4), 4, 32);
-  const ta = at(2, 'ai'); scaleIn(ctx, pop(t, ta, 0.4), 760, 800, () => { // a simple AI robot head
+  const ta = at(2, 'ai'), tr = Math.min(tn + 0.25, ta - 0.3); scaleIn(ctx, pop(t, tr, 0.35), 760, 800, () => { // a simple AI robot head
     box(ctx, -150, -130, 300, 260, { fill: '#e6eefb', lw: 7, seed: 33, c: NAVY }); strokePath(ctx, [[0, -130], [0, -190]], { w: 6, c: NAVY, seed: 34 });
     ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(0, -200, 16, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = TEAL; for (const sx of [-1, 1]) { ctx.beginPath(); ctx.arc(sx * 60, -30, 28 + 4 * Math.sin(t * 5), 0, Math.PI * 2); ctx.fill(); }
     box(ctx, -80, 50, 160, 34, { fill: '#ffffff', lw: 4, seed: 35, c: NAVY }); });
-  stamp(ctx, 'AI', 760, 1180, ta + 0.2, t, { size: 200, c: RED, rot: 0 });
+  stamp(ctx, 'AI', 760, 1180, ta - 0.05, t, { size: 200, c: RED, rot: 0 });
   man(ctx, t, 300, 1360, 'dizzy', [[-60, -80], [60, -80]], 36, 0.6);
 }
 function s3(ctx, t) { // Bade AI data centre, duniya bhar ki memory chips khareed rahe hain. Isliye RAM aur storage mehnge ho gaye.

@@ -1,0 +1,567 @@
+[
+ {
+  "text": "₹30,999",
+  "start": 0.35,
+  "end": 1.202
+ },
+ {
+  "text": "ka",
+  "start": 1.276,
+  "end": 1.595
+ },
+ {
+  "text": "phone,",
+  "start": 1.623,
+  "end": 2.368
+ },
+ {
+  "text": "ab",
+  "start": 2.433,
+  "end": 2.753
+ },
+ {
+  "text": "₹37,999.",
+  "start": 2.78,
+  "end": 3.739
+ },
+ {
+  "text": "Ek",
+  "start": 3.822,
+  "end": 4.142
+ },
+ {
+  "text": "hi",
+  "start": 4.169,
+  "end": 4.489
+ },
+ {
+  "text": "din",
+  "start": 4.517,
+  "end": 4.942
+ },
+ {
+  "text": "mein,",
+  "start": 4.98,
+  "end": 5.618
+ },
+ {
+  "text": "₹7,000",
+  "start": 5.674,
+  "end": 6.419
+ },
+ {
+  "text": "mehnga.",
+  "start": 6.484,
+  "end": 7.336
+ },
+ {
+  "text": "1",
+  "start": 7.46,
+  "end": 7.589
+ },
+ {
+  "text": "December",
+  "start": 7.601,
+  "end": 8.183
+ },
+ {
+  "text": "se",
+  "start": 8.233,
+  "end": 8.427
+ },
+ {
+  "text": "Samsung,",
+  "start": 8.444,
+  "end": 9.026
+ },
+ {
+  "text": "Motorola,",
+  "start": 9.077,
+  "end": 9.723
+ },
+ {
+  "text": "OnePlus",
+  "start": 9.779,
+  "end": 10.297
+ },
+ {
+  "text": "aur",
+  "start": 10.342,
+  "end": 10.6
+ },
+ {
+  "text": "POCO",
+  "start": 10.623,
+  "end": 10.946
+ },
+ {
+  "text": "ne",
+  "start": 10.974,
+  "end": 11.168
+ },
+ {
+  "text": "daam",
+  "start": 11.185,
+  "end": 11.508
+ },
+ {
+  "text": "badhaaye.",
+  "start": 11.536,
+  "end": 12.183
+ },
+ {
+  "text": "Galaxy",
+  "start": 12.239,
+  "end": 12.692
+ },
+ {
+  "text": "S25",
+  "start": 12.731,
+  "end": 12.99
+ },
+ {
+  "text": "Ultra,",
+  "start": 13.012,
+  "end": 13.465
+ },
+ {
+  "text": "poore",
+  "start": 13.504,
+  "end": 13.892
+ },
+ {
+  "text": "₹10,000",
+  "start": 13.926,
+  "end": 14.443
+ },
+ {
+  "text": "upar.",
+  "start": 14.488,
+  "end": 14.876
+ },
+ {
+  "text": "Wajah",
+  "start": 14.96,
+  "end": 15.216
+ },
+ {
+  "text": "aapka",
+  "start": 15.238,
+  "end": 15.495
+ },
+ {
+  "text": "phone",
+  "start": 15.517,
+  "end": 15.773
+ },
+ {
+  "text": "nahi.",
+  "start": 15.795,
+  "end": 16.052
+ },
+ {
+  "text": "Wajah",
+  "start": 16.074,
+  "end": 16.33
+ },
+ {
+  "text": "hai,",
+  "start": 16.352,
+  "end": 16.566
+ },
+ {
+  "text": "AI.",
+  "start": 16.584,
+  "end": 16.755
+ },
+ {
+  "text": "Bade",
+  "start": 16.82,
+  "end": 17.081
+ },
+ {
+  "text": "AI",
+  "start": 17.104,
+  "end": 17.26
+ },
+ {
+  "text": "data",
+  "start": 17.274,
+  "end": 17.535
+ },
+ {
+  "text": "centre,",
+  "start": 17.557,
+  "end": 17.975
+ },
+ {
+  "text": "duniya",
+  "start": 18.011,
+  "end": 18.377
+ },
+ {
+  "text": "bhar",
+  "start": 18.408,
+  "end": 18.669
+ },
+ {
+  "text": "ki",
+  "start": 18.692,
+  "end": 18.849
+ },
+ {
+  "text": "memory",
+  "start": 18.862,
+  "end": 19.228
+ },
+ {
+  "text": "chips",
+  "start": 19.259,
+  "end": 19.572
+ },
+ {
+  "text": "khareed",
+  "start": 19.6,
+  "end": 20.017
+ },
+ {
+  "text": "rahe",
+  "start": 20.054,
+  "end": 20.315
+ },
+ {
+  "text": "hain.",
+  "start": 20.337,
+  "end": 20.65
+ },
+ {
+  "text": "Isliye",
+  "start": 20.678,
+  "end": 21.043
+ },
+ {
+  "text": "RAM",
+  "start": 21.075,
+  "end": 21.283
+ },
+ {
+  "text": "aur",
+  "start": 21.302,
+  "end": 21.51
+ },
+ {
+  "text": "storage",
+  "start": 21.529,
+  "end": 21.946
+ },
+ {
+  "text": "mehnge",
+  "start": 21.982,
+  "end": 22.348
+ },
+ {
+  "text": "ho",
+  "start": 22.379,
+  "end": 22.536
+ },
+ {
+  "text": "gaye.",
+  "start": 22.55,
+  "end": 22.863
+ },
+ {
+  "text": "₹15,000",
+  "start": 22.94,
+  "end": 23.508
+ },
+ {
+  "text": "se",
+  "start": 23.557,
+  "end": 23.77
+ },
+ {
+  "text": "saste",
+  "start": 23.789,
+  "end": 24.215
+ },
+ {
+  "text": "phone",
+  "start": 24.252,
+  "end": 24.678
+ },
+ {
+  "text": "ki",
+  "start": 24.715,
+  "end": 24.928
+ },
+ {
+  "text": "laagat",
+  "start": 24.946,
+  "end": 25.443
+ },
+ {
+  "text": "mein,",
+  "start": 25.486,
+  "end": 25.912
+ },
+ {
+  "text": "memory",
+  "start": 25.949,
+  "end": 26.446
+ },
+ {
+  "text": "ka",
+  "start": 26.489,
+  "end": 26.702
+ },
+ {
+  "text": "hissa,",
+  "start": 26.721,
+  "end": 27.218
+ },
+ {
+  "text": "20%",
+  "start": 27.261,
+  "end": 27.545
+ },
+ {
+  "text": "se",
+  "start": 27.569,
+  "end": 27.782
+ },
+ {
+  "text": "badhkar,",
+  "start": 27.801,
+  "end": 28.44
+ },
+ {
+  "text": "45%",
+  "start": 28.495,
+  "end": 28.779
+ },
+ {
+  "text": "se",
+  "start": 28.804,
+  "end": 29.017
+ },
+ {
+  "text": "zyaada",
+  "start": 29.035,
+  "end": 29.532
+ },
+ {
+  "text": "ho",
+  "start": 29.576,
+  "end": 29.789
+ },
+ {
+  "text": "gaya.",
+  "start": 29.807,
+  "end": 30.233
+ },
+ {
+  "text": "Is",
+  "start": 30.32,
+  "end": 30.51
+ },
+ {
+  "text": "saal",
+  "start": 30.527,
+  "end": 30.844
+ },
+ {
+  "text": "India",
+  "start": 30.871,
+  "end": 31.252
+ },
+ {
+  "text": "mein",
+  "start": 31.285,
+  "end": 31.602
+ },
+ {
+  "text": "phone,",
+  "start": 31.629,
+  "end": 32.073
+ },
+ {
+  "text": "average",
+  "start": 32.111,
+  "end": 32.619
+ },
+ {
+  "text": "21%",
+  "start": 32.663,
+  "end": 32.916
+ },
+ {
+  "text": "mehnge",
+  "start": 32.938,
+  "end": 33.382
+ },
+ {
+  "text": "hue.",
+  "start": 33.42,
+  "end": 33.737
+ },
+ {
+  "text": "Counterpoint",
+  "start": 33.765,
+  "end": 34.589
+ },
+ {
+  "text": "ke",
+  "start": 34.661,
+  "end": 34.851
+ },
+ {
+  "text": "saare",
+  "start": 34.867,
+  "end": 35.248
+ },
+ {
+  "text": "markets",
+  "start": 35.281,
+  "end": 35.788
+ },
+ {
+  "text": "mein,",
+  "start": 35.832,
+  "end": 36.212
+ },
+ {
+  "text": "sabse",
+  "start": 36.245,
+  "end": 36.626
+ },
+ {
+  "text": "zyaada.",
+  "start": 36.659,
+  "end": 37.166
+ },
+ {
+  "text": "Aur",
+  "start": 37.26,
+  "end": 37.585
+ },
+ {
+  "text": "IDC",
+  "start": 37.613,
+  "end": 37.939
+ },
+ {
+  "text": "ke",
+  "start": 37.967,
+  "end": 38.211
+ },
+ {
+  "text": "hisaab",
+  "start": 38.232,
+  "end": 38.801
+ },
+ {
+  "text": "se,",
+  "start": 38.851,
+  "end": 39.176
+ },
+ {
+  "text": "2027",
+  "start": 39.204,
+  "end": 39.611
+ },
+ {
+  "text": "mein",
+  "start": 39.646,
+  "end": 40.053
+ },
+ {
+  "text": "duniya",
+  "start": 40.088,
+  "end": 40.657
+ },
+ {
+  "text": "bhar",
+  "start": 40.707,
+  "end": 41.113
+ },
+ {
+  "text": "mein",
+  "start": 41.149,
+  "end": 41.555
+ },
+ {
+  "text": "phone,",
+  "start": 41.59,
+  "end": 42.16
+ },
+ {
+  "text": "aur",
+  "start": 42.209,
+  "end": 42.534
+ },
+ {
+  "text": "16.5%",
+  "start": 42.563,
+  "end": 43.05
+ },
+ {
+  "text": "mehnge",
+  "start": 43.093,
+  "end": 43.662
+ },
+ {
+  "text": "honge.",
+  "start": 43.711,
+  "end": 44.281
+ },
+ {
+  "text": "Aapne",
+  "start": 44.38,
+  "end": 44.66
+ },
+ {
+  "text": "apna",
+  "start": 44.684,
+  "end": 44.917
+ },
+ {
+  "text": "pichhla",
+  "start": 44.937,
+  "end": 45.31
+ },
+ {
+  "text": "phone",
+  "start": 45.343,
+  "end": 45.622
+ },
+ {
+  "text": "kitne",
+  "start": 45.647,
+  "end": 45.926
+ },
+ {
+  "text": "mein",
+  "start": 45.951,
+  "end": 46.184
+ },
+ {
+  "text": "liya",
+  "start": 46.204,
+  "end": 46.437
+ },
+ {
+  "text": "tha?",
+  "start": 46.457,
+  "end": 46.69
+ },
+ {
+  "text": "Comment",
+  "start": 46.711,
+  "end": 47.084
+ },
+ {
+  "text": "karo.",
+  "start": 47.116,
+  "end": 47.396
+ }
+]
