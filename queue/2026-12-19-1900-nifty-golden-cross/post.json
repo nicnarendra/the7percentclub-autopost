@@ -40,6 +40,8 @@
     "sound_check": "OK, 4 mood sections, -14.3 LUFS",
     "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
   },
-  "approved": true,
-  "approved_note": "Narendra, 16 Dec 2026 10:09 UTC, in the Claude app: \"Do it whatever is pending\" (answering \"Should I schedule all three for 7 PM IST on YouTube, Facebook and Instagram?\" about the 19, 20 and 21 Dec Shorts)"
+  "approved": false,
+  "approved_note": "Narendra, 16 Dec 2026 10:09 UTC, in the Claude app: \"Do it whatever is pending\" (answering \"Should I schedule all three for 7 PM IST on YouTube, Facebook and Instagram?\" about the 19, 20 and 21 Dec Shorts)",
+  "hold": true,
+  "hold_note": "16 Dec 10:42 UTC: Narendra switched The 7% Club to trend-led Shorts (\"Yes, switch to trends\"); this evergreen Short is replaced by a trend Short and must not post."
 }
