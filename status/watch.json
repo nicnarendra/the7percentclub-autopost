@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-16T16:46:48.740247+05:30",
- "checked_at_ist": "16 Dec 16:46 IST",
+ "checked_at": "2026-12-16T17:05:50.433768+05:30",
+ "checked_at_ist": "16 Dec 17:05 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -65,6 +65,19 @@
    "state": "live",
    "platforms": {
     "youtube": "live"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-16-1900-ipl-cap-28-crore",
+   "slot_ist": "16 Dec 19:00 IST",
+   "slot": "2026-12-16T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
    }
   },
   {
