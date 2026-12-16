@@ -1,0 +1,50 @@
+name: Institutional bulk and block deals daily (timer; runs the report kept on branch claude/project-thread-15rmy3)
+on:
+  schedule:
+    # NSE posts the day's bulk/block deals and closing prices in the evening. GitHub often starts
+    # timed runs late or skips them, so the slot is retried every 10 minutes from 6:40 PM to
+    # 8:00 PM IST (13:10-14:30 UTC), Mon-Fri. Once today's report is saved, later runs stop at once.
+    - cron: "10,20,30,40,50 13 * * 1-5"
+    - cron: "0,10,20,30 14 * * 1-5"
+  workflow_dispatch:
+concurrency: {group: deals-report, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-15rmy3}
+      - name: Skip if today's report is already saved
+        id: gate
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          try:
+              done = json.load(open("deals-report/results/latest-summary.json")).get("complete_for_today", False)
+          except Exception:
+              done = False
+          import datetime as dt
+          today = (dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d")
+          try:
+              done = done and json.load(open("deals-report/results/latest-summary.json"))["data_date"] == today
+          except Exception:
+              done = False
+          print("done=" + ("1" if done and "${{ github.event_name }}" == "schedule" else "0"))
+          PY
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.done != '1'
+        with: {python-version: "3.12"}
+      - run: pip install -q pandas requests lxml
+        if: steps.gate.outputs.done != '1'
+      - run: python deals-report/deals.py --out deals-report/results
+        if: steps.gate.outputs.done != '1'
+      - name: Save results on the report branch
+        if: steps.gate.outputs.done != '1'
+        run: |
+          git config user.name "deals-report-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals-report/results
+          git commit -m "Deals report $(date -u +%F)" || exit 0
+          git pull --rebase -q origin claude/project-thread-15rmy3 && git push -q origin HEAD:claude/project-thread-15rmy3
