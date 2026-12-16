@@ -2,7 +2,7 @@ name: Institutional bulk and block deals report (NSE + BSE)
 on:
   push:
     branches: [claude/project-thread-15rmy3]
-    paths: ["deals-report/deals.py", "deals-report/run.txt", ".github/workflows/deals-report.yml"]
+    paths: ["deals-report/deals.py", "deals-report/probe.py", "deals-report/run.txt", ".github/workflows/deals-report.yml"]
   workflow_dispatch:
 concurrency: {group: deals-report, cancel-in-progress: false}
 permissions: {contents: write}
@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q pandas requests lxml html5lib
+      - run: mkdir -p deals-report/results/debug && python deals-report/probe.py
+        continue-on-error: true
       - run: python deals-report/deals.py --out deals-report/results
       - name: Save results on this branch
         if: always()
