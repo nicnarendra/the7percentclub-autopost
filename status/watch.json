@@ -1,24 +1,9 @@
 {
- "checked_at": "2026-12-16T05:19:40.452950+05:30",
- "checked_at_ist": "16 Dec 05:19 IST",
+ "checked_at": "2026-12-16T08:35:04.182638+05:30",
+ "checked_at_ist": "16 Dec 08:35 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-14-1900-tax-15-lakh-new-regime",
-   "slot_ist": "14 Dec 19:00 IST",
-   "slot": "2026-12-14T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=SLgtFDjZqPM",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=SLgtFDjZqPM&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-14-1900-short-secretary-180",
@@ -63,21 +48,23 @@
    "item": "2026-12-15-1900-short-debt-collector",
    "slot_ist": "16 Dec 05:30 IST",
    "slot": "2026-12-15T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=N22-yT9R9rc",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=N22-yT9R9rc&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-15-2130-short-lufthansa-biggest",
    "slot_ist": "16 Dec 05:30 IST",
    "slot": "2026-12-15T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    }
   },
   {
