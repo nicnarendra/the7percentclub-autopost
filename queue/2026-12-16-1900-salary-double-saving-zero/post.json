@@ -60,7 +60,8 @@
       "url": "https://www.facebook.com/reel/1444130287702286",
       "scheduled_for": "2026-12-16T19:00:00+05:30",
       "posted_at": "2026-12-15T19:03:55.956523+05:30",
-      "unscheduled": "2026-12-16T16:44:47.207433+05:30"
+      "unscheduled": "2026-12-16T16:44:47.207433+05:30",
+      "live_error": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '1444130287702286' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph A"
     }
   },
   "hold": true,
