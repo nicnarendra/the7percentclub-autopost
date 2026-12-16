@@ -1,0 +1,8 @@
+{"sections": [
+  {"line": 0, "story": "hook: Rs 97,500 tax on a Rs 15 lakh salary; today we cut it", "mood": "curious", "music": "Investigations"},
+  {"line": 1, "story": "how: company puts up to 14% of basic into NPS, outside tax; Rs 1.05 lakh on a Rs 7.5 lakh basic", "mood": "curious", "music": "Fretless"},
+  {"line": 3, "story": "result: tax falls to about Rs 81,000, about Rs 16,000 saved a year", "mood": "uplifting", "music": "Inspired"},
+  {"line": 4, "story": "catch: money locked till 60, and only if the company offers it", "mood": "reflective", "music": "Long Road Ahead B"},
+  {"line": 5, "story": "tease tomorrow's Rs 20 lakh CTC lesson, follow", "mood": "playful", "music": "Local Forecast - Elevator"}],
+ "turns": [3, 4],
+ "transitions": [1, 3, 4, 5]}

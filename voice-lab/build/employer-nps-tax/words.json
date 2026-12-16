@@ -1,0 +1,437 @@
+[
+ {
+  "text": "₹15",
+  "start": 0.34,
+  "end": 0.602
+ },
+ {
+  "text": "lakh",
+  "start": 0.625,
+  "end": 0.953
+ },
+ {
+  "text": "ki",
+  "start": 0.982,
+  "end": 1.178
+ },
+ {
+  "text": "salary",
+  "start": 1.195,
+  "end": 1.655
+ },
+ {
+  "text": "par,",
+  "start": 1.695,
+  "end": 2.022
+ },
+ {
+  "text": "₹97",
+  "start": 2.051,
+  "end": 2.313
+ },
+ {
+  "text": "hazaar",
+  "start": 2.336,
+  "end": 2.795
+ },
+ {
+  "text": "tax.",
+  "start": 2.835,
+  "end": 3.163
+ },
+ {
+  "text": "Aaj",
+  "start": 3.192,
+  "end": 3.454
+ },
+ {
+  "text": "ise",
+  "start": 3.477,
+  "end": 3.739
+ },
+ {
+  "text": "ghatate",
+  "start": 3.762,
+  "end": 4.287
+ },
+ {
+  "text": "hain.",
+  "start": 4.332,
+  "end": 4.726
+ },
+ {
+  "text": "Company,",
+  "start": 4.81,
+  "end": 5.441
+ },
+ {
+  "text": "aapki",
+  "start": 5.496,
+  "end": 5.917
+ },
+ {
+  "text": "basic",
+  "start": 5.953,
+  "end": 6.374
+ },
+ {
+  "text": "ka",
+  "start": 6.411,
+  "end": 6.621
+ },
+ {
+  "text": "14%",
+  "start": 6.639,
+  "end": 6.92
+ },
+ {
+  "text": "tak,",
+  "start": 6.944,
+  "end": 7.295
+ },
+ {
+  "text": "NPS",
+  "start": 7.325,
+  "end": 7.606
+ },
+ {
+  "text": "mein",
+  "start": 7.63,
+  "end": 7.981
+ },
+ {
+  "text": "daal",
+  "start": 8.011,
+  "end": 8.362
+ },
+ {
+  "text": "sakti",
+  "start": 8.392,
+  "end": 8.813
+ },
+ {
+  "text": "hai.",
+  "start": 8.85,
+  "end": 9.2
+ },
+ {
+  "text": "Wo",
+  "start": 9.231,
+  "end": 9.441
+ },
+ {
+  "text": "hissa,",
+  "start": 9.459,
+  "end": 9.95
+ },
+ {
+  "text": "tax",
+  "start": 9.993,
+  "end": 10.273
+ },
+ {
+  "text": "se",
+  "start": 10.298,
+  "end": 10.508
+ },
+ {
+  "text": "bahar.",
+  "start": 10.526,
+  "end": 11.017
+ },
+ {
+  "text": "Basic",
+  "start": 11.11,
+  "end": 11.557
+ },
+ {
+  "text": "₹7.5",
+  "start": 11.596,
+  "end": 11.968
+ },
+ {
+  "text": "lakh",
+  "start": 12.001,
+  "end": 12.373
+ },
+ {
+  "text": "maano,",
+  "start": 12.406,
+  "end": 12.927
+ },
+ {
+  "text": "toh",
+  "start": 12.973,
+  "end": 13.271
+ },
+ {
+  "text": "₹1",
+  "start": 13.296,
+  "end": 13.52
+ },
+ {
+  "text": "lakh",
+  "start": 13.539,
+  "end": 13.912
+ },
+ {
+  "text": "5",
+  "start": 13.944,
+  "end": 14.093
+ },
+ {
+  "text": "hazaar",
+  "start": 14.106,
+  "end": 14.628
+ },
+ {
+  "text": "bahar.",
+  "start": 14.673,
+  "end": 15.195
+ },
+ {
+  "text": "Tax",
+  "start": 15.29,
+  "end": 15.557
+ },
+ {
+  "text": "ghatkar,",
+  "start": 15.58,
+  "end": 16.182
+ },
+ {
+  "text": "kareeb",
+  "start": 16.234,
+  "end": 16.702
+ },
+ {
+  "text": "₹81",
+  "start": 16.742,
+  "end": 17.01
+ },
+ {
+  "text": "hazaar.",
+  "start": 17.033,
+  "end": 17.567
+ },
+ {
+  "text": "Saal",
+  "start": 17.614,
+  "end": 17.948
+ },
+ {
+  "text": "ke",
+  "start": 17.977,
+  "end": 18.177
+ },
+ {
+  "text": "kareeb",
+  "start": 18.195,
+  "end": 18.662
+ },
+ {
+  "text": "₹16",
+  "start": 18.703,
+  "end": 18.97
+ },
+ {
+  "text": "hazaar",
+  "start": 18.993,
+  "end": 19.461
+ },
+ {
+  "text": "bache.",
+  "start": 19.502,
+  "end": 19.969
+ },
+ {
+  "text": "Par",
+  "start": 20.06,
+  "end": 20.316
+ },
+ {
+  "text": "ye",
+  "start": 20.338,
+  "end": 20.531
+ },
+ {
+  "text": "paisa,",
+  "start": 20.547,
+  "end": 20.996
+ },
+ {
+  "text": "60",
+  "start": 21.035,
+  "end": 21.227
+ },
+ {
+  "text": "ki",
+  "start": 21.243,
+  "end": 21.436
+ },
+ {
+  "text": "umar",
+  "start": 21.452,
+  "end": 21.773
+ },
+ {
+  "text": "tak",
+  "start": 21.8,
+  "end": 22.057
+ },
+ {
+  "text": "lock",
+  "start": 22.079,
+  "end": 22.399
+ },
+ {
+  "text": "rehta",
+  "start": 22.427,
+  "end": 22.811
+ },
+ {
+  "text": "hai.",
+  "start": 22.845,
+  "end": 23.165
+ },
+ {
+  "text": "Aur",
+  "start": 23.193,
+  "end": 23.449
+ },
+ {
+  "text": "company",
+  "start": 23.471,
+  "end": 23.984
+ },
+ {
+  "text": "ye",
+  "start": 24.028,
+  "end": 24.22
+ },
+ {
+  "text": "option",
+  "start": 24.237,
+  "end": 24.685
+ },
+ {
+  "text": "de,",
+  "start": 24.724,
+  "end": 24.98
+ },
+ {
+  "text": "tabhi.",
+  "start": 25.003,
+  "end": 25.451
+ },
+ {
+  "text": "Kal:",
+  "start": 25.54,
+  "end": 25.862
+ },
+ {
+  "text": "₹20",
+  "start": 25.89,
+  "end": 26.148
+ },
+ {
+  "text": "lakh",
+  "start": 26.171,
+  "end": 26.493
+ },
+ {
+  "text": "CTC,",
+  "start": 26.521,
+  "end": 26.844
+ },
+ {
+  "text": "haath",
+  "start": 26.872,
+  "end": 27.259
+ },
+ {
+  "text": "mein",
+  "start": 27.292,
+  "end": 27.615
+ },
+ {
+  "text": "kitna?",
+  "start": 27.643,
+  "end": 28.094
+ },
+ {
+  "text": "Roz",
+  "start": 28.133,
+  "end": 28.391
+ },
+ {
+  "text": "shaam",
+  "start": 28.414,
+  "end": 28.8
+ },
+ {
+  "text": "7",
+  "start": 28.834,
+  "end": 28.963
+ },
+ {
+  "text": "baje,",
+  "start": 28.974,
+  "end": 29.361
+ },
+ {
+  "text": "paise",
+  "start": 29.395,
+  "end": 29.782
+ },
+ {
+  "text": "ka",
+  "start": 29.815,
+  "end": 30.009
+ },
+ {
+  "text": "ek",
+  "start": 30.026,
+  "end": 30.219
+ },
+ {
+  "text": "asli",
+  "start": 30.236,
+  "end": 30.558
+ },
+ {
+  "text": "hisaab.",
+  "start": 30.586,
+  "end": 31.102
+ },
+ {
+  "text": "Follow",
+  "start": 31.147,
+  "end": 31.598
+ },
+ {
+  "text": "karo",
+  "start": 31.638,
+  "end": 31.96
+ },
+ {
+  "text": "The",
+  "start": 31.988,
+  "end": 32.246
+ },
+ {
+  "text": "Seven",
+  "start": 32.268,
+  "end": 32.655
+ },
+ {
+  "text": "Percent",
+  "start": 32.689,
+  "end": 33.205
+ },
+ {
+  "text": "Club.",
+  "start": 33.249,
+  "end": 33.636
+ }
+]

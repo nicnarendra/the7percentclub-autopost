@@ -1,0 +1,28 @@
+name: Scored mix for 7% Club Shorts (lab only, not posted)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/build/*.mix"]
+permissions:
+  contents: write
+jobs:
+  mix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
+      - name: Mix every requested Short
+        run: |
+          for g in voice-lab/build/*.mix; do read ex slug < "$g"; echo "== $ex $slug"; python voice-lab/build/mix_scored.py "$ex" "$slug" || echo "FAILED $slug"; done
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/build studio/examples/*/sound.json; git diff --cached --quiet && exit 0
+          git commit -m "Scored mixes for 7% Club Shorts (lab only)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done

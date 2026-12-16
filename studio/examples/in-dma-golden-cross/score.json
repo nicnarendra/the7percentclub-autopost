@@ -1,0 +1,7 @@
+{"sections": [
+  {"line": 0, "story": "hook: Nifty made a golden cross on 8 Dec; what does it mean?", "mood": "suspense", "music": "Covert Affair"},
+  {"line": 1, "story": "explainer: 50 DMA is the average of 50 closes; the 50 line turns fast, the 200 slow; golden and death cross; Nifty's March death cross has now reversed", "mood": "curious", "music": "Sneaky Snitch"},
+  {"line": 5, "story": "caution: these lines tell late, never a signal on their own", "mood": "reflective", "music": "Mesmerize"},
+  {"line": 6, "story": "tease tomorrow's tax lesson, follow", "mood": "playful", "music": "Funky Chunk"}],
+ "turns": [1, 5],
+ "transitions": [1, 5, 6]}

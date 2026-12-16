@@ -1,0 +1,8 @@
+{"sections": [
+  {"line": 0, "story": "hook: Rs 20 lakh CTC does not mean Rs 1.67 lakh a month", "mood": "tense", "music": "Crypto"},
+  {"line": 1, "story": "the cuts: company PF and gratuity, your PF, income tax and professional tax come off", "mood": "curious", "music": "Hyperfun"},
+  {"line": 4, "story": "what is left: about Rs 1.29 lakh a month in hand", "mood": "reflective", "music": "Dreamer"},
+  {"line": 5, "story": "but Rs 20,000 a month lands in your PF; that is your money too", "mood": "hopeful", "music": "Easy Lemon"},
+  {"line": 6, "story": "tease tomorrow's volume lesson, follow", "mood": "playful", "music": "Carefree"}],
+ "turns": [1, 5],
+ "transitions": [1, 4, 5, 6]}
