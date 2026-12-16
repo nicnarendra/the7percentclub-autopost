@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-16T17:14:37.884514+05:30",
- "checked_at_ist": "16 Dec 17:14 IST",
+ "checked_at": "2026-12-16T19:02:50.943905+05:30",
+ "checked_at_ist": "16 Dec 19:02 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-14-1900-short-secretary-180",
-   "slot_ist": "15 Dec 05:30 IST",
-   "slot": "2026-12-14T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=ZHSF6b_0MdU",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ZHSF6b_0MdU&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-14-2030-lufthansa-heist-v2",
-   "slot_ist": "15 Dec 05:30 IST",
-   "slot": "2026-12-14T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-15-1900-support-resistance-kaise",
@@ -72,13 +48,15 @@
    "item": "2026-12-16-1900-ipl-cap-28-crore",
    "slot_ist": "16 Dec 19:00 IST",
    "slot": "2026-12-16T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "partly_live",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=xr2HhTtVeWc",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=xr2HhTtVeWc&format=json"
   },
   {
    "channel": "The Boring Rich Club",
