@@ -24,7 +24,7 @@
     "synthetic": false
   },
   "question": "How much is in your gift card drawer right now?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-16.md",
   "checks": "originality ok; layouts new; synthetic false; sources: Bankrate 2024; 12 CFR 1005.20; NCSL 2026; Morgan Lewis 2026"
 }

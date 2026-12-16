@@ -25,7 +25,7 @@
     "synthetic": false
   },
   "question": "Would you stay in your first house if you had billions?",
-  "approved": false,
+  "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-16.md",
   "checks": "originality ok; layouts new; synthetic false; sources: Al Jazeera; Fortune/Forbes; Yahoo Finance; Bloomberg; Slickcharts"
 }
