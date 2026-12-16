@@ -41,5 +41,7 @@
     "ig_follow_reason": "spoken follow line, on-screen 'Roz shaam 7 baje, paise ka asli hisaab', caption opens with hook + follow line"
   },
   "approved": true,
-  "approved_note": "Narendra, 16 Dec 2026 10:09 UTC, in the Claude app: \"Do it whatever is pending\" (answering \"Should I schedule all three for 7 PM IST on YouTube, Facebook and Instagram?\" about the 19, 20 and 21 Dec Shorts)"
+  "approved_note": "Narendra, 16 Dec 2026 10:09 UTC, in the Claude app: \"Do it whatever is pending\" (answering \"Should I schedule all three for 7 PM IST on YouTube, Facebook and Instagram?\" about the 19, 20 and 21 Dec Shorts)",
+  "hold": true,
+  "hold_note": "16 Dec 10:29 UTC: Narendra questioned the topic (same concept as 20 Dec); held until he picks a replacement topic."
 }
