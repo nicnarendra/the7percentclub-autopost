@@ -39,8 +39,8 @@
     "trend_led": "Wedding season, WedMeGood report 2026",
     "no_teaser_ending": true
   },
-  "approved": false,
-  "hold": true,
+  "approved": true,
+  "hold": false,
   "results": {
     "youtube": {
       "id": "xr2HhTtVeWc",
@@ -61,5 +61,5 @@
       "posted_at": "2026-12-16T17:03:51.661092+05:30"
     }
   },
-  "hold_note": "Waiting for Narendra's review of the preview."
+  "approved_note": "Narendra watched the preview and said \"Good to go\" (16 Dec 2026, 17:08 IST) to scheduling it for 7 PM IST on 17 Dec."
 }
