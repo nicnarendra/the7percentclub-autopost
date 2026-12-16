@@ -172,7 +172,8 @@ def nse_bhav(s, day):
     r = get(s, url, {"Referer": "https://www.nseindia.com/"}, tries=2)
     z = zipfile.ZipFile(io.BytesIO(r.content))
     df = pd.read_csv(z.open(z.namelist()[0]))
-    df = df[df["SctySrs"].astype(str).str.strip().isin(["EQ", "BE", "BZ", "SM", "ST", "SZ"])]
+    df["pri"] = df["SctySrs"].astype(str).str.strip().map({"EQ": 3, "BE": 2, "SM": 2, "ST": 2, "BZ": 1, "SZ": 1}).fillna(0)
+    df = df[df["pri"] > 0].sort_values("pri")      # EQ written last, so it wins
     return {str(a).strip(): float(c) for a, c in zip(df["TckrSymb"], df["ClsPric"])}
 
 def bse_bhav(s, day):
@@ -359,8 +360,8 @@ def main():
 
     # ---- markdown report: one line per stock, date and side
     def short(c):
-        c = re.sub(r"\b(COMPANY|LIMITED|LTD\.?|PRIVATE|PVT)\b", "", str(c).title(), flags=re.I)
-        return re.sub(r"\s+", " ", c).strip(" -.,")
+        c = re.sub(r"\b(COMPANY|LIMITED|LTD\.?|PRIVATE|PVT|INC|LLC)\b", "", str(c).upper())
+        return re.sub(r"\s+", " ", c).strip(" -.,:")
     def pct(v):
         return "" if v is None or pd.isna(v) else f"{v:+.1f}%"
     def line(g):
@@ -368,8 +369,10 @@ def main():
         d = dt.date.fromisoformat(r0["date"]).strftime("%d %b")
         kinds = "/".join(sorted(set(g["kind"])))
         tot = g["value_cr"].sum()
-        cl = g.sort_values("value_cr", ascending=False)
-        names = ", ".join(f"{short(c)} ₹{v:,.0f} cr" for c, v in zip(cl["client"], cl["value_cr"]))
+        cl = g.assign(c=g["client"].map(short)).groupby("c")["value_cr"].sum().sort_values(ascending=False)
+        names = ", ".join(f"{c} ₹{v:,.1f} cr" if v < 10 else f"{c} ₹{v:,.0f} cr" for c, v in cl.head(4).items())
+        if len(cl) > 4:
+            names += f" and {len(cl) - 4} more"
         groups = " + ".join(sorted(set(g["group"])))
         verb = "bought" if r0["side"] == "BUY" else "sold"
         avgp = (g["qty"] * g["price"]).sum() / g["qty"].sum()
@@ -383,8 +386,8 @@ def main():
         else:
             mv.append("price not found")
         tag = " Same fund house also on the other side, likely an internal transfer." if g["transfer"].any() else ""
-        return (f"- **{r0['symbol'] or r0['name']}** ({r0['exchange']} {kinds}, {d}): {groups} {verb} "
-                f"₹{tot:,.0f} cr at ₹{avgp:,.2f} ({names}). {'; '.join(mv)}.{tag}")
+        return (f"- **{r0['symbol'] or r0['name']}** ({r0['exchange']} {kinds}, {d}): {groups} {verb} " +
+                (f"₹{tot:,.1f} cr" if tot < 10 else f"₹{tot:,.0f} cr") + f" at ₹{avgp:,.2f} ({names}). {'; '.join(mv)}.{tag}")
     L = [f"# Institutional bulk and block deals, {report_days[0]:%d %b} to {sessions[-1]:%d %b %Y}", "",
          f"Exchanges: NSE in full. BSE: {'included' if any(res['exchange'] == 'BSE') else 'not included (BSE refuses automated reads of its deal list)'}. "
          f"Price moves are closing prices from the NSE/BSE bhavcopies vs the deal price; last close {sessions[-1]:%d %b}.", ""]
@@ -399,7 +402,9 @@ def main():
     open(os.path.join(out, f"report-{tag}.md"), "w").write(md)
     open(os.path.join(out, "latest-report.md"), "w").write(md)
     inst.to_csv(os.path.join(out, "latest-institutional-deals.csv"), index=False)
+    today_deals = bool(len(res[res["date"] == now.date().isoformat()]))
     summ = {"run_at_ist": now.strftime("%Y-%m-%d %H:%M"), "data_date": tag,
+            "complete_for_today": tag == now.date().isoformat() and today_deals,
             "sessions": [x.isoformat() for x in report_days],
             "deals_by_date": res.groupby(["date", "exchange"]).size().reset_index().astype(str).values.tolist(),
             "deals_total": len(res), "institutional": len(inst), "institutional_transfers": int(inst["transfer"].sum()),
