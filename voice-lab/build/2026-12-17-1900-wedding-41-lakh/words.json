@@ -1,0 +1,517 @@
+[
+ {
+  "text": "₹41",
+  "start": 0.38,
+  "end": 0.68
+ },
+ {
+  "text": "lakh",
+  "start": 0.707,
+  "end": 1.082
+ },
+ {
+  "text": "ki",
+  "start": 1.115,
+  "end": 1.34
+ },
+ {
+  "text": "ek",
+  "start": 1.36,
+  "end": 1.585
+ },
+ {
+  "text": "shaadi.",
+  "start": 1.605,
+  "end": 2.205
+ },
+ {
+  "text": "Yaani",
+  "start": 2.258,
+  "end": 2.708
+ },
+ {
+  "text": "har",
+  "start": 2.748,
+  "end": 3.048
+ },
+ {
+  "text": "mehmaan",
+  "start": 3.074,
+  "end": 3.675
+ },
+ {
+  "text": "pe,",
+  "start": 3.727,
+  "end": 4.028
+ },
+ {
+  "text": "kareeb",
+  "start": 4.054,
+  "end": 4.58
+ },
+ {
+  "text": "₹13,600.",
+  "start": 4.625,
+  "end": 5.301
+ },
+ {
+  "text": "WedMeGood",
+  "start": 5.41,
+  "end": 6.175
+ },
+ {
+  "text": "ki",
+  "start": 6.242,
+  "end": 6.471
+ },
+ {
+  "text": "is",
+  "start": 6.491,
+  "end": 6.721
+ },
+ {
+  "text": "saal",
+  "start": 6.741,
+  "end": 7.124
+ },
+ {
+  "text": "ki",
+  "start": 7.157,
+  "end": 7.386
+ },
+ {
+  "text": "report:",
+  "start": 7.406,
+  "end": 8.019
+ },
+ {
+  "text": "average",
+  "start": 8.072,
+  "end": 8.684
+ },
+ {
+  "text": "Indian",
+  "start": 8.737,
+  "end": 9.273
+ },
+ {
+  "text": "shaadi,",
+  "start": 9.32,
+  "end": 9.932
+ },
+ {
+  "text": "₹40.9",
+  "start": 9.985,
+  "end": 10.444
+ },
+ {
+  "text": "lakh.",
+  "start": 10.484,
+  "end": 10.943
+ },
+ {
+  "text": "Mehmaan,",
+  "start": 10.983,
+  "end": 11.672
+ },
+ {
+  "text": "kareeb",
+  "start": 11.732,
+  "end": 12.268
+ },
+ {
+  "text": "300.",
+  "start": 12.314,
+  "end": 12.697
+ },
+ {
+  "text": "Ye",
+  "start": 12.78,
+  "end": 12.965
+ },
+ {
+  "text": "ek",
+  "start": 12.981,
+  "end": 13.166
+ },
+ {
+  "text": "parivaar",
+  "start": 13.182,
+  "end": 13.738
+ },
+ {
+  "text": "ki,",
+  "start": 13.786,
+  "end": 14.033
+ },
+ {
+  "text": "saadhe",
+  "start": 14.054,
+  "end": 14.486
+ },
+ {
+  "text": "11",
+  "start": 14.524,
+  "end": 14.709
+ },
+ {
+  "text": "mahine",
+  "start": 14.725,
+  "end": 15.157
+ },
+ {
+  "text": "ki",
+  "start": 15.194,
+  "end": 15.379
+ },
+ {
+  "text": "kamaai",
+  "start": 15.395,
+  "end": 15.827
+ },
+ {
+  "text": "hai.",
+  "start": 15.865,
+  "end": 16.173
+ },
+ {
+  "text": "Aur",
+  "start": 16.25,
+  "end": 16.427
+ },
+ {
+  "text": "jinki",
+  "start": 16.442,
+  "end": 16.708
+ },
+ {
+  "text": "saalaana",
+  "start": 16.731,
+  "end": 17.129
+ },
+ {
+  "text": "kamaai",
+  "start": 17.163,
+  "end": 17.473
+ },
+ {
+  "text": "₹50",
+  "start": 17.5,
+  "end": 17.677
+ },
+ {
+  "text": "lakh",
+  "start": 17.692,
+  "end": 17.913
+ },
+ {
+  "text": "se",
+  "start": 17.933,
+  "end": 18.065
+ },
+ {
+  "text": "kam",
+  "start": 18.077,
+  "end": 18.254
+ },
+ {
+  "text": "hai,",
+  "start": 18.269,
+  "end": 18.49
+ },
+ {
+  "text": "unke",
+  "start": 18.509,
+  "end": 18.731
+ },
+ {
+  "text": "liye,",
+  "start": 18.75,
+  "end": 19.015
+ },
+ {
+  "text": "12",
+  "start": 19.038,
+  "end": 19.171
+ },
+ {
+  "text": "mahine",
+  "start": 19.182,
+  "end": 19.492
+ },
+ {
+  "text": "se",
+  "start": 19.519,
+  "end": 19.652
+ },
+ {
+  "text": "bhi",
+  "start": 19.663,
+  "end": 19.84
+ },
+ {
+  "text": "zyaada.",
+  "start": 19.855,
+  "end": 20.209
+ },
+ {
+  "text": "20%",
+  "start": 20.29,
+  "end": 20.576
+ },
+ {
+  "text": "bachat",
+  "start": 20.601,
+  "end": 21.102
+ },
+ {
+  "text": "karein,",
+  "start": 21.145,
+  "end": 21.717
+ },
+ {
+  "text": "to",
+  "start": 21.767,
+  "end": 21.982
+ },
+ {
+  "text": "itna",
+  "start": 22.0,
+  "end": 22.358
+ },
+ {
+  "text": "jodne",
+  "start": 22.389,
+  "end": 22.818
+ },
+ {
+  "text": "mein",
+  "start": 22.855,
+  "end": 23.213
+ },
+ {
+  "text": "lagenge,",
+  "start": 23.244,
+  "end": 23.888
+ },
+ {
+  "text": "kareeb",
+  "start": 23.944,
+  "end": 24.445
+ },
+ {
+  "text": "5",
+  "start": 24.488,
+  "end": 24.631
+ },
+ {
+  "text": "saal.",
+  "start": 24.644,
+  "end": 25.073
+ },
+ {
+  "text": "Isliye",
+  "start": 25.16,
+  "end": 25.614
+ },
+ {
+  "text": "81%",
+  "start": 25.654,
+  "end": 25.913
+ },
+ {
+  "text": "couples,",
+  "start": 25.936,
+  "end": 26.519
+ },
+ {
+  "text": "apni",
+  "start": 26.57,
+  "end": 26.894
+ },
+ {
+  "text": "bachat",
+  "start": 26.923,
+  "end": 27.377
+ },
+ {
+  "text": "se",
+  "start": 27.416,
+  "end": 27.611
+ },
+ {
+  "text": "kharch",
+  "start": 27.628,
+  "end": 28.082
+ },
+ {
+  "text": "karte",
+  "start": 28.121,
+  "end": 28.51
+ },
+ {
+  "text": "hain.",
+  "start": 28.544,
+  "end": 28.933
+ },
+ {
+  "text": "9%,",
+  "start": 28.967,
+  "end": 29.227
+ },
+ {
+  "text": "bank",
+  "start": 29.249,
+  "end": 29.574
+ },
+ {
+  "text": "loan",
+  "start": 29.602,
+  "end": 29.926
+ },
+ {
+  "text": "lete",
+  "start": 29.954,
+  "end": 30.279
+ },
+ {
+  "text": "hain.",
+  "start": 30.307,
+  "end": 30.696
+ },
+ {
+  "text": "Par",
+  "start": 30.78,
+  "end": 31.046
+ },
+ {
+  "text": "trend",
+  "start": 31.069,
+  "end": 31.467
+ },
+ {
+  "text": "badal",
+  "start": 31.502,
+  "end": 31.9
+ },
+ {
+  "text": "raha",
+  "start": 31.935,
+  "end": 32.267
+ },
+ {
+  "text": "hai:",
+  "start": 32.296,
+  "end": 32.628
+ },
+ {
+  "text": "log",
+  "start": 32.656,
+  "end": 32.922
+ },
+ {
+  "text": "mehmaan",
+  "start": 32.945,
+  "end": 33.476
+ },
+ {
+  "text": "kam",
+  "start": 33.522,
+  "end": 33.788
+ },
+ {
+  "text": "kar",
+  "start": 33.811,
+  "end": 34.077
+ },
+ {
+  "text": "rahe",
+  "start": 34.1,
+  "end": 34.432
+ },
+ {
+  "text": "hain,",
+  "start": 34.461,
+  "end": 34.859
+ },
+ {
+  "text": "khaane",
+  "start": 34.894,
+  "end": 35.358
+ },
+ {
+  "text": "aur",
+  "start": 35.399,
+  "end": 35.664
+ },
+ {
+  "text": "venue",
+  "start": 35.687,
+  "end": 36.086
+ },
+ {
+  "text": "pe",
+  "start": 36.12,
+  "end": 36.32
+ },
+ {
+  "text": "nahi.",
+  "start": 36.337,
+  "end": 36.735
+ },
+ {
+  "text": "Aapke",
+  "start": 36.82,
+  "end": 37.095
+ },
+ {
+  "text": "hisaab",
+  "start": 37.119,
+  "end": 37.44
+ },
+ {
+  "text": "se,",
+  "start": 37.468,
+  "end": 37.651
+ },
+ {
+  "text": "shaadi",
+  "start": 37.667,
+  "end": 37.988
+ },
+ {
+  "text": "pe",
+  "start": 38.016,
+  "end": 38.154
+ },
+ {
+  "text": "kitna",
+  "start": 38.166,
+  "end": 38.441
+ },
+ {
+  "text": "kharch",
+  "start": 38.465,
+  "end": 38.786
+ },
+ {
+  "text": "sahi",
+  "start": 38.814,
+  "end": 39.043
+ },
+ {
+  "text": "hai?",
+  "start": 39.063,
+  "end": 39.292
+ },
+ {
+  "text": "Comment",
+  "start": 39.312,
+  "end": 39.679
+ },
+ {
+  "text": "karo.",
+  "start": 39.711,
+  "end": 39.986
+ }
+]

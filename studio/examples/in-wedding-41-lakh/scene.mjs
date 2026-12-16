@@ -58,13 +58,13 @@ function s1(ctx, t) { // WedMeGood ki is saal ki report: average Indian shaadi, 
 }
 function s2(ctx, t) { // Ye ek parivaar ki, saadhe 11 mahine ki kamaai hai.
   w(ctx, 'EK SAAL KI KAMAAI', 540, 290, S(2), t, { size: 66, c: MAROON, dur: 0.4 });
-  months(ctx, t, 205, 380, 11.5, at(2, 'saadhe'));
+  months(ctx, t, 205, 380, 11.5, S(2) + 0.2, { dur: 2.0 });
   stamp(ctx, '11.5 MAHINE', 540, 940, at(2, 'kamaai'), t, { size: 100, c: PINK, rot: 0 });
   man(ctx, t, 540, 1330, 'shock', [[-150, -165], [150, -165]], 41, 0.75); if (t > at(2, 'kamaai')) marks(ctx, 600, 1080, 1.2, 42);
 }
 function s3(ctx, t) { // Aur jinki saalaana kamaai ₹50 lakh se kam hai, unke liye, 12 mahine se bhi zyaada.
   w(ctx, 'KAMAAI ₹50 LAKH SE KAM?', 540, 290, S(3), t, { size: 62, c: MAROON, dur: 0.4 });
-  months(ctx, t, 205, 380, 12.4, at(3, 'unke'), { boxes: 13, dur: 2 });
+  months(ctx, t, 205, 380, 12.4, S(3) + 0.3, { boxes: 13, dur: 2.6 });
   stamp(ctx, '12.4 MAHINE', 540, 1110, at(3, 'zyaada') , t, { size: 96, c: RED, rot: 0 });
   text(ctx, '₹50 lakh+ kamaane walon ke liye: 8-9 mahine', 540, 1200, { size: 40, c: DIM, weight: 'normal', alpha: ramp(t, at(3, 'zyaada') + 0.5, 0.3) });
   man(ctx, t, 900, 1360, 'worried', [[-30, 20], [150, -160]], 43, 0.6); sweat(ctx, 950, 1130, 1.1, t);
