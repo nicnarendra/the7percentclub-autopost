@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-16T10:45:17Z
+mode=post channel=in at 2026-12-16T11:14:42Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -9,8 +9,8 @@ Channel: The 7% Club (in)
 == 2026-12-02-1900-genz-cant-save: waiting for owner approval, skipped
 == 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
 == 2026-12-08-1900-jane-street: waiting for owner approval, skipped
-== 2026-12-17-1900-cibil-score-kaise-badhaye: taken off the schedule, kept private (7lARJ-zIYvY)
-== 2026-12-17-1900-cibil-score-kaise-badhaye: scheduled Facebook reel removed
+== 2026-12-16-1900-salary-double-saving-zero: taken off the schedule, kept private (3EtkIzYApJA)
+== 2026-12-16-1900-salary-double-saving-zero: scheduled Facebook reel removed
 Channel description, keywords, country and language updated
 Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 25, views 1416
 Analytics saved to status/analytics-in.json: 22 videos with data

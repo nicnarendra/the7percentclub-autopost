@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:45:25.222223+00:00",
+ "generated_at": "2026-12-16T11:14:49.350618+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -656,7 +656,7 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-02T13:31:11+0000",
     "insights": {
-     "reach": 617,
+     "reach": 618,
      "views": 713,
      "saved": 2,
      "shares": 0
@@ -1001,8 +1001,7 @@
    {
     "dir": "2026-12-16-1900-salary-double-saving-zero",
     "title": "Salary ₹40,000 Se ₹80,000, Savings Phir Bhi Zero? Asli Hisaab #2 #Shorts",
-    "post_video_avg_time_watched": 0,
-    "post_video_followers": 0
+    "error": "(#100) Tried accessing nonexisting field (video_insights)"
    },
    {
     "dir": "2026-12-17-1900-cibil-score-kaise-badhaye",
