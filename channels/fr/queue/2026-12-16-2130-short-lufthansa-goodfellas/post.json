@@ -31,7 +31,8 @@
       "scheduled_for": "2026-12-16T19:00:00-05:00",
       "posted_at": "2026-12-10T12:30:01.662323+05:30",
       "seo": {
-        "playlist": "shorts"
+        "playlist": "shorts",
+        "metadata": true
       }
     }
   }
