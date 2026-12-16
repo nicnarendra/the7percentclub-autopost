@@ -39,7 +39,7 @@
     "sound_check": "OK, 5 mood sections"
   },
   "approved": true,
-  "hold_note": "Made 14 Dec on a morning-brief refresh; waits for the owner's yes before it goes out.",
+  "hold_note": "16 Dec 11:12 UTC: Narendra: \"Don't post salary video today hold it, only one video at 7 pm today is ipl auction video will go.\"",
   "approved_note": "Owner said \"Do it\" on 15 Dec 2026 11:36 UTC, answering: post the 7% Club salary Short on YouTube, Facebook and Instagram at 7 PM IST on 16 Dec.",
   "results": {
     "youtube": {
@@ -60,5 +60,7 @@
       "scheduled_for": "2026-12-16T19:00:00+05:30",
       "posted_at": "2026-12-15T19:03:55.956523+05:30"
     }
-  }
+  },
+  "hold": true,
+  "unschedule": true
 }
