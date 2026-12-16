@@ -1,7 +1,11 @@
 name: India RSI screen daily (timer; runs the screen kept on branch claude/project-thread-3b0mfm)
 on:
   schedule:
-    - cron: "35 10 * * 1-5"   # 4:05 PM IST, Mon-Fri; list ready before 5 PM IST
+    # GitHub often starts timed runs late or skips them, so the slot is retried every 10 minutes
+    # from 3:40 PM to 4:50 PM IST (10:10-11:20 UTC), Mon-Fri. The first run that starts does the
+    # scan; later ones see today's result already saved and stop at once.
+    - cron: "10,20,30,40,50 10 * * 1-5"
+    - cron: "0,10,20 11 * * 1-5"
   workflow_dispatch:
 concurrency: {group: nse-rsi-screen, cancel-in-progress: false}
 permissions: {contents: write}
@@ -12,11 +16,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: claude/project-thread-3b0mfm}
+      - name: Skip if today's list is already saved
+        id: gate
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime as dt
+          now = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
+          try:
+              s = json.load(open("nse-rsi-screen/results/latest-summary.json"))
+              done = s["data_date"] == now.strftime("%Y-%m-%d") and s["run_at_ist"] >= now.strftime("%Y-%m-%d 15:35")
+          except Exception:
+              done = False
+          print("done=" + ("1" if done and "${{ github.event_name }}" == "schedule" else "0"))
+          PY
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.done != '1'
         with: {python-version: "3.12"}
       - run: pip install -q yfinance pandas numpy requests
+        if: steps.gate.outputs.done != '1'
       - run: python nse-rsi-screen/screen.py --out nse-rsi-screen/results
+        if: steps.gate.outputs.done != '1'
       - name: Save results on the screen branch
+        if: steps.gate.outputs.done != '1'
         run: |
           git config user.name "rsi-screen-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
