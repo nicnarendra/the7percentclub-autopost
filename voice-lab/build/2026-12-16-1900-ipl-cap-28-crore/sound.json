@@ -6,8 +6,8 @@
    "start": 0.0,
    "end": 9.7,
    "story": "hook and the auction: Rs 28 crore record bid in Goa today, but the player gets Rs 18 crore",
-   "mood": "energetic",
-   "music": "Pamgaea"
+   "mood": "action",
+   "music": "Prelude and Action"
   },
   {
    "start": 9.7,
@@ -28,7 +28,7 @@
    "end": 34.9,
    "story": "question to viewers: who gains most? comment",
    "mood": "playful",
-   "music": "Sneaky Snitch"
+   "music": "Funky Chunk"
   }
  ],
  "cues": [
@@ -73,7 +73,7 @@
  ],
  "speech": {
   "voice_db": -27.5,
-  "music_db": -45.4
+  "music_db": -44.2
  },
  "loudness": {
   "I": -14.3,
