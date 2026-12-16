@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-15T22:51:35Z
+mode=post channel=us at 2026-12-16T03:03:26Z
 Channel: The Boring Rich Club (us)
-== 2026-12-17-1900-short-blockbuster-netflix: scheduling now on youtube; they publish it themselves at 2026-12-17T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/w03o5qSMD2c
+== 2026-12-15-1900-short-debt-collector: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-17-1900-short-blockbuster-netflix: title/description/tags updated
-2026-12-17-1900-short-blockbuster-netflix: English captions uploaded
-2026-12-17-1900-short-blockbuster-netflix: added to playlist 'Index Funds & ETFs for Beginners'
-Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 26, views 4759
+2026-12-15-1900-short-debt-collector: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 27, views 4766
 Analytics saved to status/analytics-us.json: 25 videos with data
