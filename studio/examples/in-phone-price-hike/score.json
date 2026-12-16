@@ -1,0 +1,10 @@
+{
+ "sections": [
+  {"line": 0, "story": "hook: a Rs 30,999 phone now costs Rs 37,999, Rs 7,000 more overnight; brands raised prices from 1 Dec", "mood": "urgent", "music": "Prelude and Action"},
+  {"line": 2, "story": "the reason is not the phone, it is AI data centres buying up memory chips", "mood": "curious", "music": "Investigations"},
+  {"line": 4, "story": "memory went from under 20% to over 45% of a budget phone's cost; India up 21%, the most", "mood": "reflective", "music": "Thinking Music"},
+  {"line": 7, "story": "question to viewers: what did your last phone cost? comment", "mood": "playful", "music": "Funky Chunk"}
+ ],
+ "turns": [2, 4],
+ "transitions": [2, 4, 7]
+}

@@ -1,0 +1,28 @@
+name: 7% Club trend Shorts, measure takes already recorded (days in voice-lab/tomorrow/trend/measure.txt)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tomorrow/trend/measure.txt"]
+permissions:
+  contents: write
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - name: Measure
+        run: |
+          for d in $(cat voice-lab/tomorrow/trend/measure.txt); do python voice-lab/tomorrow/$d/measure.py; done
+      - name: Save
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          for d in $(cat voice-lab/tomorrow/trend/measure.txt); do git add -f voice-lab/tomorrow/$d/out/measure.json; done; git diff --cached --quiet && exit 0
+          git commit -m "7% Club trend Shorts: takes measured"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
