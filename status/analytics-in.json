@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:42:33.474069+00:00",
+ "generated_at": "2026-12-16T13:30:48.543501+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "1416",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "25"
+   "videoCount": "26"
   },
   "videos": [
    {
@@ -717,7 +717,7 @@
     "timestamp": "2026-12-07T14:53:29+0000",
     "insights": {
      "reach": 8,
-     "views": 8,
+     "views": 9,
      "saved": 0,
      "shares": 0
     }
@@ -806,8 +806,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-14T13:30:52+0000",
     "insights": {
-     "reach": 109,
-     "views": 126,
+     "reach": 110,
+     "views": 128,
      "saved": 0,
      "shares": 0
     }
@@ -821,8 +821,23 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-15T13:33:34+0000",
     "insights": {
-     "reach": 76,
-     "views": 88,
+     "reach": 78,
+     "views": 90,
+     "saved": 0,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-12-16-1900-ipl-cap-28-crore",
+    "title": "₹28 Crore Ki Boli, Pathirana Ko Sirf ₹18 Crore? Baaki ₹10 Crore Kahan Gaye? #IPL2027 #Shorts",
+    "id": "18108019052548296",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-16T13:30:41+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
      "saved": 0,
      "shares": 0
     }
@@ -1002,6 +1017,7 @@
     "dir": "2026-12-16-1900-ipl-cap-28-crore",
     "title": "₹28 Crore Ki Boli, Pathirana Ko Sirf ₹18 Crore? Baaki ₹10 Crore Kahan Gaye? #IPL2027 #Shorts",
     "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
     "post_video_followers": 0
    },
    {
@@ -1028,7 +1044,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 2,
-   "media_count": 37
+   "media_count": 38
   }
  },
  "queue": [
@@ -1428,7 +1444,7 @@
    "title": "₹28 Crore Ki Boli, Pathirana Ko Sirf ₹18 Crore? Baaki ₹10 Crore Kahan Gaye? #IPL2027 #Shorts",
    "publish_at": "2026-12-16T19:00:00+05:30",
    "youtube_id": "xr2HhTtVeWc",
-   "instagram_id": null,
+   "instagram_id": "18108019052548296",
    "facebook_id": "2357836485059416",
    "playlist": "investing-india"
   },
