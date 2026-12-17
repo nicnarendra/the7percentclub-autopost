@@ -1,143 +1,93 @@
 {
  "commons": [
-  "John F. Kennedy International Airport 1970s",
-  "JFK airport aerial",
-  "Idlewild airport cargo",
-  "Lufthansa Boeing 747 1970s",
-  "Lufthansa cargo 747",
-  "Henry Hill mugshot",
-  "James Burke gangster",
-  "Paul Vario",
-  "Lucchese crime family",
-  "Documerica New York 1973",
-  "Documerica Queens",
-  "Howard Beach Queens",
-  "Ozone Park Queens",
-  "Canarsie Brooklyn 1970s",
-  "Rockaway Boulevard",
-  "1977 United States dollar banknote",
-  "United States one hundred dollar bill 1974",
-  "Brooklyn Federal courthouse",
-  "FBI agents 1970s",
-  "Federal Bureau of Investigation seal",
-  "Lewisburg Federal Penitentiary",
-  "witness protection program",
-  "New York City 1978",
-  "Queens Boulevard 1970s",
-  "auto junkyard car crusher",
-  "Lufthansa logo 1970s",
-  "Goodfellas Henry Hill"
+  "Antwerp diamond district",
+  "Hoveniersstraat Antwerpen",
+  "Schupstraat Antwerpen",
+  "Diamantwijk Antwerpen",
+  "Antwerp diamond exchange Beurs voor Diamanthandel",
+  "Pelikaanstraat Antwerpen",
+  "Antwerp Central Station 2003",
+  "bank vault door",
+  "vault safe deposit boxes",
+  "combination lock dial safe",
+  "diamond sorting tweezers loose diamonds",
+  "rough diamonds",
+  "polished diamonds brilliant cut",
+  "E19 motorway Belgium",
+  "Floordambos",
+  "Zoni\u00ebnwoud bos Vilvoorde forest",
+  "salami sandwich",
+  "Turin Torino skyline Mole",
+  "Gerechtshof Antwerpen Palace of Justice",
+  "Belgian police car 2003 federale politie",
+  "passive infrared sensor motion detector",
+  "Charles de Gaulle airport terminal"
  ],
  "maps": [
   {
-   "id": "lh_jfk",
-   "lat": 40.652,
-   "lon": -73.79,
-   "zoom": 13,
+   "id": "an_district",
+   "lat": 51.216,
+   "lon": 4.4195,
+   "zoom": 17,
    "pins": {
-    "jfk": [
-     40.6413,
-     -73.7781
+    "center": [
+     51.21545,
+     4.41935
     ],
-    "cargo": [
-     40.6598,
-     -73.7905
+    "station": [
+     51.2172,
+     4.4211
     ]
    }
   },
   {
-   "id": "lh_canarsie",
-   "lat": 40.65,
-   "lon": -73.845,
-   "zoom": 12,
+   "id": "an_e19",
+   "lat": 51.08,
+   "lon": 4.42,
+   "zoom": 11,
    "pins": {
-    "jfk": [
-     40.6413,
-     -73.7781
+    "antwerp": [
+     51.2155,
+     4.419
     ],
-    "canarsie": [
-     40.6402,
-     -73.906
+    "brussels": [
+     50.8467,
+     4.3525
+    ],
+    "woods": [
+     50.946,
+     4.452
     ]
    }
   },
   {
-   "id": "lh_nj",
-   "lat": 40.69,
-   "lon": -74.05,
-   "zoom": 10,
+   "id": "an_woods",
+   "lat": 50.946,
+   "lon": 4.452,
+   "zoom": 14,
    "pins": {
-    "canarsie": [
-     40.6402,
-     -73.906
-    ],
-    "nj": [
-     40.735,
-     -74.25
+    "woods": [
+     50.946,
+     4.452
     ]
    }
   },
   {
-   "id": "lh_queens",
-   "lat": 40.68,
-   "lon": -73.84,
-   "zoom": 12,
+   "id": "an_europe",
+   "lat": 48.2,
+   "lon": 6.5,
+   "zoom": 6,
    "pins": {
-    "jfk": [
-     40.6413,
-     -73.7781
+    "antwerp": [
+     51.2155,
+     4.419
     ],
-    "lounge": [
-     40.68,
-     -73.82
-    ],
-    "howardbeach": [
-     40.6571,
-     -73.843
+    "turin": [
+     45.0703,
+     7.6869
     ]
    }
   }
  ],
- "music": [
-  "Sneaky Snitch",
-  "Wallpaper",
-  "Carefree",
-  "Inspired",
-  "Heartwarming",
-  "Lost Time",
-  "Cipher",
-  "Hitman",
-  "Covert Affair",
-  "Movement Proposition",
-  "Thinking Music",
-  "Fretless",
-  "Sincerely",
-  "Hidden Agenda",
-  "Ambler",
-  "Easy Lemon",
-  "Funky Chunk",
-  "Life of Riley",
-  "Local Forecast - Elevator",
-  "Despair and Triumph",
-  "Heavy Interlude",
-  "Dark Hallway",
-  "Echoes of Time v2",
-  "Prelude and Action",
-  "Ossuary 1 - A Beginning",
-  "Lightless Dawn",
-  "Long Road Ahead B",
-  "Comfortable Mystery",
-  "Mesmerize",
-  "Achilles",
-  "Rising Tide",
-  "Hyperfun",
-  "Monkeys Spinning Monkeys",
-  "Deliberate Thought",
-  "Dreamer",
-  "Clean Soul",
-  "Wholesome",
-  "Pamgaea",
-  "Bushwick Tarantella",
-  "Tranquility"
- ]
+ "music": []
 }
