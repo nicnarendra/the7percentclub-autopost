@@ -74,8 +74,8 @@ function s2(ctx, t) { // Ghabraakar bechne wale, nikal gaye. Aur 14 December ko,
 }
 function s3(ctx, t) { // Ab asli baat. NSE ki kamaai ka, lagbhag 79%, sirf transaction charges se aata hai.
   w(ctx, 'AB ASLI BAAT', 540, 300, S(3), t, { size: 84, c: NAVY, dur: 0.4 });
-  const tk = at(3, 'kamaai'); if (t > tk - 0.1) text(ctx, 'NSE KI KAMAAI (FY26)', 540, 430, { size: 50, c: SLATE, alpha: ramp(t, tk, 0.3) });
-  const u = ss(clamp((t - at(3, 'lagbhag')) / 1.0)); const cx = 540, cy = 830, r = 290;
+  const tk = S(3) + 0.4; if (t > tk - 0.1) text(ctx, 'NSE KI KAMAAI (FY26)', 540, 430, { size: 50, c: SLATE, alpha: ramp(t, tk, 0.3) });
+  const u = ss(clamp((t - Math.min(at(3, 'lagbhag'), S(3) + 0.9)) / 1.2)); const cx = 540, cy = 830, r = 290;
   if (t > tk) { ctx.fillStyle = '#d5dae2'; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = BLUE; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * 0.7865 * u); ctx.fill();
     strokePath(ctx, circlePts(cx, cy, r, r, 40), { w: 5, c: SLATE, seed: 81 });
@@ -85,7 +85,7 @@ function s3(ctx, t) { // Ab asli baat. NSE ki kamaai ka, lagbhag 79%, sirf trans
 }
 function s4(ctx, t) { // Aur usmein sabse bada hissa, F&O ka hai.
   w(ctx, 'SABSE BADA HISSA', 540, 300, S(4), t, { size: 76, c: NAVY, dur: 0.4 });
-  const tf = at(4, 'F&O'), u = ss(clamp((t - tf + 0.2) / 0.8));
+  const tf = Math.min(at(4, 'F&O'), S(4) + 0.6), u = ss(clamp((t - S(4) - 0.15) / 1.0));
   const bar = (x, label, h, c, k) => { box(ctx, x, 1250 - h * k, 220, h * k, { fill: c, c: SLATE, lw: 5, seed: x }); text(ctx, label, x + 110, 1310, { size: 48, c }); };
   bar(160, 'F&O', 700, RED, u); bar(460, 'CASH', 170, BLUE, ss(clamp((t - S(4) - 0.3) / 0.6))); bar(760, 'BAAKI', 110, DIM, ss(clamp((t - S(4) - 0.5) / 0.6)));
   if (u > 0.9) stamp(ctx, 'F&O', 270, 500, tf + 0.6, t, { size: 110, c: RED, rot: 0 });
