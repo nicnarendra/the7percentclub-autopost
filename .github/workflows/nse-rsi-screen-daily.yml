@@ -1,11 +1,15 @@
 name: India RSI screen daily (timer; runs the screen kept on branch claude/project-thread-3b0mfm)
 on:
+  # GitHub starts few of this repo's timed runs, so the scan also rides on other workflows that
+  # finish in this repo (posting runs and Pages builds happen many times a day). Every start
+  # checks the clock: it scans only on weekdays after 3:35 PM IST, once per day; all other
+  # starts stop within seconds.
   schedule:
-    # GitHub often starts timed runs late or skips them, so the slot is retried every 10 minutes
-    # from 3:40 PM to 4:50 PM IST (10:10-11:20 UTC), Mon-Fri. The first run that starts does the
-    # scan; later ones see today's result already saved and stop at once.
-    - cron: "10,20,30,40,50 10 * * 1-5"
-    - cron: "0,10,20 11 * * 1-5"
+    - cron: "*/5 10-11 * * 1-5"
+    - cron: "*/10 12-13 * * 1-5"
+  workflow_run:
+    workflows: ["Post due videos", "pages build and deployment", "pages-build-deployment"]
+    types: [completed]
   workflow_dispatch:
 concurrency: {group: nse-rsi-screen, cancel-in-progress: false}
 permissions: {contents: write}
@@ -27,7 +31,9 @@ jobs:
               done = s["data_date"] == now.strftime("%Y-%m-%d") and s["run_at_ist"] >= now.strftime("%Y-%m-%d 15:35")
           except Exception:
               done = False
-          print("done=" + ("1" if done and "${{ github.event_name }}" == "schedule" else "0"))
+          too_early = now.weekday() >= 5 or now.strftime("%H:%M") < "15:35"
+          manual = "${{ github.event_name }}" == "workflow_dispatch"
+          print("done=" + ("0" if manual else "1" if (done or too_early) else "0"))
           PY
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.done != '1'
