@@ -1,0 +1,111 @@
+{
+ "kind": "short",
+ "duration": 37.23,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 9.48,
+   "story": "hook: sellers left Rs 850 a share on the table; IPO Rs 1,785, slid to Rs 1,640",
+   "mood": "tense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 9.48,
+   "end": 16.92,
+   "story": "panic sellers left; the share hit a record Rs 2,494 on 14 Dec",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 16.92,
+   "end": 26.3,
+   "story": "the real point: about 79% of NSE's income is transaction charges, F&O the biggest part",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 26.3,
+   "end": 31.75,
+   "story": "every trade you place is the exchange's income",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 31.75,
+   "end": 37.23,
+   "story": "question to viewers: did you apply in the NSE IPO? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 9.68,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 17.12,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 26.5,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 31.95,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 10.13,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 17.57,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.95,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 32.4,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 9.78,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 17.22,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 26.6,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  9.83,
+  17.27,
+  26.65
+ ],
+ "speech": {
+  "voice_db": -27.6,
+  "music_db": -45.9
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}
