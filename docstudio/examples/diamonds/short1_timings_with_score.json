@@ -1,0 +1,477 @@
+{
+ "total": 52.67999999999999,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 9.536,
+   "v": [
+    {
+     "t": "d_dial",
+     "mode": "count"
+    },
+    {
+     "t": "d_box",
+     "mode": "find"
+    },
+    {
+     "t": "d_box",
+     "mode": "empty"
+    }
+   ],
+   "pause": 0.5,
+   "say": "A lock with one hundred million possible combinations guarded his diamonds. One Monday morning, his safe was open. And empty.",
+   "sents": [
+    [
+     0.2,
+     5.363,
+     "A lock with one hundred million possible combinations guarded his diamonds."
+    ],
+    [
+     5.583,
+     8.249,
+     "One Monday morning, his safe was open."
+    ],
+    [
+     8.469,
+     9.536,
+     "And empty."
+    ]
+   ],
+   "cap": "A lock with 100 million possible combinations guarded his diamonds. One Monday morning, his safe was open. And empty."
+  },
+  {
+   "i": 1,
+   "start": 10.036,
+   "end": 15.226666666666667,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "an_district",
+     "zoom": 1.7,
+     "at": [
+      900,
+      660
+     ],
+     "pins": {
+      "center": "DIAMOND CENTER"
+     }
+    },
+    {
+     "t": "archive",
+     "img": "D01",
+     "tag": "SCHUPSTRAAT \u00b7 ANTWERP'S DIAMOND DISTRICT"
+    },
+    {
+     "t": "archive",
+     "img": "D04",
+     "tag": "DIAMOND SHOPS \u00b7 ANTWERP \u00b7 2009",
+     "rot": -1.5,
+     "dt": 3.5
+    }
+   ],
+   "say": "Antwerp, Belgium. These few streets are the heart of the world's diamond trade.",
+   "sents": [
+    [
+     10.036,
+     11.444,
+     "Antwerp, Belgium."
+    ],
+    [
+     11.664,
+     15.227,
+     "These few streets are the heart of the world's diamond trade."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 15.576666666666666,
+   "end": 20.27,
+   "v": [
+    {
+     "t": "d_descend"
+    }
+   ],
+   "say": "Dealers locked their stones in a vault, two floors under the Diamond Center.",
+   "sents": [
+    [
+     15.577,
+     20.27,
+     "Dealers locked their stones in a vault, two floors under the Diamond Center."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 20.619999999999997,
+   "end": 24.35333333333333,
+   "v": [
+    {
+     "t": "d_door"
+    },
+    {
+     "t": "d_sensors",
+     "dt": 1.5
+    }
+   ],
+   "say": "Behind a steel door, with sensors for heat, light and movement.",
+   "sents": [
+    [
+     20.62,
+     24.353,
+     "Behind a steel door, with sensors for heat, light and movement."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 24.70333333333333,
+   "end": 27.817999999999998,
+   "v": [
+    {
+     "t": "d_bench"
+    }
+   ],
+   "say": "One young dealer kept four years of work down there.",
+   "sents": [
+    [
+     24.703,
+     27.818,
+     "One young dealer kept four years of work down there."
+    ]
+   ],
+   "cap": "One young dealer kept 4 years of work down there."
+  },
+  {
+   "i": 5,
+   "start": 28.167999999999996,
+   "end": 34.09866666666666,
+   "v": [
+    {
+     "t": "d_coffee"
+    }
+   ],
+   "say": "That Monday, he was having coffee with his father, when a friend said police were outside the building.",
+   "sents": [
+    [
+     28.168,
+     34.099,
+     "That Monday, he was having coffee with his father, when a friend said police were outside the building."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 34.44866666666666,
+   "end": 35.38733333333333,
+   "v": [
+    {
+     "t": "d_run"
+    }
+   ],
+   "pause": 0.5,
+   "say": "He ran.",
+   "sents": [
+    [
+     34.449,
+     35.387,
+     "He ran."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 35.88733333333333,
+   "end": 39.812666666666665,
+   "v": [
+    {
+     "t": "d_ransack"
+    }
+   ],
+   "say": "In the basement, more than a hundred boxes had been broken open.",
+   "sents": [
+    [
+     35.887,
+     39.813,
+     "In the basement, more than a hundred boxes had been broken open."
+    ]
+   ],
+   "cap": "In the basement, more than 100 boxes had been broken open."
+  },
+  {
+   "i": 8,
+   "start": 40.16266666666667,
+   "end": 43.11333333333333,
+   "v": [
+    {
+     "t": "d_gone",
+     "mode": "years"
+    }
+   ],
+   "pause": 0.5,
+   "say": "His was one of them. Four years, gone.",
+   "sents": [
+    [
+     40.163,
+     41.549,
+     "His was one of them."
+    ],
+    [
+     41.769,
+     43.113,
+     "Four years, gone."
+    ]
+   ],
+   "cap": "His was one of them. 4 years, gone."
+  },
+  {
+   "i": 9,
+   "start": 43.61333333333333,
+   "end": 47.175999999999995,
+   "v": [
+    {
+     "t": "num",
+     "value": 100000000,
+     "prefix": "$",
+     "caption": "ESTIMATED LOSS",
+     "bg": {
+      "t": "d_ransack",
+      "mode": "after"
+     }
+    }
+   ],
+   "say": "Police put the loss at around one hundred million dollars.",
+   "sents": [
+    [
+     43.613,
+     47.176,
+     "Police put the loss at around one hundred million dollars."
+    ]
+   ],
+   "cap": "Police put the loss at around $100 million."
+  },
+  {
+   "i": 10,
+   "start": 47.525999999999996,
+   "end": 51.33,
+   "v": [
+    {
+     "t": "big",
+     "text": "HOW DID",
+     "text2": "THEY DO IT?",
+     "bg": {
+      "t": "d_door"
+     }
+    }
+   ],
+   "say": "So how do you beat a vault like that? Part two, tomorrow.",
+   "sents": [
+    [
+     47.526,
+     49.595,
+     "So how do you beat a vault like that?"
+    ],
+    [
+     49.815,
+     51.33,
+     "Part two, tomorrow."
+    ]
+   ],
+   "cap": "So how do you beat a vault like that? Part 2, tomorrow."
+  }
+ ],
+ "head": {
+  "kicker": "ANTWERP \u00b7 2003 \u00b7 PART 1",
+  "l1": "100 MILLION COMBINATIONS",
+  "l2": "ONE EMPTY SAFE"
+ },
+ "kind": "short",
+ "score": [
+  {
+   "track": "Gathering Darkness",
+   "from": 0.0,
+   "to": 8.4,
+   "offset": 5,
+   "level": 0.036,
+   "fade_in": 0.2,
+   "fade_out": 0.25,
+   "mood": "suspense",
+   "story": "a lock nobody should beat; the open safe"
+  },
+  {
+   "track": "Crypto",
+   "from": 9.7,
+   "to": 24.5,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "the diamond streets, the lift down, the vault and its sensors"
+  },
+  {
+   "track": "Long Note Four",
+   "from": 24.5,
+   "to": 34.3,
+   "offset": 10,
+   "level": 0.04,
+   "fade_in": 0.5,
+   "fade_out": 0.3,
+   "mood": "calm",
+   "story": "four years of patient work; an ordinary Monday coffee with his father"
+  },
+  {
+   "track": "Intended Force",
+   "from": 34.3,
+   "to": 40.0,
+   "offset": 14,
+   "level": 0.04,
+   "fade_in": 0.1,
+   "fade_out": 0.6,
+   "mood": "urgent",
+   "story": "he runs; the vault torn open"
+  },
+  {
+   "track": "Oppressive Gloom",
+   "from": 40.0,
+   "to": 47.3,
+   "offset": 8,
+   "level": 0.04,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "sad",
+   "story": "four years gone; the size of the loss"
+  },
+  {
+   "track": "Ghost Story",
+   "from": 47.3,
+   "to": 54.2,
+   "offset": 4,
+   "level": 0.04,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "how did they do it?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "thud",
+   "at": 0.25,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 0.9,
+   "vol": 0.3,
+   "why": "ambience"
+  },
+  {
+   "name": "tick",
+   "at": 1.6,
+   "vol": 0.3,
+   "why": "ambience"
+  },
+  {
+   "name": "tick",
+   "at": 2.3,
+   "vol": 0.3,
+   "why": "ambience"
+  },
+  {
+   "name": "thud",
+   "at": 5.6,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 8.5,
+   "vol": 0.6,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 15.6,
+   "vol": 0.2,
+   "why": "transition"
+  },
+  {
+   "name": "thud",
+   "at": 20.7,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 22.3,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 22.9,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 23.5,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 31.6,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "whoosh",
+   "at": 34.4,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 35.95,
+   "vol": 0.5,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 41.8,
+   "vol": 0.5,
+   "why": "reveal"
+  },
+  {
+   "name": "wind",
+   "at": 41.9,
+   "vol": 0.12,
+   "why": "ambience",
+   "dur": 5.0,
+   "fade": 1.2
+  },
+  {
+   "name": "thud",
+   "at": 43.7,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 47.6,
+   "vol": 0.45,
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  8.5,
+  34.4,
+  35.9,
+  41.8,
+  47.5
+ ]
+}

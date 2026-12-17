@@ -1,0 +1,47 @@
+{
+ "id": "an_e19",
+ "zoom": 11,
+ "center": [
+  51.08,
+  4.42
+ ],
+ "pins_px": {
+  "antwerp": [
+   958,
+   225
+  ],
+  "brussels": [
+   900,
+   1010
+  ],
+  "a": [
+   952,
+   300
+  ],
+  "b": [
+   975,
+   430
+  ],
+  "c": [
+   996,
+   545
+  ],
+  "d": [
+   1008,
+   630
+  ],
+  "e": [
+   1030,
+   735
+  ],
+  "f": [
+   1058,
+   830
+  ],
+  "g": [
+   1010,
+   930
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
