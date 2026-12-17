@@ -1,0 +1,15 @@
+{
+ "id": "an_woods",
+ "zoom": 14,
+ "center": [
+  50.946,
+  4.452
+ ],
+ "pins_px": {
+  "woods": [
+   960.0,
+   540.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

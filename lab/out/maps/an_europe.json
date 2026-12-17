@@ -1,0 +1,19 @@
+{
+ "id": "an_europe",
+ "zoom": 6,
+ "center": [
+  48.2,
+  6.5
+ ],
+ "pins_px": {
+  "antwerp": [
+   865.3,
+   327.7
+  ],
+  "turin": [
+   1014.0,
+   747.5
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

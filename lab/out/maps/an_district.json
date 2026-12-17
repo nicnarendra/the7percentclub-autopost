@@ -1,0 +1,19 @@
+{
+ "id": "an_district",
+ "zoom": 17,
+ "center": [
+  51.216,
+  4.4195
+ ],
+ "pins_px": {
+  "center": [
+   946.0,
+   621.8
+  ],
+  "station": [
+   1109.1,
+   361.4
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
