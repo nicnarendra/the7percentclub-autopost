@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:34:01.324291+00:00",
+ "generated_at": "2026-12-17T14:32:33.860207+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-17"
   ],
   "channel": {
-   "viewCount": "1435",
+   "viewCount": "1438",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "26"
+   "videoCount": "27"
   },
   "videos": [
    {
@@ -871,6 +871,21 @@
      "saved": 1,
      "shares": 0
     }
+   },
+   {
+    "dir": "2026-12-17-1900-wedding-41-lakh",
+    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
+    "id": "17901127440417955",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-17T14:32:23+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0
+    }
    }
   ],
   "notes": [],
@@ -1064,6 +1079,7 @@
     "dir": "2026-12-17-1900-wedding-41-lakh",
     "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
     "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
     "post_video_followers": 0
    },
    {
@@ -1080,7 +1096,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 2,
-   "media_count": 38
+   "media_count": 39
   }
  },
  "queue": [
@@ -1510,7 +1526,7 @@
    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
    "publish_at": "2026-12-17T19:00:00+05:30",
    "youtube_id": "qB7XMJ_vUkI",
-   "instagram_id": null,
+   "instagram_id": "17901127440417955",
    "facebook_id": "4765669546996965",
    "playlist": "investing-india"
   },
