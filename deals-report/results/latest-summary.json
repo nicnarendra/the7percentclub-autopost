@@ -1,21 +1,16 @@
 {
- "run_at_ist": "2026-12-16 20:19",
- "data_date": "2026-12-16",
+ "run_at_ist": "2026-12-17 20:34",
+ "data_date": "2026-12-17",
  "complete_for_today": true,
  "sessions": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "deals_by_date": [
-  [
-   "2026-12-09",
-   "NSE",
-   "263"
-  ],
   [
    "2026-12-10",
    "NSE",
@@ -40,20 +35,25 @@
    "2026-12-16",
    "NSE",
    "203"
+  ],
+  [
+   "2026-12-17",
+   "NSE",
+   "175"
   ]
  ],
- "deals_total": 1197,
+ "deals_total": 1109,
  "institutional": 116,
  "institutional_transfers": 0,
  "sources": {
-  "nse_bulk_history": "ok 1276 rows, dates ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16']",
-  "nse_bulk_today_file": "ok 193 rows, dates ['2026-12-16']",
-  "nse_block_history": "ok 110 rows, dates ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16']",
-  "nse_block_today_file": "ok 12 rows, dates ['2026-12-16']",
-  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=08/12/2026&TDate=16/12/2026: HTT",
+  "nse_bulk_history": "ok 1269 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']",
+  "nse_bulk_today_file": "ok 154 rows, dates ['2026-12-17']",
+  "nse_block_history": "ok 131 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16', '2026-12-17']",
+  "nse_block_today_file": "ok 28 rows, dates ['2026-12-17']",
+  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=09/12/2026&TDate=17/12/2026: HTT",
   "bse_block": "BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)"
  },
  "log_tail": [
-  "sessions: ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16']"
+  "sessions: ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']"
  ]
 }
