@@ -1,0 +1,111 @@
+{
+ "kind": "short",
+ "duration": 40.7,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 9.9,
+   "story": "hook: one kilo of silver, about Rs 2.7 lakh lost; record Rs 4.2 lakh in January",
+   "mood": "tense",
+   "music": "Achilles"
+  },
+  {
+   "start": 9.9,
+   "end": 14.55,
+   "story": "down to about Rs 1.5 lakh by 15 Dec, 64% below the record",
+   "mood": "sad",
+   "music": "Despair and Triumph"
+  },
+  {
+   "start": 14.55,
+   "end": 20.5,
+   "story": "silver rate today was India's 6th biggest Google search this year",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 20.5,
+   "end": 35.77,
+   "story": "the real point: after a 64% fall it needs about 180% to get back; falls and recoveries are not equal",
+   "mood": "reflective",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 35.77,
+   "end": 40.7,
+   "story": "question to viewers: at what price did you buy silver? comment",
+   "mood": "playful",
+   "music": "Wallpaper"
+  }
+ ],
+ "cues": [
+  {
+   "t": 10.1,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 14.75,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 20.7,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 35.97,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 10.55,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.2,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 21.15,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 36.42,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 10.2,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 20.8,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.11,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  10.25,
+  20.85,
+  29.16
+ ],
+ "speech": {
+  "voice_db": -27.1,
+  "music_db": -44.5
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}
