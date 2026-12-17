@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:20:51.613408+00:00",
+ "generated_at": "2026-12-17T06:11:37.049552+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-17"
   ],
   "channel": {
-   "viewCount": "2373",
+   "viewCount": "2958",
    "subscriberCount": "8",
    "hiddenSubscriberCount": false,
    "videoCount": "15"
@@ -242,7 +242,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1839
+    1838
    ],
    [
     "RELATED_VIDEO",
@@ -253,19 +253,19 @@
     41
    ],
    [
+    "YT_CHANNEL",
+    17
+   ],
+   [
     "SUBSCRIBER",
     16
    ],
    [
-    "YT_CHANNEL",
-    16
+    "NO_LINK_OTHER",
+    6
    ],
    [
     "YT_OTHER_PAGE",
-    9
-   ],
-   [
-    "NO_LINK_OTHER",
     6
    ],
    [
@@ -470,6 +470,36 @@
    "title": "How DNA from one hair finally named him (Part 3) #shorts",
    "publish_at": "2026-12-19T19:00:00-05:00",
    "youtube_id": "b54MzhxUqi0",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-20-1900-short-antwerp-part1",
+   "format": "short",
+   "title": "The vault with 100 million combinations (Part 1) #shorts",
+   "publish_at": "2026-12-20T19:00:00-05:00",
+   "youtube_id": "vRqm0GLPfXo",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-21-1900-short-antwerp-part2",
+   "format": "short",
+   "title": "How they beat 10 layers of security (Part 2) #shorts",
+   "publish_at": "2026-12-21T19:00:00-05:00",
+   "youtube_id": "DzfKjxp97Vs",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-22-1900-short-antwerp-part3",
+   "format": "short",
+   "title": "Caught by a half-eaten sandwich (Part 3) #shorts",
+   "publish_at": "2026-12-22T19:00:00-05:00",
+   "youtube_id": "CdKvWaFfF98",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"

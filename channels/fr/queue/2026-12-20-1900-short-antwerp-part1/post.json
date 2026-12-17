@@ -22,5 +22,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: would you trust a vault with everything you own? 💎 Part 2 tomorrow."
+  "comment": "Case file question: would you trust a vault with everything you own? 💎 Part 2 tomorrow.",
+  "results": {
+    "youtube": {
+      "id": "vRqm0GLPfXo",
+      "url": "https://youtube.com/shorts/vRqm0GLPfXo",
+      "privacy": "private",
+      "scheduled_for": "2026-12-20T19:00:00-05:00",
+      "posted_at": "2026-12-17T11:41:29.858377+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }
