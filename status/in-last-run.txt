@@ -1,2 +1,25 @@
-mode=analytics channel=in at 2026-12-17T03:57:58Z
+mode=post channel=in at 2026-12-17T12:33:42Z
+Channel: The 7% Club (in)
+== 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
+== 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
+== 2026-12-01-1300-carousel-sip-for-child: waiting for owner approval, skipped
+== 2026-12-01-1900-rule-of-72: waiting for owner approval, skipped
+== 2026-12-02-0830-fake-profit-screenshot: waiting for owner approval, skipped
+== 2026-12-02-1300-carousel-rule-of-72: waiting for owner approval, skipped
+== 2026-12-02-1900-genz-cant-save: waiting for owner approval, skipped
+== 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
+== 2026-12-08-1900-jane-street: waiting for owner approval, skipped
+== 2026-12-16-1900-salary-double-saving-zero: waiting for owner approval, skipped
+== 2026-12-18-1900-nse-share-2494: scheduling now on youtube, facebook; they publish it themselves at 2026-12-18T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/lIhuryNmpmo
+   facebook: OK https://www.facebook.com/reel/1200071102595946
+== 2026-12-18-1900-paytm-ipo-sabak: waiting for owner approval, skipped
+== 2026-12-18-1900-phone-price-hike: waiting for owner approval, skipped
+== 2026-12-19-1900-fno-loss-117k: waiting for owner approval, skipped
+== 2026-12-19-1900-nifty-golden-cross: waiting for owner approval, skipped
+Channel description, keywords, country and language updated
+2026-12-18-1900-nse-share-2494: title/description/tags updated
+2026-12-18-1900-nse-share-2494: English captions uploaded
+2026-12-18-1900-nse-share-2494: added to playlist 'Investing in India: SIP, Mutual Funds & Index Funds'
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 26, views 1435
 Analytics saved to status/analytics-in.json: 24 videos with data

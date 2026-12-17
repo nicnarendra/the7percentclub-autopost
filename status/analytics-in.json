@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:57:59.275254+00:00",
+ "generated_at": "2026-12-17T12:34:01.324291+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -762,7 +762,7 @@
     "timestamp": "2026-12-09T13:37:08+0000",
     "insights": {
      "reach": 110,
-     "views": 126,
+     "views": 127,
      "saved": 0,
      "shares": 0
     }
@@ -776,8 +776,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-10T13:54:53+0000",
     "insights": {
-     "reach": 106,
-     "views": 127,
+     "reach": 107,
+     "views": 128,
      "saved": 0,
      "shares": 0
     }
@@ -806,8 +806,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-12T14:22:55+0000",
     "insights": {
-     "reach": 132,
-     "views": 150,
+     "reach": 133,
+     "views": 151,
      "saved": 0,
      "shares": 0
     }
@@ -866,7 +866,7 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-16T13:30:41+0000",
     "insights": {
-     "reach": 104,
+     "reach": 105,
      "views": 127,
      "saved": 1,
      "shares": 0
@@ -1063,6 +1063,12 @@
    {
     "dir": "2026-12-17-1900-wedding-41-lakh",
     "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-18-1900-nse-share-2494",
+    "title": "₹1,640 Se ₹2,494! NSE Share Ki Asli Kamaai Kahan Se? #NSE #StockMarket #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -1509,6 +1515,16 @@
    "playlist": "investing-india"
   },
   {
+   "dir": "2026-12-18-1900-nse-share-2494",
+   "format": "short",
+   "title": "₹1,640 Se ₹2,494! NSE Share Ki Asli Kamaai Kahan Se? #NSE #StockMarket #Shorts",
+   "publish_at": "2026-12-18T19:00:00+05:30",
+   "youtube_id": "lIhuryNmpmo",
+   "instagram_id": null,
+   "facebook_id": "1200071102595946",
+   "playlist": "investing-india"
+  },
+  {
    "dir": "2026-12-18-1900-paytm-ipo-sabak",
    "format": "short",
    "title": "Paytm IPO: ₹2,150 Ka Share, Pehle Din ₹1,564. 5 Saal Baad? Asli Hisaab #3 #Shorts",
@@ -1529,6 +1545,16 @@
    "playlist": "investing-india"
   },
   {
+   "dir": "2026-12-19-1900-fno-loss-117k",
+   "format": "short",
+   "title": "₹1,17,000 Har F&O Trader Ka Nuksaan! SEBI FY26 Study #FnO #OptionsTrading #Shorts",
+   "publish_at": "2026-12-19T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-psychology"
+  },
+  {
    "dir": "2026-12-19-1900-nifty-golden-cross",
    "format": "short",
    "title": "Nifty Mein Golden Cross! 50 DMA vs 200 DMA Ka Matlab? Chart Seekho #2 #Shorts",
@@ -1547,6 +1573,16 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "investing-india"
+  },
+  {
+   "dir": "2026-12-20-1900-silver-crash-64",
+   "format": "short",
+   "title": "Chaandi 64% Neeche! 1 Kilo Pe ₹2.7 Lakh Ka Nuksaan #Silver #MCX #Shorts",
+   "publish_at": "2026-12-20T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-psychology"
   },
   {
    "dir": "2026-12-21-1900-ctc-20-lakh-in-hand",

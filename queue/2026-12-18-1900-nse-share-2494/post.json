@@ -1,45 +1,65 @@
 {
- "day": 24,
- "slot": "short",
- "format": "short",
- "publish_at": "2026-12-18T19:00:00+05:30",
- "platforms": [
-  "youtube",
-  "facebook",
-  "instagram"
- ],
- "youtube": {
-  "title": "₹1,640 Se ₹2,494! NSE Share Ki Asli Kamaai Kahan Se? #NSE #StockMarket #Shorts",
-  "description": "NSE ka IPO ₹1,785 pe aaya, share ₹1,640 tak phisla, aur 14 December ko ₹2,494 ke record pe pahuncha. ₹1,640 pe bechne walon ne har share pe lagbhag ₹850 chhod diye.\n\n• FY26 mein NSE ki ₹16,601 crore operating revenue mein se ₹13,057 crore (78.65%, lagbhag 80%) transaction charges se\n• Usmein sabse bada hissa F&O ka\n• Yaani aapka har trade, exchange ki kamaai\n\nSources: Outlook Money (28 Sep 2026); Angel One (14 Dec 2026); Business Today (11 Dec 2026).\n\nAapne NSE ke IPO mein apply kiya tha? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Inspired\", \"Sneaky Snitch\", \"Covert Affair\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#NSE #NSEShare #StockMarket #FnO #IPO #Trading #the7percentclub",
-  "tags": [
-   "nse share price",
-   "nse share record high",
-   "nse ipo",
-   "nse revenue",
-   "transaction charges",
-   "f&o",
-   "the 7% club"
+  "day": 24,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-18T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
   ],
-  "categoryId": "27",
-  "privacy": "public",
-  "playlist": "investing-india"
- },
- "caption": "₹1,640 se ₹2,494 📈 NSE ka apna share record pe\n\nNSE ki kamaai ka lagbhag 80% transaction charges se aata hai, aur usmein sabse bada hissa F&O ka. Aapka har trade, exchange ki kamaai.\n\nAapne NSE ke IPO mein apply kiya tha? Comment karo 👇\n\nFollow karo The 7% Club: trading ka asli hisaab, data ke saath.\n\nSources: Outlook Money (28 Sep 2026); Angel One (14 Dec 2026); Business Today (11 Dec 2026).\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Inspired\", \"Sneaky Snitch\", \"Covert Affair\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#NSE #NSEShare #StockMarket #FnO #IPO #Trading #the7percentclub",
- "language": "hi",
- "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_4.wav; long pauses trimmed)",
- "question": "Aapne NSE ke IPO mein apply kiya tha? Comment karo 👇",
- "checks": {
-  "original_script": true,
-  "own_animation_every_line": true,
-  "facts_sourced_in_description": true,
-  "no_tips_or_calls": true,
-  "disclaimer": true,
-  "no_reused_clips": true,
-  "synthetic_realistic_people": false,
-  "trend_led": "NSE share record high, 14 Dec 2026 (trading niche)",
-  "no_teaser_ending": true
- },
- "approved": true,
- "hold": false,
- "approved_note": "Narendra, 17 Dec 2026 12:32 UTC (18:02 IST): \"All three\" in reply to the question naming the NSE share and silver crash Shorts (and the Arrow Path solstice video)."
+  "youtube": {
+    "title": "₹1,640 Se ₹2,494! NSE Share Ki Asli Kamaai Kahan Se? #NSE #StockMarket #Shorts",
+    "description": "NSE ka IPO ₹1,785 pe aaya, share ₹1,640 tak phisla, aur 14 December ko ₹2,494 ke record pe pahuncha. ₹1,640 pe bechne walon ne har share pe lagbhag ₹850 chhod diye.\n\n• FY26 mein NSE ki ₹16,601 crore operating revenue mein se ₹13,057 crore (78.65%, lagbhag 80%) transaction charges se\n• Usmein sabse bada hissa F&O ka\n• Yaani aapka har trade, exchange ki kamaai\n\nSources: Outlook Money (28 Sep 2026); Angel One (14 Dec 2026); Business Today (11 Dec 2026).\n\nAapne NSE ke IPO mein apply kiya tha? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Inspired\", \"Sneaky Snitch\", \"Covert Affair\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#NSE #NSEShare #StockMarket #FnO #IPO #Trading #the7percentclub",
+    "tags": [
+      "nse share price",
+      "nse share record high",
+      "nse ipo",
+      "nse revenue",
+      "transaction charges",
+      "f&o",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "investing-india"
+  },
+  "caption": "₹1,640 se ₹2,494 📈 NSE ka apna share record pe\n\nNSE ki kamaai ka lagbhag 80% transaction charges se aata hai, aur usmein sabse bada hissa F&O ka. Aapka har trade, exchange ki kamaai.\n\nAapne NSE ke IPO mein apply kiya tha? Comment karo 👇\n\nFollow karo The 7% Club: trading ka asli hisaab, data ke saath.\n\nSources: Outlook Money (28 Sep 2026); Angel One (14 Dec 2026); Business Today (11 Dec 2026).\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Inspired\", \"Sneaky Snitch\", \"Covert Affair\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#NSE #NSEShare #StockMarket #FnO #IPO #Trading #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_4.wav; long pauses trimmed)",
+  "question": "Aapne NSE ke IPO mein apply kiya tha? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "NSE share record high, 14 Dec 2026 (trading niche)",
+    "no_teaser_ending": true
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Narendra, 17 Dec 2026 12:32 UTC (18:02 IST): \"All three\" in reply to the question naming the NSE share and silver crash Shorts (and the Arrow Path solstice video).",
+  "results": {
+    "youtube": {
+      "id": "lIhuryNmpmo",
+      "url": "https://youtube.com/shorts/lIhuryNmpmo",
+      "privacy": "private",
+      "scheduled_for": "2026-12-18T19:00:00+05:30",
+      "posted_at": "2026-12-17T18:03:46.272774+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "investing-india"
+      }
+    },
+    "facebook": {
+      "id": "1200071102595946",
+      "url": "https://www.facebook.com/reel/1200071102595946",
+      "scheduled_for": "2026-12-18T19:00:00+05:30",
+      "posted_at": "2026-12-17T18:03:56.604308+05:30"
+    }
+  }
 }
