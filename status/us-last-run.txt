@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-16T22:50:25Z
+mode=post channel=us at 2026-12-17T01:20:43Z
 Channel: The Boring Rich Club (us)
-== 2026-12-18-1900-short-starbucks-bank: scheduling now on youtube; they publish it themselves at 2026-12-18T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/TlbHKWS2pLQ
+== 2026-12-16-1900-short-lower-apr-call: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-18-1900-short-starbucks-bank: title/description/tags updated
-2026-12-18-1900-short-starbucks-bank: English captions uploaded
-2026-12-18-1900-short-starbucks-bank: added to playlist 'Money Mistakes That Keep You Broke'
-Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 27, views 4815
+2026-12-16-1900-short-lower-apr-call: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 28, views 4815
 Analytics saved to status/analytics-us.json: 26 videos with data

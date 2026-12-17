@@ -27,14 +27,16 @@
     "youtube": {
       "id": "TEn8_O-Dtr0",
       "url": "https://youtube.com/shorts/TEn8_O-Dtr0",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-16T19:00:00-05:00",
       "posted_at": "2026-12-15T08:11:52.735481+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "debt"
-      }
+        "playlist": "debt",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-17T06:50:43.793271+05:30"
     }
   }
 }
