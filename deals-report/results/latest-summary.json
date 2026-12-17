@@ -1,5 +1,5 @@
 {
- "run_at_ist": "2026-12-17 20:34",
+ "run_at_ist": "2026-12-17 20:36",
  "data_date": "2026-12-17",
  "complete_for_today": true,
  "sessions": [
@@ -43,7 +43,7 @@
   ]
  ],
  "deals_total": 1109,
- "institutional": 116,
+ "institutional": 123,
  "institutional_transfers": 0,
  "sources": {
   "nse_bulk_history": "ok 1269 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']",

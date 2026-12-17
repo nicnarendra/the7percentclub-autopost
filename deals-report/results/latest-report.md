@@ -2,9 +2,9 @@
 
 Exchanges: NSE in full. BSE: not included (BSE refuses automated reads of its deal list). Price moves are closing prices from the NSE/BSE bhavcopies vs the deal price; last close 17 Dec.
 
-## Buys (19 stock-days, 102 deals)
+## Buys (19 stock-days, 106 deals)
 
-- **HONASA** (NSE block/block+bulk, 17 Dec): DII + FII/FPI bought ₹1,601 cr at ₹512.06 (MOTILAL OSWAL MUTUAL FUND ₹725 cr, MIRAE ASSET MUTUAL FUND ₹110 cr, MORGAN STANLEY ASIA SINGAPORE PTE ₹100 cr, SBI MUTUAL FUND ₹100 cr and 17 more). now ₹558.85, +9.1% since deal (up).
+- **HONASA** (NSE block/block+bulk, 17 Dec): DII + FII/FPI bought ₹1,636 cr at ₹512.06 (MOTILAL OSWAL MUTUAL FUND ₹725 cr, MIRAE ASSET MUTUAL FUND ₹110 cr, MORGAN STANLEY ASIA SINGAPORE PTE ₹100 cr, SBI MUTUAL FUND ₹100 cr and 21 more). now ₹558.85, +9.1% since deal (up).
 - **GRINFRA** (NSE bulk, 17 Dec): DII bought ₹60 cr at ₹716.50 (ICICI PRUDENTIAL MUTUAL FUND ₹60 cr). now ₹721.15, +0.6% since deal (up).
 - **SANSERA** (NSE block/bulk, 16 Dec): DII bought ₹2,518 cr at ₹5,400.00 (KOTAK MAHINDRA MUTUAL FUND ₹945 cr, SBI MUTUAL FUND ₹858 cr, HDFC MUTUAL FUND ₹650 cr, HDFC LIFE INSURANCE ₹40 cr and 1 more). next day -2.8%; now ₹5,247.80, -2.8% since deal (down).
 - **APLAPOLLO** (NSE bulk, 16 Dec): FII/FPI bought ₹236 cr at ₹1,581.66 (BOFA SECURITIES EUROPE SA ₹236 cr). next day +5.6%; now ₹1,670.00, +5.6% since deal (up).
@@ -24,9 +24,9 @@ Exchanges: NSE in full. BSE: not included (BSE refuses automated reads of its de
 - **MPHASIS** (NSE block/block+bulk, 10 Dec): DII + FII/FPI bought ₹5,243 cr at ₹2,450.10 (ICICI PRUDENTIAL MUTUAL FUND ₹655 cr, BNP PARIBAS ARBITRAGE ₹552 cr, SOCIETE GENERALE ₹524 cr, SBI LIFE INSURANCE ₹399 cr and 18 more). next day -2.0%; 3 days +3.0%; now ₹2,415.00, -1.4% since deal (down).
 - **MEESHO** (NSE block, 10 Dec): DII + FII/FPI bought ₹1,811 cr at ₹266.51 (SOCIETE GENERALE - ODI ₹359 cr, BNP PARIBAS FINANCIAL MARKETS-ODI ₹211 cr, GOLDMAN SACHS BANK EUROPE SE - ODI ₹211 cr, GOLDMAN SACHS INVESTMENTS (MAURITIUS) I ₹165 cr and 26 more). next day -0.3%; 3 days -2.8%; now ₹263.75, -1.0% since deal (down).
 
-## Sells (13 stock-days, 14 deals)
+## Sells (14 stock-days, 17 deals)
 
-- **HONASA** (NSE block+bulk, 17 Dec): DII sold ₹309 cr at ₹512.06 (SEQUOIA CAPITAL GLOBAL GROWTH FUND III-U.S./ INDIA ANNEX FUNDL.P ₹309 cr). now ₹558.85, +9.1% since deal (up).
+- **HONASA** (NSE block+bulk, 17 Dec): FII/FPI sold ₹1,636 cr at ₹512.06 (PEAK XV PARTNERS INVESTMENTS VI ₹1,327 cr, SEQUOIA CAPITAL GLOBAL GROWTH FUND III-U.S./ INDIA ANNEX FUNDL.P ₹309 cr). now ₹558.85, +9.1% since deal (up).
 - **MOLDTKPAC** (NSE bulk, 17 Dec): FII/FPI sold ₹12 cr at ₹300.25 (AMICORP CAPITAL (MAURITIUS) ₹12 cr). now ₹300.20, -0.0% since deal (flat).
 - **VEEGALAND** (NSE bulk, 16 Dec): DII sold ₹4.1 cr at ₹141.68 (SWYOM INDIA ALPHA FUND ₹4.1 cr). next day +2.9%; now ₹145.78, +2.9% since deal (up).
 - **HUBTOWN** (NSE bulk, 15 Dec): DII sold ₹28 cr at ₹240.01 (TIGER STRATEGIES FUND -I ₹28 cr). next day +5.9%; now ₹275.16, +14.6% since deal (up).
@@ -37,6 +37,7 @@ Exchanges: NSE in full. BSE: not included (BSE refuses automated reads of its de
 - **INTEGRIS** (NSE bulk, 11 Dec): FII/FPI sold ₹31 cr at ₹486.41 (BNP PARIBAS FINANCIAL MARKETS ₹31 cr). next day +4.8%; 3 days +0.9%; now ₹486.85, +0.1% since deal (flat).
 - **AHIMSA** (NSE bulk, 11 Dec): FII/FPI sold ₹0.2 cr at ₹28.35 (CRAFT EMERGING MARKET FUND PCC-ELITE CAPITAL FUND ₹0.2 cr). price not found.
 - **MPHASIS** (NSE block+bulk, 10 Dec): FII/FPI sold ₹5,545 cr at ₹2,450.10 (BCP TOPCO IX PTE ₹5,545 cr). next day -2.0%; 3 days +3.0%; now ₹2,415.00, -1.4% since deal (down).
+- **MEESHO** (NSE block+bulk, 10 Dec): FII/FPI sold ₹1,866 cr at ₹266.51 (ELEVATION CAPITAL V ₹933 cr, PEAK XV PARTNERS INVESTMENTS V ₹933 cr). next day -0.3%; 3 days -2.8%; now ₹263.75, -1.0% since deal (down).
 - **BALUFORGE** (NSE bulk, 10 Dec): FII/FPI sold ₹51 cr at ₹508.50 (MORGAN STANLEY ASIA SINGAPORE PTE ₹51 cr). next day +1.0%; 3 days +2.0%; now ₹512.45, +0.8% since deal (up).
 - **MOS** (NSE bulk, 10 Dec): DII sold ₹2.0 cr at ₹7.90 (SB OPPORTUNITIES FUND I ₹2.0 cr). next day -2.5%; 3 days -0.6%; now ₹7.85, -0.6% since deal (down).
 
