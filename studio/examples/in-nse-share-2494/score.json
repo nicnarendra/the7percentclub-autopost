@@ -1,0 +1,11 @@
+{
+ "sections": [
+  {"line": 0, "story": "hook: sellers left Rs 850 a share on the table; IPO Rs 1,785, slid to Rs 1,640", "mood": "tense", "music": "Hidden Agenda"},
+  {"line": 2, "story": "panic sellers left; the share hit a record Rs 2,494 on 14 Dec", "mood": "uplifting", "music": "Inspired"},
+  {"line": 3, "story": "the real point: about 79% of NSE's income is transaction charges, F&O the biggest part", "mood": "curious", "music": "Sneaky Snitch"},
+  {"line": 5, "story": "every trade you place is the exchange's income", "mood": "suspense", "music": "Covert Affair"},
+  {"line": 6, "story": "question to viewers: did you apply in the NSE IPO? comment", "mood": "playful", "music": "Monkeys Spinning Monkeys"}
+ ],
+ "turns": [2, 3, 5],
+ "transitions": [2, 3, 5, 6]
+}

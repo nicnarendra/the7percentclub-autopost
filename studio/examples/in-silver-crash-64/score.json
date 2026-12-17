@@ -1,0 +1,11 @@
+{
+ "sections": [
+  {"line": 0, "story": "hook: one kilo of silver, about Rs 2.7 lakh lost; record Rs 4.2 lakh in January", "mood": "tense", "music": "Achilles"},
+  {"line": 2, "story": "down to about Rs 1.5 lakh by 15 Dec, 64% below the record", "mood": "sad", "music": "Despair and Triumph"},
+  {"line": 3, "story": "silver rate today was India's 6th biggest Google search this year", "mood": "curious", "music": "Hyperfun"},
+  {"line": 4, "story": "the real point: after a 64% fall it needs about 180% to get back; falls and recoveries are not equal", "mood": "reflective", "music": "Deliberate Thought"},
+  {"line": 6, "story": "question to viewers: at what price did you buy silver? comment", "mood": "playful", "music": "Wallpaper"}
+ ],
+ "turns": [2, 4, 5],
+ "transitions": [2, 3, 4, 6]
+}
