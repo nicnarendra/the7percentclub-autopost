@@ -1,5 +1,7 @@
-mode=seo channel=fr at 2026-12-16T06:55:40Z
+mode=post channel=fr at 2026-12-17T01:20:48Z
+Channel: The Fileroom (fr)
+== 2026-12-16-2130-short-lufthansa-goodfellas: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-15-2130-short-lufthansa-biggest: title/description/tags updated
-2026-12-16-2130-short-lufthansa-goodfellas: title/description/tags updated
-Profile picture saved to status/fr-avatar.jpg; subscribers 3, videos 14, views 2000
+2026-12-16-2130-short-lufthansa-goodfellas: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 8, videos 15, views 2373
+Analytics saved to status/analytics-fr.json: 15 videos with data

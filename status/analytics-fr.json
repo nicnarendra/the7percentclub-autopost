@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-16T03:03:39.210634+00:00",
+ "generated_at": "2026-12-17T01:20:51.613408+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-18",
-   "2026-12-16"
+   "2026-11-19",
+   "2026-12-17"
   ],
   "channel": {
-   "viewCount": "1993",
-   "subscriberCount": "3",
+   "viewCount": "2373",
+   "subscriberCount": "8",
    "hiddenSubscriberCount": false,
-   "videoCount": "14"
+   "videoCount": "15"
   },
   "videos": [
    {
     "video": "NICK10_aay4",
-    "views": 1178,
+    "views": 1179,
     "estimatedMinutesWatched": 417,
     "averageViewDuration": 38,
     "averageViewPercentage": 68.27,
@@ -45,10 +45,10 @@
    },
    {
     "video": "7syhck25CEk",
-    "views": 259,
+    "views": 258,
     "estimatedMinutesWatched": 112,
-    "averageViewDuration": 73,
-    "averageViewPercentage": 164.33,
+    "averageViewDuration": 75,
+    "averageViewPercentage": 167.59,
     "subscribersGained": 0,
     "likes": 3,
     "comments": 1,
@@ -60,10 +60,10 @@
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 66,
-    "estimatedMinutesWatched": 490,
-    "averageViewDuration": 475,
-    "averageViewPercentage": 51.06,
+    "views": 72,
+    "estimatedMinutesWatched": 506,
+    "averageViewDuration": 467,
+    "averageViewPercentage": 50.23,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -72,6 +72,21 @@
     "format": null,
     "playlist": null,
     "publish_at": null
+   },
+   {
+    "video": "Bca89blPdhI",
+    "views": 57,
+    "estimatedMinutesWatched": 31,
+    "averageViewDuration": 73,
+    "averageViewPercentage": 135.55,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "340 symbols nobody could read for 51 years #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-12T19:00:00-05:00"
    },
    {
     "video": "mgl6vX3Y-_k",
@@ -104,21 +119,6 @@
     "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
-    "video": "Bca89blPdhI",
-    "views": 52,
-    "estimatedMinutesWatched": 30,
-    "averageViewDuration": 75,
-    "averageViewPercentage": 140.31,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "340 symbols nobody could read for 51 years #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-12T19:00:00-05:00"
-   },
-   {
     "video": "6788HzCJGBs",
     "views": 13,
     "estimatedMinutesWatched": 12,
@@ -147,6 +147,21 @@
     "format": "long",
     "playlist": "escapes",
     "publish_at": "2026-12-05T22:25:30+05:30"
+   },
+   {
+    "video": "oPA7XoQBY_I",
+    "views": 8,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 67,
+    "averageViewPercentage": 122.83,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "How three amateurs cracked the Zodiac's code #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-13T19:00:00-05:00"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -179,21 +194,6 @@
     "publish_at": "2026-12-08T20:30:00+05:30"
    },
    {
-    "video": "oPA7XoQBY_I",
-    "views": 4,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 58,
-    "averageViewPercentage": 105.75000000000001,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "How three amateurs cracked the Zodiac's code #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
     "video": "WLI6XSZ3SqM",
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -207,6 +207,21 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
+    "video": "oVxpY0n5zJU",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
+    "format": "long",
+    "playlist": "heists",
+    "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
     "video": "u4-kEjMicXM",
@@ -227,27 +242,27 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1832
+    1839
    ],
    [
     "RELATED_VIDEO",
-    62
+    64
    ],
    [
     "YT_SEARCH",
-    39
+    41
+   ],
+   [
+    "SUBSCRIBER",
+    16
    ],
    [
     "YT_CHANNEL",
     16
    ],
    [
-    "SUBSCRIBER",
-    12
-   ],
-   [
     "YT_OTHER_PAGE",
-    8
+    9
    ],
    [
     "NO_LINK_OTHER",
