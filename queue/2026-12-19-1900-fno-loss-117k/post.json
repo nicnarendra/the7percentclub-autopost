@@ -1,0 +1,45 @@
+{
+ "day": 25,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-19T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "₹1,17,000 Har F&O Trader Ka Nuksaan! SEBI FY26 Study #FnO #OptionsTrading #Shorts",
+  "description": "SEBI ki FY26 study: ek F&O trader ne ek saal mein average ₹1,17,000 gawaaye.\n\n• 78 lakh traders mein se 87.7% nuksaan mein, kul ₹91,685 crore\n• Traders 20% kam hue (98.1 lakh se 78.6 lakh), phir bhi average nuksaan ₹1.14 lakh se ₹1.17 lakh\n• Har trader ne sirf charges mein lagbhag ₹31,628 diye\n• 92% nuksaan options se; 30 se kam umar walon mein 89% haare\n• 5 saal lagaataar sirf 0.5% har saal profit mein\n• Usi saal proprietary trading desks ne ₹44,000 crore kamaaye\n\nSources: SEBI FY26 F&O study via Business Today (21 Aug 2026, 14 Nov 2026); Rajya Sabha reply via Moneylife (11 Aug 2026).\n\nAapka is saal ka F&O P&L, plus mein hai ya minus mein? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Prelude and Action\", \"Investigations\", \"Thinking Music\", \"Covert Affair\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#FnO #OptionsTrading #SEBI #StockMarket #TradingLoss #Nifty #the7percentclub",
+  "tags": [
+   "f&o trader loss",
+   "sebi f&o study fy26",
+   "options trading loss india",
+   "sebi study 2026",
+   "nifty options",
+   "trading loss",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-psychology"
+ },
+ "caption": "₹1,17,000 📉 Ek F&O trader ka ek saal ka average nuksaan (SEBI FY26)\n\n78 lakh traders, 87.7% nuksaan mein. 5 saal lagaataar profit mein sirf 0.5%. Aur prop desks ne ₹44,000 crore kamaaye.\n\nAapka is saal ka F&O P&L, plus mein hai ya minus mein? Comment karo 👇\n\nFollow karo The 7% Club: trading ka asli hisaab, data ke saath.\n\nSources: SEBI FY26 F&O study via Business Today (21 Aug 2026, 14 Nov 2026); Rajya Sabha reply via Moneylife (11 Aug 2026).\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Prelude and Action\", \"Investigations\", \"Thinking Music\", \"Covert Affair\" and \"Funky Chunk\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#FnO #OptionsTrading #SEBI #StockMarket #TradingLoss #Nifty #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_4.wav; long pauses trimmed)",
+ "question": "Aapka is saal ka F&O P&L, plus mein hai ya minus mein? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "SEBI FY26 F&O loss study (trading niche)",
+  "no_teaser_ending": true
+ },
+ "approved": false,
+ "hold": true,
+ "hold_note": "Waiting for Narendra's yes on the preview."
+}

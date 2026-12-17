@@ -1,0 +1,547 @@
+[
+ {
+  "text": "₹1,17,000.",
+  "start": 0.34,
+  "end": 1.213
+ },
+ {
+  "text": "Ek",
+  "start": 1.289,
+  "end": 1.528
+ },
+ {
+  "text": "F&O",
+  "start": 1.548,
+  "end": 1.866
+ },
+ {
+  "text": "trader",
+  "start": 1.894,
+  "end": 2.449
+ },
+ {
+  "text": "ne,",
+  "start": 2.498,
+  "end": 2.815
+ },
+ {
+  "text": "ek",
+  "start": 2.843,
+  "end": 3.081
+ },
+ {
+  "text": "saal",
+  "start": 3.102,
+  "end": 3.499
+ },
+ {
+  "text": "mein,",
+  "start": 3.533,
+  "end": 4.01
+ },
+ {
+  "text": "average",
+  "start": 4.051,
+  "end": 4.686
+ },
+ {
+  "text": "itna",
+  "start": 4.742,
+  "end": 5.139
+ },
+ {
+  "text": "gawaaya.",
+  "start": 5.173,
+  "end": 5.888
+ },
+ {
+  "text": "SEBI",
+  "start": 6.0,
+  "end": 6.436
+ },
+ {
+  "text": "ki",
+  "start": 6.474,
+  "end": 6.735
+ },
+ {
+  "text": "FY26",
+  "start": 6.758,
+  "end": 7.194
+ },
+ {
+  "text": "study.",
+  "start": 7.232,
+  "end": 7.842
+ },
+ {
+  "text": "78",
+  "start": 7.895,
+  "end": 8.156
+ },
+ {
+  "text": "lakh",
+  "start": 8.179,
+  "end": 8.615
+ },
+ {
+  "text": "traders,",
+  "start": 8.653,
+  "end": 9.437
+ },
+ {
+  "text": "aur",
+  "start": 9.506,
+  "end": 9.854
+ },
+ {
+  "text": "87%",
+  "start": 9.885,
+  "end": 10.233
+ },
+ {
+  "text": "se",
+  "start": 10.264,
+  "end": 10.525
+ },
+ {
+  "text": "zyaada",
+  "start": 10.548,
+  "end": 11.158
+ },
+ {
+  "text": "nuksaan",
+  "start": 11.211,
+  "end": 11.908
+ },
+ {
+  "text": "mein.",
+  "start": 11.969,
+  "end": 12.492
+ },
+ {
+  "text": "Kul,",
+  "start": 12.538,
+  "end": 12.973
+ },
+ {
+  "text": "₹91,000",
+  "start": 13.011,
+  "end": 13.709
+ },
+ {
+  "text": "crore",
+  "start": 13.769,
+  "end": 14.292
+ },
+ {
+  "text": "se",
+  "start": 14.338,
+  "end": 14.599
+ },
+ {
+  "text": "zyaada.",
+  "start": 14.622,
+  "end": 15.319
+ },
+ {
+  "text": "Traders",
+  "start": 15.43,
+  "end": 15.925
+ },
+ {
+  "text": "20%",
+  "start": 15.968,
+  "end": 16.216
+ },
+ {
+  "text": "kam",
+  "start": 16.237,
+  "end": 16.485
+ },
+ {
+  "text": "hue.",
+  "start": 16.506,
+  "end": 16.816
+ },
+ {
+  "text": "Phir",
+  "start": 16.842,
+  "end": 17.152
+ },
+ {
+  "text": "bhi,",
+  "start": 17.179,
+  "end": 17.488
+ },
+ {
+  "text": "har",
+  "start": 17.515,
+  "end": 17.763
+ },
+ {
+  "text": "trader",
+  "start": 17.784,
+  "end": 18.217
+ },
+ {
+  "text": "ka",
+  "start": 18.255,
+  "end": 18.441
+ },
+ {
+  "text": "average",
+  "start": 18.457,
+  "end": 18.952
+ },
+ {
+  "text": "nuksaan,",
+  "start": 18.995,
+  "end": 19.552
+ },
+ {
+  "text": "badh",
+  "start": 19.6,
+  "end": 19.91
+ },
+ {
+  "text": "gaya.",
+  "start": 19.936,
+  "end": 20.308
+ },
+ {
+  "text": "Aur",
+  "start": 20.39,
+  "end": 20.663
+ },
+ {
+  "text": "kamaane",
+  "start": 20.687,
+  "end": 21.233
+ },
+ {
+  "text": "se",
+  "start": 21.281,
+  "end": 21.485
+ },
+ {
+  "text": "pehle",
+  "start": 21.503,
+  "end": 21.913
+ },
+ {
+  "text": "hi,",
+  "start": 21.948,
+  "end": 22.222
+ },
+ {
+  "text": "har",
+  "start": 22.245,
+  "end": 22.518
+ },
+ {
+  "text": "trader",
+  "start": 22.542,
+  "end": 23.02
+ },
+ {
+  "text": "ne,",
+  "start": 23.062,
+  "end": 23.335
+ },
+ {
+  "text": "₹31,000,",
+  "start": 23.358,
+  "end": 23.973
+ },
+ {
+  "text": "sirf",
+  "start": 24.026,
+  "end": 24.368
+ },
+ {
+  "text": "charges",
+  "start": 24.397,
+  "end": 24.944
+ },
+ {
+  "text": "mein",
+  "start": 24.991,
+  "end": 25.332
+ },
+ {
+  "text": "de",
+  "start": 25.362,
+  "end": 25.567
+ },
+ {
+  "text": "diye.",
+  "start": 25.585,
+  "end": 25.994
+ },
+ {
+  "text": "92%",
+  "start": 26.08,
+  "end": 26.391
+ },
+ {
+  "text": "nuksaan,",
+  "start": 26.418,
+  "end": 27.119
+ },
+ {
+  "text": "options",
+  "start": 27.18,
+  "end": 27.802
+ },
+ {
+  "text": "se",
+  "start": 27.856,
+  "end": 28.09
+ },
+ {
+  "text": "aaya.",
+  "start": 28.11,
+  "end": 28.577
+ },
+ {
+  "text": "Aur",
+  "start": 28.618,
+  "end": 28.929
+ },
+ {
+  "text": "30",
+  "start": 28.956,
+  "end": 29.189
+ },
+ {
+  "text": "se",
+  "start": 29.21,
+  "end": 29.443
+ },
+ {
+  "text": "kam",
+  "start": 29.463,
+  "end": 29.775
+ },
+ {
+  "text": "umar",
+  "start": 29.802,
+  "end": 30.191
+ },
+ {
+  "text": "walon",
+  "start": 30.225,
+  "end": 30.691
+ },
+ {
+  "text": "mein,",
+  "start": 30.732,
+  "end": 31.199
+ },
+ {
+  "text": "89%",
+  "start": 31.24,
+  "end": 31.551
+ },
+ {
+  "text": "haare.",
+  "start": 31.578,
+  "end": 32.123
+ },
+ {
+  "text": "Jo",
+  "start": 32.22,
+  "end": 32.41
+ },
+ {
+  "text": "5",
+  "start": 32.426,
+  "end": 32.553
+ },
+ {
+  "text": "saal",
+  "start": 32.564,
+  "end": 32.88
+ },
+ {
+  "text": "lagaataar",
+  "start": 32.908,
+  "end": 33.541
+ },
+ {
+  "text": "trade",
+  "start": 33.596,
+  "end": 33.976
+ },
+ {
+  "text": "karte",
+  "start": 34.009,
+  "end": 34.388
+ },
+ {
+  "text": "rahe,",
+  "start": 34.421,
+  "end": 34.801
+ },
+ {
+  "text": "unmein",
+  "start": 34.834,
+  "end": 35.277
+ },
+ {
+  "text": "sirf",
+  "start": 35.316,
+  "end": 35.632
+ },
+ {
+  "text": "0.5%,",
+  "start": 35.66,
+  "end": 36.04
+ },
+ {
+  "text": "har",
+  "start": 36.073,
+  "end": 36.326
+ },
+ {
+  "text": "saal",
+  "start": 36.348,
+  "end": 36.664
+ },
+ {
+  "text": "profit",
+  "start": 36.692,
+  "end": 37.135
+ },
+ {
+  "text": "mein",
+  "start": 37.173,
+  "end": 37.49
+ },
+ {
+  "text": "rahe.",
+  "start": 37.517,
+  "end": 37.897
+ },
+ {
+  "text": "Aur",
+  "start": 37.98,
+  "end": 38.26
+ },
+ {
+  "text": "usi",
+  "start": 38.284,
+  "end": 38.565
+ },
+ {
+  "text": "saal,",
+  "start": 38.589,
+  "end": 39.009
+ },
+ {
+  "text": "proprietary",
+  "start": 39.046,
+  "end": 39.886
+ },
+ {
+  "text": "trading",
+  "start": 39.959,
+  "end": 40.519
+ },
+ {
+  "text": "desks",
+  "start": 40.568,
+  "end": 40.988
+ },
+ {
+  "text": "ne,",
+  "start": 41.025,
+  "end": 41.305
+ },
+ {
+  "text": "₹44,000",
+  "start": 41.329,
+  "end": 41.889
+ },
+ {
+  "text": "crore",
+  "start": 41.938,
+  "end": 42.358
+ },
+ {
+  "text": "kamaaye.",
+  "start": 42.395,
+  "end": 43.025
+ },
+ {
+  "text": "Aapka",
+  "start": 43.13,
+  "end": 43.564
+ },
+ {
+  "text": "is",
+  "start": 43.601,
+  "end": 43.818
+ },
+ {
+  "text": "saal",
+  "start": 43.837,
+  "end": 44.198
+ },
+ {
+  "text": "ka",
+  "start": 44.23,
+  "end": 44.447
+ },
+ {
+  "text": "F&O",
+  "start": 44.465,
+  "end": 44.754
+ },
+ {
+  "text": "P&L,",
+  "start": 44.78,
+  "end": 45.141
+ },
+ {
+  "text": "plus",
+  "start": 45.172,
+  "end": 45.534
+ },
+ {
+  "text": "mein",
+  "start": 45.565,
+  "end": 45.926
+ },
+ {
+  "text": "hai",
+  "start": 45.958,
+  "end": 46.247
+ },
+ {
+  "text": "ya",
+  "start": 46.272,
+  "end": 46.489
+ },
+ {
+  "text": "minus",
+  "start": 46.508,
+  "end": 46.941
+ },
+ {
+  "text": "mein?",
+  "start": 46.979,
+  "end": 47.413
+ },
+ {
+  "text": "Comment",
+  "start": 47.45,
+  "end": 48.028
+ },
+ {
+  "text": "karo.",
+  "start": 48.079,
+  "end": 48.512
+ }
+]
