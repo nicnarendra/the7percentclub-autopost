@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-17T04:21:47.603506+05:30",
- "checked_at_ist": "17 Dec 04:21 IST",
+ "checked_at": "2026-12-17T06:52:49.387803+05:30",
+ "checked_at_ist": "17 Dec 06:52 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -63,21 +63,23 @@
    "item": "2026-12-16-1900-short-lower-apr-call",
    "slot_ist": "17 Dec 05:30 IST",
    "slot": "2026-12-16T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=TEn8_O-Dtr0",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=TEn8_O-Dtr0&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-16-2130-short-lufthansa-goodfellas",
    "slot_ist": "17 Dec 05:30 IST",
    "slot": "2026-12-16T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    }
   },
   {
