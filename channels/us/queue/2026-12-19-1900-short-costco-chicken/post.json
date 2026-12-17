@@ -26,5 +26,19 @@
   "question": "Is the $4.99 chicken a deal, or the bait?",
   "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-14.md",
-  "checks": "originality ok; layouts new; synthetic false; sources: Fortune 2015; CNN 2019; Tasting Table 2026; Costco FY2026 results"
+  "checks": "originality ok; layouts new; synthetic false; sources: Fortune 2015; CNN 2019; Tasting Table 2026; Costco FY2026 results",
+  "results": {
+    "youtube": {
+      "id": "GUB47pMtM7M",
+      "url": "https://youtube.com/shorts/GUB47pMtM7M",
+      "privacy": "private",
+      "scheduled_for": "2026-12-19T19:00:00-05:00",
+      "posted_at": "2026-12-18T03:58:50.236129+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }

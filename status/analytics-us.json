@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:20:46.232669+00:00",
+ "generated_at": "2026-12-17T22:28:53.632514+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-17"
   ],
   "channel": {
-   "viewCount": "4815",
+   "viewCount": "4925",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "28"
@@ -60,7 +60,7 @@
    },
    {
     "video": "48dZwfxvAFY",
-    "views": 396,
+    "views": 397,
     "estimatedMinutesWatched": 97,
     "averageViewDuration": 26,
     "averageViewPercentage": 65.9,
@@ -105,7 +105,7 @@
    },
    {
     "video": "YH2SlorNmJY",
-    "views": 258,
+    "views": 259,
     "estimatedMinutesWatched": 41,
     "averageViewDuration": 18,
     "averageViewPercentage": 46.83,
@@ -165,10 +165,10 @@
    },
    {
     "video": "eP8xH8Y5JRc",
-    "views": 58,
+    "views": 59,
     "estimatedMinutesWatched": 8,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 36.73,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 39.16,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -209,6 +209,21 @@
     "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
+    "video": "N22-yT9R9rc",
+    "views": 38,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 44.49,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
     "video": "YgyqUB4Ve38",
     "views": 23,
     "estimatedMinutesWatched": 2,
@@ -222,6 +237,21 @@
     "format": "short",
     "playlist": "debt",
     "publish_at": "2026-12-06T19:00:00-05:00"
+   },
+   {
+    "video": "ZHSF6b_0MdU",
+    "views": 20,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 61.33,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "She Bought 3 Shares for $180 in 1935. She Died With $7 Million #Shorts",
+    "format": "short",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
     "video": "7zc5DZWGj5o",
@@ -240,12 +270,12 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 12,
-    "estimatedMinutesWatched": 32,
-    "averageViewDuration": 276,
-    "averageViewPercentage": 74.36,
+    "views": 14,
+    "estimatedMinutesWatched": 41,
+    "averageViewDuration": 273,
+    "averageViewPercentage": 73.59,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
@@ -299,19 +329,34 @@
     "publish_at": "2026-11-26T15:00:00-05:00"
    },
    {
-    "video": "ZHSF6b_0MdU",
-    "views": 5,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 59.96,
+    "video": "w-0Z_aLKtfg",
+    "views": 6,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 187,
+    "averageViewPercentage": 49.97,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "She Bought 3 Shares for $180 in 1935. She Died With $7 Million #Shorts",
-    "format": "short",
-    "playlist": "index-funds",
-    "publish_at": "2026-12-14T19:00:00-05:00"
+    "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
+    "format": "long",
+    "playlist": "retirement",
+    "publish_at": "2026-12-03T15:00:00-05:00"
+   },
+   {
+    "video": "Zdw4nS8B1sI",
+    "views": 5,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 72,
+    "averageViewPercentage": 21.22,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Roth IRA vs 401(k): Which Should You Fund First?",
+    "format": "long",
+    "playlist": "retirement",
+    "publish_at": "2026-11-29T15:00:00-05:00"
    },
    {
     "video": "fqwyaz-Bo1I",
@@ -329,21 +374,6 @@
     "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
-    "video": "w-0Z_aLKtfg",
-    "views": 5,
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 122,
-    "averageViewPercentage": 32.6,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
-    "format": "long",
-    "playlist": "retirement",
-    "publish_at": "2026-12-03T15:00:00-05:00"
-   },
-   {
     "video": "9t64sSYmMOg",
     "views": 4,
     "estimatedMinutesWatched": 5,
@@ -359,19 +389,19 @@
     "publish_at": "2026-11-25T15:00:00-05:00"
    },
    {
-    "video": "Zdw4nS8B1sI",
-    "views": 4,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 103,
-    "averageViewPercentage": 30.06,
+    "video": "AALGLsbIaac",
+    "views": 1,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 399,
+    "averageViewPercentage": 99.88,
     "subscribersGained": 0,
-    "likes": 1,
+    "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "Roth IRA vs 401(k): Which Should You Fund First?",
+    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
     "format": "long",
-    "playlist": "retirement",
-    "publish_at": "2026-11-29T15:00:00-05:00"
+    "playlist": "debt",
+    "publish_at": "2026-12-06T15:00:00-05:00"
    },
    {
     "video": "SLDtafE160w",
@@ -387,27 +417,12 @@
     "format": "long",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T15:00:00-05:00"
-   },
-   {
-    "video": "AALGLsbIaac",
-    "views": 0,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
-    "format": "long",
-    "playlist": "debt",
-    "publish_at": "2026-12-06T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    4431
+    4482
    ],
    [
     "YT_OTHER_PAGE",
@@ -415,7 +430,7 @@
    ],
    [
     "YT_SEARCH",
-    110
+    112
    ],
    [
     "SUBSCRIBER",
@@ -423,7 +438,7 @@
    ],
    [
     "RELATED_VIDEO",
-    27
+    30
    ],
    [
     "YT_CHANNEL",
@@ -443,7 +458,7 @@
    ],
    [
     "NO_LINK_OTHER",
-    0
+    1
    ]
   ]
  },
@@ -754,7 +769,7 @@
    "format": "short",
    "title": "Costco Gives Up Millions on Its $4.99 Chicken. On Purpose #Shorts",
    "publish_at": "2026-12-19T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "GUB47pMtM7M",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
