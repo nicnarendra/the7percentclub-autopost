@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-17T22:41:34.612554+05:30",
- "checked_at_ist": "17 Dec 22:41 IST",
+ "checked_at": "2026-12-17T23:34:34.049925+05:30",
+ "checked_at_ist": "17 Dec 23:34 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -122,6 +122,17 @@
    "item": "2026-12-18-1900-short-somerton-part2",
    "slot_ist": "19 Dec 05:30 IST",
    "slot": "2026-12-18T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-19-1500-somerton-man",
+   "slot_ist": "20 Dec 01:30 IST",
+   "slot": "2026-12-19T15:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
