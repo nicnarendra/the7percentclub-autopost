@@ -47,7 +47,7 @@ Exchanges: NSE in full. BSE: not included (BSE refuses automated reads of its de
 - nse_bulk_today_file: ok 154 rows, dates ['2026-12-17']
 - nse_block_history: ok 131 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16', '2026-12-17']
 - nse_block_today_file: ok 28 rows, dates ['2026-12-17']
-- bse_bulk: BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=09/12/2026&TDate=17/12/2026: HTT
+- bse_bulk: BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=09/12/2026&TDate=18/12/2026: HTT
 - bse_block: BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)
 
 Full detail per deal: latest-institutional-deals.csv. Information only, not investment advice.

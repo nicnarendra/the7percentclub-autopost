@@ -1,7 +1,7 @@
 {
- "run_at_ist": "2026-12-17 20:36",
+ "run_at_ist": "2026-12-18 01:16",
  "data_date": "2026-12-17",
- "complete_for_today": true,
+ "complete_for_today": false,
  "sessions": [
   "2026-12-10",
   "2026-12-11",
@@ -50,10 +50,12 @@
   "nse_bulk_today_file": "ok 154 rows, dates ['2026-12-17']",
   "nse_block_history": "ok 131 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16', '2026-12-17']",
   "nse_block_today_file": "ok 28 rows, dates ['2026-12-17']",
-  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=09/12/2026&TDate=17/12/2026: HTT",
+  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=09/12/2026&TDate=18/12/2026: HTT",
   "bse_block": "BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)"
  },
  "log_tail": [
+  "NSE bhavcopy 2026-12-18 missing: https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip: HTTP 404",
+  "BSE bhavcopy 2026-12-18 missing: Error tokenizing data. C error: Expected 1 fields in line 7, saw 7\n",
   "sessions: ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']"
  ]
 }
