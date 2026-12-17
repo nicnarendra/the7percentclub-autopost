@@ -1,0 +1,111 @@
+{
+ "kind": "short",
+ "duration": 50.4,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 15.08,
+   "story": "hook: the average F&O trader lost Rs 1.17 lakh in a year; 87.7% of 78 lakh traders lost, Rs 91,685 crore in total",
+   "mood": "tense",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 15.08,
+   "end": 25.73,
+   "story": "fewer traders, yet a bigger average loss; Rs 31,000 a year paid in charges before any profit",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 25.73,
+   "end": 37.63,
+   "story": "options drove 92% of losses, 89% of under-30s lost, only 0.5% profitable five years running",
+   "mood": "reflective",
+   "music": "Thinking Music"
+  },
+  {
+   "start": 37.63,
+   "end": 42.78,
+   "story": "the other side: proprietary desks earned Rs 44,000 crore",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 42.78,
+   "end": 50.4,
+   "story": "question to viewers: is your F&O P&L plus or minus this year? comment",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "cues": [
+  {
+   "t": 15.28,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.93,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 37.83,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 42.98,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 15.73,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.38,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 38.28,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 43.43,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.38,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 26.03,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 37.93,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  15.43,
+  26.08,
+  37.98
+ ],
+ "speech": {
+  "voice_db": -27.5,
+  "music_db": -44.6
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}
