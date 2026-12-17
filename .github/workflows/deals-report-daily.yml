@@ -3,9 +3,10 @@ on:
   schedule:
     # NSE posts the day's bulk/block deals and closing prices in the evening. GitHub often starts
     # timed runs late or skips them, so the slot is retried every 10 minutes from 6:40 PM to
-    # 8:00 PM IST (13:10-14:30 UTC), Mon-Fri. Once today's report is saved, later runs stop at once.
+    # 9:15 PM IST (13:10-15:45 UTC), Mon-Fri. Once today's report is saved, later runs stop at once.
     - cron: "10,20,30,40,50 13 * * 1-5"
-    - cron: "0,10,20,30 14 * * 1-5"
+    - cron: "0,10,20,30,40,50 14 * * 1-5"
+    - cron: "0,15,30,45 15 * * 1-5"
   workflow_dispatch:
 concurrency: {group: deals-report, cancel-in-progress: false}
 permissions: {contents: write}
