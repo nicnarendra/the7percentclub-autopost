@@ -1,0 +1,133 @@
+[{"stream_name":"stdout","time":1.293349118,"data":"$ git clone --depth 1 -b voice-lab https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":64.722981614,"data":"Cloning into '/tmp/repo'...\n"}
+,{"stream_name":"stdout","time":64.723024434,"data":"Updating files:  19% (265/1386)\n"}
+,{"stream_name":"stdout","time":64.723028763,"data":"Updating files:  20% (278/1386)\n"}
+,{"stream_name":"stdout","time":64.723032242,"data":"Updating files:  21% (292/1386)\n"}
+,{"stream_name":"stdout","time":64.723035638,"data":"Updating files:  22% (305/1386)\n"}
+,{"stream_name":"stdout","time":64.723039002,"data":"Updating files:  23% (319/1386)\n"}
+,{"stream_name":"stdout","time":64.723042281,"data":"Updating files:  24% (333/1386)\n"}
+,{"stream_name":"stdout","time":64.723045527,"data":"Updating files:  24% (337/1386)\n"}
+,{"stream_name":"stdout","time":64.723049069,"data":"Updating files:  25% (347/1386)\n"}
+,{"stream_name":"stdout","time":64.723052348,"data":"Updating files:  26% (361/1386)\n"}
+,{"stream_name":"stdout","time":64.723055519,"data":"Updating files:  27% (375/1386)\n"}
+,{"stream_name":"stdout","time":64.723059097,"data":"Updating files:  28% (389/1386)\n"}
+,{"stream_name":"stdout","time":64.723062669,"data":"Updating files:  29% (402/1386)\n"}
+,{"stream_name":"stdout","time":64.723066149,"data":"Updating files:  30% (416/1386)\n"}
+,{"stream_name":"stdout","time":64.723069452,"data":"Updating files:  31% (430/1386)\n"}
+,{"stream_name":"stdout","time":64.723072725,"data":"Updating files:  32% (444/1386)\n"}
+,{"stream_name":"stdout","time":64.723076014,"data":"Updating files:  33% (458/1386)\n"}
+,{"stream_name":"stdout","time":64.723079185,"data":"Updating files:  34% (472/1386)\n"}
+,{"stream_name":"stdout","time":64.723082477,"data":"Updating files:  35% (486/1386)\n"}
+,{"stream_name":"stdout","time":64.72308571,"data":"Updating files:  36% (499/1386)\n"}
+,{"stream_name":"stdout","time":64.723088866,"data":"Updating files:  37% (513/1386)\n"}
+,{"stream_name":"stdout","time":64.723092017,"data":"Updating files:  38% (527/1386)\n"}
+,{"stream_name":"stdout","time":64.723095184,"data":"Updating files:  39% (541/1386)\n"}
+,{"stream_name":"stdout","time":64.723098339,"data":"Updating files:  40% (555/1386)\n"}
+,{"stream_name":"stdout","time":64.723101531,"data":"Updating files:  41% (569/1386)\n"}
+,{"stream_name":"stdout","time":64.723104693,"data":"Updating files:  42% (583/1386)\n"}
+,{"stream_name":"stdout","time":64.723107863,"data":"Updating files:  43% (596/1386)\n"}
+,{"stream_name":"stdout","time":64.723111018,"data":"Updating files:  44% (610/1386)\n"}
+,{"stream_name":"stdout","time":64.723114191,"data":"Updating files:  45% (624/1386)\n"}
+,{"stream_name":"stdout","time":64.72311741,"data":"Updating files:  46% (638/1386)\n"}
+,{"stream_name":"stdout","time":64.723120715,"data":"Updating files:  47% (652/1386)\n"}
+,{"stream_name":"stdout","time":64.723123924,"data":"Updating files:  48% (666/1386)\n"}
+,{"stream_name":"stdout","time":64.723127144,"data":"Updating files:  49% (680/1386)\n"}
+,{"stream_name":"stdout","time":64.723130304,"data":"Updating files:  50% (693/1386)\n"}
+,{"stream_name":"stdout","time":64.723133532,"data":"Updating files:  51% (707/1386)\n"}
+,{"stream_name":"stdout","time":64.723136695,"data":"Updating files:  52% (721/1386)\n"}
+,{"stream_name":"stdout","time":64.723139858,"data":"Updating files:  53% (735/1386)\n"}
+,{"stream_name":"stdout","time":64.723143012,"data":"Updating files:  54% (749/1386)\n"}
+,{"stream_name":"stdout","time":64.723146269,"data":"Updating files:  55% (763/1386)\n"}
+,{"stream_name":"stdout","time":64.723159807,"data":"Updating files:  56% (777/1386)\n"}
+,{"stream_name":"stdout","time":64.723162733,"data":"Updating files:  57% (791/1386)\n"}
+,{"stream_name":"stdout","time":64.723165363,"data":"Updating files:  58% (804/1386)\n"}
+,{"stream_name":"stdout","time":64.723167995,"data":"Updating files:  59% (818/1386)\n"}
+,{"stream_name":"stdout","time":64.7231706,"data":"Updating files:  60% (832/1386)\n"}
+,{"stream_name":"stdout","time":64.723173216,"data":"Updating files:  61% (846/1386)\n"}
+,{"stream_name":"stdout","time":64.723175817,"data":"Updating files:  62% (860/1386)\n"}
+,{"stream_name":"stdout","time":64.723178363,"data":"Updating files:  63% (874/1386)\n"}
+,{"stream_name":"stdout","time":64.72318089,"data":"Updating files:  64% (888/1386)\n"}
+,{"stream_name":"stdout","time":64.723183523,"data":"Updating files:  65% (901/1386)\n"}
+,{"stream_name":"stdout","time":64.7231861,"data":"Updating files:  66% (915/1386)\n"}
+,{"stream_name":"stdout","time":64.723188642,"data":"Updating files:  67% (929/1386)\n"}
+,{"stream_name":"stdout","time":64.723191209,"data":"Updating files:  68% (943/1386)\n"}
+,{"stream_name":"stdout","time":64.723193757,"data":"Updating files:  69% (957/1386)\n"}
+,{"stream_name":"stdout","time":64.723196292,"data":"Updating files:  70% (971/1386)\n"}
+,{"stream_name":"stdout","time":64.723198846,"data":"Updating files:  70% (974/1386)\n"}
+,{"stream_name":"stdout","time":64.723201406,"data":"Updating files:  71% (985/1386)\n"}
+,{"stream_name":"stdout","time":64.72320393,"data":"Updating files:  72% (998/1386)\n"}
+,{"stream_name":"stdout","time":64.723206488,"data":"Updating files:  73% (1012/1386)\n"}
+,{"stream_name":"stdout","time":64.723209055,"data":"Updating files:  74% (1026/1386)\n"}
+,{"stream_name":"stdout","time":64.72321161,"data":"Updating files:  75% (1040/1386)\n"}
+,{"stream_name":"stdout","time":64.723214167,"data":"Updating files:  76% (1054/1386)\n"}
+,{"stream_name":"stdout","time":64.723216717,"data":"Updating files:  77% (1068/1386)\n"}
+,{"stream_name":"stdout","time":64.723219279,"data":"Updating files:  78% (1082/1386)\n"}
+,{"stream_name":"stdout","time":64.723223186,"data":"Updating files:  79% (1095/1386)\n"}
+,{"stream_name":"stdout","time":64.723225773,"data":"Updating files:  80% (1109/1386)\n"}
+,{"stream_name":"stdout","time":64.723228309,"data":"Updating files:  81% (1123/1386)\n"}
+,{"stream_name":"stdout","time":64.723230859,"data":"Updating files:  82% (1137/1386)\n"}
+,{"stream_name":"stdout","time":64.723233402,"data":"Updating files:  83% (1151/1386)\n"}
+,{"stream_name":"stdout","time":64.723235951,"data":"Updating files:  84% (1165/1386)\n"}
+,{"stream_name":"stdout","time":64.723238477,"data":"Updating files:  85% (1179/1386)\n"}
+,{"stream_name":"stdout","time":64.723241003,"data":"Updating files:  86% (1192/1386)\n"}
+,{"stream_name":"stdout","time":64.723243543,"data":"Updating files:  87% (1206/1386)\n"}
+,{"stream_name":"stdout","time":64.723246083,"data":"Updating files:  88% (1220/1386)\n"}
+,{"stream_name":"stdout","time":64.723248613,"data":"Updating files:  89% (1234/1386)\n"}
+,{"stream_name":"stdout","time":64.72325115,"data":"Updating files:  89% (1247/1386)\n"}
+,{"stream_name":"stdout","time":64.723253698,"data":"Updating files:  90% (1248/1386)\n"}
+,{"stream_name":"stdout","time":64.723256238,"data":"Updating files:  91% (1262/1386)\n"}
+,{"stream_name":"stdout","time":64.723258856,"data":"Updating files:  92% (1276/1386)\n"}
+,{"stream_name":"stdout","time":64.723261488,"data":"Updating files:  93% (1289/1386)\n"}
+,{"stream_name":"stdout","time":64.723266922,"data":"Updating files:  94% (1303/1386)\n"}
+,{"stream_name":"stdout","time":64.723269574,"data":"Updating files:  95% (1317/1386)\n"}
+,{"stream_name":"stdout","time":64.723272115,"data":"Updating files:  96% (1331/1386)\n"}
+,{"stream_name":"stdout","time":64.723275306,"data":"Updating files:  97% (1345/1386)\n"}
+,{"stream_name":"stdout","time":64.723279012,"data":"Updating files:  98% (1359/1386)\n"}
+,{"stream_name":"stdout","time":64.723282791,"data":"Updating files:  99% (1373/1386)\n"}
+,{"stream_name":"stdout","time":64.723285441,"data":"Updating files: 100% (1386/1386)\n"}
+,{"stream_name":"stdout","time":64.723288037,"data":"Updating files: 100% (1386/1386), done.\n"}
+,{"stream_name":"stdout","time":64.723293532,"data":"\n"}
+,{"stream_name":"stdout","time":64.723817403,"data":"$ pip install -q uv \u0026\u0026 uv venv -q /tmp/maya \u0026\u0026 uv pip install -q --python /tmp/maya/bin/python soundfile numpy \"maya3 @ git+https://github.com/MayaResearch/maya2-native\" --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match\n"}
+,{"stream_name":"stdout","time":130.355969941,"data":"\n"}
+,{"stream_name":"stdout","time":130.35600322,"data":"$ /tmp/maya/bin/python /kaggle/working/job.py\n"}
+,{"stream_name":"stdout","time":454.399317558,"data":"n18 1 38.1 s audio in 21 s\n"}
+,{"stream_name":"stdout","time":454.399374739,"data":"n18 2 39.9 s audio in 22 s\n"}
+,{"stream_name":"stdout","time":454.39940361,"data":"n18 3 38.8 s audio in 21 s\n"}
+,{"stream_name":"stdout","time":454.399409395,"data":"n18 4 39.0 s audio in 21 s\n"}
+,{"stream_name":"stdout","time":454.399414548,"data":"s20 1 43.6 s audio in 24 s\n"}
+,{"stream_name":"stdout","time":454.399419314,"data":"s20 2 42.5 s audio in 23 s\n"}
+,{"stream_name":"stdout","time":454.399426772,"data":"s20 3 43.3 s audio in 23 s\n"}
+,{"stream_name":"stdout","time":454.399433901,"data":"s20 4 41.9 s audio in 23 s\n"}
+,{"stream_name":"stdout","time":454.399441008,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":454.399447995,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":454.399455074,"data":"\n"}
+,{"stream_name":"stdout","time":454.399462184,"data":"Fetching 11 files:   0%|          | 0/11 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":454.399470762,"data":"\n"}
+,{"stream_name":"stdout","time":454.399477962,"data":"Fetching 11 files:   9%|▉         | 1/11 [00:00\u003c00:01,  9.26it/s]\n"}
+,{"stream_name":"stdout","time":454.399485004,"data":"Fetching 11 files:  64%|██████▎   | 7/11 [00:00\u003c00:00, 26.85it/s]\n"}
+,{"stream_name":"stdout","time":454.399491972,"data":"Fetching 11 files:  91%|█████████ | 10/11 [00:00\u003c00:00, 11.07it/s]\n"}
+,{"stream_name":"stdout","time":454.399499143,"data":"Fetching 11 files:  91%|█████████ | 10/11 [00:20\u003c00:00, 11.07it/s]\n"}
+,{"stream_name":"stdout","time":454.399506214,"data":"Fetching 11 files: 100%|██████████| 11/11 [00:30\u003c00:00,  4.67s/it]\n"}
+,{"stream_name":"stdout","time":454.399513285,"data":"Fetching 11 files: 100%|██████████| 11/11 [00:30\u003c00:00,  2.74s/it]\n"}
+,{"stream_name":"stdout","time":454.399531261,"data":"\n"}
+,{"stream_name":"stdout","time":454.399538302,"data":"Fetching 3 files:   0%|          | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":454.399545122,"data":"Fetching 3 files:  33%|███▎      | 1/3 [00:00\u003c00:00,  8.13it/s]\n"}
+,{"stream_name":"stdout","time":454.3995617,"data":"Fetching 3 files: 100%|██████████| 3/3 [00:03\u003c00:00,  1.25s/it]\n"}
+,{"stream_name":"stdout","time":454.399566768,"data":"Fetching 3 files: 100%|██████████| 3/3 [00:03\u003c00:00,  1.13s/it]\n"}
+,{"stream_name":"stdout","time":454.399571922,"data":"\n"}
+,{"stream_name":"stdout","time":454.399575737,"data":"Fetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":454.399580862,"data":"Fetching 2 files:  50%|█████     | 1/2 [00:00\u003c00:00,  9.05it/s]\n"}
+,{"stream_name":"stdout","time":454.399586054,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:01\u003c00:00,  1.13it/s]\n"}
+,{"stream_name":"stdout","time":454.399591224,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:01\u003c00:00,  1.31it/s]\n"}
+,{"stream_name":"stdout","time":454.39959647,"data":"\n"}
+,{"stream_name":"stdout","time":454.399600453,"data":"Loading weights:   0%|          | 0/350 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":454.39960553,"data":"Loading weights: 100%|██████████| 350/350 [00:00\u003c00:00, 4060.79it/s]\n"}
+,{"stream_name":"stdout","time":454.399610727,"data":"\n"}
+,{"stream_name":"stdout","time":454.399694167,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":456.793950393,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":456.793983448,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":457.120897765,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":457.120923226,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":458.314052082,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":459.39830477,"data":"[NbConvertApp] Writing 279663 bytes to __results__.html\n"}
+]
