@@ -218,7 +218,12 @@ INDIAN_INS = INDIAN_AMC + [r"\bBAJAJ\b", r"\bMAX\b", r"STAR UNION", r"\bPNB\b", 
 FOREIGN_EXTRA = [r"\bPCC\b", r"\bVCC\b", r"\bLUX\b", r"RETIREMENT", r"\bGQG\b", r"WILLIAM BLAIR", r"NATIXIS",
                  r"EMERGING MARKETS?", r"GLOBAL OPPORTUNITIES", r"MASTER TRUST", r"GLOBAL EQUITY", r"AMERICAN FUNDS",
                  r"SMALLCAP WORLD", r"SHARE CLASS", r"GOVERNMENT PENSION FUND GLOBAL", r"PUBLIC EMPLOYEES",
-                 r"\bSE\b", r"\bINTERNATIONAL FUNDS\b"]
+                 r"\bSE\b", r"\bINTERNATIONAL FUNDS\b", r"\bFTIF\b", r"TEMPLETON", r"INVESTMENT UNIT TRUST",
+                 r"L\.P\.?", r"U\.S\.", r"\bVCC\b", r"INVESTMENT AUTHORITY"]
+# well-known foreign-domiciled PE/VC holders (their Indian stakes are held via FPI entities)
+FOREIGN_PEVC = [r"PEAK XV", r"SEQUOIA", r"\bACCEL\b", r"\bSAIF\b", r"TIGER GLOBAL", r"SOFTBANK", r"\bSVF\b",
+                r"WARBURG", r"\bKKR\b", r"BLACKSTONE", r"\bBCP\b", r"CARLYLE", r"\bTPG\b", r"BAIN CAPITAL",
+                r"TEMASEK", r"QUALCOMM VENTURES", r"LIGHTSPEED", r"ELEVATION CAPITAL", r"STEADVIEW", r"INVESTCORP"]
 PEVC_PAT = [r"VENTURES?\b", r"TOPCO", r"\bACCEL\b", r"\bSAIF\b", r"PEAK XV", r"SEQUOIA", r"TIGER GLOBAL", r"SOFTBANK",
             r"\bSVF\b", r"WARBURG", r"\bKKR\b", r"BLACKSTONE", r"\bBCP\b", r"CARLYLE", r"\bTPG\b", r"BAIN CAPITAL",
             r"ADVENT", r"TEMASEK", r"CHRYSCAPITAL", r"\bPARTNERS INDIA\b", r"PARTNERS INVESTMENTS"]
@@ -241,7 +246,7 @@ def tag_client(name):
         return "DII", "Pension/PF"
     if re.search(r"STATE BANK OF INDIA|BANK OF BARODA|PUNJAB NATIONAL BANK|CANARA BANK|\bHDFC BANK\b|ICICI BANK|AXIS BANK", n):
         return "DII", "Bank"
-    if has(PEVC_PAT) and (foreign or "MAURITIUS" in n):
+    if has(FOREIGN_PEVC) or (has(PEVC_PAT) and (foreign or "MAURITIUS" in n)):
         return "FII/FPI", "PE/VC investor"
     if foreign:
         return "FII/FPI", "foreign fund"
