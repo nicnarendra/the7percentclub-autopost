@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-18T01:40:27.579751+05:30",
- "checked_at_ist": "18 Dec 01:40 IST",
+ "checked_at": "2026-12-18T04:00:20.237923+05:30",
+ "checked_at_ist": "18 Dec 04:00 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -163,6 +163,28 @@
     "youtube": "not_posted",
     "facebook": "not_posted",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-19-1900-short-costco-chicken",
+   "slot_ist": "20 Dec 05:30 IST",
+   "slot": "2026-12-19T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-19-1900-short-somerton-part3",
+   "slot_ist": "20 Dec 05:30 IST",
+   "slot": "2026-12-19T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
