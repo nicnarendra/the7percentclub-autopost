@@ -1,0 +1,32 @@
+name: Kahani Wala rhyme fetch Kaggle output
+on:
+  push:
+    branches: [claude/project-thread-onyy0c]
+    paths: ["kahaniwala/rhyme-01/gpu/fetch.txt"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Download
+        run: |
+          JOB=$(head -1 kahaniwala/rhyme-01/gpu/fetch.txt | awk '{print $1}'); echo "JOB=$JOB" >> $GITHUB_ENV
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]')
+          mkdir -p /tmp/o && kaggle kernels output "$U/kw-rhyme-$JOB" -p /tmp/o --force || true
+          D=kahaniwala/rhyme-01/gpu/out-$JOB; mkdir -p $D
+          cp /tmp/o/*.log $D/kaggle.log 2>/dev/null || true; cp -r /tmp/o/out/* $D/ 2>/dev/null || true; ls $D
+      - name: Save
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/rhyme-01/gpu; git diff --cached --quiet && exit 0
+          git commit -m "Kahani Wala rhyme: GPU job $JOB output (fetched)"
+          for i in $(seq 1 12); do git pull --rebase origin claude/project-thread-onyy0c && git push origin HEAD:claude/project-thread-onyy0c && exit 0; sleep 30; done; exit 1
