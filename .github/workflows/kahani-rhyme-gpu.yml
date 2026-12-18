@@ -1,0 +1,46 @@
+name: Kahani Wala rhyme GPU job (Kaggle T4)
+on:
+  push:
+    branches: [claude/project-thread-onyy0c]
+    paths: ["kahaniwala/rhyme-01/gpu/go.txt"]
+permissions:
+  contents: write
+jobs:
+  gpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Push to Kaggle (private, GPU T4)
+        run: |
+          JOB=$(head -1 kahaniwala/rhyme-01/gpu/go.txt | tr -d '[:space:]'); echo "JOB=$JOB" >> $GITHUB_ENV
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/kw-rhyme-$JOB" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp kahaniwala/rhyme-01/gpu/$JOB.py /tmp/k/run.py
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/kw-rhyme-$JOB", "title": "kw-rhyme-$JOB", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Wait
+        run: |
+          sleep 60; for i in $(seq 1 700); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 30; done
+      - name: Download
+        run: |
+          mkdir -p /tmp/o && kaggle kernels output "$KID" -p /tmp/o --force || true
+          D=kahaniwala/rhyme-01/gpu/out-$JOB; mkdir -p $D; ls -laR /tmp/o | head -80
+          cp /tmp/o/*.log $D/kaggle.log 2>/dev/null || true; cp -r /tmp/o/out/* $D/ 2>/dev/null || true; ls $D
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/rhyme-01/gpu; git diff --cached --quiet && exit 0
+          git commit -m "Kahani Wala rhyme: GPU job $JOB output"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-onyy0c && git push origin HEAD:claude/project-thread-onyy0c && break; sleep 7; done
