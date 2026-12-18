@@ -1,0 +1,114 @@
+[{"stream_name":"stdout","time":1.2701084630000001,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":57.458274346,"data":"Cloning into '/tmp/repo'...\n"}
+,{"stream_name":"stdout","time":57.458315402,"data":"Updating files:  15% (182/1206)\n"}
+,{"stream_name":"stdout","time":57.458320896,"data":"Updating files:  16% (193/1206)\n"}
+,{"stream_name":"stdout","time":57.45832553,"data":"Updating files:  17% (206/1206)\n"}
+,{"stream_name":"stdout","time":57.458329782,"data":"Updating files:  18% (218/1206)\n"}
+,{"stream_name":"stdout","time":57.458334013,"data":"Updating files:  19% (230/1206)\n"}
+,{"stream_name":"stdout","time":57.458338496,"data":"Updating files:  20% (242/1206)\n"}
+,{"stream_name":"stdout","time":57.458342676,"data":"Updating files:  21% (254/1206)\n"}
+,{"stream_name":"stdout","time":57.458346989,"data":"Updating files:  22% (266/1206)\n"}
+,{"stream_name":"stdout","time":57.458352066,"data":"Updating files:  23% (278/1206)\n"}
+,{"stream_name":"stdout","time":57.458356337,"data":"Updating files:  24% (290/1206)\n"}
+,{"stream_name":"stdout","time":57.458360872,"data":"Updating files:  25% (302/1206)\n"}
+,{"stream_name":"stdout","time":57.458365679,"data":"Updating files:  26% (314/1206)\n"}
+,{"stream_name":"stdout","time":57.458370605,"data":"Updating files:  27% (326/1206)\n"}
+,{"stream_name":"stdout","time":57.458375281,"data":"Updating files:  28% (338/1206)\n"}
+,{"stream_name":"stdout","time":57.458379788,"data":"Updating files:  29% (350/1206)\n"}
+,{"stream_name":"stdout","time":57.458384856,"data":"Updating files:  30% (362/1206)\n"}
+,{"stream_name":"stdout","time":57.458389888,"data":"Updating files:  31% (374/1206)\n"}
+,{"stream_name":"stdout","time":57.45839441,"data":"Updating files:  32% (386/1206)\n"}
+,{"stream_name":"stdout","time":57.458398855,"data":"Updating files:  33% (398/1206)\n"}
+,{"stream_name":"stdout","time":57.458403283,"data":"Updating files:  34% (411/1206)\n"}
+,{"stream_name":"stdout","time":57.458407825,"data":"Updating files:  35% (423/1206)\n"}
+,{"stream_name":"stdout","time":57.458411815,"data":"Updating files:  36% (435/1206)\n"}
+,{"stream_name":"stdout","time":57.4584161,"data":"Updating files:  37% (447/1206)\n"}
+,{"stream_name":"stdout","time":57.458420572,"data":"Updating files:  37% (450/1206)\n"}
+,{"stream_name":"stdout","time":57.458426059,"data":"Updating files:  38% (459/1206)\n"}
+,{"stream_name":"stdout","time":57.458431025,"data":"Updating files:  39% (471/1206)\n"}
+,{"stream_name":"stdout","time":57.458435787,"data":"Updating files:  40% (483/1206)\n"}
+,{"stream_name":"stdout","time":57.458440109,"data":"Updating files:  41% (495/1206)\n"}
+,{"stream_name":"stdout","time":57.458444692,"data":"Updating files:  42% (507/1206)\n"}
+,{"stream_name":"stdout","time":57.458449182,"data":"Updating files:  43% (519/1206)\n"}
+,{"stream_name":"stdout","time":57.458453972,"data":"Updating files:  44% (531/1206)\n"}
+,{"stream_name":"stdout","time":57.458458571,"data":"Updating files:  45% (543/1206)\n"}
+,{"stream_name":"stdout","time":57.458463211,"data":"Updating files:  46% (555/1206)\n"}
+,{"stream_name":"stdout","time":57.458467558,"data":"Updating files:  47% (567/1206)\n"}
+,{"stream_name":"stdout","time":57.458472304,"data":"Updating files:  48% (579/1206)\n"}
+,{"stream_name":"stdout","time":57.4584768,"data":"Updating files:  49% (591/1206)\n"}
+,{"stream_name":"stdout","time":57.458481756,"data":"Updating files:  50% (603/1206)\n"}
+,{"stream_name":"stdout","time":57.458486068,"data":"Updating files:  51% (616/1206)\n"}
+,{"stream_name":"stdout","time":57.458504192,"data":"Updating files:  52% (628/1206)\n"}
+,{"stream_name":"stdout","time":57.458508324,"data":"Updating files:  53% (640/1206)\n"}
+,{"stream_name":"stdout","time":57.45851151,"data":"Updating files:  54% (652/1206)\n"}
+,{"stream_name":"stdout","time":57.458515295,"data":"Updating files:  55% (664/1206)\n"}
+,{"stream_name":"stdout","time":57.458519444,"data":"Updating files:  56% (676/1206)\n"}
+,{"stream_name":"stdout","time":57.458523292,"data":"Updating files:  57% (688/1206)\n"}
+,{"stream_name":"stdout","time":57.45852708,"data":"Updating files:  58% (700/1206)\n"}
+,{"stream_name":"stdout","time":57.458531182,"data":"Updating files:  59% (712/1206)\n"}
+,{"stream_name":"stdout","time":57.458534896,"data":"Updating files:  60% (724/1206)\n"}
+,{"stream_name":"stdout","time":57.458538556,"data":"Updating files:  61% (736/1206)\n"}
+,{"stream_name":"stdout","time":57.458542645,"data":"Updating files:  62% (748/1206)\n"}
+,{"stream_name":"stdout","time":57.458546802,"data":"Updating files:  63% (760/1206)\n"}
+,{"stream_name":"stdout","time":57.458550502,"data":"Updating files:  64% (772/1206)\n"}
+,{"stream_name":"stdout","time":57.458554128,"data":"Updating files:  64% (779/1206)\n"}
+,{"stream_name":"stdout","time":57.458557834,"data":"Updating files:  65% (784/1206)\n"}
+,{"stream_name":"stdout","time":57.458568277,"data":"Updating files:  66% (796/1206)\n"}
+,{"stream_name":"stdout","time":57.458572212,"data":"Updating files:  67% (809/1206)\n"}
+,{"stream_name":"stdout","time":57.458575946,"data":"Updating files:  68% (821/1206)\n"}
+,{"stream_name":"stdout","time":57.458579761,"data":"Updating files:  69% (833/1206)\n"}
+,{"stream_name":"stdout","time":57.458583494,"data":"Updating files:  70% (845/1206)\n"}
+,{"stream_name":"stdout","time":57.458587428,"data":"Updating files:  71% (857/1206)\n"}
+,{"stream_name":"stdout","time":57.458591164,"data":"Updating files:  72% (869/1206)\n"}
+,{"stream_name":"stdout","time":57.458595322,"data":"Updating files:  73% (881/1206)\n"}
+,{"stream_name":"stdout","time":57.458599151,"data":"Updating files:  74% (893/1206)\n"}
+,{"stream_name":"stdout","time":57.458603006,"data":"Updating files:  75% (905/1206)\n"}
+,{"stream_name":"stdout","time":57.458608961,"data":"Updating files:  76% (917/1206)\n"}
+,{"stream_name":"stdout","time":57.458612744,"data":"Updating files:  77% (929/1206)\n"}
+,{"stream_name":"stdout","time":57.458616851,"data":"Updating files:  78% (941/1206)\n"}
+,{"stream_name":"stdout","time":57.458620615,"data":"Updating files:  79% (953/1206)\n"}
+,{"stream_name":"stdout","time":57.45862436,"data":"Updating files:  80% (965/1206)\n"}
+,{"stream_name":"stdout","time":57.45862842,"data":"Updating files:  81% (977/1206)\n"}
+,{"stream_name":"stdout","time":57.458632132,"data":"Updating files:  82% (989/1206)\n"}
+,{"stream_name":"stdout","time":57.458635857,"data":"Updating files:  83% (1001/1206)\n"}
+,{"stream_name":"stdout","time":57.458639496,"data":"Updating files:  84% (1014/1206)\n"}
+,{"stream_name":"stdout","time":57.45864326,"data":"Updating files:  85% (1026/1206)\n"}
+,{"stream_name":"stdout","time":57.458646854,"data":"Updating files:  86% (1038/1206)\n"}
+,{"stream_name":"stdout","time":57.458650658,"data":"Updating files:  87% (1050/1206)\n"}
+,{"stream_name":"stdout","time":57.458654213,"data":"Updating files:  88% (1062/1206)\n"}
+,{"stream_name":"stdout","time":57.458658,"data":"Updating files:  89% (1074/1206)\n"}
+,{"stream_name":"stdout","time":57.458661859,"data":"Updating files:  90% (1086/1206)\n"}
+,{"stream_name":"stdout","time":57.458670375,"data":"Updating files:  91% (1098/1206)\n"}
+,{"stream_name":"stdout","time":57.458674621,"data":"Updating files:  92% (1110/1206)\n"}
+,{"stream_name":"stdout","time":57.458678699000004,"data":"Updating files:  93% (1122/1206)\n"}
+,{"stream_name":"stdout","time":57.458682705,"data":"Updating files:  94% (1134/1206)\n"}
+,{"stream_name":"stdout","time":57.458686703,"data":"Updating files:  95% (1146/1206)\n"}
+,{"stream_name":"stdout","time":57.458690805,"data":"Updating files:  96% (1158/1206)\n"}
+,{"stream_name":"stdout","time":57.458694602,"data":"Updating files:  97% (1170/1206)\n"}
+,{"stream_name":"stdout","time":57.458698589,"data":"Updating files:  98% (1182/1206)\n"}
+,{"stream_name":"stdout","time":57.458702689,"data":"Updating files:  99% (1194/1206)\n"}
+,{"stream_name":"stdout","time":57.458706716,"data":"Updating files: 100% (1206/1206)\n"}
+,{"stream_name":"stdout","time":57.458710609,"data":"Updating files: 100% (1206/1206), done.\n"}
+,{"stream_name":"stdout","time":57.458714689,"data":"\n"}
+,{"stream_name":"stderr","time":96.776500586,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":96.868646451,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":118.936158086,"data":"\rLoading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\rLoading weights:  20%|██        | 252/1259 [00:00\u003c00:00, 2516.74it/s]\rLoading weights:  40%|████      | 504/1259 [00:00\u003c00:00, 2462.10it/s]\rLoading weights:  60%|█████▉    | 751/1259 [00:00\u003c00:00, 2452.50it/s]\rLoading weights:  79%|███████▉  | 997/1259 [00:00\u003c00:00, 2412.26it/s]\rLoading weights:  99%|█████████▉| 1249/1259 [00:00\u003c00:00, 2446.98it/s]\rLoading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2457.68it/s]\n"}
+,{"stream_name":"stderr","time":122.846561606,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stderr","time":139.300439002,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":139.308140355,"data":"out/rhyme_Vaidehi_1.wav  मचली जल की रानी है, जीवन उसका पानी है, हाथ लगाओ डर जाएगी, बाहर निकालू मर जाएगी, पानी में डालू जी जाएगी.\n"}
+,{"stream_name":"stdout","time":149.521393225,"data":"out/rhyme_Vaidehi_2.wav  मचली जल की रानी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":159.447873264,"data":"out/rhyme_Vaidehi_3.wav  मचली जल की रानी है, जीवन उसका पानी है, हाथ लगाओ डर जाएगी, बाहर निकालो मर जाएगी, पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":169.622268514,"data":"out/rhyme_Vaidehi_4.wav  मचली जल की रानी है, जीवन उसका पानी है, हाथ लगाओ डर जाएगी, बाहर निकालो मर जाएगी, पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":179.541389367,"data":"out/rhyme_Vaidehi_5.wav  मचली जल की रानी है, जीवन उसका पानी है, हाथ लगाओ डर जाएगी, बाहर निकालो, मर जाएगी, पानी में डालो, जी जाएगी\n"}
+,{"stream_name":"stdout","time":189.519450444,"data":"out/rhyme_Vaidehi_6.wav  मचली जल की रानी है, जीवन उसका पानी है, हाथ लगाओ डर जाएगी, बाहर निकालो मर जाएगी, पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":202.422368246,"data":"sung/sung2.wav  मचले जल के रानी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":215.552570161,"data":"sung/sung3.wav  मचले जल की रानी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":228.519930781,"data":"sung/sung4.wav  मचली जल की रानी है जीवन उसका पानी है हाथ लगा उड़ जाएगी बाहर निकालो मर जाएगी पानी में डालू जी जाएगी\n"}
+,{"stream_name":"stdout","time":241.687878707,"data":"sung/sung5.wav  मचली जल की राणी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डानो जी जाएगी\n"}
+,{"stream_name":"stderr","time":250.638171415,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":250.638239742,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":250.900723144,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":250.90074756,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":251.771035932,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":252.84496164,"data":"[NbConvertApp] Writing 283450 bytes to __results__.html\n"}
+]
