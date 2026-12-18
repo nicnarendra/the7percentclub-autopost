@@ -1,0 +1,44 @@
+{
+  "day": 31,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-25T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "2 Baar Trading Champion Yeh 1 Pattern Dhoondhta Hai: VCP #Trading #Shorts",
+    "description": "Do baar US Investing Championship jeetne waale Mark Minervini badi chaal se pehle ek pattern dhoondhte hain: VCP.\n\n• Volatility Contraction Pattern: har giraavat pichhli se chhoti, jaise 25%, phir 12%, phir 6%\n• Matlab bechne waale khatam ho rahe hain, aur volume bhi sookhta jaata hai\n• Keemat aakhri chhoti range ki chhat tode, to kai baar wahin se badi chaal shuru hoti hai\n\nConcept: Mark Minervini, Trade Like a Stock Market Wizard (2013); US Investing Championship wins 1997 and 2021. Charts are illustrations.\n\nAapne chart pe yeh pattern dekha hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Investigations\", \"Covert Affair\", \"Hidden Agenda\", \"Inspired\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #PriceAction #StockMarket #TradingBooks #the7percentclub",
+    "tags": [
+      "vcp pattern",
+      "mark minervini",
+      "volatility contraction pattern",
+      "breakout trading",
+      "swing trading hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Do baar US Investing Championship jeetne waale Mark Minervini badi chaal se pehle ek pattern dhoondhte hain: VCP.\n\n• Volatility Contraction Pattern: har giraavat pichhli se chhoti, jaise 25%, phir 12%, phir 6%\n• Matlab bechne waale khatam ho rahe hain, aur volume bhi sookhta jaata hai\n• Keemat aakhri chhoti range ki chhat tode, to kai baar wahin se badi chaal shuru hoti hai\n\nAapne chart pe yeh pattern dekha hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Mark Minervini, Trade Like a Stock Market Wizard (2013); US Investing Championship wins 1997 and 2021. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Investigations\", \"Covert Affair\", \"Hidden Agenda\", \"Inspired\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #PriceAction #StockMarket #TradingBooks #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; long pauses trimmed)",
+  "question": "Aapne chart pe yeh pattern dekha hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Trading skill lesson: Minervini VCP (owner's 18 Dec brief)",
+    "no_teaser_ending": true
+  },
+  "approved": false,
+  "hold": true,
+  "hold_note": "Waiting for Narendra's yes on the preview (asked for in the 19 to 25 Dec Shorts thread)."
+}

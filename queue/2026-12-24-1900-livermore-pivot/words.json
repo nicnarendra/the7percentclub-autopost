@@ -1,0 +1,512 @@
+[
+ {
+  "text": "1929",
+  "start": 0.34,
+  "end": 0.677
+ },
+ {
+  "text": "ke",
+  "start": 0.706,
+  "end": 0.908
+ },
+ {
+  "text": "crash",
+  "start": 0.925,
+  "end": 1.329
+ },
+ {
+  "text": "mein,",
+  "start": 1.364,
+  "end": 1.768
+ },
+ {
+  "text": "ek",
+  "start": 1.803,
+  "end": 2.005
+ },
+ {
+  "text": "aadmi",
+  "start": 2.023,
+  "end": 2.427
+ },
+ {
+  "text": "ne,",
+  "start": 2.462,
+  "end": 2.731
+ },
+ {
+  "text": "lagbhag",
+  "start": 2.755,
+  "end": 3.293
+ },
+ {
+  "text": "10",
+  "start": 3.34,
+  "end": 3.542
+ },
+ {
+  "text": "crore",
+  "start": 3.56,
+  "end": 3.963
+ },
+ {
+  "text": "dollar",
+  "start": 3.999,
+  "end": 4.47
+ },
+ {
+  "text": "kamaye.",
+  "start": 4.511,
+  "end": 5.049
+ },
+ {
+  "text": "Jesse",
+  "start": 5.096,
+  "end": 5.5
+ },
+ {
+  "text": "Livermore.",
+  "start": 5.535,
+  "end": 6.276
+ },
+ {
+  "text": "Unka",
+  "start": 6.39,
+  "end": 6.645
+ },
+ {
+  "text": "sabse",
+  "start": 6.667,
+  "end": 6.973
+ },
+ {
+  "text": "bada",
+  "start": 6.999,
+  "end": 7.254
+ },
+ {
+  "text": "niyam",
+  "start": 7.276,
+  "end": 7.582
+ },
+ {
+  "text": "tha,",
+  "start": 7.609,
+  "end": 7.864
+ },
+ {
+  "text": "trade",
+  "start": 7.886,
+  "end": 8.192
+ },
+ {
+  "text": "mein",
+  "start": 8.218,
+  "end": 8.473
+ },
+ {
+  "text": "jaldi",
+  "start": 8.495,
+  "end": 8.801
+ },
+ {
+  "text": "mat",
+  "start": 8.828,
+  "end": 9.032
+ },
+ {
+  "text": "ghuso.",
+  "start": 9.049,
+  "end": 9.406
+ },
+ {
+  "text": "Pivotal",
+  "start": 9.437,
+  "end": 9.845
+ },
+ {
+  "text": "point",
+  "start": 9.88,
+  "end": 10.186
+ },
+ {
+  "text": "ka",
+  "start": 10.213,
+  "end": 10.366
+ },
+ {
+  "text": "intezaar",
+  "start": 10.379,
+  "end": 10.838
+ },
+ {
+  "text": "karo.",
+  "start": 10.878,
+  "end": 11.183
+ },
+ {
+  "text": "Pivotal",
+  "start": 11.26,
+  "end": 11.86
+ },
+ {
+  "text": "point,",
+  "start": 11.912,
+  "end": 12.437
+ },
+ {
+  "text": "woh",
+  "start": 12.483,
+  "end": 12.783
+ },
+ {
+  "text": "level",
+  "start": 12.809,
+  "end": 13.259
+ },
+ {
+  "text": "hai,",
+  "start": 13.298,
+  "end": 13.674
+ },
+ {
+  "text": "jahan",
+  "start": 13.706,
+  "end": 14.156
+ },
+ {
+  "text": "keemat",
+  "start": 14.195,
+  "end": 14.72
+ },
+ {
+  "text": "saaf",
+  "start": 14.766,
+  "end": 15.141
+ },
+ {
+  "text": "bata",
+  "start": 15.174,
+  "end": 15.549
+ },
+ {
+  "text": "deti",
+  "start": 15.582,
+  "end": 15.957
+ },
+ {
+  "text": "hai,",
+  "start": 15.989,
+  "end": 16.364
+ },
+ {
+  "text": "ki",
+  "start": 16.397,
+  "end": 16.622
+ },
+ {
+  "text": "use",
+  "start": 16.642,
+  "end": 16.942
+ },
+ {
+  "text": "kis",
+  "start": 16.968,
+  "end": 17.268
+ },
+ {
+  "text": "taraf",
+  "start": 17.294,
+  "end": 17.744
+ },
+ {
+  "text": "jaana",
+  "start": 17.783,
+  "end": 18.233
+ },
+ {
+  "text": "hai.",
+  "start": 18.272,
+  "end": 18.647
+ },
+ {
+  "text": "Jaise",
+  "start": 18.73,
+  "end": 18.973
+ },
+ {
+  "text": "pichhla",
+  "start": 18.994,
+  "end": 19.318
+ },
+ {
+  "text": "ooncha",
+  "start": 19.346,
+  "end": 19.63
+ },
+ {
+  "text": "level.",
+  "start": 19.654,
+  "end": 19.938
+ },
+ {
+  "text": "Keemat",
+  "start": 19.963,
+  "end": 20.246
+ },
+ {
+  "text": "use",
+  "start": 20.271,
+  "end": 20.433
+ },
+ {
+  "text": "paar",
+  "start": 20.447,
+  "end": 20.649
+ },
+ {
+  "text": "kare,",
+  "start": 20.667,
+  "end": 20.91
+ },
+ {
+  "text": "to",
+  "start": 20.931,
+  "end": 21.053
+ },
+ {
+  "text": "wahi,",
+  "start": 21.063,
+  "end": 21.306
+ },
+ {
+  "text": "sabse",
+  "start": 21.327,
+  "end": 21.57
+ },
+ {
+  "text": "kam",
+  "start": 21.591,
+  "end": 21.753
+ },
+ {
+  "text": "rukaawat",
+  "start": 21.768,
+  "end": 22.132
+ },
+ {
+  "text": "ki",
+  "start": 22.164,
+  "end": 22.285
+ },
+ {
+  "text": "disha",
+  "start": 22.296,
+  "end": 22.539
+ },
+ {
+  "text": "hai.",
+  "start": 22.56,
+  "end": 22.762
+ },
+ {
+  "text": "Aur",
+  "start": 22.83,
+  "end": 23.057
+ },
+ {
+  "text": "paar",
+  "start": 23.077,
+  "end": 23.36
+ },
+ {
+  "text": "karke",
+  "start": 23.385,
+  "end": 23.725
+ },
+ {
+  "text": "wapas",
+  "start": 23.755,
+  "end": 24.095
+ },
+ {
+  "text": "neeche",
+  "start": 24.125,
+  "end": 24.522
+ },
+ {
+  "text": "aa",
+  "start": 24.557,
+  "end": 24.727
+ },
+ {
+  "text": "jaaye,",
+  "start": 24.742,
+  "end": 25.139
+ },
+ {
+  "text": "to",
+  "start": 25.173,
+  "end": 25.344
+ },
+ {
+  "text": "Livermore",
+  "start": 25.358,
+  "end": 25.926
+ },
+ {
+  "text": "maan",
+  "start": 25.975,
+  "end": 26.259
+ },
+ {
+  "text": "lete",
+  "start": 26.283,
+  "end": 26.567
+ },
+ {
+  "text": "the",
+  "start": 26.592,
+  "end": 26.819
+ },
+ {
+  "text": "ki",
+  "start": 26.838,
+  "end": 27.009
+ },
+ {
+  "text": "woh",
+  "start": 27.023,
+  "end": 27.25
+ },
+ {
+  "text": "galat",
+  "start": 27.27,
+  "end": 27.61
+ },
+ {
+  "text": "hain,",
+  "start": 27.64,
+  "end": 27.98
+ },
+ {
+  "text": "aur",
+  "start": 28.01,
+  "end": 28.237
+ },
+ {
+  "text": "turant",
+  "start": 28.257,
+  "end": 28.654
+ },
+ {
+  "text": "bahar.",
+  "start": 28.688,
+  "end": 29.085
+ },
+ {
+  "text": "Unke",
+  "start": 29.17,
+  "end": 29.481
+ },
+ {
+  "text": "shabdon",
+  "start": 29.508,
+  "end": 30.007
+ },
+ {
+  "text": "mein,",
+  "start": 30.05,
+  "end": 30.423
+ },
+ {
+  "text": "bada",
+  "start": 30.456,
+  "end": 30.767
+ },
+ {
+  "text": "paisa,",
+  "start": 30.794,
+  "end": 31.23
+ },
+ {
+  "text": "sochne",
+  "start": 31.268,
+  "end": 31.704
+ },
+ {
+  "text": "se",
+  "start": 31.742,
+  "end": 31.929
+ },
+ {
+  "text": "nahi,",
+  "start": 31.945,
+  "end": 32.319
+ },
+ {
+  "text": "baithe",
+  "start": 32.351,
+  "end": 32.787
+ },
+ {
+  "text": "rehne",
+  "start": 32.825,
+  "end": 33.198
+ },
+ {
+  "text": "se",
+  "start": 33.231,
+  "end": 33.418
+ },
+ {
+  "text": "bana.",
+  "start": 33.434,
+  "end": 33.808
+ },
+ {
+  "text": "Aap",
+  "start": 33.89,
+  "end": 34.109
+ },
+ {
+  "text": "trade",
+  "start": 34.128,
+  "end": 34.456
+ },
+ {
+  "text": "mein,",
+  "start": 34.484,
+  "end": 34.812
+ },
+ {
+  "text": "intezaar",
+  "start": 34.841,
+  "end": 35.333
+ },
+ {
+  "text": "kar",
+  "start": 35.376,
+  "end": 35.595
+ },
+ {
+  "text": "paate",
+  "start": 35.614,
+  "end": 35.942
+ },
+ {
+  "text": "ho?",
+  "start": 35.97,
+  "end": 36.189
+ },
+ {
+  "text": "Comment",
+  "start": 36.208,
+  "end": 36.645
+ },
+ {
+  "text": "karo.",
+  "start": 36.683,
+  "end": 37.011
+ }
+]

@@ -1,0 +1,457 @@
+[
+ {
+  "text": "2",
+  "start": 0.33,
+  "end": 0.436
+ },
+ {
+  "text": "baar",
+  "start": 0.446,
+  "end": 0.712
+ },
+ {
+  "text": "US",
+  "start": 0.735,
+  "end": 0.894
+ },
+ {
+  "text": "Investing",
+  "start": 0.908,
+  "end": 1.44
+ },
+ {
+  "text": "Championship",
+  "start": 1.486,
+  "end": 2.178
+ },
+ {
+  "text": "jeetne",
+  "start": 2.238,
+  "end": 2.61
+ },
+ {
+  "text": "waale,",
+  "start": 2.642,
+  "end": 3.015
+ },
+ {
+  "text": "Mark",
+  "start": 3.047,
+  "end": 3.313
+ },
+ {
+  "text": "Minervini,",
+  "start": 3.336,
+  "end": 3.921
+ },
+ {
+  "text": "badi",
+  "start": 3.972,
+  "end": 4.238
+ },
+ {
+  "text": "chaal",
+  "start": 4.261,
+  "end": 4.58
+ },
+ {
+  "text": "se",
+  "start": 4.608,
+  "end": 4.767
+ },
+ {
+  "text": "pehle,",
+  "start": 4.781,
+  "end": 5.153
+ },
+ {
+  "text": "ek",
+  "start": 5.186,
+  "end": 5.345
+ },
+ {
+  "text": "hi",
+  "start": 5.359,
+  "end": 5.519
+ },
+ {
+  "text": "pattern",
+  "start": 5.533,
+  "end": 5.958
+ },
+ {
+  "text": "dhoondhte",
+  "start": 5.995,
+  "end": 6.527
+ },
+ {
+  "text": "hain.",
+  "start": 6.573,
+  "end": 6.892
+ },
+ {
+  "text": "Naam",
+  "start": 6.97,
+  "end": 7.358
+ },
+ {
+  "text": "hai",
+  "start": 7.392,
+  "end": 7.703
+ },
+ {
+  "text": "VCP,",
+  "start": 7.73,
+  "end": 8.118
+ },
+ {
+  "text": "yaani",
+  "start": 8.152,
+  "end": 8.618
+ },
+ {
+  "text": "Volatility",
+  "start": 8.658,
+  "end": 9.513
+ },
+ {
+  "text": "Contraction",
+  "start": 9.587,
+  "end": 10.519
+ },
+ {
+  "text": "Pattern.",
+  "start": 10.6,
+  "end": 11.299
+ },
+ {
+  "text": "Share",
+  "start": 11.41,
+  "end": 11.695
+ },
+ {
+  "text": "girta",
+  "start": 11.72,
+  "end": 12.005
+ },
+ {
+  "text": "hai,",
+  "start": 12.029,
+  "end": 12.267
+ },
+ {
+  "text": "maan",
+  "start": 12.287,
+  "end": 12.525
+ },
+ {
+  "text": "lo",
+  "start": 12.545,
+  "end": 12.688
+ },
+ {
+  "text": "25",
+  "start": 12.7,
+  "end": 12.843
+ },
+ {
+  "text": "percent.",
+  "start": 12.855,
+  "end": 13.283
+ },
+ {
+  "text": "Phir",
+  "start": 13.32,
+  "end": 13.557
+ },
+ {
+  "text": "sambhalta",
+  "start": 13.578,
+  "end": 14.053
+ },
+ {
+  "text": "hai,",
+  "start": 14.094,
+  "end": 14.331
+ },
+ {
+  "text": "aur",
+  "start": 14.352,
+  "end": 14.542
+ },
+ {
+  "text": "agli",
+  "start": 14.558,
+  "end": 14.796
+ },
+ {
+  "text": "giraavat,",
+  "start": 14.816,
+  "end": 15.291
+ },
+ {
+  "text": "sirf",
+  "start": 15.333,
+  "end": 15.57
+ },
+ {
+  "text": "12",
+  "start": 15.591,
+  "end": 15.733
+ },
+ {
+  "text": "percent.",
+  "start": 15.745,
+  "end": 16.173
+ },
+ {
+  "text": "Phir",
+  "start": 16.26,
+  "end": 16.541
+ },
+ {
+  "text": "6",
+  "start": 16.565,
+  "end": 16.677
+ },
+ {
+  "text": "percent.",
+  "start": 16.687,
+  "end": 17.192
+ },
+ {
+  "text": "Har",
+  "start": 17.236,
+  "end": 17.461
+ },
+ {
+  "text": "giraavat,",
+  "start": 17.48,
+  "end": 18.042
+ },
+ {
+  "text": "pichhli",
+  "start": 18.091,
+  "end": 18.54
+ },
+ {
+  "text": "se",
+  "start": 18.579,
+  "end": 18.747
+ },
+ {
+  "text": "chhoti.",
+  "start": 18.762,
+  "end": 19.211
+ },
+ {
+  "text": "Matlab",
+  "start": 19.3,
+  "end": 19.662
+ },
+ {
+  "text": "bechne",
+  "start": 19.693,
+  "end": 20.054
+ },
+ {
+  "text": "waale,",
+  "start": 20.086,
+  "end": 20.447
+ },
+ {
+  "text": "khatam",
+  "start": 20.479,
+  "end": 20.84
+ },
+ {
+  "text": "ho",
+  "start": 20.872,
+  "end": 21.027
+ },
+ {
+  "text": "rahe",
+  "start": 21.04,
+  "end": 21.298
+ },
+ {
+  "text": "hain.",
+  "start": 21.321,
+  "end": 21.631
+ },
+ {
+  "text": "Aur",
+  "start": 21.658,
+  "end": 21.864
+ },
+ {
+  "text": "saath",
+  "start": 21.882,
+  "end": 22.192
+ },
+ {
+  "text": "mein,",
+  "start": 22.219,
+  "end": 22.529
+ },
+ {
+  "text": "volume",
+  "start": 22.556,
+  "end": 22.917
+ },
+ {
+  "text": "bhi",
+  "start": 22.949,
+  "end": 23.155
+ },
+ {
+  "text": "sookhta",
+  "start": 23.173,
+  "end": 23.587
+ },
+ {
+  "text": "jaata",
+  "start": 23.623,
+  "end": 23.932
+ },
+ {
+  "text": "hai.",
+  "start": 23.959,
+  "end": 24.218
+ },
+ {
+  "text": "Jab",
+  "start": 24.29,
+  "end": 24.494
+ },
+ {
+  "text": "keemat,",
+  "start": 24.511,
+  "end": 24.919
+ },
+ {
+  "text": "aakhri",
+  "start": 24.954,
+  "end": 25.311
+ },
+ {
+  "text": "chhoti",
+  "start": 25.342,
+  "end": 25.698
+ },
+ {
+  "text": "range",
+  "start": 25.729,
+  "end": 26.035
+ },
+ {
+  "text": "ki",
+  "start": 26.062,
+  "end": 26.214
+ },
+ {
+  "text": "chhat",
+  "start": 26.228,
+  "end": 26.533
+ },
+ {
+  "text": "todti",
+  "start": 26.56,
+  "end": 26.865
+ },
+ {
+  "text": "hai,",
+  "start": 26.892,
+  "end": 27.147
+ },
+ {
+  "text": "kai",
+  "start": 27.169,
+  "end": 27.372
+ },
+ {
+  "text": "baar",
+  "start": 27.39,
+  "end": 27.645
+ },
+ {
+  "text": "wahin",
+  "start": 27.667,
+  "end": 27.973
+ },
+ {
+  "text": "se",
+  "start": 27.999,
+  "end": 28.152
+ },
+ {
+  "text": "badi",
+  "start": 28.165,
+  "end": 28.42
+ },
+ {
+  "text": "chaal",
+  "start": 28.442,
+  "end": 28.748
+ },
+ {
+  "text": "shuru",
+  "start": 28.774,
+  "end": 29.08
+ },
+ {
+  "text": "hoti",
+  "start": 29.106,
+  "end": 29.361
+ },
+ {
+  "text": "hai.",
+  "start": 29.383,
+  "end": 29.638
+ },
+ {
+  "text": "Aapne",
+  "start": 29.71,
+  "end": 30.057
+ },
+ {
+  "text": "chart",
+  "start": 30.087,
+  "end": 30.434
+ },
+ {
+  "text": "pe,",
+  "start": 30.464,
+  "end": 30.695
+ },
+ {
+  "text": "yeh",
+  "start": 30.715,
+  "end": 30.946
+ },
+ {
+  "text": "pattern",
+  "start": 30.967,
+  "end": 31.429
+ },
+ {
+  "text": "dekha",
+  "start": 31.469,
+  "end": 31.816
+ },
+ {
+  "text": "hai?",
+  "start": 31.846,
+  "end": 32.135
+ },
+ {
+  "text": "Comment",
+  "start": 32.16,
+  "end": 32.623
+ },
+ {
+  "text": "karo.",
+  "start": 32.663,
+  "end": 33.01
+ }
+]

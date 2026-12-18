@@ -1,0 +1,44 @@
+{
+  "day": 30,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-24T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "1929 Crash Mein $100 Million Kamaane Wale Ka 1 Niyam #JesseLivermore #Shorts",
+    "description": "1929 ke crash mein Jesse Livermore ne lagbhag 10 crore dollar kamaye. Unka sabse bada niyam: jaldi mat ghuso.\n\n• Pivotal point ka intezaar karo: woh level jahan keemat saaf bata deti hai ki kis taraf jaana hai\n• Pichhla ooncha level paar ho, to wahi sabse kam rukaawat ki disha hai\n• Paar karke wapas neeche aaye, to Livermore maan lete the ki woh galat hain, aur turant bahar\n\nConcept: Jesse Livermore, How to Trade in Stocks (1940); Edwin Lefevre, Reminiscences of a Stock Operator (1923). 1929 figure as reported by Wikipedia. Charts are illustrations.\n\nAap trade mein intezaar kar paate ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Investigations\", \"Covert Affair\", \"Deliberate Thought\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #PriceAction #StockMarket #TradingBooks #the7percentclub",
+    "tags": [
+      "jesse livermore",
+      "pivotal point",
+      "line of least resistance",
+      "trading rules hindi",
+      "trading psychology",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "1929 ke crash mein Jesse Livermore ne lagbhag 10 crore dollar kamaye. Unka sabse bada niyam: jaldi mat ghuso.\n\n• Pivotal point ka intezaar karo: woh level jahan keemat saaf bata deti hai ki kis taraf jaana hai\n• Pichhla ooncha level paar ho, to wahi sabse kam rukaawat ki disha hai\n• Paar karke wapas neeche aaye, to Livermore maan lete the ki woh galat hain, aur turant bahar\n\nAap trade mein intezaar kar paate ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Jesse Livermore, How to Trade in Stocks (1940); Edwin Lefevre, Reminiscences of a Stock Operator (1923). 1929 figure as reported by Wikipedia. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hidden Agenda\", \"Investigations\", \"Covert Affair\", \"Deliberate Thought\" and \"Monkeys Spinning Monkeys\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #PriceAction #StockMarket #TradingBooks #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; long pauses trimmed)",
+  "question": "Aap trade mein intezaar kar paate ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Trading skill lesson: Livermore pivotal points (owner's 18 Dec brief)",
+    "no_teaser_ending": true
+  },
+  "approved": false,
+  "hold": true,
+  "hold_note": "Waiting for Narendra's yes on the preview (asked for in the 19 to 25 Dec Shorts thread)."
+}
