@@ -1,0 +1,258 @@
+[{"stream_name":"stdout","time":1.187609209,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":61.564874604,"data":"Cloning into '/tmp/repo'...\n"}
+,{"stream_name":"stdout","time":61.564908533,"data":"Updating files:  14% (178/1245)\n"}
+,{"stream_name":"stdout","time":61.564916766,"data":"Updating files:  15% (187/1245)\n"}
+,{"stream_name":"stdout","time":61.564925056999996,"data":"Updating files:  16% (200/1245)\n"}
+,{"stream_name":"stdout","time":61.56492828,"data":"Updating files:  17% (212/1245)\n"}
+,{"stream_name":"stdout","time":61.564931398,"data":"Updating files:  18% (225/1245)\n"}
+,{"stream_name":"stdout","time":61.564934689,"data":"Updating files:  19% (237/1245)\n"}
+,{"stream_name":"stdout","time":61.564937817,"data":"Updating files:  20% (249/1245)\n"}
+,{"stream_name":"stdout","time":61.564940941,"data":"Updating files:  21% (262/1245)\n"}
+,{"stream_name":"stdout","time":61.564943945,"data":"Updating files:  22% (274/1245)\n"}
+,{"stream_name":"stdout","time":61.564946956,"data":"Updating files:  23% (287/1245)\n"}
+,{"stream_name":"stdout","time":61.564950495,"data":"Updating files:  24% (299/1245)\n"}
+,{"stream_name":"stdout","time":61.564953586,"data":"Updating files:  25% (312/1245)\n"}
+,{"stream_name":"stdout","time":61.564956636,"data":"Updating files:  26% (324/1245)\n"}
+,{"stream_name":"stdout","time":61.564959661,"data":"Updating files:  27% (337/1245)\n"}
+,{"stream_name":"stdout","time":61.564962659,"data":"Updating files:  28% (349/1245)\n"}
+,{"stream_name":"stdout","time":61.564965863,"data":"Updating files:  29% (362/1245)\n"}
+,{"stream_name":"stdout","time":61.564968886,"data":"Updating files:  30% (374/1245)\n"}
+,{"stream_name":"stdout","time":61.564971923,"data":"Updating files:  31% (386/1245)\n"}
+,{"stream_name":"stdout","time":61.56497495,"data":"Updating files:  32% (399/1245)\n"}
+,{"stream_name":"stdout","time":61.564978029,"data":"Updating files:  33% (411/1245)\n"}
+,{"stream_name":"stdout","time":61.56498102,"data":"Updating files:  34% (424/1245)\n"}
+,{"stream_name":"stdout","time":61.564989265,"data":"Updating files:  35% (436/1245)\n"}
+,{"stream_name":"stdout","time":61.564992617,"data":"Updating files:  36% (449/1245)\n"}
+,{"stream_name":"stdout","time":61.564995684,"data":"Updating files:  36% (450/1245)\n"}
+,{"stream_name":"stdout","time":61.564998702,"data":"Updating files:  37% (461/1245)\n"}
+,{"stream_name":"stdout","time":61.56500174,"data":"Updating files:  38% (474/1245)\n"}
+,{"stream_name":"stdout","time":61.565004766,"data":"Updating files:  39% (486/1245)\n"}
+,{"stream_name":"stdout","time":61.565007826,"data":"Updating files:  40% (498/1245)\n"}
+,{"stream_name":"stdout","time":61.565010866,"data":"Updating files:  41% (511/1245)\n"}
+,{"stream_name":"stdout","time":61.565013899,"data":"Updating files:  42% (523/1245)\n"}
+,{"stream_name":"stdout","time":61.565016937,"data":"Updating files:  43% (536/1245)\n"}
+,{"stream_name":"stdout","time":61.565019979,"data":"Updating files:  44% (548/1245)\n"}
+,{"stream_name":"stdout","time":61.565023004,"data":"Updating files:  45% (561/1245)\n"}
+,{"stream_name":"stdout","time":61.565026034,"data":"Updating files:  46% (573/1245)\n"}
+,{"stream_name":"stdout","time":61.565029174,"data":"Updating files:  47% (586/1245)\n"}
+,{"stream_name":"stdout","time":61.565032196,"data":"Updating files:  48% (598/1245)\n"}
+,{"stream_name":"stdout","time":61.565035242,"data":"Updating files:  49% (611/1245)\n"}
+,{"stream_name":"stdout","time":61.565038279,"data":"Updating files:  50% (623/1245)\n"}
+,{"stream_name":"stdout","time":61.565074155,"data":"Updating files:  51% (635/1245)\n"}
+,{"stream_name":"stdout","time":61.565077224,"data":"Updating files:  52% (648/1245)\n"}
+,{"stream_name":"stdout","time":61.565079756,"data":"Updating files:  53% (660/1245)\n"}
+,{"stream_name":"stdout","time":61.565082309,"data":"Updating files:  54% (673/1245)\n"}
+,{"stream_name":"stdout","time":61.565084841,"data":"Updating files:  55% (685/1245)\n"}
+,{"stream_name":"stdout","time":61.565087367,"data":"Updating files:  56% (698/1245)\n"}
+,{"stream_name":"stdout","time":61.565089909,"data":"Updating files:  57% (710/1245)\n"}
+,{"stream_name":"stdout","time":61.565092429,"data":"Updating files:  58% (723/1245)\n"}
+,{"stream_name":"stdout","time":61.565094955,"data":"Updating files:  59% (735/1245)\n"}
+,{"stream_name":"stdout","time":61.565097495,"data":"Updating files:  60% (747/1245)\n"}
+,{"stream_name":"stdout","time":61.565100029,"data":"Updating files:  61% (760/1245)\n"}
+,{"stream_name":"stdout","time":61.565102577,"data":"Updating files:  62% (772/1245)\n"}
+,{"stream_name":"stdout","time":61.565105114,"data":"Updating files:  62% (778/1245)\n"}
+,{"stream_name":"stdout","time":61.565107646,"data":"Updating files:  63% (785/1245)\n"}
+,{"stream_name":"stdout","time":61.565110198,"data":"Updating files:  64% (797/1245)\n"}
+,{"stream_name":"stdout","time":61.565112732,"data":"Updating files:  65% (810/1245)\n"}
+,{"stream_name":"stdout","time":61.565115267,"data":"Updating files:  66% (822/1245)\n"}
+,{"stream_name":"stdout","time":61.565117803,"data":"Updating files:  67% (835/1245)\n"}
+,{"stream_name":"stdout","time":61.565120358,"data":"Updating files:  68% (847/1245)\n"}
+,{"stream_name":"stdout","time":61.565122955,"data":"Updating files:  69% (860/1245)\n"}
+,{"stream_name":"stdout","time":61.565125484,"data":"Updating files:  70% (872/1245)\n"}
+,{"stream_name":"stdout","time":61.565128077,"data":"Updating files:  71% (884/1245)\n"}
+,{"stream_name":"stdout","time":61.565130601999996,"data":"Updating files:  72% (897/1245)\n"}
+,{"stream_name":"stdout","time":61.565133122,"data":"Updating files:  73% (909/1245)\n"}
+,{"stream_name":"stdout","time":61.565135653,"data":"Updating files:  74% (922/1245)\n"}
+,{"stream_name":"stdout","time":61.56513927,"data":"Updating files:  75% (934/1245)\n"}
+,{"stream_name":"stdout","time":61.565141895,"data":"Updating files:  76% (947/1245)\n"}
+,{"stream_name":"stdout","time":61.565144438,"data":"Updating files:  77% (959/1245)\n"}
+,{"stream_name":"stdout","time":61.565146985,"data":"Updating files:  78% (972/1245)\n"}
+,{"stream_name":"stdout","time":61.565149593,"data":"Updating files:  79% (984/1245)\n"}
+,{"stream_name":"stdout","time":61.565152135,"data":"Updating files:  80% (996/1245)\n"}
+,{"stream_name":"stdout","time":61.565154705,"data":"Updating files:  81% (1009/1245)\n"}
+,{"stream_name":"stdout","time":61.56515727,"data":"Updating files:  82% (1021/1245)\n"}
+,{"stream_name":"stdout","time":61.565162879,"data":"Updating files:  83% (1034/1245)\n"}
+,{"stream_name":"stdout","time":61.565165511000004,"data":"Updating files:  84% (1046/1245)\n"}
+,{"stream_name":"stdout","time":61.565168053,"data":"Updating files:  85% (1059/1245)\n"}
+,{"stream_name":"stdout","time":61.565170652,"data":"Updating files:  86% (1071/1245)\n"}
+,{"stream_name":"stdout","time":61.565173195,"data":"Updating files:  87% (1084/1245)\n"}
+,{"stream_name":"stdout","time":61.565175754,"data":"Updating files:  88% (1096/1245)\n"}
+,{"stream_name":"stdout","time":61.565178286,"data":"Updating files:  89% (1109/1245)\n"}
+,{"stream_name":"stdout","time":61.565183971,"data":"Updating files:  90% (1121/1245)\n"}
+,{"stream_name":"stdout","time":61.565186647,"data":"Updating files:  91% (1133/1245)\n"}
+,{"stream_name":"stdout","time":61.565189164,"data":"Updating files:  92% (1146/1245)\n"}
+,{"stream_name":"stdout","time":61.565191686,"data":"Updating files:  93% (1158/1245)\n"}
+,{"stream_name":"stdout","time":61.565194213,"data":"Updating files:  94% (1171/1245)\n"}
+,{"stream_name":"stdout","time":61.565196807,"data":"Updating files:  95% (1183/1245)\n"}
+,{"stream_name":"stdout","time":61.565199346,"data":"Updating files:  96% (1196/1245)\n"}
+,{"stream_name":"stdout","time":61.565201880000004,"data":"Updating files:  97% (1208/1245)\n"}
+,{"stream_name":"stdout","time":61.565204593,"data":"Updating files:  98% (1221/1245)\n"}
+,{"stream_name":"stdout","time":61.565207207,"data":"Updating files:  99% (1233/1245)\n"}
+,{"stream_name":"stdout","time":61.56521001,"data":"Updating files: 100% (1245/1245)\n"}
+,{"stream_name":"stdout","time":61.565212652,"data":"Updating files: 100% (1245/1245), done.\n"}
+,{"stream_name":"stdout","time":61.565215348,"data":"\n"}
+,{"stream_name":"stdout","time":61.56521785,"data":"$ pip install -q demucs librosa\n"}
+,{"stream_name":"stdout","time":67.40511225,"data":"\n"}
+,{"stream_name":"stdout","time":67.405747252,"data":"$ mkdir -p /tmp/sep \u0026\u0026 python -m demucs -n htdemucs --two-stems vocals -o /tmp/sep /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s11.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s12.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s13.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s14.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/nolm_s41.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/nolm_s42.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/roman_s31.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/roman_s32.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/woman_s21.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/woman_s22.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/woman_s23.wav\n"}
+,{"stream_name":"stdout","time":137.18645506,"data":"███████████████████| 76.05/76.05 [00:03\u003c00:00, 22.42seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186521116,"data":"100%|████████████████████████████████████████████████████████████████████████| 76.05/76.05 [00:03\u003c00:00, 22.38seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186531316,"data":"\n"}
+,{"stream_name":"stdout","time":137.186536962,"data":"  0%|                                                                                  | 0.0/76.05 [00:00\u003c?, ?seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186542438,"data":"  8%|█████▌                                                                   | 5.85/76.05 [00:00\u003c00:03, 22.41seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186547606,"data":" 15%|███████████▏                                                             | 11.7/76.05 [00:00\u003c00:02, 22.36seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186558911,"data":" 23%|█████████████▌                                             | 17.549999999999997/76.05 [00:00\u003c00:02, 22.33seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186563421,"data":" 31%|██████████████████████▍                                                  | 23.4/76.05 [00:01\u003c00:02, 22.25seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186566875,"data":" 38%|███████████████████████████▋                                            | 29.25/76.05 [00:01\u003c00:02, 22.20seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186580771,"data":" 46%|███████████████████████████▏                               | 35.099999999999994/76.05 [00:01\u003c00:01, 22.21seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186584003,"data":" 54%|███████████████████████████████▊                           | 40.949999999999996/76.05 [00:01\u003c00:01, 22.19seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186586983,"data":" 62%|████████████████████████████████████████████▉                            | 46.8/76.05 [00:02\u003c00:01, 22.19seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186591634,"data":" 69%|█████████████████████████████████████████████████▊                      | 52.65/76.05 [00:02\u003c00:01, 22.19seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186594717,"data":" 77%|████████████████████████████████████████████████████████▏                | 58.5/76.05 [00:02\u003c00:00, 22.16seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186613786,"data":" 85%|████████████████████████████████████████████████████████████▉           | 64.35/76.05 [00:02\u003c00:00, 22.00seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186620144,"data":" 92%|███████████████████████████████████████████████████████▍    | 70.19999999999999/76.05 [00:03\u003c00:00, 22.06seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186625726,"data":"100%|████████████████████████████████████████████████████████████████████████| 76.05/76.05 [00:03\u003c00:00, 22.18seconds/s]\n"}
+,{"stream_name":"stdout","time":137.186631384,"data":"100%|████████████████████████████████████████████████████████████████████████| 76.05/76.05 [00:03\u003c00:00, 22.18seconds/s]\n"}
+,{"stream_name":"stdout","time":137.18663691,"data":"\n"}
+,{"stream_name":"stdout","time":137.186640526,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s11.wav\n"}
+,{"stream_name":"stdout","time":270.148615851,"data":"t/s]\n"}
+,{"stream_name":"stdout","time":270.148689357,"data":"Loading weights:  61%|██████    | 767/1259 [00:00\u003c00:00, 2437.47it/s]\n"}
+,{"stream_name":"stdout","time":270.148698206,"data":"Loading weights:  80%|████████  | 1011/1259 [00:00\u003c00:00, 2400.24it/s]\n"}
+,{"stream_name":"stdout","time":270.148705242,"data":"Loading weights:  99%|█████████▉| 1252/1259 [00:00\u003c00:00, 2373.71it/s]\n"}
+,{"stream_name":"stdout","time":270.148712555,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2412.35it/s]\n"}
+,{"stream_name":"stdout","time":270.148720664,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":270.148748182,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":270.14875354,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":270.148758898,"data":"\n"}
+,{"stream_name":"stdout","time":270.148762923,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s12.wav\n"}
+,{"stream_name":"stdout","time":339.98146958,"data":"00:00, 2407.36it/s]\n"}
+,{"stream_name":"stdout","time":339.98153566,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2460.22it/s]\n"}
+,{"stream_name":"stdout","time":339.981545088,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":339.981553168,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":339.981558567,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":339.981564324,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":339.981569208,"data":"\n"}
+,{"stream_name":"stdout","time":339.981573352,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s13.wav\n"}
+,{"stream_name":"stdout","time":411.083727545,"data":"00:00, 2394.74it/s]\n"}
+,{"stream_name":"stdout","time":411.083761716,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2420.46it/s]\n"}
+,{"stream_name":"stdout","time":411.083768903,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":411.083787877,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":411.083793067,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":411.083797891,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":411.083801877,"data":"\n"}
+,{"stream_name":"stdout","time":411.083805235,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/girl_s14.wav\n"}
+,{"stream_name":"stdout","time":475.842894009,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":475.84294032,"data":"Loading weights:  41%|████      | 514/1259 [00:00\u003c00:00, 2496.22it/s]\n"}
+,{"stream_name":"stdout","time":475.842945936,"data":"Loading weights:  61%|██████    | 764/1259 [00:00\u003c00:00, 2476.43it/s]\n"}
+,{"stream_name":"stdout","time":475.842949128,"data":"Loading weights:  80%|████████  | 1012/1259 [00:00\u003c00:00, 2471.00it/s]\n"}
+,{"stream_name":"stdout","time":475.84295228,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2487.27it/s]\n"}
+,{"stream_name":"stdout","time":475.842956031,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":475.842961919,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":475.842965187,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":475.842968861,"data":"\n"}
+,{"stream_name":"stdout","time":475.842971707,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/nolm_s41.wav\n"}
+,{"stream_name":"stdout","time":519.755203413,"data":"s)\n"}
+,{"stream_name":"stdout","time":519.755248555,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":519.755267555,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1885, in _call_impl\n"}
+,{"stream_name":"stdout","time":519.755272071,"data":"    return inner()\n"}
+,{"stream_name":"stdout","time":519.755275936,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1833, in inner\n"}
+,{"stream_name":"stdout","time":519.755280134,"data":"    result = forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":519.755284194,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/modeling_whisper.py\", line 343, in forward\n"}
+,{"stream_name":"stdout","time":519.755288547,"data":"    attn_output, attn_weights = attention_interface(\n"}
+,{"stream_name":"stdout","time":519.755292486,"data":"                                ~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":519.755296492,"data":"        self,\n"}
+,{"stream_name":"stdout","time":519.75530059,"data":"        ^^^^^\n"}
+,{"stream_name":"stdout","time":519.75530443,"data":"    ...\u003c7 lines\u003e...\n"}
+,{"stream_name":"stdout","time":519.755308663,"data":"        **kwargs,\n"}
+,{"stream_name":"stdout","time":519.755312155,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":519.755315464,"data":"    )\n"}
+,{"stream_name":"stdout","time":519.755320515,"data":"    ^\n"}
+,{"stream_name":"stdout","time":519.75532872,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/modeling_whisper.py\", line 229, in eager_attention_forward\n"}
+,{"stream_name":"stdout","time":519.75533159,"data":"    attn_weights = torch.matmul(query, key.transpose(2, 3)) * scaling\n"}
+,{"stream_name":"stdout","time":519.755333986,"data":"                   ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":519.755338784,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 86.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 48.81 MiB is free. Including non-PyTorch memory, this process has 14.51 GiB memory in use. Of the allocated memory 13.73 GiB is allocated by PyTorch, and 662.11 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":519.755389402,"data":"\n"}
+,{"stream_name":"stdout","time":519.755397448,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/nolm_s42.wav\n"}
+,{"stream_name":"stdout","time":579.094701028,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":579.094740313,"data":"Loading weights:  43%|████▎     | 546/1259 [00:00\u003c00:00, 2647.87it/s]\n"}
+,{"stream_name":"stdout","time":579.094746856,"data":"Loading weights:  64%|██████▍   | 811/1259 [00:00\u003c00:00, 2607.49it/s]\n"}
+,{"stream_name":"stdout","time":579.094751436,"data":"Loading weights:  85%|████████▌ | 1072/1259 [00:00\u003c00:00, 2565.89it/s]\n"}
+,{"stream_name":"stdout","time":579.094756148,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2563.82it/s]\n"}
+,{"stream_name":"stdout","time":579.094760994,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":579.094781434,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":579.094784491,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":579.094787286,"data":"\n"}
+,{"stream_name":"stdout","time":579.094789405,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/roman_s31.wav\n"}
+,{"stream_name":"stdout","time":646.055705697,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":646.055747502,"data":"Loading weights:  41%|████      | 512/1259 [00:00\u003c00:00, 2542.68it/s]\n"}
+,{"stream_name":"stdout","time":646.055757637,"data":"Loading weights:  61%|██████    | 767/1259 [00:00\u003c00:00, 2511.02it/s]\n"}
+,{"stream_name":"stdout","time":646.055760963,"data":"Loading weights:  81%|████████  | 1019/1259 [00:00\u003c00:00, 2507.49it/s]\n"}
+,{"stream_name":"stdout","time":646.055764224,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2531.51it/s]\n"}
+,{"stream_name":"stdout","time":646.055768684,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":646.055774317,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":646.055777788,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":646.055781568,"data":"\n"}
+,{"stream_name":"stdout","time":646.055784405,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/roman_s32.wav\n"}
+,{"stream_name":"stdout","time":702.860968264,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":702.861021167,"data":"Loading weights:  41%|████      | 514/1259 [00:00\u003c00:00, 2470.25it/s]\n"}
+,{"stream_name":"stdout","time":702.861046447,"data":"Loading weights:  61%|██████    | 762/1259 [00:00\u003c00:00, 2453.65it/s]\n"}
+,{"stream_name":"stdout","time":702.861053421,"data":"Loading weights:  80%|████████  | 1008/1259 [00:00\u003c00:00, 2452.83it/s]\n"}
+,{"stream_name":"stdout","time":702.861079229,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2473.25it/s]\n"}
+,{"stream_name":"stdout","time":702.861082885,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":702.861087379,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":702.861090278,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":702.861093594,"data":"\n"}
+,{"stream_name":"stdout","time":702.861095895,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/woman_s21.wav\n"}
+,{"stream_name":"stdout","time":767.167542678,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":767.167580103,"data":"Loading weights:  41%|████▏     | 522/1259 [00:00\u003c00:00, 2539.13it/s]\n"}
+,{"stream_name":"stdout","time":767.167585363,"data":"Loading weights:  62%|██████▏   | 777/1259 [00:00\u003c00:00, 2534.35it/s]\n"}
+,{"stream_name":"stdout","time":767.167588658,"data":"Loading weights:  82%|████████▏ | 1035/1259 [00:00\u003c00:00, 2551.11it/s]\n"}
+,{"stream_name":"stdout","time":767.167591715,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2553.82it/s]\n"}
+,{"stream_name":"stdout","time":767.16759556,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":767.167605144,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":767.167608481,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":767.16761188,"data":"\n"}
+,{"stream_name":"stdout","time":767.167614726,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/woman_s22.wav\n"}
+,{"stream_name":"stdout","time":832.9229939,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":832.923056908,"data":"Loading weights:  42%|████▏     | 527/1259 [00:00\u003c00:00, 2588.15it/s]\n"}
+,{"stream_name":"stdout","time":832.92306702,"data":"Loading weights:  62%|██████▏   | 786/1259 [00:00\u003c00:00, 2550.48it/s]\n"}
+,{"stream_name":"stdout","time":832.92307302,"data":"Loading weights:  83%|████████▎ | 1042/1259 [00:00\u003c00:00, 2522.12it/s]\n"}
+,{"stream_name":"stdout","time":832.923079265,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2544.97it/s]\n"}
+,{"stream_name":"stdout","time":832.923084877,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":832.923091711,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":832.923097515,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":832.923103821,"data":"\n"}
+,{"stream_name":"stdout","time":832.923108511,"data":"$ python /tmp/one.py /tmp/repo/kahaniwala/rhyme-01/gpu/out-song4/woman_s23.wav\n"}
+,{"stream_name":"stdout","time":906.902136087,"data":"it/s]\n"}
+,{"stream_name":"stdout","time":906.902183335,"data":"Loading weights:  42%|████▏     | 528/1259 [00:00\u003c00:00, 2505.59it/s]\n"}
+,{"stream_name":"stdout","time":906.902189188,"data":"Loading weights:  62%|██████▏   | 780/1259 [00:00\u003c00:00, 2504.83it/s]\n"}
+,{"stream_name":"stdout","time":906.902192633,"data":"Loading weights:  82%|████████▏ | 1034/1259 [00:00\u003c00:00, 2513.31it/s]\n"}
+,{"stream_name":"stdout","time":906.902195908,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2529.43it/s]\n"}
+,{"stream_name":"stdout","time":906.902199924,"data":"[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on its own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).\n"}
+,{"stream_name":"stdout","time":906.902205447,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":906.902220216,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":906.902223985,"data":"\n"}
+,{"stream_name":"stdout","time":906.903606101,"data":"$ ffmpeg -loglevel error -y -i /tmp/sep/htdemucs/girl_s13/vocals.wav -c:a flac /kaggle/working/out/girl_s13_vocals.flac\n"}
+,{"stream_name":"stdout","time":907.568949305,"data":"\n"}
+,{"stream_name":"stdout","time":907.56898133,"data":"$ ffmpeg -loglevel error -y -i /tmp/sep/htdemucs/girl_s13/no_vocals.wav -c:a flac /kaggle/working/out/girl_s13_no_vocals.flac\n"}
+,{"stream_name":"stdout","time":908.123213275,"data":"\n"}
+,{"stream_name":"stdout","time":908.123242386,"data":"$ ffmpeg -loglevel error -y -i /tmp/sep/htdemucs/woman_s22/vocals.wav -c:a flac /kaggle/working/out/woman_s22_vocals.flac\n"}
+,{"stream_name":"stdout","time":908.677391487,"data":"\n"}
+,{"stream_name":"stdout","time":908.677443193,"data":"$ ffmpeg -loglevel error -y -i /tmp/sep/htdemucs/woman_s22/no_vocals.wav -c:a flac /kaggle/working/out/woman_s22_no_vocals.flac\n"}
+,{"stream_name":"stdout","time":909.226642606,"data":"\n"}
+,{"stream_name":"stdout","time":909.226673816,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":909.23683528,"data":"total 25180\n"}
+,{"stream_name":"stdout","time":909.236857812,"data":"drwxr-xr-x 2 root root    4096 Dec 18 23:53 .\n"}
+,{"stream_name":"stdout","time":909.236863309,"data":"drwxr-xr-x 3 root root    4096 Dec 18 23:38 ..\n"}
+,{"stream_name":"stdout","time":909.236867158,"data":"-rw-r--r-- 1 root root   41736 Dec 18 23:53 check.json\n"}
+,{"stream_name":"stdout","time":909.236870874,"data":"-rw-r--r-- 1 root root 7181772 Dec 18 23:53 girl_s13_no_vocals.flac\n"}
+,{"stream_name":"stdout","time":909.236874636,"data":"-rw-r--r-- 1 root root 6151629 Dec 18 23:53 girl_s13_vocals.flac\n"}
+,{"stream_name":"stdout","time":909.236878372,"data":"-rw-r--r-- 1 root root 6261993 Dec 18 23:53 woman_s22_no_vocals.flac\n"}
+,{"stream_name":"stdout","time":909.23689209,"data":"-rw-r--r-- 1 root root 6131517 Dec 18 23:53 woman_s22_vocals.flac\n"}
+,{"stream_name":"stdout","time":909.236894755,"data":"\n"}
+,{"stream_name":"stderr","time":911.511629438,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":911.511663147,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":911.780844532,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":911.780869716,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":912.622790338,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":913.647962931,"data":"[NbConvertApp] Writing 283477 bytes to __results__.html\n"}
+]
