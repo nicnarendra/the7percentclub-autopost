@@ -1,24 +1,9 @@
 {
- "checked_at": "2026-12-18T04:57:29.883870+05:30",
- "checked_at_ist": "18 Dec 04:57 IST",
+ "checked_at": "2026-12-18T08:26:38.576288+05:30",
+ "checked_at_ist": "18 Dec 08:26 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-16-1900-ipl-cap-28-crore",
-   "slot_ist": "16 Dec 19:00 IST",
-   "slot": "2026-12-16T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=xr2HhTtVeWc",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=xr2HhTtVeWc&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-16-1900-short-lower-apr-call",
@@ -63,21 +48,23 @@
    "item": "2026-12-17-1900-short-blockbuster-netflix",
    "slot_ist": "18 Dec 05:30 IST",
    "slot": "2026-12-17T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=w03o5qSMD2c",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=w03o5qSMD2c&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-17-1900-short-somerton-part1",
    "slot_ist": "18 Dec 05:30 IST",
    "slot": "2026-12-17T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    }
   },
   {
