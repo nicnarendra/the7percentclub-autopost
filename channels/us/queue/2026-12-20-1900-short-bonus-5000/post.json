@@ -26,5 +26,19 @@
   "question": "Cash now, or the refund later?",
   "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-14.md",
-  "checks": "originality ok; layouts new; synthetic false; sources: IRS Pub 15 (2026); IRS IR-2025-111"
+  "checks": "originality ok; layouts new; synthetic false; sources: IRS Pub 15 (2026); IRS IR-2025-111",
+  "results": {
+    "youtube": {
+      "id": "VnYUBcb6HgU",
+      "url": "https://youtube.com/shorts/VnYUBcb6HgU",
+      "privacy": "private",
+      "scheduled_for": "2026-12-20T19:00:00-05:00",
+      "posted_at": "2026-12-19T04:57:02.039762+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "start-here"
+      }
+    }
+  }
 }

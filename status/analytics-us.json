@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:54:49.578277+00:00",
+ "generated_at": "2026-12-18T23:27:05.576081+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-18"
   ],
   "channel": {
-   "viewCount": "4947",
+   "viewCount": "5006",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "29"
@@ -30,12 +30,12 @@
    },
    {
     "video": "oFRYAAgUP90",
-    "views": 1006,
-    "estimatedMinutesWatched": 196,
+    "views": 1003,
+    "estimatedMinutesWatched": 195,
     "averageViewDuration": 25,
-    "averageViewPercentage": 61.44,
+    "averageViewPercentage": 61.4,
     "subscribersGained": 0,
-    "likes": 16,
+    "likes": 15,
     "comments": 1,
     "shares": 1,
     "title": "Costco's Founder Threatened the CEO Over a $1.50 Hot Dog #Shorts",
@@ -134,6 +134,21 @@
     "publish_at": "2026-12-10T19:00:00-05:00"
    },
    {
+    "video": "N22-yT9R9rc",
+    "views": 77,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 55.50000000000001,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
     "video": "tsLnFrBlq_Y",
     "views": 74,
     "estimatedMinutesWatched": 23,
@@ -162,6 +177,21 @@
     "format": "long",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-27T15:00:00-05:00"
+   },
+   {
+    "video": "TEn8_O-Dtr0",
+    "views": 68,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 49.29,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "83% of People Who Asked Got a Lower Credit Card Rate. Say This #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-16T19:00:00-05:00"
    },
    {
     "video": "eP8xH8Y5JRc",
@@ -209,21 +239,6 @@
     "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
-    "video": "N22-yT9R9rc",
-    "views": 38,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 44.49,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
-    "format": "short",
-    "playlist": "debt",
-    "publish_at": "2026-12-15T19:00:00-05:00"
-   },
-   {
     "video": "YgyqUB4Ve38",
     "views": 23,
     "estimatedMinutesWatched": 2,
@@ -240,10 +255,10 @@
    },
    {
     "video": "ZHSF6b_0MdU",
-    "views": 20,
+    "views": 21,
     "estimatedMinutesWatched": 5,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 61.33,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 57.67,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -255,13 +270,13 @@
    },
    {
     "video": "7zc5DZWGj5o",
-    "views": 16,
+    "views": 15,
     "estimatedMinutesWatched": 5,
     "averageViewDuration": 37,
     "averageViewPercentage": 70.11,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
     "format": "short",
@@ -270,10 +285,10 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 14,
-    "estimatedMinutesWatched": 41,
-    "averageViewDuration": 273,
-    "averageViewPercentage": 73.59,
+    "views": 15,
+    "estimatedMinutesWatched": 47,
+    "averageViewDuration": 283,
+    "averageViewPercentage": 76.21,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -422,15 +437,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4482
-   ],
-   [
-    "YT_OTHER_PAGE",
-    121
+    4574
    ],
    [
     "YT_SEARCH",
-    112
+    126
+   ],
+   [
+    "YT_OTHER_PAGE",
+    123
    ],
    [
     "SUBSCRIBER",
@@ -438,7 +453,7 @@
    ],
    [
     "RELATED_VIDEO",
-    30
+    31
    ],
    [
     "YT_CHANNEL",
@@ -779,7 +794,7 @@
    "format": "short",
    "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
    "publish_at": "2026-12-20T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "VnYUBcb6HgU",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
