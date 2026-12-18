@@ -7,35 +7,35 @@
    "end": 3.21,
    "story": "hook: you bought the breakout and price fell straight back",
    "mood": "tense",
-   "music": "Hidden Agenda"
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 3.21,
    "end": 12.72,
    "story": "Al Brooks: most attempts to leave a range fail; hasty traders get caught on the first try",
    "mood": "suspense",
-   "music": "Covert Affair"
+   "music": "Secrets of the Schoolyard"
   },
   {
    "start": 12.72,
    "end": 26.76,
    "story": "the second entry: a try, a pullback, a second try; trapped traders on the wrong side add fuel",
    "mood": "curious",
-   "music": "Investigations"
+   "music": "One Sly Move"
   },
   {
    "start": 26.76,
    "end": 30.27,
    "story": "don't jump on the first candle, wait for the second try",
    "mood": "uplifting",
-   "music": "Inspired"
+   "music": "Digital Lemonade"
   },
   {
    "start": 30.27,
    "end": 36.0,
    "story": "question to viewers: do you jump on the first candle or wait? comment",
    "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
+   "music": "Vicious"
   }
  ],
  "cues": [
@@ -128,7 +128,7 @@
  ],
  "speech": {
   "voice_db": -27.1,
-  "music_db": -42.9
+  "music_db": -43.6
  },
  "loudness": {
   "I": -14.2,

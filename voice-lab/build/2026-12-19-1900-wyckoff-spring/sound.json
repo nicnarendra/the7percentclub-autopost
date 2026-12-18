@@ -7,35 +7,35 @@
    "end": 4.16,
    "story": "hook: your stop loss gets hit and the share shoots straight back up",
    "mood": "tense",
-   "music": "Covert Affair"
+   "music": "Dream Catcher"
   },
   {
    "start": 4.16,
    "end": 15.08,
    "story": "Richard Wyckoff named this trap the Spring about 100 years ago; how the range and stop losses set it up",
    "mood": "curious",
-   "music": "Investigations"
+   "music": "Chillin Hard"
   },
   {
    "start": 15.08,
    "end": 21.6,
    "story": "support breaks, stop losses get cut, big players buy the cheap shares",
    "mood": "suspense",
-   "music": "Hidden Agenda"
+   "music": "Secrets of the Schoolyard"
   },
   {
    "start": 21.6,
    "end": 32.84,
    "story": "how to spot it: the candle closes back inside the range on light volume; wait for the close",
    "mood": "curious",
-   "music": "Deliberate Thought"
+   "music": "One Sly Move"
   },
   {
    "start": 32.84,
    "end": 38.1,
    "story": "question to viewers: how often have you been caught in this trap? comment",
    "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
+   "music": "Vicious"
   }
  ],
  "cues": [
@@ -128,7 +128,7 @@
  ],
  "speech": {
   "voice_db": -27.2,
-  "music_db": -45.3
+  "music_db": -44.1
  },
  "loudness": {
   "I": -14.3,
