@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T06:11:37.049552+00:00",
+ "generated_at": "2026-12-18T02:55:02.403242+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-19",
-   "2026-12-17"
+   "2026-11-20",
+   "2026-12-18"
   ],
   "channel": {
-   "viewCount": "2958",
+   "viewCount": "3441",
    "subscriberCount": "8",
    "hiddenSubscriberCount": false,
-   "videoCount": "15"
+   "videoCount": "16"
   },
   "videos": [
    {
@@ -29,6 +29,21 @@
     "publish_at": "2026-12-06T21:30:00+05:30"
    },
    {
+    "video": "WLI6XSZ3SqM",
+    "views": 325,
+    "estimatedMinutesWatched": 102,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 56.99999999999999,
+    "subscribersGained": 0,
+    "likes": 5,
+    "comments": 0,
+    "shares": 1,
+    "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
     "video": "FZluVzo9suM",
     "views": 277,
     "estimatedMinutesWatched": 61,
@@ -45,10 +60,10 @@
    },
    {
     "video": "7syhck25CEk",
-    "views": 258,
-    "estimatedMinutesWatched": 112,
+    "views": 260,
+    "estimatedMinutesWatched": 113,
     "averageViewDuration": 75,
-    "averageViewPercentage": 167.59,
+    "averageViewPercentage": 167.76,
     "subscribersGained": 0,
     "likes": 3,
     "comments": 1,
@@ -60,10 +75,10 @@
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 72,
-    "estimatedMinutesWatched": 506,
-    "averageViewDuration": 467,
-    "averageViewPercentage": 50.23,
+    "views": 77,
+    "estimatedMinutesWatched": 522,
+    "averageViewDuration": 475,
+    "averageViewPercentage": 51.06,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -135,10 +150,10 @@
    },
    {
     "video": "ZQb5edYnJIk",
-    "views": 8,
-    "estimatedMinutesWatched": 21,
-    "averageViewDuration": 184,
-    "averageViewPercentage": 33.28,
+    "views": 10,
+    "estimatedMinutesWatched": 27,
+    "averageViewDuration": 182,
+    "averageViewPercentage": 33.07,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -194,26 +209,11 @@
     "publish_at": "2026-12-08T20:30:00+05:30"
    },
    {
-    "video": "WLI6XSZ3SqM",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 5,
-    "averageViewPercentage": 10.93,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-15T19:00:00-05:00"
-   },
-   {
     "video": "oVxpY0n5zJU",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
+    "views": 4,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 233,
+    "averageViewPercentage": 31.03,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -242,31 +242,31 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1838
+    2153
    ],
    [
     "RELATED_VIDEO",
-    64
+    67
    ],
    [
     "YT_SEARCH",
-    41
-   ],
-   [
-    "YT_CHANNEL",
-    17
+    50
    ],
    [
     "SUBSCRIBER",
-    16
+    20
    ],
    [
-    "NO_LINK_OTHER",
-    6
+    "YT_CHANNEL",
+    19
    ],
    [
     "YT_OTHER_PAGE",
-    6
+    8
+   ],
+   [
+    "NO_LINK_OTHER",
+    7
    ],
    [
     "SOUND_PAGE",

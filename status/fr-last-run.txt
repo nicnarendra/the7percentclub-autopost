@@ -1,17 +1,7 @@
-mode=post channel=fr at 2026-12-17T06:11:27Z
+mode=post channel=fr at 2026-12-18T02:55:00Z
 Channel: The Fileroom (fr)
-== 2026-12-20-1900-short-antwerp-part1: scheduling now on youtube; they publish it themselves at 2026-12-20T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/vRqm0GLPfXo
-== 2026-12-21-1900-short-antwerp-part2: scheduling now on youtube; they publish it themselves at 2026-12-21T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/DzfKjxp97Vs
-== 2026-12-22-1900-short-antwerp-part3: scheduling now on youtube; they publish it themselves at 2026-12-22T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/CdKvWaFfF98
+== 2026-12-17-1900-short-somerton-part1: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-20-1900-short-antwerp-part1: title/description/tags updated
-2026-12-20-1900-short-antwerp-part1: added to playlist 'Case Files in 60 Seconds'
-2026-12-21-1900-short-antwerp-part2: title/description/tags updated
-2026-12-21-1900-short-antwerp-part2: added to playlist 'Case Files in 60 Seconds'
-2026-12-22-1900-short-antwerp-part3: title/description/tags updated
-2026-12-22-1900-short-antwerp-part3: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 8, videos 15, views 2958
+2026-12-17-1900-short-somerton-part1: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 8, videos 16, views 3441
 Analytics saved to status/analytics-fr.json: 15 videos with data
