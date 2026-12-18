@@ -1,11 +1,48 @@
 {
  "sections": [
-  {"line": 0, "story": "hook: buying a falling share because it looks cheap is the biggest mistake, per Stan Weinstein", "mood": "tense", "music": "Covert Affair"},
-  {"line": 1, "story": "his book: every share goes through four stages; flat base, then uptrend", "mood": "curious", "music": "Investigations"},
-  {"line": 3, "story": "stage three tires at the top, stage four falls; how to spot it with the 30-week average", "mood": "serious", "music": "Deliberate Thought"},
-  {"line": 5, "story": "price above a rising average means stage two, the only stage he bought in", "mood": "uplifting", "music": "Inspired"},
-  {"line": 6, "story": "question to viewers: which stage is your favourite share in? comment", "mood": "playful", "music": "Monkeys Spinning Monkeys"}
+  {
+   "line": 0,
+   "story": "hook: buying a falling share because it looks cheap is the biggest mistake, per Stan Weinstein",
+   "mood": "tense",
+   "music": "Covert Affair"
+  },
+  {
+   "line": 1,
+   "story": "his book: every share goes through four stages; flat base, then uptrend",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "line": 3,
+   "story": "stage three tires at the top, stage four falls; how to spot it with the 30-week average",
+   "mood": "tense",
+   "music": "Rising Tide"
+  },
+  {
+   "line": 5,
+   "story": "price above a rising average means stage two, the only stage he bought in",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "line": 6,
+   "story": "question to viewers: which stage is your favourite share in? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
  ],
- "turns": [1, 3, 5, 6],
- "transitions": [1, 2, 3, 4, 5, 6]
+ "turns": [
+  1,
+  3,
+  5,
+  6
+ ],
+ "transitions": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ]
 }
