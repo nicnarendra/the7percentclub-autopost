@@ -945,6 +945,249 @@
    ],
    "credit": "Kevin MacLeod (incompetech.com), CC BY 4.0",
    "note": "legacy 7% Club bed; not measured"
+  },
+  "Dream Catcher": {
+   "file": "audio/music/Dream Catcher.mp3",
+   "moods": [
+    "tense",
+    "suspense",
+    "curious"
+   ],
+   "features": {
+    "tempo": 136,
+    "energy": -13.5,
+    "dyn": 7.0,
+    "bright": 2537,
+    "mode": "minor"
+   },
+   "sec": 377,
+   "beat_in": 3.07,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Dream Catcher\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Secrets of the Schoolyard": {
+   "file": "audio/music/Secrets of the Schoolyard.mp3",
+   "moods": [
+    "suspense",
+    "tense",
+    "curious"
+   ],
+   "features": {
+    "tempo": 99,
+    "energy": -12.5,
+    "dyn": 5.0,
+    "bright": 2141,
+    "mode": "minor"
+   },
+   "sec": 178,
+   "beat_in": 0.65,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Secrets of the Schoolyard\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Basic Implosion": {
+   "file": "audio/music/Basic Implosion.mp3",
+   "moods": [
+    "tense",
+    "urgent",
+    "action"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -12.6,
+    "dyn": 11.9,
+    "bright": 1858,
+    "mode": "minor"
+   },
+   "sec": 190,
+   "beat_in": 3.23,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Basic Implosion\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Lewis and Dekalb": {
+   "file": "audio/music/Lewis and Dekalb.mp3",
+   "moods": [
+    "tense",
+    "urgent",
+    "action"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -12.2,
+    "dyn": 32.3,
+    "bright": 2397,
+    "mode": "minor"
+   },
+   "sec": 197,
+   "beat_in": 1.72,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Lewis and Dekalb\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Level Up": {
+   "file": "audio/music/Level Up.mp3",
+   "moods": [
+    "urgent",
+    "action",
+    "tense"
+   ],
+   "features": {
+    "tempo": 112,
+    "energy": -17.0,
+    "dyn": 28.4,
+    "bright": 1500,
+    "mode": "minor"
+   },
+   "sec": 219,
+   "beat_in": 12.17,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Level Up\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "One Sly Move": {
+   "file": "audio/music/One Sly Move.mp3",
+   "moods": [
+    "curious",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 96,
+    "energy": -12.2,
+    "dyn": 20.9,
+    "bright": 1077,
+    "mode": "minor"
+   },
+   "sec": 162,
+   "beat_in": 0.67,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"One Sly Move\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Chillin Hard": {
+   "file": "audio/music/Chillin Hard.mp3",
+   "moods": [
+    "curious"
+   ],
+   "features": {
+    "tempo": 81,
+    "energy": -16.1,
+    "dyn": 3.3,
+    "bright": 1306,
+    "mode": "minor"
+   },
+   "sec": 234,
+   "beat_in": 2.32,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Chillin Hard\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Galactic Rap": {
+   "file": "audio/music/Galactic Rap.mp3",
+   "moods": [
+    "curious",
+    "reflective",
+    "suspense"
+   ],
+   "features": {
+    "tempo": 60,
+    "energy": -21.1,
+    "dyn": 17.3,
+    "bright": 1321,
+    "mode": "minor"
+   },
+   "sec": 142,
+   "beat_in": 1.07,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Galactic Rap\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Electro Sketch": {
+   "file": "audio/music/Electro Sketch.mp3",
+   "moods": [
+    "curious",
+    "suspense",
+    "reflective"
+   ],
+   "features": {
+    "tempo": 112,
+    "energy": -21.1,
+    "dyn": 19.3,
+    "bright": 1978,
+    "mode": "minor"
+   },
+   "sec": 187,
+   "beat_in": 2.21,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Electro Sketch\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Half Mystery": {
+   "file": "audio/music/Half Mystery.mp3",
+   "moods": [
+    "reflective",
+    "suspense",
+    "calm"
+   ],
+   "features": {
+    "tempo": 144,
+    "energy": -29.8,
+    "dyn": 12.7,
+    "bright": 1602,
+    "mode": "minor"
+   },
+   "sec": 429,
+   "beat_in": 0.63,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Half Mystery\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Digital Lemonade": {
+   "file": "audio/music/Digital Lemonade.mp3",
+   "moods": [
+    "uplifting",
+    "playful",
+    "hopeful"
+   ],
+   "features": {
+    "tempo": 123,
+    "energy": -19.9,
+    "dyn": 36.5,
+    "bright": 2639,
+    "mode": "major"
+   },
+   "sec": 180,
+   "beat_in": 16.04,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Digital Lemonade\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Vicious": {
+   "file": "audio/music/Vicious.mp3",
+   "moods": [
+    "playful",
+    "uplifting"
+   ],
+   "features": {
+    "tempo": 161,
+    "energy": -15.7,
+    "dyn": 3.0,
+    "bright": 1634,
+    "mode": "major"
+   },
+   "sec": 225,
+   "beat_in": 1.56,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Vicious\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Enter the Maze": {
+   "file": "audio/music/Enter the Maze.mp3",
+   "moods": [
+    "suspense",
+    "tense",
+    "curious"
+   ],
+   "features": {
+    "tempo": 92,
+    "energy": -17.5,
+    "dyn": 44.7,
+    "bright": 1771,
+    "mode": "minor"
+   },
+   "sec": 178,
+   "beat_in": 9.26,
+   "style": "trading beat (hip hop / trap / dark electronic)",
+   "credit": "\"Enter the Maze\" Kevin MacLeod (incompetech.com), CC BY 4.0"
   }
  }
 }
