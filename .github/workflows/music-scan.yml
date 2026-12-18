@@ -1,0 +1,25 @@
+name: Music scan (lab only)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/music/go.txt"]
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy librosa
+      - name: Catalogue and measure
+        run: python voice-lab/music/scan.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-lab/music/*.json voice-lab/music/*.txt; git diff --cached --quiet && exit 0
+          git commit -m "Music scan (lab only)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
