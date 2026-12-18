@@ -4,31 +4,36 @@
    "line": 0,
    "story": "hook: scalper, do this one thing before every trade",
    "mood": "urgent",
-   "music": "Prelude and Action"
+   "music": "Level Up",
+   "offset": 12.17
   },
   {
    "line": 1,
    "story": "look at a chart about five times bigger first; Elder called it the Triple Screen",
    "mood": "curious",
-   "music": "Sneaky Snitch"
+   "music": "One Sly Move",
+   "offset": 0.67
   },
   {
    "line": 3,
    "story": "the rule: big chart up, only buys on the small chart; big chart down, only sells",
    "mood": "uplifting",
-   "music": "Inspired"
+   "music": "Digital Lemonade",
+   "offset": 16.04
   },
   {
    "line": 5,
    "story": "a fall on the small chart is often just a pullback in the big trend",
    "mood": "reflective",
-   "music": "Deliberate Thought"
+   "music": "Galactic Rap",
+   "offset": 1.07
   },
   {
    "line": 6,
    "story": "question to viewers: which timeframe do you watch? comment",
    "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
+   "music": "Vicious",
+   "offset": 1.56
   }
  ],
  "turns": [

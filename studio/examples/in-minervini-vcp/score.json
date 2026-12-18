@@ -4,31 +4,36 @@
    "line": 0,
    "story": "hook: a two-time US Investing Champion looks for one pattern before big moves",
    "mood": "curious",
-   "music": "Investigations"
+   "music": "One Sly Move",
+   "offset": 0.67
   },
   {
    "line": 1,
    "story": "VCP: each pullback smaller than the last, 25 then 12 then 6 percent",
    "mood": "tense",
-   "music": "Covert Affair"
+   "music": "Dream Catcher",
+   "offset": 3.07
   },
   {
    "line": 4,
    "story": "sellers run out and volume dries up",
    "mood": "suspense",
-   "music": "Hidden Agenda"
+   "music": "Enter the Maze",
+   "offset": 9.26
   },
   {
    "line": 5,
    "story": "price breaks the roof of the last tight range and the big move often starts there",
    "mood": "uplifting",
-   "music": "Inspired"
+   "music": "Digital Lemonade",
+   "offset": 16.04
   },
   {
    "line": 6,
    "story": "question to viewers: have you seen this pattern on a chart? comment",
    "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
+   "music": "Vicious",
+   "offset": 1.56
   }
  ],
  "turns": [

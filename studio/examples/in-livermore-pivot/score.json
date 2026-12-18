@@ -4,31 +4,36 @@
    "line": 0,
    "story": "hook: in the 1929 crash one man made about 100 million dollars, Jesse Livermore",
    "mood": "tense",
-   "music": "Hidden Agenda"
+   "music": "Secrets of the Schoolyard",
+   "offset": 0.65
   },
   {
    "line": 1,
    "story": "his rule: don't rush in, wait for the pivotal point, the level where price shows its direction",
    "mood": "curious",
-   "music": "Investigations"
+   "music": "Chillin Hard",
+   "offset": 2.32
   },
   {
    "line": 3,
    "story": "break above the old high is the line of least resistance; back below means wrong, get out",
    "mood": "tense",
-   "music": "Covert Affair"
+   "music": "Lewis and Dekalb",
+   "offset": 1.72
   },
   {
    "line": 5,
    "story": "big money came from sitting, not thinking",
    "mood": "reflective",
-   "music": "Deliberate Thought"
+   "music": "Half Mystery",
+   "offset": 0.63
   },
   {
    "line": 6,
    "story": "question to viewers: can you wait in a trade? comment",
    "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
+   "music": "Vicious",
+   "offset": 1.56
   }
  ],
  "turns": [

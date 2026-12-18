@@ -4,31 +4,36 @@
    "line": 0,
    "story": "hook: buying a falling share because it looks cheap is the biggest mistake, per Stan Weinstein",
    "mood": "tense",
-   "music": "Covert Affair"
+   "music": "Basic Implosion",
+   "offset": 3.23
   },
   {
    "line": 1,
    "story": "his book: every share goes through four stages; flat base, then uptrend",
    "mood": "curious",
-   "music": "Investigations"
+   "music": "Galactic Rap",
+   "offset": 1.07
   },
   {
    "line": 3,
    "story": "stage three tires at the top, stage four falls; how to spot it with the 30-week average",
    "mood": "tense",
-   "music": "Rising Tide"
+   "music": "Dream Catcher",
+   "offset": 3.07
   },
   {
    "line": 5,
    "story": "price above a rising average means stage two, the only stage he bought in",
    "mood": "uplifting",
-   "music": "Inspired"
+   "music": "Digital Lemonade",
+   "offset": 16.04
   },
   {
    "line": 6,
    "story": "question to viewers: which stage is your favourite share in? comment",
    "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
+   "music": "Vicious",
+   "offset": 1.56
   }
  ],
  "turns": [
