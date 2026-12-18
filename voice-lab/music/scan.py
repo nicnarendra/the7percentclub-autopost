@@ -26,7 +26,12 @@ for n in want:
         sc = [(np.corrcoef(np.roll(KS_MAJ, k), ch)[0, 1], "major") for k in range(12)] + [(np.corrcoef(np.roll(KS_MIN, k), ch)[0, 1], "minor") for k in range(12)]
         # steadiness over the first 60 s: spread of 5 s loudness blocks
         blk = [float(np.mean(db[i:i + 215])) for i in range(0, len(db) - 215, 215)]
-        out[n] = {"features": {"tempo": round(tempo), "energy": round(energy, 1), "dyn": round(dyn, 1), "bright": round(bright), "mode": max(sc)[1]},
+        # where the beat is in full swing: first second whose 4 s loudness is within 2 dB of the loud level, snapped to a beat
+        db2 = 20 * np.log10(librosa.feature.rms(y=y[: sr * 120], hop_length=512)[0] + 1e-9); fps = sr / 512; w4 = int(4 * fps)
+        roll = np.convolve(db2, np.ones(w4) / w4, mode="valid"); hi = np.percentile(roll, 90)
+        i0 = int(np.argmax(roll >= hi - 2)); _, bt = librosa.beat.beat_track(y=y[: sr * 120], sr=sr); bts = librosa.frames_to_time(bt, sr=sr)
+        t0 = i0 / fps; beat_in = float(bts[np.argmin(np.abs(bts - t0))]) if len(bts) else t0
+        out[n] = {"beat_in": round(beat_in, 2), "features": {"tempo": round(tempo), "energy": round(energy, 1), "dyn": round(dyn, 1), "bright": round(bright), "mode": max(sc)[1]},
                   "sec": round(sec), "steady_db": round(float(np.std(blk)), 1) if blk else None}
         log.append(f"ok {n}")
     except Exception as e: log.append(f"FAILED {n}: {e}")
