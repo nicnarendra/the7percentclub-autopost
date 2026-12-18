@@ -45,6 +45,10 @@
     "tax": {
       "title": "Tax Basics for Indian Investors",
       "description": "New vs old tax regime and STCG vs LTCG on stocks explained in 45-second Shorts. Educational only, not tax advice."
+    },
+    "trading-lessons": {
+      "title": "Trading Lessons from Famous Books",
+      "description": "Wyckoff, Elder, Darvas, Al Brooks, Weinstein, Livermore and Minervini: one trading rule from a famous book in each 40-second Short. Educational only, not investment advice."
     }
   },
   "videoLanguage": "hi",
