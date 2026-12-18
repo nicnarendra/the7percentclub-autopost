@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 38.1,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.16,
+   "story": "hook: your stop loss gets hit and the share shoots straight back up",
+   "mood": "tense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 4.16,
+   "end": 15.08,
+   "story": "Richard Wyckoff named this trap the Spring about 100 years ago; how the range and stop losses set it up",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 15.08,
+   "end": 21.6,
+   "story": "support breaks, stop losses get cut, big players buy the cheap shares",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 21.6,
+   "end": 32.84,
+   "story": "how to spot it: the candle closes back inside the range on light volume; wait for the close",
+   "mood": "curious",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 32.84,
+   "end": 38.1,
+   "story": "question to viewers: how often have you been caught in this trap? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.36,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 8.97,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 15.28,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 21.8,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 28.59,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 33.04,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 4.81,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 9.42,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.73,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 22.25,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 29.04,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 33.49,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 4.46,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 15.38,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 21.9,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 33.14,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  4.51,
+  15.43,
+  21.95,
+  33.19
+ ],
+ "speech": {
+  "voice_db": -27.2,
+  "music_db": -45.3
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}
