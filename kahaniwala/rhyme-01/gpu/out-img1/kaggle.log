@@ -1,69 +1,74 @@
-[{"stream_name":"stdout","time":1.186995646,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc\n"}
-,{"stream_name":"stdout","time":1.263432455,"data":"name, memory.total [MiB]\n"}
-,{"stream_name":"stdout","time":1.263465867,"data":"Tesla T4, 15360 MiB\n"}
-,{"stream_name":"stdout","time":1.263471004,"data":"Tesla T4, 15360 MiB\n"}
-,{"stream_name":"stdout","time":1.263474595,"data":"               total        used        free      shared  buff/cache   available\n"}
-,{"stream_name":"stdout","time":1.263478136,"data":"Mem:              31           1          25           0           4          30\n"}
-,{"stream_name":"stdout","time":1.263481625,"data":"Swap:              0           0           0\n"}
-,{"stream_name":"stdout","time":1.263485084,"data":"4\n"}
-,{"stream_name":"stdout","time":1.263491945,"data":"\n"}
-,{"stream_name":"stdout","time":1.263494441,"data":"$ pip install -q -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf\n"}
-,{"stream_name":"stdout","time":29.787968871,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
-,{"stream_name":"stdout","time":29.788006136,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
-,{"stream_name":"stdout","time":29.788011574,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
-,{"stream_name":"stdout","time":29.788015509,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.37.0 which is incompatible.\n"}
-,{"stream_name":"stdout","time":29.788019271,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
-,{"stream_name":"stdout","time":29.788024472,"data":"\n"}
-,{"stream_name":"stderr","time":46.262238324,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
-,{"stream_name":"stderr","time":61.098374422,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
-,{"stream_name":"stderr","time":61.098407076,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
-,{"stream_name":"stderr","time":61.459147803,"data":"httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/black-forest-labs/FLUX.1-schnell/resolve/169573f54945f633efbe126a40a5676b4228363c/model_index.json'\n"}
-,{"stream_name":"stderr","time":61.459174063,"data":"For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"}
-,{"stream_name":"stderr","time":61.459179586,"data":"\n"}
-,{"stream_name":"stderr","time":61.459183703,"data":"The above exception was the direct cause of the following exception:\n"}
-,{"stream_name":"stderr","time":61.459192899,"data":"\n"}
-,{"stream_name":"stderr","time":61.45919662,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stderr","time":61.460571275,"data":"  File \"/kaggle/src/script.py\", line 22, in \u003cmodule\u003e\n"}
-,{"stream_name":"stderr","time":61.460587736,"data":"    pipe = FluxPipeline.from_pretrained(MID, transformer=None, vae=None, torch_dtype=torch.bfloat16)\n"}
-,{"stream_name":"stderr","time":61.460591145,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
-,{"stream_name":"stderr","time":61.460594896,"data":"    return fn(*args, **kwargs)\n"}
-,{"stream_name":"stderr","time":61.460622358,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/pipeline_utils.py\", line 852, in from_pretrained\n"}
-,{"stream_name":"stderr","time":61.460627302,"data":"    cached_folder = cls.download(\n"}
-,{"stream_name":"stderr","time":61.460631116,"data":"        pretrained_model_name_or_path,\n"}
-,{"stream_name":"stderr","time":61.460635093,"data":"    ...\u003c13 lines\u003e...\n"}
-,{"stream_name":"stderr","time":61.460638897,"data":"        **kwargs,\n"}
-,{"stream_name":"stderr","time":61.460642528,"data":"    )\n"}
-,{"stream_name":"stderr","time":61.460646311,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
-,{"stream_name":"stderr","time":61.460650388,"data":"    return fn(*args, **kwargs)\n"}
-,{"stream_name":"stderr","time":61.460653722,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/pipeline_utils.py\", line 1610, in download\n"}
-,{"stream_name":"stderr","time":61.460657427,"data":"    config_file = hf_hub_download(\n"}
-,{"stream_name":"stderr","time":61.46066066,"data":"        pretrained_model_name,\n"}
-,{"stream_name":"stderr","time":61.46066392,"data":"    ...\u003c5 lines\u003e...\n"}
-,{"stream_name":"stderr","time":61.460668844,"data":"        token=token,\n"}
-,{"stream_name":"stderr","time":61.460675981,"data":"    )\n"}
-,{"stream_name":"stderr","time":61.46067851,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
-,{"stream_name":"stderr","time":61.460680863,"data":"    return fn(*args, **kwargs)\n"}
-,{"stream_name":"stderr","time":61.460683054,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py\", line 277, in _inner\n"}
-,{"stream_name":"stderr","time":61.460685385,"data":"    return fn(*args, **kwargs)\n"}
-,{"stream_name":"stderr","time":61.46068763,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py\", line 1081, in hf_hub_download\n"}
-,{"stream_name":"stderr","time":61.460690028,"data":"    return _hf_hub_download_to_cache_dir(\n"}
-,{"stream_name":"stderr","time":61.460692249,"data":"        # Destination\n"}
-,{"stream_name":"stderr","time":61.460694408,"data":"    ...\u003c15 lines\u003e...\n"}
-,{"stream_name":"stderr","time":61.460696708,"data":"        dry_run=dry_run,\n"}
-,{"stream_name":"stderr","time":61.460698878,"data":"    )\n"}
-,{"stream_name":"stderr","time":61.460701011,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py\", line 1228, in _hf_hub_download_to_cache_dir\n"}
-,{"stream_name":"stderr","time":61.460703423,"data":"    _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n"}
-,{"stream_name":"stderr","time":61.460708881,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stderr","time":61.460711181,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py\", line 2021, in _raise_on_head_call_error\n"}
-,{"stream_name":"stderr","time":61.460713551,"data":"    raise head_call_error\n"}
-,{"stream_name":"stderr","time":61.460715801,"data":"huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b2561d6-0547406f0cd349771dd7bd3d;8732b171-7388-4134-a829-4fed5bde9510)\n"}
-,{"stream_name":"stderr","time":61.460718311,"data":"\n"}
-,{"stream_name":"stderr","time":61.460721182,"data":"Cannot access gated repo for url https://huggingface.co/black-forest-labs/FLUX.1-schnell/resolve/169573f54945f633efbe126a40a5676b4228363c/model_index.json.\n"}
-,{"stream_name":"stderr","time":61.460727316,"data":"Access to model black-forest-labs/FLUX.1-schnell is restricted. You must have access to it and be authenticated to access it. Please log in.\n"}
-,{"stream_name":"stderr","time":67.604257128,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":67.604283721,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":67.836985927,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":67.837011675,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":68.604513287,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":69.600802911,"data":"[NbConvertApp] Writing 292830 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.244162296,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc\n"}
+,{"stream_name":"stdout","time":1.341584938,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.3416088400000001,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.341613099,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.341616853,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.34162062,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.34162458,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.341628349,"data":"4\n"}
+,{"stream_name":"stdout","time":1.3416329280000001,"data":"\n"}
+,{"stream_name":"stdout","time":1.3416366769999999,"data":"$ pip install -q -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf\n"}
+,{"stream_name":"stdout","time":32.065709694,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":32.065754682,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":32.065759879,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":32.065763297,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.37.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":32.065766736,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":32.065770222,"data":"\n"}
+,{"stream_name":"stderr","time":53.453262062,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":70.463618735,"data":"\rFetching 23 files:   0%|          | 0/23 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":223.697610139,"data":"\rFetching 23 files:   4%|▍         | 1/23 [00:00\u003c00:05,  4.04it/s]\rFetching 23 files:  26%|██▌       | 6/23 [00:00\u003c00:01, 13.52it/s]\rFetching 23 files:  48%|████▊     | 11/23 [00:00\u003c00:00, 16.09it/s]\rFetching 23 files:  61%|██████    | 14/23 [00:01\u003c00:00, 14.44it/s]\rFetching 23 files:  70%|██████▉   | 16/23 [00:01\u003c00:01,  6.35it/s]\rFetching 23 files:  74%|███████▍  | 17/23 [00:19\u003c00:16,  2.68s/it]\rFetching 23 files:  78%|███████▊  | 18/23 [00:44\u003c00:32,  6.44s/it]\rFetching 23 files:  83%|████████▎ | 19/23 [02:27\u003c01:41, 25.47s/it]\rFetching 23 files:  96%|█████████▌| 22/23 [02:33\u003c00:14, 14.68s/it]\rFetching 23 files: 100%|██████████| 23/23 [02:33\u003c00:00,  6.67s/it]\n"}
+,{"stream_name":"stdout","time":223.697619721,"data":"downloaded /root/.cache/huggingface/hub/models--unsloth--FLUX.1-schnell/snapshots/9df3faa7ae3b6ddf0b2b69bb78616372897cc65c\n"}
+,{"stream_name":"stderr","time":223.704950893,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":223.704979503,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":226.404478346,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  20%|██        | 1/5 [00:02\u003c00:08,  2.14s/it]\rLoading pipeline components...:  40%|████      | 2/5 [00:02\u003c00:02,  1.05it/s]\rLoading pipeline components...:  60%|██████    | 3/5 [00:02\u003c00:01,  1.65it/s]\n"}
+,{"stream_name":"stderr","time":226.512669752,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":226.636566123,"data":"\rLoading weights:  28%|██▊       | 54/196 [00:00\u003c00:00, 500.01it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":226.736807892,"data":"\rLoading weights:  54%|█████▎    | 105/196 [00:00\u003c00:00, 445.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":226.764601823,"data":"\rLoading weights:  85%|████████▌ | 167/196 [00:00\u003c00:00, 517.53it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 544.63it/s]\n"}
+,{"stream_name":"stderr","time":226.885168377,"data":"\rLoading pipeline components...:  80%|████████  | 4/5 [00:03\u003c00:00,  1.65it/s]\n"}
+,{"stream_name":"stderr","time":226.993585044,"data":"\rLoading weights:   0%|          | 0/219 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":227.113803813,"data":"\rLoading weights:  16%|█▌        | 35/219 [00:00\u003c00:00, 342.08it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":227.217573804,"data":"\rLoading weights:  39%|███▉      | 85/219 [00:00\u003c00:00, 388.37it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":227.344221459,"data":"\rLoading weights:  58%|█████▊    | 127/219 [00:00\u003c00:00, 395.56it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":227.405309791,"data":"\rLoading weights:  76%|███████▋  | 167/219 [00:00\u003c00:00, 361.09it/s]\u001b[A\rLoading weights: 100%|██████████| 219/219 [00:00\u003c00:00, 426.11it/s]\n"}
+,{"stream_name":"stderr","time":227.420662297,"data":"\rLoading pipeline components...: 100%|██████████| 5/5 [00:03\u003c00:00,  1.61it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:03\u003c00:00,  1.35it/s]\n"}
+,{"stream_name":"stderr","time":227.429095366,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (200 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":227.445087418,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stderr","time":227.445156031,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [\"year - old little brother with warm brown skin , big brown eyes , short curly black hair , wearing a plain yellow kurta and blue shorts stand together on the green grassy edge of a small clear blue village pond with pink lotus flowers and green lily pads , a mango tree and a clay - tiled village hut in the background , bright sunny morning . the boy is crouching at the water 's edge , the girl stands beside him , both smiling and looking at a cute shiny orange goldfish wearing a tiny golden crown swimming near the surface right in front of them . both children fully visible , facing three - quarters toward the camera .\"]\n"}
+,{"stream_name":"stdout","time":303.576927822,"data":"encoded kids torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":303.579996089,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['mango tree and a clay - tiled village hut in the background , bright sunny morning , the crown sparkling in the sunlight , lily pads and a pink lotus around her , gentle ripples .']\n"}
+,{"stream_name":"stdout","time":356.228343582,"data":"encoded fish torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":356.232363676,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['- old little brother with warm brown skin , big brown eyes , short curly black hair , wearing a plain yellow kurta and blue shorts stand side by side on the grass beside a small clear blue village pond with pink lotus flowers and green lily pads , a mango tree and a clay - tiled village hut in the background , bright sunny morning , holding hands and smiling at the camera , a cute shiny orange goldfish wearing a tiny golden crown peeking out of the water . full bodies visible .']\n"}
+,{"stream_name":"stdout","time":408.887191236,"data":"encoded wide torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":503.706778481,"data":"\rLoading checkpoint shards:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  33%|███▎      | 1/3 [00:38\u003c01:17, 38.66s/it]\rLoading checkpoint shards:  67%|██████▋   | 2/3 [01:18\u003c00:39, 39.24s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [01:33\u003c00:00, 28.36s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [01:33\u003c00:00, 31.24s/it]\n"}
+,{"stream_name":"stderr","time":503.793469446,"data":"\rLoading pipeline components...:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading pipeline components...: 100%|██████████| 2/2 [00:00\u003c00:00, 282.73it/s]\n"}
+,{"stream_name":"stderr","time":523.745233877,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:04\u003c00:13,  4.61s/it]\r 50%|█████     | 2/4 [00:09\u003c00:09,  4.61s/it]\r 75%|███████▌  | 3/4 [00:13\u003c00:04,  4.68s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.75s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.71s/it]\n"}
+,{"stream_name":"stdout","time":531.359433507,"data":"kids 1 ok 26.6 s\n"}
+,{"stream_name":"stderr","time":549.772476183,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.01s/it]\r 50%|█████     | 2/4 [00:08\u003c00:08,  4.20s/it]\r 75%|███████▌  | 3/4 [00:13\u003c00:04,  4.62s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.86s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.60s/it]\n"}
+,{"stream_name":"stdout","time":555.717405236,"data":"kids 2 ok 24.4 s\n"}
+,{"stream_name":"stderr","time":576.437644899,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.21s/it]\r 50%|█████     | 2/4 [00:08\u003c00:09,  4.64s/it]\r 75%|███████▌  | 3/4 [00:14\u003c00:05,  5.16s/it]\r100%|██████████| 4/4 [00:20\u003c00:00,  5.52s/it]\r100%|██████████| 4/4 [00:20\u003c00:00,  5.18s/it]\n"}
+,{"stream_name":"stdout","time":582.738063515,"data":"kids 3 ok 27.0 s\n"}
+,{"stream_name":"stderr","time":602.613706811,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:10,  3.43s/it]\r 50%|█████     | 2/4 [00:09\u003c00:09,  4.71s/it]\r 75%|███████▌  | 3/4 [00:14\u003c00:05,  5.06s/it]\r100%|██████████| 4/4 [00:19\u003c00:00,  5.17s/it]\r100%|██████████| 4/4 [00:19\u003c00:00,  4.96s/it]\n"}
+,{"stream_name":"stdout","time":608.483270423,"data":"kids 4 ok 25.7 s\n"}
+,{"stream_name":"stderr","time":627.126722321,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.07s/it]\r 50%|█████     | 2/4 [00:08\u003c00:08,  4.28s/it]\r 75%|███████▌  | 3/4 [00:13\u003c00:04,  4.69s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.91s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.66s/it]\n"}
+,{"stream_name":"stdout","time":633.00835349,"data":"kids 5 ok 24.5 s\n"}
+,{"stream_name":"stderr","time":653.324806413,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.20s/it]\r 50%|█████     | 2/4 [00:08\u003c00:09,  4.56s/it]\r 75%|███████▌  | 3/4 [00:14\u003c00:05,  5.10s/it]\r100%|██████████| 4/4 [00:20\u003c00:00,  5.39s/it]\r100%|██████████| 4/4 [00:20\u003c00:00,  5.07s/it]\n"}
+,{"stream_name":"stdout","time":659.482574036,"data":"kids 6 ok 26.5 s\n"}
+,{"stream_name":"stderr","time":679.375955569,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:10,  3.38s/it]\r 50%|█████     | 2/4 [00:08\u003c00:09,  4.67s/it]\r 75%|███████▌  | 3/4 [00:14\u003c00:05,  5.05s/it]\r100%|██████████| 4/4 [00:19\u003c00:00,  5.20s/it]\r100%|██████████| 4/4 [00:19\u003c00:00,  4.97s/it]\n"}
+,{"stream_name":"stdout","time":685.317564822,"data":"fish 1 ok 25.8 s\n"}
+,{"stream_name":"stderr","time":704.18059182,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.13s/it]\r 50%|█████     | 2/4 [00:08\u003c00:08,  4.35s/it]\r 75%|███████▌  | 3/4 [00:13\u003c00:04,  4.75s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.96s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.71s/it]\n"}
+,{"stream_name":"stdout","time":710.089570339,"data":"fish 2 ok 24.8 s\n"}
+,{"stream_name":"stderr","time":730.369268682,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.22s/it]\r 50%|█████     | 2/4 [00:08\u003c00:09,  4.60s/it]\r 75%|███████▌  | 3/4 [00:14\u003c00:05,  5.10s/it]\r100%|██████████| 4/4 [00:20\u003c00:00,  5.37s/it]\r100%|██████████| 4/4 [00:20\u003c00:00,  5.06s/it]\n"}
+,{"stream_name":"stdout","time":736.521594624,"data":"fish 3 ok 26.4 s\n"}
+,{"stream_name":"stderr","time":756.480146124,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:10,  3.35s/it]\r 50%|█████     | 2/4 [00:08\u003c00:09,  4.66s/it]\r 75%|███████▌  | 3/4 [00:14\u003c00:05,  5.06s/it]\r100%|██████████| 4/4 [00:19\u003c00:00,  5.22s/it]\r100%|██████████| 4/4 [00:19\u003c00:00,  4.98s/it]\n"}
+,{"stream_name":"stdout","time":762.430465042,"data":"wide 1 ok 25.9 s\n"}
+,{"stream_name":"stderr","time":781.441715806,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.13s/it]\r 50%|█████     | 2/4 [00:08\u003c00:08,  4.37s/it]\r 75%|███████▌  | 3/4 [00:13\u003c00:04,  4.78s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  5.00s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.75s/it]\n"}
+,{"stream_name":"stdout","time":787.38092806,"data":"wide 2 ok 25.0 s\n"}
+,{"stream_name":"stdout","time":787.380970584,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":798.089453374,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":798.089560937,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":798.433957813,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":798.433984291,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":799.583306657,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":800.765234852,"data":"[NbConvertApp] Writing 294074 bytes to __results__.html\n"}
 ]
