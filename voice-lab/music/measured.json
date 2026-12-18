@@ -1,1 +1,310 @@
-{}
+{
+ "Lewis and Dekalb": {
+  "features": {
+   "tempo": 144,
+   "energy": -12.2,
+   "dyn": 32.3,
+   "bright": 2397,
+   "mode": "minor"
+  },
+  "sec": 197,
+  "steady_db": 1.0
+ },
+ "Griphop": {
+  "features": {
+   "tempo": 89,
+   "energy": -21.9,
+   "dyn": 77.1,
+   "bright": 2948,
+   "mode": "major"
+  },
+  "sec": 207,
+  "steady_db": 3.5
+ },
+ "MTA": {
+  "features": {
+   "tempo": 129,
+   "energy": -18.5,
+   "dyn": 137.4,
+   "bright": 3536,
+   "mode": "minor"
+  },
+  "sec": 177,
+  "steady_db": 3.8
+ },
+ "Basic Implosion": {
+  "features": {
+   "tempo": 96,
+   "energy": -12.6,
+   "dyn": 11.9,
+   "bright": 1858,
+   "mode": "minor"
+  },
+  "sec": 190,
+  "steady_db": 0.8
+ },
+ "Pyro Flow": {
+  "features": {
+   "tempo": 172,
+   "energy": -20.3,
+   "dyn": 104.4,
+   "bright": 2622,
+   "mode": "major"
+  },
+  "sec": 234,
+  "steady_db": 1.5
+ },
+ "Dream Catcher": {
+  "features": {
+   "tempo": 136,
+   "energy": -13.5,
+   "dyn": 7.0,
+   "bright": 2537,
+   "mode": "minor"
+  },
+  "sec": 377,
+  "steady_db": 0.9
+ },
+ "Basement Floor": {
+  "features": {
+   "tempo": 96,
+   "energy": -24.9,
+   "dyn": 184.4,
+   "bright": 2237,
+   "mode": "minor"
+  },
+  "sec": 106,
+  "steady_db": 3.1
+ },
+ "Secrets of the Schoolyard": {
+  "features": {
+   "tempo": 99,
+   "energy": -12.5,
+   "dyn": 5.0,
+   "bright": 2141,
+   "mode": "minor"
+  },
+  "sec": 178,
+  "steady_db": 0.5
+ },
+ "Enter the Maze": {
+  "features": {
+   "tempo": 92,
+   "energy": -17.5,
+   "dyn": 44.7,
+   "bright": 1771,
+   "mode": "minor"
+  },
+  "sec": 178,
+  "steady_db": 2.1
+ },
+ "Scissors": {
+  "features": {
+   "tempo": 103,
+   "energy": -29.3,
+   "dyn": 64.9,
+   "bright": 3336,
+   "mode": "major"
+  },
+  "sec": 208,
+  "steady_db": 4.5
+ },
+ "Severe Tire Damage": {
+  "features": {
+   "tempo": 152,
+   "energy": -17.1,
+   "dyn": 44.7,
+   "bright": 2656,
+   "mode": "minor"
+  },
+  "sec": 412,
+  "steady_db": 4.4
+ },
+ "Ice Flow": {
+  "features": {
+   "tempo": 144,
+   "energy": -17.4,
+   "dyn": 211.2,
+   "bright": 2097,
+   "mode": "minor"
+  },
+  "sec": 142,
+  "steady_db": 4.1
+ },
+ "Chill": {
+  "features": {
+   "tempo": 81,
+   "energy": -23.2,
+   "dyn": 30.6,
+   "bright": 518,
+   "mode": "major"
+  },
+  "sec": 231,
+  "steady_db": 2.8
+ },
+ "Slow Jam": {
+  "features": {
+   "tempo": 152,
+   "energy": -18.0,
+   "dyn": 56.6,
+   "bright": 1308,
+   "mode": "major"
+  },
+  "sec": 266,
+  "steady_db": 3.3
+ },
+ "One Sly Move": {
+  "features": {
+   "tempo": 96,
+   "energy": -12.2,
+   "dyn": 20.9,
+   "bright": 1077,
+   "mode": "minor"
+  },
+  "sec": 162,
+  "steady_db": 0.9
+ },
+ "Galactic Rap": {
+  "features": {
+   "tempo": 60,
+   "energy": -21.1,
+   "dyn": 17.3,
+   "bright": 1321,
+   "mode": "minor"
+  },
+  "sec": 142,
+  "steady_db": 0.8
+ },
+ "Chillin Hard": {
+  "features": {
+   "tempo": 81,
+   "energy": -16.1,
+   "dyn": 3.3,
+   "bright": 1306,
+   "mode": "minor"
+  },
+  "sec": 234,
+  "steady_db": 0.4
+ },
+ "Jerry Five": {
+  "features": {
+   "tempo": 89,
+   "energy": -25.6,
+   "dyn": 88.3,
+   "bright": 3165,
+   "mode": "minor"
+  },
+  "sec": 160,
+  "steady_db": 4.2
+ },
+ "Unwritten Return": {
+  "features": {
+   "tempo": 81,
+   "energy": -20.5,
+   "dyn": 24.8,
+   "bright": 1853,
+   "mode": "minor"
+  },
+  "sec": 309,
+  "steady_db": 3.4
+ },
+ "Vicious": {
+  "features": {
+   "tempo": 161,
+   "energy": -15.7,
+   "dyn": 3.0,
+   "bright": 1634,
+   "mode": "major"
+  },
+  "sec": 225,
+  "steady_db": 0.2
+ },
+ "Werq": {
+  "features": {
+   "tempo": 123,
+   "energy": -14.6,
+   "dyn": 21.5,
+   "bright": 2266,
+   "mode": "minor"
+  },
+  "sec": 162,
+  "steady_db": 1.4
+ },
+ "Digital Lemonade": {
+  "features": {
+   "tempo": 123,
+   "energy": -19.9,
+   "dyn": 36.5,
+   "bright": 2639,
+   "mode": "major"
+  },
+  "sec": 180,
+  "steady_db": 1.6
+ },
+ "Aerosol of my Love": {
+  "features": {
+   "tempo": 99,
+   "energy": -21.9,
+   "dyn": 68.0,
+   "bright": 3550,
+   "mode": "minor"
+  },
+  "sec": 142,
+  "steady_db": 1.3
+ },
+ "Go Cart": {
+  "features": {
+   "tempo": 152,
+   "energy": -14.5,
+   "dyn": 42.0,
+   "bright": 940,
+   "mode": "major"
+  },
+  "sec": 213,
+  "steady_db": 4.0
+ },
+ "Exit the Premises": {
+  "features": {
+   "tempo": 129,
+   "energy": -18.5,
+   "dyn": 525.1,
+   "bright": 1953,
+   "mode": "minor"
+  },
+  "sec": 210,
+  "steady_db": 12.2
+ },
+ "Level Up": {
+  "features": {
+   "tempo": 112,
+   "energy": -17.0,
+   "dyn": 28.4,
+   "bright": 1500,
+   "mode": "minor"
+  },
+  "sec": 219,
+  "steady_db": 1.4
+ },
+ "Electro Sketch": {
+  "features": {
+   "tempo": 112,
+   "energy": -21.1,
+   "dyn": 19.3,
+   "bright": 1978,
+   "mode": "minor"
+  },
+  "sec": 187,
+  "steady_db": 0.5
+ },
+ "Half Mystery": {
+  "features": {
+   "tempo": 144,
+   "energy": -29.8,
+   "dyn": 12.7,
+   "bright": 1602,
+   "mode": "minor"
+  },
+  "sec": 429,
+  "steady_db": 0.7
+ }
+}
