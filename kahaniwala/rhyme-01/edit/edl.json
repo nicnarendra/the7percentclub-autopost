@@ -1,0 +1,105 @@
+{
+ "end": 37.0,
+ "title": [
+  0.4,
+  5.1
+ ],
+ "shots": [
+  {
+   "clip": "/home/user/work/rhyme/clips72/intro_kids_s1.mp4",
+   "t0": 0,
+   "src0": 0.25,
+   "speed": 0.8,
+   "xfade": 0,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L1_girl_s1.mp4",
+   "t0": 3.9,
+   "src0": 0.25,
+   "speed": 0.8,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L1_fish_s1.mp4",
+   "t0": 5.45,
+   "src0": 0.2,
+   "speed": 0.75,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L1_girl_s1.mp4",
+   "t0": 9.68,
+   "src0": 1.55,
+   "speed": 0.8,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L2_boy_s1.mp4",
+   "t0": 10.91,
+   "src0": 0.2,
+   "speed": 0.75,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L1_girl_s1.mp4",
+   "t0": 15.14,
+   "src0": 2.5,
+   "speed": 0.7,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L3_reach_s1.mp4",
+   "t0": 16.36,
+   "src0": 0.2,
+   "speed": 0.8,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L3_girl_s2.mp4",
+   "t0": 19.36,
+   "src0": 0.55,
+   "speed": 0.85,
+   "xfade": 0,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L4_lift_s1.mp4",
+   "t0": 21.82,
+   "src0": 0.2,
+   "speed": 0.75,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L3_girl_s2.mp4",
+   "t0": 26.05,
+   "src0": 2.65,
+   "speed": 0.6,
+   "xfade": 0,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/L5_back_s1.mp4",
+   "t0": 27.27,
+   "src0": 0.0,
+   "speed": 0.62,
+   "xfade": 0.15,
+   "fps": 72
+  },
+  {
+   "clip": "/home/user/work/rhyme/clips72/outro_s2.mp4",
+   "t0": 32.72,
+   "src0": 0.25,
+   "speed": 0.73,
+   "xfade": 0.15,
+   "fps": 72
+  }
+ ]
+}
