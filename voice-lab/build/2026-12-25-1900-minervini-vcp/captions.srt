@@ -1,0 +1,28 @@
+1
+00:00:00,330 --> 00:00:06,970
+2 baar US Investing Championship jeetne waale, Mark Minervini, badi chaal se pehle, ek hi pattern dhoondhte hain.
+
+2
+00:00:06,970 --> 00:00:11,410
+Naam hai VCP, yaani Volatility Contraction Pattern.
+
+3
+00:00:11,410 --> 00:00:16,260
+Share girta hai, maan lo 25 percent. Phir sambhalta hai, aur agli giraavat, sirf 12 percent.
+
+4
+00:00:16,260 --> 00:00:19,300
+Phir 6 percent. Har giraavat, pichhli se chhoti.
+
+5
+00:00:19,300 --> 00:00:24,290
+Matlab bechne waale, khatam ho rahe hain. Aur saath mein, volume bhi sookhta jaata hai.
+
+6
+00:00:24,290 --> 00:00:29,710
+Jab keemat, aakhri chhoti range ki chhat todti hai, kai baar wahin se badi chaal shuru hoti hai.
+
+7
+00:00:29,710 --> 00:00:33,090
+Aapne chart pe, yeh pattern dekha hai? Comment karo.
+

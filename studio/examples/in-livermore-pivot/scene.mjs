@@ -36,6 +36,7 @@ function s0(ctx, t) { // 1929 ke crash mein, ek aadmi ne, lagbhag 10 crore dolla
 function s1(ctx, t) { // Unka sabse bada niyam tha, trade mein jaldi mat ghuso. Pivotal point ka intezaar karo.
   const tj = at(1, 'jaldi'), tp = at(1, 'pivotal');
   w(ctx, 'SABSE BADA NIYAM', 540, 300, S(1), t, { size: 76, c: NAVY, dur: 0.45 });
+  if (t <= tj - 0.1) man(ctx, t, 140, 1150, 'calm', [[-40, 20], [40, 20]], 11, 0.55);
   if (t > tj - 0.1) { const k = pop(t, tj, 0.35); scaleIn(ctx, k, 540, 560, () => { box(ctx, -360, -80, 720, 160, { fill: '#fdeceb', c: RED, lw: 7, seed: 10 }); text(ctx, 'JALDI MAT GHUSO', 0, 26, { size: 70, c: RED }); });
     const f = ss(clamp((t - tj) / 0.6)); man(ctx, t, lerp(140, 330, f), 1150, t > tp ? 'calm' : 'shock', t > tp ? [[-40, 20], [40, 20]] : [[140, -60], [100, -80]], 11, 0.55, { lean: t > tp ? 0 : 12 });
   }

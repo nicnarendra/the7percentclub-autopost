@@ -54,7 +54,7 @@ function s3(ctx, t) { // Niyam seedha hai. Bada chart upar ja raha hai, to chhot
   split(ctx, t, UP, SMALL_UP, 97, 126, 107.5, 115.5, 0);
   const tk = at(3, 'khareed'); [4, 10].forEach((i, j) => { const k = pop(t, tk + j * 0.25, 0.35); scaleIn(ctx, k, C.X(i, { x0: 90, x1: 990 }, 14), C.Y(SMALL_UP[i].l, { top: 960, bot: 1340, min: 107.5, max: 115.5 }) + 70, () => {
     box(ctx, -60, -30, 120, 60, { fill: GRN, c: GRN, lw: 3, seed: 60 + j }); text(ctx, 'BUY', 0, 16, { size: 36, c: '#ffffff' }); }); });
-  if (t > tk) text(ctx, 'SIRF KHAREED', 780, 300, { size: 52, c: GRN, alpha: ramp(t, tk, 0.3) });
+  if (t > tk) text(ctx, 'SIRF KHAREED', 780, 380, { size: 52, c: GRN, alpha: ramp(t, tk, 0.3) });
 }
 function s4(ctx, t) { // Aur bada chart neeche ja raha hai, to sirf bechne ke.
   split(ctx, t, DN, SMALL_DN, 93, 126, 104.5, 112.5, 1);
