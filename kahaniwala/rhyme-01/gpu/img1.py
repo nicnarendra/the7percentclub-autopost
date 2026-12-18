@@ -7,7 +7,10 @@ sh("pip install -q -U diffusers transformers accelerate bitsandbytes sentencepie
 import torch, gc
 from diffusers import FluxPipeline, FluxTransformer2DModel, AutoencoderKL, BitsAndBytesConfig
 O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True)
-MID = "black-forest-labs/FLUX.1-schnell"
+from huggingface_hub import snapshot_download
+# ungated Apache-2.0 mirror of FLUX.1-schnell (diffusers layout); skip the single-file checkpoints
+MID = snapshot_download("unsloth/FLUX.1-schnell", allow_patterns=["model_index.json","scheduler/*","text_encoder/*","text_encoder_2/*","tokenizer/*","tokenizer_2/*","transformer/*","vae/*"])
+print("downloaded", MID, flush=True)
 STY = "3D animated children's movie still, high quality Pixar style render, soft warm global illumination, vibrant cheerful colours, cute expressive characters, Indian village. "
 GIRL = "a 6-year-old Indian girl with warm brown skin, big shiny brown eyes, black hair in two long braids tied with red ribbons, wearing a pink frock with white polka dots"
 BOY = "her 4-year-old little brother with warm brown skin, big brown eyes, short curly black hair, wearing a plain yellow kurta and blue shorts"
