@@ -1,0 +1,47 @@
+name: Kahani Wala rhyme voice takes (Kaggle T4, Maya 2 Native, Vaidehi)
+on:
+  push:
+    branches: [claude/project-thread-onyy0c]
+    paths: ["kahaniwala/rhyme-01/go.txt"]
+permissions:
+  contents: write
+jobs:
+  maya:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: My Kaggle kernels (GPU slots)
+        run: kaggle kernels list --mine --page-size 20 || true
+      - name: Push to Kaggle (private, GPU T4)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/kahani-wala-rhyme-01" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp kahaniwala/rhyme-01/maya_rhyme.py /tmp/k/run.py
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/kahani-wala-rhyme-01", "title": "kahani-wala-rhyme-01", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Wait
+        run: |
+          sleep 60; for i in $(seq 1 300); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 30; done
+      - name: Download
+        run: |
+          mkdir -p /tmp/o kahaniwala/rhyme-01/out && kaggle kernels output "$KID" -p /tmp/o --force || true
+          ls -la /tmp/o; cp /tmp/o/*.log kahaniwala/rhyme-01/out/kaggle.log 2>/dev/null || true
+          for f in /tmp/o/rhyme_*.wav; do [ -e "$f" ] && cp "$f" kahaniwala/rhyme-01/out/; done; ls kahaniwala/rhyme-01/out
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/rhyme-01/out; git diff --cached --quiet && exit 0
+          git commit -m "Kahani Wala rhyme: voice takes"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-onyy0c && git push origin HEAD:claude/project-thread-onyy0c && break; sleep 7; done
