@@ -1,21 +1,16 @@
 {
- "run_at_ist": "2026-12-18 01:16",
- "data_date": "2026-12-17",
- "complete_for_today": false,
+ "run_at_ist": "2026-12-18 20:35",
+ "data_date": "2026-12-18",
+ "complete_for_today": true,
  "sessions": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "deals_by_date": [
-  [
-   "2026-12-10",
-   "NSE",
-   "218"
-  ],
   [
    "2026-12-11",
    "NSE",
@@ -40,22 +35,25 @@
    "2026-12-17",
    "NSE",
    "175"
+  ],
+  [
+   "2026-12-18",
+   "NSE",
+   "182"
   ]
  ],
- "deals_total": 1109,
- "institutional": 123,
+ "deals_total": 1073,
+ "institutional": 87,
  "institutional_transfers": 0,
  "sources": {
-  "nse_bulk_history": "ok 1269 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']",
-  "nse_bulk_today_file": "ok 154 rows, dates ['2026-12-17']",
-  "nse_block_history": "ok 131 rows, dates ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16', '2026-12-17']",
-  "nse_block_today_file": "ok 28 rows, dates ['2026-12-17']",
-  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=09/12/2026&TDate=18/12/2026: HTT",
-  "bse_block": "BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)"
+  "nse_bulk_history": "ok 1190 rows, dates ['2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18']",
+  "nse_bulk_today_file": "ok 165 rows, dates ['2026-12-18']",
+  "nse_block_history": "ok 128 rows, dates ['2026-12-10', '2026-12-11', '2026-12-14', '2026-12-16', '2026-12-17', '2026-12-18']",
+  "nse_block_today_file": "ok 20 rows, dates ['2026-12-18']",
+  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=10/12/2026&TDate=18/12/2026: HTT",
+  "bse_block": "BlockDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BlockDealData_ng/w?DealType=Block&sc_code=&FDate=10/12/2026&TDate=18/12/2026: H"
  },
  "log_tail": [
-  "NSE bhavcopy 2026-12-18 missing: https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip: HTTP 404",
-  "BSE bhavcopy 2026-12-18 missing: Error tokenizing data. C error: Expected 1 fields in line 7, saw 7\n",
-  "sessions: ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']"
+  "sessions: ['2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18']"
  ]
 }
