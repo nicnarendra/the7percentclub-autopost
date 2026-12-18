@@ -19,7 +19,7 @@ jobs:
       - run: pip install -q kaggle six
       - name: Push to Kaggle (private, GPU T4)
         run: |
-          JOB=$(head -1 kahaniwala/rhyme-01/gpu/go.txt | tr -d '[:space:]'); echo "JOB=$JOB" >> $GITHUB_ENV
+          JOB=$(head -1 kahaniwala/rhyme-01/gpu/go.txt | awk '{print $1}'); echo "JOB=$JOB" >> $GITHUB_ENV
           U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/kw-rhyme-$JOB" >> $GITHUB_ENV
           mkdir -p /tmp/k && cp kahaniwala/rhyme-01/gpu/$JOB.py /tmp/k/run.py
           cat > /tmp/k/kernel-metadata.json <<JSON
