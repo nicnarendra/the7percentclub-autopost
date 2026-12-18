@@ -1,0 +1,15 @@
+{
+ "id": "hf_redfox",
+ "zoom": 16,
+ "center": [
+  42.5462,
+  -83.282
+ ],
+ "pins_px": {
+  "redfox": [
+   960.0,
+   540.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

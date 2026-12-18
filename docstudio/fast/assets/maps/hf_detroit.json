@@ -1,0 +1,27 @@
+{
+ "id": "hf_detroit",
+ "zoom": 11,
+ "center": [
+  42.66,
+  -83.27
+ ],
+ "pins_px": {
+  "home": [
+   1004.1,
+   293.2
+  ],
+  "redfox": [
+   942.5,
+   765.2
+  ],
+  "pontiac": [
+   929.4,
+   581.8
+  ],
+  "detroit": [
+   1286.5,
+   1189.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

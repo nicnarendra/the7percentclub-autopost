@@ -1,0 +1,19 @@
+{
+ "id": "hf_nj",
+ "zoom": 13,
+ "center": [
+  40.775,
+  -74.09
+ ],
+ "pins_px": {
+  "skyway": [
+   901.7,
+   847.6
+  ],
+  "stadium": [
+   1050.3,
+   243.8
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "hf_usa",
+ "zoom": 6,
+ "center": [
+  40.5,
+  -79.0
+ ],
+ "pins_px": {
+  "detroit": [
+   775.9,
+   428.8
+  ],
+  "jersey": [
+   1184.0,
+   526.3
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
