@@ -1,0 +1,11 @@
+{
+ "sections": [
+  {"line": 0, "story": "hook: a two-time US Investing Champion looks for one pattern before big moves", "mood": "curious", "music": "Investigations"},
+  {"line": 1, "story": "VCP: each pullback smaller than the last, 25 then 12 then 6 percent", "mood": "tense", "music": "Covert Affair"},
+  {"line": 4, "story": "sellers run out and volume dries up", "mood": "suspense", "music": "Hidden Agenda"},
+  {"line": 5, "story": "price breaks the roof of the last tight range and the big move often starts there", "mood": "uplifting", "music": "Inspired"},
+  {"line": 6, "story": "question to viewers: have you seen this pattern on a chart? comment", "mood": "playful", "music": "Monkeys Spinning Monkeys"}
+ ],
+ "turns": [1, 4, 5, 6],
+ "transitions": [1, 2, 3, 4, 5, 6]
+}

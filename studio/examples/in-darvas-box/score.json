@@ -1,0 +1,11 @@
+{
+ "sections": [
+  {"line": 0, "story": "hook: a dancer made 2 million dollars from the market using just boxes", "mood": "playful", "music": "Funky Chunk"},
+  {"line": 1, "story": "Nicolas Darvas and his book; a rising share pauses in a range, that range is the box", "mood": "curious", "music": "Sneaky Snitch"},
+  {"line": 3, "story": "price breaks the box top, a new box forms, the stop loss moves up under each box", "mood": "uplifting", "music": "Inspired"},
+  {"line": 5, "story": "ride the trend while it lasts; when it breaks, the box floor takes you out", "mood": "reflective", "music": "Long Road Ahead B"},
+  {"line": 6, "story": "question to viewers: how many days can you hold a trend? comment", "mood": "playful", "music": "Monkeys Spinning Monkeys"}
+ ],
+ "turns": [1, 3, 5, 6],
+ "transitions": [1, 2, 3, 4, 5, 6]
+}

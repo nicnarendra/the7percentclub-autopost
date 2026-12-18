@@ -1,0 +1,11 @@
+{
+ "sections": [
+  {"line": 0, "story": "hook: your stop loss gets hit and the share shoots straight back up", "mood": "tense", "music": "Covert Affair"},
+  {"line": 1, "story": "Richard Wyckoff named this trap the Spring about 100 years ago; how the range and stop losses set it up", "mood": "curious", "music": "Investigations"},
+  {"line": 3, "story": "support breaks, stop losses get cut, big players buy the cheap shares", "mood": "suspense", "music": "Hidden Agenda"},
+  {"line": 4, "story": "how to spot it: the candle closes back inside the range on light volume; wait for the close", "mood": "curious", "music": "Deliberate Thought"},
+  {"line": 6, "story": "question to viewers: how often have you been caught in this trap? comment", "mood": "playful", "music": "Monkeys Spinning Monkeys"}
+ ],
+ "turns": [1, 3, 4, 6],
+ "transitions": [1, 2, 3, 4, 5, 6]
+}
