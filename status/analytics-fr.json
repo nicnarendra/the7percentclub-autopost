@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:55:02.403242+00:00",
+ "generated_at": "2026-12-18T06:45:20.041487+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-18"
   ],
   "channel": {
-   "viewCount": "3441",
+   "viewCount": "4010",
    "subscriberCount": "8",
    "hiddenSubscriberCount": false,
    "videoCount": "16"
@@ -90,7 +90,7 @@
    },
    {
     "video": "Bca89blPdhI",
-    "views": 57,
+    "views": 56,
     "estimatedMinutesWatched": 31,
     "averageViewDuration": 73,
     "averageViewPercentage": 135.55,
@@ -164,21 +164,6 @@
     "publish_at": "2026-12-05T22:25:30+05:30"
    },
    {
-    "video": "oPA7XoQBY_I",
-    "views": 8,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 67,
-    "averageViewPercentage": 122.83,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "How three amateurs cracked the Zodiac's code #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
     "video": "dVfZ4Dfli1o",
     "views": 7,
     "estimatedMinutesWatched": 1,
@@ -207,6 +192,21 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-08T20:30:00+05:30"
+   },
+   {
+    "video": "oPA7XoQBY_I",
+    "views": 6,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 67,
+    "averageViewPercentage": 122.83,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "How three amateurs cracked the Zodiac's code #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-13T19:00:00-05:00"
    },
    {
     "video": "oVxpY0n5zJU",
@@ -246,7 +246,7 @@
    ],
    [
     "RELATED_VIDEO",
-    67
+    68
    ],
    [
     "YT_SEARCH",
@@ -266,7 +266,7 @@
    ],
    [
     "NO_LINK_OTHER",
-    7
+    6
    ],
    [
     "SOUND_PAGE",
@@ -500,6 +500,36 @@
    "title": "Caught by a half-eaten sandwich (Part 3) #shorts",
    "publish_at": "2026-12-22T19:00:00-05:00",
    "youtube_id": "CdKvWaFfF98",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-23-1900-short-hoffa-part1",
+   "format": "short",
+   "title": "He walked into a parking lot and vanished (Part 1) #shorts",
+   "publish_at": "2026-12-23T19:00:00-05:00",
+   "youtube_id": "5XmYL1ifp7M",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-24-1900-short-hoffa-part2",
+   "format": "short",
+   "title": "Every place they searched for him (Part 2) #shorts",
+   "publish_at": "2026-12-24T19:00:00-05:00",
+   "youtube_id": "f-gYFOdStmc",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-25-1900-short-hoffa-part3",
+   "format": "short",
+   "title": "The theories that never closed the case (Part 3) #shorts",
+   "publish_at": "2026-12-25T19:00:00-05:00",
+   "youtube_id": "EEgeCMVEy3w",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
