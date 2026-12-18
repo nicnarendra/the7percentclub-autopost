@@ -1,0 +1,69 @@
+[{"stream_name":"stdout","time":1.186995646,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc\n"}
+,{"stream_name":"stdout","time":1.263432455,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.263465867,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.263471004,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.263474595,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.263478136,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.263481625,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.263485084,"data":"4\n"}
+,{"stream_name":"stdout","time":1.263491945,"data":"\n"}
+,{"stream_name":"stdout","time":1.263494441,"data":"$ pip install -q -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf\n"}
+,{"stream_name":"stdout","time":29.787968871,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":29.788006136,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":29.788011574,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":29.788015509,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.37.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":29.788019271,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":29.788024472,"data":"\n"}
+,{"stream_name":"stderr","time":46.262238324,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":61.098374422,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":61.098407076,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":61.459147803,"data":"httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/black-forest-labs/FLUX.1-schnell/resolve/169573f54945f633efbe126a40a5676b4228363c/model_index.json'\n"}
+,{"stream_name":"stderr","time":61.459174063,"data":"For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"}
+,{"stream_name":"stderr","time":61.459179586,"data":"\n"}
+,{"stream_name":"stderr","time":61.459183703,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":61.459192899,"data":"\n"}
+,{"stream_name":"stderr","time":61.45919662,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":61.460571275,"data":"  File \"/kaggle/src/script.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":61.460587736,"data":"    pipe = FluxPipeline.from_pretrained(MID, transformer=None, vae=None, torch_dtype=torch.bfloat16)\n"}
+,{"stream_name":"stderr","time":61.460591145,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
+,{"stream_name":"stderr","time":61.460594896,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":61.460622358,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/pipeline_utils.py\", line 852, in from_pretrained\n"}
+,{"stream_name":"stderr","time":61.460627302,"data":"    cached_folder = cls.download(\n"}
+,{"stream_name":"stderr","time":61.460631116,"data":"        pretrained_model_name_or_path,\n"}
+,{"stream_name":"stderr","time":61.460635093,"data":"    ...\u003c13 lines\u003e...\n"}
+,{"stream_name":"stderr","time":61.460638897,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":61.460642528,"data":"    )\n"}
+,{"stream_name":"stderr","time":61.460646311,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
+,{"stream_name":"stderr","time":61.460650388,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":61.460653722,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/pipeline_utils.py\", line 1610, in download\n"}
+,{"stream_name":"stderr","time":61.460657427,"data":"    config_file = hf_hub_download(\n"}
+,{"stream_name":"stderr","time":61.46066066,"data":"        pretrained_model_name,\n"}
+,{"stream_name":"stderr","time":61.46066392,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":61.460668844,"data":"        token=token,\n"}
+,{"stream_name":"stderr","time":61.460675981,"data":"    )\n"}
+,{"stream_name":"stderr","time":61.46067851,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
+,{"stream_name":"stderr","time":61.460680863,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":61.460683054,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py\", line 277, in _inner\n"}
+,{"stream_name":"stderr","time":61.460685385,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":61.46068763,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py\", line 1081, in hf_hub_download\n"}
+,{"stream_name":"stderr","time":61.460690028,"data":"    return _hf_hub_download_to_cache_dir(\n"}
+,{"stream_name":"stderr","time":61.460692249,"data":"        # Destination\n"}
+,{"stream_name":"stderr","time":61.460694408,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stderr","time":61.460696708,"data":"        dry_run=dry_run,\n"}
+,{"stream_name":"stderr","time":61.460698878,"data":"    )\n"}
+,{"stream_name":"stderr","time":61.460701011,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py\", line 1228, in _hf_hub_download_to_cache_dir\n"}
+,{"stream_name":"stderr","time":61.460703423,"data":"    _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n"}
+,{"stream_name":"stderr","time":61.460708881,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":61.460711181,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py\", line 2021, in _raise_on_head_call_error\n"}
+,{"stream_name":"stderr","time":61.460713551,"data":"    raise head_call_error\n"}
+,{"stream_name":"stderr","time":61.460715801,"data":"huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b2561d6-0547406f0cd349771dd7bd3d;8732b171-7388-4134-a829-4fed5bde9510)\n"}
+,{"stream_name":"stderr","time":61.460718311,"data":"\n"}
+,{"stream_name":"stderr","time":61.460721182,"data":"Cannot access gated repo for url https://huggingface.co/black-forest-labs/FLUX.1-schnell/resolve/169573f54945f633efbe126a40a5676b4228363c/model_index.json.\n"}
+,{"stream_name":"stderr","time":61.460727316,"data":"Access to model black-forest-labs/FLUX.1-schnell is restricted. You must have access to it and be authenticated to access it. Please log in.\n"}
+,{"stream_name":"stderr","time":67.604257128,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":67.604283721,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":67.836985927,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":67.837011675,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":68.604513287,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":69.600802911,"data":"[NbConvertApp] Writing 292830 bytes to __results__.html\n"}
+]
