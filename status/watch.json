@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-18T14:51:24.457986+05:30",
- "checked_at_ist": "18 Dec 14:51 IST",
+ "checked_at": "2026-12-18T19:03:49.157959+05:30",
+ "checked_at_ist": "18 Dec 19:03 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-16-1900-short-lower-apr-call",
-   "slot_ist": "17 Dec 05:30 IST",
-   "slot": "2026-12-16T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=TEn8_O-Dtr0",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=TEn8_O-Dtr0&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-16-2130-short-lufthansa-goodfellas",
-   "slot_ist": "17 Dec 05:30 IST",
-   "slot": "2026-12-16T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-17-1900-wedding-41-lakh",
@@ -72,25 +48,27 @@
    "item": "2026-12-18-1900-nse-share-2494",
    "slot_ist": "18 Dec 19:00 IST",
    "slot": "2026-12-18T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "partly_live",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=lIhuryNmpmo",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=lIhuryNmpmo&format=json"
   },
   {
    "channel": "The 7% Club",
    "item": "2026-12-18-1900-phone-price-hike",
    "slot_ist": "18 Dec 19:00 IST",
    "slot": "2026-12-18T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -185,6 +163,45 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-20-1900-elder-triple-screen",
+   "slot_ist": "20 Dec 19:00 IST",
+   "slot": "2026-12-20T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-20-1900-employer-nps-tax",
+   "slot_ist": "20 Dec 19:00 IST",
+   "slot": "2026-12-20T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-20-1900-silver-crash-64",
+   "slot_ist": "20 Dec 19:00 IST",
+   "slot": "2026-12-20T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
    }
   }
  ]
