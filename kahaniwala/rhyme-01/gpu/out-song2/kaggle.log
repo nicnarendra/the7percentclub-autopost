@@ -1,0 +1,195 @@
+[{"stream_name":"stdout","time":0.754058239,"data":"$ nvidia-smi; python -V; df -h /tmp /kaggle/working | tail -3\n"}
+,{"stream_name":"stdout","time":1.191258439,"data":"Fri Dec 18 22:27:35 2026       \n"}
+,{"stream_name":"stdout","time":1.1913013829999999,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.191307539,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.191311744,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.191315421,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.191319159,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.191323401,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.191342821,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.191346877,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.191350551,"data":"| N/A   39C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.191355849,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.191363447,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.191366079,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.191368723,"data":"| N/A   38C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.191371267,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.19137425,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.191390781,"data":"\n"}
+,{"stream_name":"stdout","time":1.191394723,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.191399039,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.191403175,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.191407417,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.19141164,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.191415285,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.191420232,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.191423887,"data":"Python 3.13.16\n"}
+,{"stream_name":"stdout","time":1.191427687,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.191431125,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.1914507269999999,"data":"/dev/loop2       20G  116K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.191454611,"data":"\n"}
+,{"stream_name":"stdout","time":1.191459646,"data":"$ pip install -q uv\n"}
+,{"stream_name":"stdout","time":6.524853121,"data":"\n"}
+,{"stream_name":"stdout","time":6.524928743,"data":"$ git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 /tmp/ace\n"}
+,{"stream_name":"stdout","time":8.953697081,"data":"Cloning into '/tmp/ace'...\n"}
+,{"stream_name":"stdout","time":8.953725519,"data":"\n"}
+,{"stream_name":"stdout","time":8.953730658,"data":"$ cd /tmp/ace \u0026\u0026 uv sync 2\u003e\u00261 | tail -60\n"}
+,{"stream_name":"stdout","time":88.618534125,"data":" + pillow==12.1.0\n"}
+,{"stream_name":"stdout","time":88.618589229,"data":" + propcache==0.4.1\n"}
+,{"stream_name":"stdout","time":88.618593955,"data":" + protobuf==6.33.5\n"}
+,{"stream_name":"stdout","time":88.618597152,"data":" + psutil==7.2.1\n"}
+,{"stream_name":"stdout","time":88.618600312,"data":" + pycparser==3.0\n"}
+,{"stream_name":"stdout","time":88.618603324,"data":" + pydantic==2.12.5\n"}
+,{"stream_name":"stdout","time":88.618606207,"data":" + pydantic-core==2.41.5\n"}
+,{"stream_name":"stdout","time":88.618609101,"data":" + pydub==0.25.1\n"}
+,{"stream_name":"stdout","time":88.618612633,"data":" + pygments==2.19.2\n"}
+,{"stream_name":"stdout","time":88.618633,"data":" + pyparsing==3.3.2\n"}
+,{"stream_name":"stdout","time":88.618638283,"data":" + python-dateutil==2.9.0.post0\n"}
+,{"stream_name":"stdout","time":88.618643503,"data":" + python-dotenv==1.2.1\n"}
+,{"stream_name":"stdout","time":88.618648371,"data":" + python-multipart==0.0.22\n"}
+,{"stream_name":"stdout","time":88.6186533,"data":" + pytorch-lightning==2.6.1\n"}
+,{"stream_name":"stdout","time":88.618663952,"data":" + pytorch-wavelets==1.3.0\n"}
+,{"stream_name":"stdout","time":88.618668283,"data":" + pytz==2025.2\n"}
+,{"stream_name":"stdout","time":88.618672541,"data":" + pywavelets==1.9.0\n"}
+,{"stream_name":"stdout","time":88.618676756,"data":" + pyyaml==6.0.3\n"}
+,{"stream_name":"stdout","time":88.618681303,"data":" + regex==2026.1.15\n"}
+,{"stream_name":"stdout","time":88.618685468,"data":" + requests==2.32.5\n"}
+,{"stream_name":"stdout","time":88.618689689,"data":" + rich==14.3.1\n"}
+,{"stream_name":"stdout","time":88.618693866,"data":" + safehttpx==0.1.7\n"}
+,{"stream_name":"stdout","time":88.618699871,"data":" + safetensors==0.7.0\n"}
+,{"stream_name":"stdout","time":88.618708012,"data":" + scipy==1.17.0\n"}
+,{"stream_name":"stdout","time":88.618710883,"data":" + semantic-version==2.10.0\n"}
+,{"stream_name":"stdout","time":88.618713833,"data":" + setuptools==71.1.0\n"}
+,{"stream_name":"stdout","time":88.61873153,"data":" + shellingham==1.5.4\n"}
+,{"stream_name":"stdout","time":88.618737254,"data":" + six==1.17.0\n"}
+,{"stream_name":"stdout","time":88.618742319,"data":" + soundfile==0.13.1\n"}
+,{"stream_name":"stdout","time":88.618747262,"data":" + starlette==0.50.0\n"}
+,{"stream_name":"stdout","time":88.618752095,"data":" + sympy==1.14.0\n"}
+,{"stream_name":"stdout","time":88.618756255,"data":" + tensorboard==2.20.0\n"}
+,{"stream_name":"stdout","time":88.618760544,"data":" + tensorboard-data-server==0.7.2\n"}
+,{"stream_name":"stdout","time":88.618764741,"data":" + tokenizers==0.22.2\n"}
+,{"stream_name":"stdout","time":88.618768869,"data":" + toml==0.10.2\n"}
+,{"stream_name":"stdout","time":88.618775196,"data":" + tomlkit==0.13.3\n"}
+,{"stream_name":"stdout","time":88.618789858,"data":" + torch==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":88.618793367,"data":" + torchao==0.16.0\n"}
+,{"stream_name":"stdout","time":88.618796771,"data":" + torchaudio==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":88.618800179,"data":" + torchcodec==0.10.0\n"}
+,{"stream_name":"stdout","time":88.618803559,"data":" + torchmetrics==1.8.2\n"}
+,{"stream_name":"stdout","time":88.618808939,"data":" + torchvision==0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":88.618816069,"data":" + tqdm==4.67.1\n"}
+,{"stream_name":"stdout","time":88.618832671,"data":" + transformers==4.57.6\n"}
+,{"stream_name":"stdout","time":88.618837065,"data":" + triton==3.6.0\n"}
+,{"stream_name":"stdout","time":88.618841043,"data":" + typer==0.21.1\n"}
+,{"stream_name":"stdout","time":88.618844429,"data":" + typer-slim==0.21.2\n"}
+,{"stream_name":"stdout","time":88.618848592,"data":" + typing-extensions==4.15.0\n"}
+,{"stream_name":"stdout","time":88.618852629,"data":" + typing-inspection==0.4.2\n"}
+,{"stream_name":"stdout","time":88.618856039,"data":" + tzdata==2025.3\n"}
+,{"stream_name":"stdout","time":88.618859448,"data":" + urllib3==2.6.3\n"}
+,{"stream_name":"stdout","time":88.618862877,"data":" + uvicorn==0.40.0\n"}
+,{"stream_name":"stdout","time":88.618868298,"data":" + uvloop==0.22.1\n"}
+,{"stream_name":"stdout","time":88.618871741,"data":" + vector-quantize-pytorch==1.27.20\n"}
+,{"stream_name":"stdout","time":88.618875254,"data":" + watchfiles==1.1.1\n"}
+,{"stream_name":"stdout","time":88.618878628,"data":" + websockets==16.0\n"}
+,{"stream_name":"stdout","time":88.618881939,"data":" + werkzeug==3.1.5\n"}
+,{"stream_name":"stdout","time":88.618885309,"data":" + xxhash==3.6.0\n"}
+,{"stream_name":"stdout","time":88.618888651,"data":" + yarl==1.22.0\n"}
+,{"stream_name":"stdout","time":88.618892086,"data":" + zipp==3.23.0\n"}
+,{"stream_name":"stdout","time":88.618895473,"data":"\n"}
+,{"stream_name":"stdout","time":88.618898779,"data":"uv sync rc 0 80 s\n"}
+,{"stream_name":"stdout","time":88.619507429,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 0 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":333.46388845,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":333.4639367,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463949124,"data":"FAIL girl 11 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463953032,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":333.463956667,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463959856,"data":"FAIL girl 12 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463962954,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":333.463965908,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463969026,"data":"FAIL girl 13 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.46398011,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":333.463982699,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463985163,"data":"FAIL girl 14 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":333.463987768,"data":"\n"}
+,{"stream_name":"stdout","time":333.463990058,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 1 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":477.955180916,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955219271,"data":"FAIL girl 11 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955226755,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":477.955231502,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955236378,"data":"FAIL girl 12 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955242333,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":477.955247003,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955252108,"data":"FAIL girl 13 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955257174,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":477.955261836,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955266997,"data":"FAIL girl 14 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955271682,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":477.955276198,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955281111,"data":"FAIL woman 21 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955286201,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":477.955291248,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955296386,"data":"FAIL woman 22 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955301137,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":477.955353311,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955364955,"data":"FAIL woman 23 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":477.955369411,"data":"\n"}
+,{"stream_name":"stdout","time":477.955372981,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 2 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":593.834185581,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834218528,"data":"FAIL girl 13 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834225296,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":593.834230781,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834235563,"data":"FAIL girl 14 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834239916,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":593.834244515,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834248847,"data":"FAIL woman 21 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834253208,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":593.834257367,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834267293,"data":"FAIL woman 22 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834284478,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":593.834289543,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834294088,"data":"FAIL woman 23 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834298975,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":593.834303289,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834307677,"data":"FAIL roman 31 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834311797,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":593.834315768,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834350269,"data":"FAIL roman 32 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":593.834356548,"data":"\n"}
+,{"stream_name":"stdout","time":593.83435984,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 3 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":663.339177431,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339213141,"data":"FAIL woman 21 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339219988,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":663.339225913,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339230686,"data":"FAIL woman 22 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339235544,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":663.33924081,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339245694,"data":"FAIL woman 23 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339251056,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":663.339255896,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339260827,"data":"FAIL roman 31 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339265576,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":663.339270184,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339274898,"data":"FAIL roman 32 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339279811,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":663.339284089,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339289229,"data":"FAIL nolm 41 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339294016,"data":"    raise RuntimeError(\"\\n\".join(hints))\n"}
+,{"stream_name":"stdout","time":663.339298178,"data":"RuntimeError: Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339304158,"data":"FAIL nolm 42 Generation produced NaN or Inf latents (shape=[1, 1800, 64], dtype=torch.float16, device=cuda:0, nan=115200, inf=0).\n"}
+,{"stream_name":"stdout","time":663.339308508,"data":"\n"}
+,{"stream_name":"stdout","time":663.339359344,"data":"gen 575 s\n"}
+,{"stream_name":"stdout","time":663.339367079,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":663.34530599,"data":"total 200\n"}
+,{"stream_name":"stdout","time":663.345339012,"data":"drwxr-xr-x 2 root root   4096 Dec 18 22:29 .\n"}
+,{"stream_name":"stdout","time":663.345344277,"data":"drwxr-xr-x 3 root root   4096 Dec 18 22:27 ..\n"}
+,{"stream_name":"stdout","time":663.345347985,"data":"-rw-r--r-- 1 root root 195821 Dec 18 22:38 gen_log.txt\n"}
+,{"stream_name":"stdout","time":663.345351544,"data":"\n"}
+,{"stream_name":"stderr","time":688.926859881,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":689.152508481,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":717.190968144,"data":"\rLoading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\rLoading weights:  21%|██        | 267/1259 [00:00\u003c00:00, 2660.65it/s]\rLoading weights:  42%|████▏     | 534/1259 [00:00\u003c00:00, 2550.59it/s]\rLoading weights:  63%|██████▎   | 790/1259 [00:00\u003c00:00, 2545.14it/s]\rLoading weights:  83%|████████▎ | 1046/1259 [00:00\u003c00:00, 2549.08it/s]\rLoading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2571.01it/s]\n"}
+,{"stream_name":"stderr","time":726.73853327,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":726.738581072,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":726.934947141,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":726.934977658,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":727.659223061,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":728.549267983,"data":"[NbConvertApp] Writing 299410 bytes to __results__.html\n"}
+]
