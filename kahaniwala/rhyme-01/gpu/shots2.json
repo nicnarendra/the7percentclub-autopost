@@ -1,0 +1,144 @@
+{
+ "W": 1024,
+ "H": 576,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated Pixar style children's cartoon, smooth natural lively character animation, expressive faces, bright sunny colours, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "x_fish_leap",
+     "img": "out-img1/fish_1.jpg",
+     "prompt": "The cute orange cartoon goldfish queen with a golden crown giggles, swims a quick happy circle, then leaps high out of the water in a joyful arc and dives back with a big sparkling splash, lotus leaves bob on the ripples.",
+     "crop": [
+      0,
+      0,
+      1,
+      0.92
+     ]
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "x_fish_bubbles",
+     "img": "out-img1/fish_2.jpg",
+     "prompt": "The cute orange cartoon goldfish queen with a golden crown blows a stream of round shiny bubbles, giggles, wiggles her fins and waves one fin hello at the camera, the bubbles float up and pop, lotus flowers sway."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "v2_point",
+     "img": "out-vid1/outro_s2_mid.jpg",
+     "prompt": "a little Indian girl in a pink frock with two long black braids and a little Indian boy in a yellow shirt and blue shorts, by a village lotus pond with a cute orange goldfish wearing a tiny golden crown. The girl happily points down at the goldfish in the water and sways her head side to side singing, the boy claps his hands to the beat and bounces, the goldfish swims a proud little circle."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "v2_swim",
+     "img": "out-img1/fish_3.jpg",
+     "prompt": "The cute orange cartoon goldfish queen with a golden crown happily swims through the clear pond, does a playful little flip and swishes her long tail, gulps a mouthful of water and smiles, pink lotus flowers bob gently."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "v2_touch",
+     "img": "out-vid1/L2_boy_s1_last.jpg",
+     "prompt": "a little Indian girl in a pink frock with two long black braids and a little Indian boy in a yellow shirt and blue shorts, by a village lotus pond with a cute orange goldfish wearing a tiny golden crown. The girl slowly reaches one finger down to touch the goldfish, the goldfish gets scared and darts away fast and hides under a lotus leaf, the girl and the boy pull back their hands in surprise with wide eyes."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "v2_no",
+     "img": "out-vid1/L4_lift_s3_mid.jpg",
+     "prompt": "a little Indian girl in a pink frock with two long black braids and a little Indian boy in a yellow shirt and blue shorts, by a village lotus pond with a cute orange goldfish wearing a tiny golden crown. The boy is holding the goldfish out of the water, the girl shakes her head and wags her finger saying no, the boy looks sorry and quickly lowers the goldfish back down toward the pond, the goldfish looks tired."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "v2_cheer",
+     "img": "out-vid1/L5_back_s1_last.jpg",
+     "prompt": "a little Indian girl in a pink frock with two long black braids and a little Indian boy in a yellow shirt and blue shorts, by a village lotus pond with a cute orange goldfish wearing a tiny golden crown. The happy goldfish jumps up out of the water and splashes back down, the girl and the boy jump up and down cheering with their arms raised high, big happy smiles, water droplets sparkle in the sun."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "x_fish_twirl",
+     "img": "out-img1/fish_3.jpg",
+     "prompt": "The cute orange cartoon goldfish queen with a golden crown twirls round and round in the water like a dancer, her crown sparkles and shines, little sparkles in the water, she smiles and winks.",
+     "crop": [
+      0.1,
+      0.05,
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "x_dance",
+     "img": "out-vid1/outro_s2_last.jpg",
+     "prompt": "a little Indian girl in a pink frock with two long black braids and a little Indian boy in a yellow shirt and blue shorts, by a village lotus pond with a cute orange goldfish wearing a tiny golden crown. The girl and the boy hold hands and dance happily in a little circle beside the pond, laughing and swinging their arms, the goldfish jumps out of the water and splashes along with them."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "x_bye",
+     "img": "out-vid1/intro_kids_s1_last.jpg",
+     "prompt": "a little Indian girl in a pink frock with two long black braids and a little Indian boy in a yellow shirt and blue shorts, by a village lotus pond with a cute orange goldfish wearing a tiny golden crown. The girl and the boy smile and wave goodbye at the camera with both hands, the goldfish pops its head out of the water and waves its fin goodbye too, lotus flowers sway."
+    }
+   ]
+  }
+ ]
+}

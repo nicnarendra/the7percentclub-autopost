@@ -1,0 +1,130 @@
+# vid2: extra shots for the full video (single worker, untiled VAE decode first). Kaggle T4(s): image-to-video shots for the rhyme with FastWan2.2-TI2V-5B (DMD 3-step, Apache-2.0), fp16 transformer.
+# Also: Whisper word check of the 6 voice takes. Shots come from kahaniwala/rhyme-01/gpu/shots.json:
+# {"W":1280,"H":704,"NF":81,"chains":[{"seeds":[1,2],"shots":[{"name":..,"img":path|"@prev","crop":[x0,y0,x1,y1] rel,"prompt":..}]}]}
+import os, sys, subprocess, json, time
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
+def sh(c):
+    print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True); print((r.stdout + r.stderr)[-3000:], flush=True); return r.returncode
+O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); R = "/tmp/repo"; G = R + "/kahaniwala/rhyme-01/gpu/"
+BASE = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"; FAST = "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
+
+def worker(gi, jobs):
+    import torch, types, numpy as np, imageio
+    from PIL import Image
+    from diffusers import WanImageToVideoPipeline, AutoencoderKLWan, WanTransformer3DModel
+    S = json.load(open(G + "shots2.json")); W, H, NF = S["W"], S["H"], S["NF"]; STEPS = S.get("dmd", [1000, 757, 522])
+    LOG = open(f"{O}/log_gpu{gi}.txt", "a")
+    def log(*a):
+        s = time.strftime("%H:%M:%S ") + f"[gpu{gi}] " + " ".join(map(str, a)); print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+    dev = f"cuda:{gi}"
+    tr = WanTransformer3DModel.from_pretrained(FAST, subfolder="transformer", torch_dtype=torch.float16)
+    vae = AutoencoderKLWan.from_pretrained(BASE, subfolder="vae", torch_dtype=torch.float32)
+    pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=tr, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=torch.float16)
+    pipe.enable_model_cpu_offload(gpu_id=gi)
+    log("loaded", W, H, NF, STEPS, torch.cuda.memory_allocated(dev) // 2**20, "MB")
+    emb = torch.load("/tmp/emb.pt")
+    sch = pipe.scheduler; gen = [None]
+    def set_timesteps(self, n, device=None, **kw): self.timesteps = torch.tensor(STEPS, dtype=torch.float32, device=device)
+    def step(self, v, t, x, return_dict=False, **kw):
+        ts = [float(a) for a in self.timesteps]; i = ts.index(float(t)); sg = float(t) / 1000.0
+        x0 = x.float() - sg * v.float()
+        if i == len(ts) - 1: return (x0.to(x.dtype),)
+        s2 = ts[i + 1] / 1000.0; n = torch.randn(x0.shape, generator=gen[0], dtype=torch.float32, device="cpu").to(x0.device)
+        return (((1 - s2) * x0 + s2 * n).to(x.dtype),)
+    sch.set_timesteps = types.MethodType(set_timesteps, sch); sch.step = types.MethodType(step, sch)
+    mean = torch.tensor(vae.config.latents_mean).view(1, vae.config.z_dim, 1, 1, 1)
+    std = torch.tensor(vae.config.latents_std).view(1, vae.config.z_dim, 1, 1, 1)
+    def prep(im, crop):
+        if crop:
+            x0, y0, x1, y1 = crop; im = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+        s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+        l, t = (im.width - W) // 2, (im.height - H) // 2; return im.crop((l, t, l + W, t + H))
+    jobs = [tuple(j) for j in jobs]; tried = set()
+    while jobs:
+        ci, seed = jobs.pop(0); chain = S["chains"][ci]; prev = None
+        for sh_ in chain["shots"]:
+            name = f"{sh_['name']}_s{seed}"; T0 = time.time()
+            try:
+                im = prev if sh_["img"] == "@prev" else Image.open(G + sh_["img"]).convert("RGB")
+                im = prep(im, None if sh_["img"] == "@prev" else sh_.get("crop"))
+                gen[0] = torch.Generator().manual_seed(7000 + seed * 101 + ci)
+                lat = pipe(image=im, prompt_embeds=emb[sh_["name"]].to(dev, torch.float16), height=H, width=W, num_frames=sh_.get("nf", NF),
+                           num_inference_steps=len(STEPS), guidance_scale=1.0, generator=torch.Generator(device="cpu").manual_seed(1000 * seed + ci),
+                           output_type="latent").frames
+                bad = bool(torch.isnan(lat).any()); log(name, "latents", round(time.time() - T0), "nan" if bad else "ok")
+                if bad: break
+                with torch.no_grad():
+                    pipe.vae.to(dev); z = (lat.float().cpu() * std + mean).to(dev)
+                    try: vid = pipe.vae.decode(z, return_dict=False)[0].cpu()
+                    except torch.OutOfMemoryError:
+                        torch.cuda.empty_cache(); pipe.vae.enable_tiling(); log("decode OOM, tiling on"); vid = pipe.vae.decode(z, return_dict=False)[0].cpu()
+                    pipe.vae.to("cpu"); log(name, "decoded", round(time.time() - T0))
+                fr = pipe.video_processor.postprocess_video(vid, output_type="np")[0]
+                fr = (np.clip(np.nan_to_num(fr), 0, 1) * 255).astype(np.uint8)
+                w = imageio.get_writer(f"{O}/{name}.mp4", fps=24, codec="libx264", quality=9, macro_block_size=16, ffmpeg_params=["-pix_fmt", "yuv420p"])
+                for f in fr: w.append_data(f)
+                w.close(); prev = Image.fromarray(fr[-1]); prev.save(f"{O}/{name}_last.jpg", quality=92)
+                Image.fromarray(fr[len(fr) // 2]).save(f"{O}/{name}_mid.jpg", quality=85)
+                log(name, "saved", round(time.time() - T0), "s", float(fr.std()))
+                del lat, vid; torch.cuda.empty_cache()
+            except Exception as e:
+                import traceback; log(name, "FAILED", repr(e)[:300]); traceback.print_exc()
+                try: pipe.vae.to("cpu")
+                except Exception: pass
+                torch.cuda.empty_cache()
+                if "out of memory" in repr(e) and W > 1024:
+                    W, H = 1024, 576; log("falling back to", W, H)
+                if (ci, seed) not in tried: tried.add((ci, seed)); jobs.append((ci, seed))
+                break
+
+if len(sys.argv) > 1 and sys.argv[1] == "worker":
+    worker(int(sys.argv[2]), json.loads(sys.argv[3])); sys.exit(0)
+
+sh("nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc; df -h /root /kaggle/working | tail -2")
+sh(f"git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost {R}")
+sh("pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg faster-whisper")
+import torch
+NG = 1; print("GPUs", torch.cuda.device_count(), "using 1 worker", flush=True)
+S = json.load(open(G + "shots2.json"))
+
+# ---- A. word check of the voice takes (Whisper large-v3) in a child process, so the GPUs are free for the workers
+WCODE = r"""
+import glob, json, os, numpy as np, soundfile as sf
+from scipy.signal import resample_poly
+from faster_whisper import WhisperModel
+wm = WhisperModel("large-v3", device="cuda", compute_type="float16"); res = {}
+for f in sorted(glob.glob("/tmp/repo/kahaniwala/rhyme-01/*/rhyme_Vaidehi_*.wav")) + sorted(glob.glob("/tmp/repo/kahaniwala/rhyme-01/sung/*.wav")):
+    a, sr = sf.read(f); a = a.mean(1) if a.ndim > 1 else a; a = resample_poly(a, 16000, sr).astype(np.float32)
+    segs, _ = wm.transcribe(a, language="hi", beam_size=5, word_timestamps=True)
+    ws = [dict(w=x.word, s=round(x.start, 2), e=round(x.end, 2), p=round(x.probability, 2)) for sg in segs for x in sg.words]
+    res[f.split("rhyme-01/")[1]] = dict(text="".join(w["w"] for w in ws), words=ws); print(f, res[f.split("rhyme-01/")[1]]["text"], flush=True)
+json.dump(res, open("/kaggle/working/out/whisper.json", "w"), ensure_ascii=False, indent=1)
+"""
+if S.get("whisper", True):
+    open("/tmp/w.py", "w").write(WCODE); sh(f"{sys.executable} /tmp/w.py")
+
+# ---- B. prompt embeddings (UMT5, bf16 on CPU)
+from transformers import AutoTokenizer, UMT5EncoderModel
+tok = AutoTokenizer.from_pretrained(BASE, subfolder="tokenizer")
+te = UMT5EncoderModel.from_pretrained(BASE, subfolder="text_encoder", torch_dtype=torch.bfloat16, low_cpu_mem_usage=True).eval()
+STY = S.get("style", "")
+def enc(text):
+    x = tok([text], padding="max_length", max_length=512, truncation=True, add_special_tokens=True, return_tensors="pt")
+    m = x.attention_mask; L = int(m.sum())
+    with torch.no_grad(): e = te(x.input_ids, m).last_hidden_state.float()
+    e = e[:, :L]; return torch.cat([e, e.new_zeros(1, 512 - L, e.shape[-1])], 1)
+emb = {s["name"]: enc(STY + s["prompt"]) for c in S["chains"] for s in c["shots"]}
+torch.save(emb, "/tmp/emb.pt"); print("emb", {k: round(float(v.abs().max()), 2) for k, v in emb.items()}, flush=True)
+del te; import gc; gc.collect()
+from huggingface_hub import snapshot_download
+snapshot_download(FAST, allow_patterns=["transformer/*"]); snapshot_download(BASE, allow_patterns=["vae/*", "scheduler/*", "model_index.json", "image_processor/*", "tokenizer/*"])
+
+# ---- C. one worker per GPU; chains x seeds split round-robin (longest first)
+jobs = sorted([(ci, s) for ci, c in enumerate(S["chains"]) for s in c["seeds"]], key=lambda j: -len(S["chains"][j[0]]["shots"]))
+parts = [[] for _ in range(max(NG, 1))]
+load = [0] * len(parts)
+for j in jobs:
+    k = load.index(min(load)); parts[k].append(j); load[k] += len(S["chains"][j[0]]["shots"])
+ps = [subprocess.Popen([sys.executable, G + "vid2.py", "worker", str(g), json.dumps(parts[g])]) for g in range(len(parts))]
+for p in ps: p.wait()
+sh(f"ls -la {O}; cat {O}/log_gpu*.txt")
