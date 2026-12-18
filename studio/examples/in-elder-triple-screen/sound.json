@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 32.67,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 3.51,
+   "story": "hook: scalper, do this one thing before every trade",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 3.51,
+   "end": 13.72,
+   "story": "look at a chart about five times bigger first; Elder called it the Triple Screen",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 13.72,
+   "end": 22.75,
+   "story": "the rule: big chart up, only buys on the small chart; big chart down, only sells",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 22.75,
+   "end": 28.06,
+   "story": "a fall on the small chart is often just a pullback in the big trend",
+   "mood": "reflective",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 28.06,
+   "end": 32.67,
+   "story": "question to viewers: which timeframe do you watch? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 3.71,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 8.35,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 13.92,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 19.55,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 22.95,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 28.26,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 4.16,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 8.8,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 14.37,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.0,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 23.4,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 28.71,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 3.81,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 14.02,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 23.05,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 28.36,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  3.86,
+  14.07,
+  23.1,
+  28.41
+ ],
+ "speech": {
+  "voice_db": -27.3,
+  "music_db": -44.6
+ },
+ "loudness": {
+  "I": -14.1,
+  "TP": -1.0
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 36.0,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 3.21,
+   "story": "hook: you bought the breakout and price fell straight back",
+   "mood": "tense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 3.21,
+   "end": 12.72,
+   "story": "Al Brooks: most attempts to leave a range fail; hasty traders get caught on the first try",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 12.72,
+   "end": 26.76,
+   "story": "the second entry: a try, a pullback, a second try; trapped traders on the wrong side add fuel",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 26.76,
+   "end": 30.27,
+   "story": "don't jump on the first candle, wait for the second try",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 30.27,
+   "end": 36.0,
+   "story": "question to viewers: do you jump on the first candle or wait? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 3.41,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 10.15,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 12.92,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 20.42,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 26.96,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 30.47,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 3.86,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 10.6,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 13.37,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.87,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 27.41,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 30.92,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 3.51,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 13.02,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 27.06,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 30.57,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  3.56,
+  13.07,
+  27.11,
+  30.62
+ ],
+ "speech": {
+  "voice_db": -27.1,
+  "music_db": -42.9
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.2
+ }
+}

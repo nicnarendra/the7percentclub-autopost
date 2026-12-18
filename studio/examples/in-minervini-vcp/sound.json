@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 34.9,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.62,
+   "story": "hook: a two-time US Investing Champion looks for one pattern before big moves",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 6.62,
+   "end": 18.95,
+   "story": "VCP: each pullback smaller than the last, 25 then 12 then 6 percent",
+   "mood": "tense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 18.95,
+   "end": 23.94,
+   "story": "sellers run out and volume dries up",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 23.94,
+   "end": 29.36,
+   "story": "price breaks the roof of the last tight range and the big move often starts there",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 29.36,
+   "end": 34.9,
+   "story": "question to viewers: have you seen this pattern on a chart? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 6.82,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.26,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 16.11,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 19.15,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 24.14,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 29.56,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 7.27,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 11.71,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 16.56,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 19.6,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 24.59,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 30.01,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 6.92,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 19.25,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 24.24,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.66,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  6.97,
+  19.3,
+  24.29,
+  29.71
+ ],
+ "speech": {
+  "voice_db": -27.6,
+  "music_db": -43.7
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.0
+ }
+}

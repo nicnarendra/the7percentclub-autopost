@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 37.67,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.27,
+   "story": "hook: buying a falling share because it looks cheap is the biggest mistake, per Stan Weinstein",
+   "mood": "tense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 6.27,
+   "end": 14.66,
+   "story": "his book: every share goes through four stages; flat base, then uptrend",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 14.66,
+   "end": 22.97,
+   "story": "stage three tires at the top, stage four falls; how to spot it with the 30-week average",
+   "mood": "serious",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 22.97,
+   "end": 31.86,
+   "story": "price above a rising average means stage two, the only stage he bought in",
+   "mood": "uplifting",
+   "music": "Inspired"
+  },
+  {
+   "start": 31.86,
+   "end": 37.67,
+   "story": "question to viewers: which stage is your favourite share in? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 6.47,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.2,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 14.86,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 18.88,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 23.17,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 32.06,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 6.92,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 11.65,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.31,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 19.33,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 23.62,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 32.51,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 6.57,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 14.96,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 23.27,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 32.16,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  6.62,
+  15.01,
+  23.32,
+  32.21
+ ],
+ "speech": {
+  "voice_db": -27.1,
+  "music_db": -45.4
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.2
+ }
+}

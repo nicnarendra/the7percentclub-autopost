@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 38.9,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.04,
+   "story": "hook: in the 1929 crash one man made about 100 million dollars, Jesse Livermore",
+   "mood": "dramatic",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 6.04,
+   "end": 18.38,
+   "story": "his rule: don't rush in, wait for the pivotal point, the level where price shows its direction",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 18.38,
+   "end": 28.82,
+   "story": "break above the old high is the line of least resistance; back below means wrong, get out",
+   "mood": "tense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 28.82,
+   "end": 33.54,
+   "story": "big money came from sitting, not thinking",
+   "mood": "reflective",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 33.54,
+   "end": 38.9,
+   "story": "question to viewers: can you wait in a trade? comment",
+   "mood": "playful",
+   "music": "Monkeys Spinning Monkeys"
+  }
+ ],
+ "cues": [
+  {
+   "t": 6.24,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.11,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 18.58,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 22.68,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 29.02,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 33.74,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 6.69,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 11.56,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 19.03,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 23.13,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 29.47,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 34.19,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 6.34,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 18.68,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.12,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 33.84,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  6.39,
+  18.73,
+  29.17,
+  33.89
+ ],
+ "speech": {
+  "voice_db": -27.1,
+  "music_db": -44.5
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.3
+ }
+}
