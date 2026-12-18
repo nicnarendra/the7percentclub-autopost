@@ -2,6 +2,7 @@
 # Also: Whisper word check of the 6 voice takes. Shots come from kahaniwala/rhyme-01/gpu/shots.json:
 # {"W":1280,"H":704,"NF":81,"chains":[{"seeds":[1,2],"shots":[{"name":..,"img":path|"@prev","crop":[x0,y0,x1,y1] rel,"prompt":..}]}]}
 import os, sys, subprocess, json, time
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 def sh(c):
     print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True); print((r.stdout + r.stderr)[-3000:], flush=True); return r.returncode
 O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); R = "/tmp/repo"; G = R + "/kahaniwala/rhyme-01/gpu/"
@@ -18,7 +19,8 @@ def worker(gi, jobs):
     dev = f"cuda:{gi}"
     tr = WanTransformer3DModel.from_pretrained(FAST, subfolder="transformer", torch_dtype=torch.float16)
     vae = AutoencoderKLWan.from_pretrained(BASE, subfolder="vae", torch_dtype=torch.float32)
-    pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=tr, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=torch.float16).to(dev)
+    pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=tr, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=torch.float16)
+    pipe.enable_model_cpu_offload(gpu_id=gi)
     try: pipe.vae.enable_tiling()
     except Exception as e: log("no tiling", e)
     log("loaded", W, H, NF, STEPS, torch.cuda.memory_allocated(dev) // 2**20, "MB")
@@ -32,15 +34,16 @@ def worker(gi, jobs):
         s2 = ts[i + 1] / 1000.0; n = torch.randn(x0.shape, generator=gen[0], dtype=torch.float32, device="cpu").to(x0.device)
         return (((1 - s2) * x0 + s2 * n).to(x.dtype),)
     sch.set_timesteps = types.MethodType(set_timesteps, sch); sch.step = types.MethodType(step, sch)
-    mean = torch.tensor(vae.config.latents_mean).view(1, vae.config.z_dim, 1, 1, 1).to(dev)
-    std = torch.tensor(vae.config.latents_std).view(1, vae.config.z_dim, 1, 1, 1).to(dev)
+    mean = torch.tensor(vae.config.latents_mean).view(1, vae.config.z_dim, 1, 1, 1)
+    std = torch.tensor(vae.config.latents_std).view(1, vae.config.z_dim, 1, 1, 1)
     def prep(im, crop):
         if crop:
             x0, y0, x1, y1 = crop; im = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
         s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
         l, t = (im.width - W) // 2, (im.height - H) // 2; return im.crop((l, t, l + W, t + H))
-    for (ci, seed) in jobs:
-        chain = S["chains"][ci]; prev = None
+    jobs = [tuple(j) for j in jobs]; tried = set()
+    while jobs:
+        ci, seed = jobs.pop(0); chain = S["chains"][ci]; prev = None
         for sh_ in chain["shots"]:
             name = f"{sh_['name']}_s{seed}"; T0 = time.time()
             try:
@@ -53,7 +56,7 @@ def worker(gi, jobs):
                 bad = bool(torch.isnan(lat).any()); log(name, "latents", round(time.time() - T0), "nan" if bad else "ok")
                 if bad: break
                 with torch.no_grad():
-                    vid = pipe.vae.decode(lat.float() * std + mean, return_dict=False)[0]
+                    pipe.vae.to(dev); vid = pipe.vae.decode((lat.float().cpu() * std + mean).to(dev), return_dict=False)[0].cpu(); pipe.vae.to("cpu")
                 fr = pipe.video_processor.postprocess_video(vid, output_type="np")[0]
                 fr = (np.clip(np.nan_to_num(fr), 0, 1) * 255).astype(np.uint8)
                 w = imageio.get_writer(f"{O}/{name}.mp4", fps=24, codec="libx264", quality=9, macro_block_size=16, ffmpeg_params=["-pix_fmt", "yuv420p"])
@@ -63,7 +66,14 @@ def worker(gi, jobs):
                 log(name, "saved", round(time.time() - T0), "s", float(fr.std()))
                 del lat, vid; torch.cuda.empty_cache()
             except Exception as e:
-                import traceback; log(name, "FAILED", repr(e)[:300]); traceback.print_exc(); break
+                import traceback; log(name, "FAILED", repr(e)[:300]); traceback.print_exc()
+                try: pipe.vae.to("cpu")
+                except Exception: pass
+                torch.cuda.empty_cache()
+                if "out of memory" in repr(e) and W > 1024:
+                    W, H = 1024, 576; log("falling back to", W, H)
+                if (ci, seed) not in tried: tried.add((ci, seed)); jobs.append((ci, seed))
+                break
 
 if len(sys.argv) > 1 and sys.argv[1] == "worker":
     worker(int(sys.argv[2]), json.loads(sys.argv[3])); sys.exit(0)
@@ -75,33 +85,21 @@ import torch
 NG = torch.cuda.device_count(); print("GPUs", NG, flush=True)
 S = json.load(open(G + "shots.json"))
 
-# ---- A. word check of the voice takes (Whisper large-v3 on GPU)
+# ---- A. word check of the voice takes (Whisper large-v3) in a child process, so the GPUs are free for the workers
+WCODE = r"""
+import glob, json, os, numpy as np, soundfile as sf
+from scipy.signal import resample_poly
+from faster_whisper import WhisperModel
+wm = WhisperModel("large-v3", device="cuda", compute_type="float16"); res = {}
+for f in sorted(glob.glob("/tmp/repo/kahaniwala/rhyme-01/*/rhyme_Vaidehi_*.wav")) + sorted(glob.glob("/tmp/repo/kahaniwala/rhyme-01/sung/*.wav")):
+    a, sr = sf.read(f); a = a.mean(1) if a.ndim > 1 else a; a = resample_poly(a, 16000, sr).astype(np.float32)
+    segs, _ = wm.transcribe(a, language="hi", beam_size=5, word_timestamps=True)
+    ws = [dict(w=x.word, s=round(x.start, 2), e=round(x.end, 2), p=round(x.probability, 2)) for sg in segs for x in sg.words]
+    res[f.split("rhyme-01/")[1]] = dict(text="".join(w["w"] for w in ws), words=ws); print(f, res[f.split("rhyme-01/")[1]]["text"], flush=True)
+json.dump(res, open("/kaggle/working/out/whisper.json", "w"), ensure_ascii=False, indent=1)
+"""
 if S.get("whisper", True):
-    try:
-        from faster_whisper import WhisperModel
-        wm = WhisperModel("large-v3", device="cuda", compute_type="float16"); res = {}
-        import glob
-        for f in sorted(glob.glob(R + "/kahaniwala/rhyme-01/out/rhyme_Vaidehi_*.wav")):
-            segs, _ = wm.transcribe(f, language="hi", beam_size=5, word_timestamps=True)
-            ws = [dict(w=x.word, s=round(x.start, 2), e=round(x.end, 2), p=round(x.probability, 2)) for sg in segs for x in sg.words]
-            res[os.path.basename(f)] = dict(text="".join(w["w"] for w in ws), words=ws); print(os.path.basename(f), res[os.path.basename(f)]["text"], flush=True)
-        json.dump(res, open(O + "/whisper.json", "w"), ensure_ascii=False, indent=1); del wm
-    except Exception as e: print("whisper failed", e, flush=True)
-
-    try:   # syllable-level forced alignment (MMS_FA, CTC) of each take, for the singing step
-        import torchaudio, glob
-        SYL = "mach li jal ki ra ni hai ji van us ka pa ni hai haath la ga o dar ja e gi ba har ni ka lo mar ja e gi pa ni men da lo ji ja e gi".split()
-        bundle = torchaudio.pipelines.MMS_FA; fam = bundle.get_model(with_star=False).to("cuda"); ftok = bundle.get_tokenizer(); fal = bundle.get_aligner(); al = {}
-        for f in sorted(glob.glob(R + "/kahaniwala/rhyme-01/out/rhyme_Vaidehi_*.wav")):
-            wav, sr = torchaudio.load(f); wav = torchaudio.functional.resample(wav.mean(0, keepdim=True), sr, bundle.sample_rate)
-            with torch.inference_mode(): em, _ = fam(wav.to("cuda"))
-            sp = fal(em[0], ftok(SYL)); ratio = wav.size(1) / em.size(1) / bundle.sample_rate
-            al[os.path.basename(f)] = [[SYL[i], round(s[0].start * ratio, 3), round(s[-1].end * ratio, 3), round(sum(x.score for x in s) / len(s), 3)] for i, s in enumerate(sp)]
-            print(os.path.basename(f), al[os.path.basename(f)][:4], flush=True)
-        json.dump(al, open(O + "/align.json", "w"), indent=0); del fam
-    except Exception as e:
-        import traceback; traceback.print_exc(); print("align failed", e, flush=True)
-    torch.cuda.empty_cache()
+    open("/tmp/w.py", "w").write(WCODE); sh(f"{sys.executable} /tmp/w.py")
 
 # ---- B. prompt embeddings (UMT5, bf16 on CPU)
 from transformers import AutoTokenizer, UMT5EncoderModel
