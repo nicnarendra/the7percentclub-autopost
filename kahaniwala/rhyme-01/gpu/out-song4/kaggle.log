@@ -1,0 +1,347 @@
+[{"stream_name":"stdout","time":0.858937461,"data":"$ nvidia-smi; python -V; df -h /tmp /kaggle/working | tail -3\n"}
+,{"stream_name":"stdout","time":1.377071166,"data":"Fri Dec 18 23:02:02 2026       \n"}
+,{"stream_name":"stdout","time":1.377098078,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.3771313250000001,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.377136588,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.377141778,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.377146641,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.377151085,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.377155435,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.377159835,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.37716408,"data":"| N/A   48C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.377174318,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.3771778700000001,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.377180793,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.377205357,"data":"| N/A   52C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.37720912,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.377212159,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.377215168,"data":"\n"}
+,{"stream_name":"stdout","time":1.377217943,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.3772212609999999,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.3772242160000001,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.377227036,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.37722986,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.377232673,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.377236568,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.37723945,"data":"Python 3.13.16\n"}
+,{"stream_name":"stdout","time":1.377242213,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.377245042,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.377255903,"data":"/dev/loop2       20G  116K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.37725846,"data":"\n"}
+,{"stream_name":"stdout","time":1.377260622,"data":"$ pip install -q uv\n"}
+,{"stream_name":"stdout","time":6.2083920599999995,"data":"\n"}
+,{"stream_name":"stdout","time":6.208436302,"data":"$ git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 /tmp/ace\n"}
+,{"stream_name":"stdout","time":7.131760888,"data":"Cloning into '/tmp/ace'...\n"}
+,{"stream_name":"stdout","time":7.13178964,"data":"\n"}
+,{"stream_name":"stdout","time":7.131794264,"data":"$ sed -i 's/self.dtype = torch.float16/self.dtype = torch.float32/' /tmp/ace/acestep/core/generation/handler/init_service_orchestrator.py \u0026\u0026 grep -n 'torch.float32$' /tmp/ace/acestep/core/generation/handler/init_service_orchestrator.py\n"}
+,{"stream_name":"stdout","time":7.142345571,"data":"41:        dtype = torch.float32\n"}
+,{"stream_name":"stdout","time":7.14236478,"data":"95:                    self.dtype = torch.float32\n"}
+,{"stream_name":"stdout","time":7.142369102,"data":"101:                self.dtype = torch.bfloat16 if resolved_device == \"xpu\" else torch.float32\n"}
+,{"stream_name":"stdout","time":7.142372963,"data":"\n"}
+,{"stream_name":"stdout","time":7.142377815,"data":"$ cd /tmp/ace \u0026\u0026 uv sync 2\u003e\u00261 | tail -60\n"}
+,{"stream_name":"stdout","time":58.876394146,"data":" + pillow==12.1.0\n"}
+,{"stream_name":"stdout","time":58.876425312,"data":" + propcache==0.4.1\n"}
+,{"stream_name":"stdout","time":58.876431239,"data":" + protobuf==6.33.5\n"}
+,{"stream_name":"stdout","time":58.876435777,"data":" + psutil==7.2.1\n"}
+,{"stream_name":"stdout","time":58.876440544,"data":" + pycparser==3.0\n"}
+,{"stream_name":"stdout","time":58.876445082000004,"data":" + pydantic==2.12.5\n"}
+,{"stream_name":"stdout","time":58.876449143,"data":" + pydantic-core==2.41.5\n"}
+,{"stream_name":"stdout","time":58.876453391,"data":" + pydub==0.25.1\n"}
+,{"stream_name":"stdout","time":58.876457293,"data":" + pygments==2.19.2\n"}
+,{"stream_name":"stdout","time":58.8764615,"data":" + pyparsing==3.3.2\n"}
+,{"stream_name":"stdout","time":58.876465599,"data":" + python-dateutil==2.9.0.post0\n"}
+,{"stream_name":"stdout","time":58.876469562,"data":" + python-dotenv==1.2.1\n"}
+,{"stream_name":"stdout","time":58.876473411,"data":" + python-multipart==0.0.22\n"}
+,{"stream_name":"stdout","time":58.876477353,"data":" + pytorch-lightning==2.6.1\n"}
+,{"stream_name":"stdout","time":58.876481096,"data":" + pytorch-wavelets==1.3.0\n"}
+,{"stream_name":"stdout","time":58.876485032,"data":" + pytz==2025.2\n"}
+,{"stream_name":"stdout","time":58.876488734,"data":" + pywavelets==1.9.0\n"}
+,{"stream_name":"stdout","time":58.876492724,"data":" + pyyaml==6.0.3\n"}
+,{"stream_name":"stdout","time":58.876496774,"data":" + regex==2026.1.15\n"}
+,{"stream_name":"stdout","time":58.876500846,"data":" + requests==2.32.5\n"}
+,{"stream_name":"stdout","time":58.876504981,"data":" + rich==14.3.1\n"}
+,{"stream_name":"stdout","time":58.876509044,"data":" + safehttpx==0.1.7\n"}
+,{"stream_name":"stdout","time":58.876512856,"data":" + safetensors==0.7.0\n"}
+,{"stream_name":"stdout","time":58.876516777,"data":" + scipy==1.17.0\n"}
+,{"stream_name":"stdout","time":58.876520648,"data":" + semantic-version==2.10.0\n"}
+,{"stream_name":"stdout","time":58.876524889,"data":" + setuptools==71.1.0\n"}
+,{"stream_name":"stdout","time":58.876528681,"data":" + shellingham==1.5.4\n"}
+,{"stream_name":"stdout","time":58.876540908,"data":" + six==1.17.0\n"}
+,{"stream_name":"stdout","time":58.876544634,"data":" + soundfile==0.13.1\n"}
+,{"stream_name":"stdout","time":58.876547691,"data":" + starlette==0.50.0\n"}
+,{"stream_name":"stdout","time":58.876550717,"data":" + sympy==1.14.0\n"}
+,{"stream_name":"stdout","time":58.876558843,"data":" + tensorboard==2.20.0\n"}
+,{"stream_name":"stdout","time":58.876562251,"data":" + tensorboard-data-server==0.7.2\n"}
+,{"stream_name":"stdout","time":58.87656547,"data":" + tokenizers==0.22.2\n"}
+,{"stream_name":"stdout","time":58.87656858,"data":" + toml==0.10.2\n"}
+,{"stream_name":"stdout","time":58.876571754,"data":" + tomlkit==0.13.3\n"}
+,{"stream_name":"stdout","time":58.876575296,"data":" + torch==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":58.876579014,"data":" + torchao==0.16.0\n"}
+,{"stream_name":"stdout","time":58.876582669,"data":" + torchaudio==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":58.876586043,"data":" + torchcodec==0.10.0\n"}
+,{"stream_name":"stdout","time":58.876589277,"data":" + torchmetrics==1.8.2\n"}
+,{"stream_name":"stdout","time":58.876592631,"data":" + torchvision==0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":58.876596091,"data":" + tqdm==4.67.1\n"}
+,{"stream_name":"stdout","time":58.876599346,"data":" + transformers==4.57.6\n"}
+,{"stream_name":"stdout","time":58.876602603,"data":" + triton==3.6.0\n"}
+,{"stream_name":"stdout","time":58.876606014000004,"data":" + typer==0.21.1\n"}
+,{"stream_name":"stdout","time":58.876609373,"data":" + typer-slim==0.21.2\n"}
+,{"stream_name":"stdout","time":58.87661274,"data":" + typing-extensions==4.15.0\n"}
+,{"stream_name":"stdout","time":58.876615974,"data":" + typing-inspection==0.4.2\n"}
+,{"stream_name":"stdout","time":58.876619325,"data":" + tzdata==2025.3\n"}
+,{"stream_name":"stdout","time":58.876622666,"data":" + urllib3==2.6.3\n"}
+,{"stream_name":"stdout","time":58.876626202,"data":" + uvicorn==0.40.0\n"}
+,{"stream_name":"stdout","time":58.876629495,"data":" + uvloop==0.22.1\n"}
+,{"stream_name":"stdout","time":58.876633,"data":" + vector-quantize-pytorch==1.27.20\n"}
+,{"stream_name":"stdout","time":58.876636469,"data":" + watchfiles==1.1.1\n"}
+,{"stream_name":"stdout","time":58.876639912,"data":" + websockets==16.0\n"}
+,{"stream_name":"stdout","time":58.876643079,"data":" + werkzeug==3.1.5\n"}
+,{"stream_name":"stdout","time":58.876646456,"data":" + xxhash==3.6.0\n"}
+,{"stream_name":"stdout","time":58.876649769,"data":" + yarl==1.22.0\n"}
+,{"stream_name":"stdout","time":58.876653065,"data":" + zipp==3.23.0\n"}
+,{"stream_name":"stdout","time":58.87665632,"data":"\n"}
+,{"stream_name":"stdout","time":58.876659679,"data":"uv sync rc 0 52 s\n"}
+,{"stream_name":"stdout","time":58.877318655,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 0 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":347.178668936,"data":"OK girl_s11.wav 37.3 s\n"}
+,{"stream_name":"stdout","time":347.178728951,"data":"OK girl_s12.wav 35.1 s\n"}
+,{"stream_name":"stdout","time":347.178736796,"data":"OK girl_s13.wav 35.9 s\n"}
+,{"stream_name":"stdout","time":347.178742964,"data":"OK girl_s14.wav 36.1 s\n"}
+,{"stream_name":"stdout","time":347.178747973,"data":"\n"}
+,{"stream_name":"stdout","time":347.178754308,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 1 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":523.586846677,"data":"OK girl_s11.wav 37.3 s\n"}
+,{"stream_name":"stdout","time":523.58692478,"data":"OK girl_s12.wav 35.1 s\n"}
+,{"stream_name":"stdout","time":523.58693107,"data":"OK girl_s13.wav 35.9 s\n"}
+,{"stream_name":"stdout","time":523.586934195,"data":"OK girl_s14.wav 36.1 s\n"}
+,{"stream_name":"stdout","time":523.586937023,"data":"OK woman_s21.wav 36.8 s\n"}
+,{"stream_name":"stdout","time":523.586939871,"data":"OK woman_s22.wav 36.5 s\n"}
+,{"stream_name":"stdout","time":523.586942746,"data":"OK woman_s23.wav 35.8 s\n"}
+,{"stream_name":"stdout","time":523.586945559,"data":"\n"}
+,{"stream_name":"stdout","time":523.586948559,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 2 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":661.149754701,"data":"OK girl_s11.wav 37.3 s\n"}
+,{"stream_name":"stdout","time":661.149795817,"data":"OK girl_s12.wav 35.1 s\n"}
+,{"stream_name":"stdout","time":661.149801388,"data":"OK girl_s13.wav 35.9 s\n"}
+,{"stream_name":"stdout","time":661.149805639,"data":"OK girl_s14.wav 36.1 s\n"}
+,{"stream_name":"stdout","time":661.149809708,"data":"OK woman_s21.wav 36.8 s\n"}
+,{"stream_name":"stdout","time":661.149815519,"data":"OK woman_s22.wav 36.5 s\n"}
+,{"stream_name":"stdout","time":661.149823329,"data":"OK woman_s23.wav 35.8 s\n"}
+,{"stream_name":"stdout","time":661.149826195,"data":"OK roman_s31.wav 36.2 s\n"}
+,{"stream_name":"stdout","time":661.149828917,"data":"OK roman_s32.wav 35.6 s\n"}
+,{"stream_name":"stdout","time":661.149831695,"data":"\n"}
+,{"stream_name":"stdout","time":661.149834612,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 3 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":756.411339795,"data":"OK girl_s11.wav 37.3 s\n"}
+,{"stream_name":"stdout","time":756.411381701,"data":"OK girl_s12.wav 35.1 s\n"}
+,{"stream_name":"stdout","time":756.411387405,"data":"OK girl_s13.wav 35.9 s\n"}
+,{"stream_name":"stdout","time":756.411391717,"data":"OK girl_s14.wav 36.1 s\n"}
+,{"stream_name":"stdout","time":756.411395836,"data":"OK woman_s21.wav 36.8 s\n"}
+,{"stream_name":"stdout","time":756.411400015,"data":"OK woman_s22.wav 36.5 s\n"}
+,{"stream_name":"stdout","time":756.411405718,"data":"OK woman_s23.wav 35.8 s\n"}
+,{"stream_name":"stdout","time":756.411413135,"data":"OK roman_s31.wav 36.2 s\n"}
+,{"stream_name":"stdout","time":756.411416185,"data":"OK roman_s32.wav 35.6 s\n"}
+,{"stream_name":"stdout","time":756.411419053,"data":"OK nolm_s41.wav 14.8 s\n"}
+,{"stream_name":"stdout","time":756.411421798,"data":"OK nolm_s42.wav 14.5 s\n"}
+,{"stream_name":"stdout","time":756.411424677,"data":"\n"}
+,{"stream_name":"stdout","time":756.411427561,"data":"gen 698 s\n"}
+,{"stream_name":"stdout","time":756.411430343,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":756.417856096,"data":"total 148836\n"}
+,{"stream_name":"stdout","time":756.417897518,"data":"drwxr-xr-x 2 root root     4096 Dec 18 23:14 .\n"}
+,{"stream_name":"stdout","time":756.417904082,"data":"drwxr-xr-x 3 root root     4096 Dec 18 23:02 ..\n"}
+,{"stream_name":"stdout","time":756.41790874,"data":"-rw-r--r-- 1 root root   185786 Dec 18 23:14 gen_log.txt\n"}
+,{"stream_name":"stdout","time":756.417912983,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:05 girl_s11.wav\n"}
+,{"stream_name":"stdout","time":756.417929824,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:06 girl_s12.wav\n"}
+,{"stream_name":"stdout","time":756.417932521,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:07 girl_s13.wav\n"}
+,{"stream_name":"stdout","time":756.417934746,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:07 girl_s14.wav\n"}
+,{"stream_name":"stdout","time":756.417937053,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:14 nolm_s41.wav\n"}
+,{"stream_name":"stdout","time":756.417939266,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:14 nolm_s42.wav\n"}
+,{"stream_name":"stdout","time":756.417941561,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:12 roman_s31.wav\n"}
+,{"stream_name":"stdout","time":756.417943866,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:13 roman_s32.wav\n"}
+,{"stream_name":"stdout","time":756.417946109,"data":"-rw-r--r-- 1 root root    97454 Dec 18 23:14 takes.json\n"}
+,{"stream_name":"stdout","time":756.417948395,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:09 woman_s21.wav\n"}
+,{"stream_name":"stdout","time":756.417950623,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:10 woman_s22.wav\n"}
+,{"stream_name":"stdout","time":756.417952943,"data":"-rw-r--r-- 1 root root 13824078 Dec 18 23:10 woman_s23.wav\n"}
+,{"stream_name":"stdout","time":756.417955196,"data":"\n"}
+,{"stream_name":"stderr","time":783.280429005,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":783.323384966,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":807.386108455,"data":"\rLoading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\rLoading weights:  21%|██        | 261/1259 [00:00\u003c00:00, 2606.63it/s]\rLoading weights:  41%|████▏     | 522/1259 [00:00\u003c00:00, 2459.37it/s]\rLoading weights:  61%|██████    | 769/1259 [00:00\u003c00:00, 2463.47it/s]\rLoading weights:  81%|████████  | 1019/1259 [00:00\u003c00:00, 2476.32it/s]\rLoading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2487.45it/s]\n"}
+,{"stream_name":"stderr","time":810.326401286,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stderr","time":841.96375754,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":841.980377101,"data":"girl_s11.wav 0.977  मजली जल की रानी है जीवन उसका पानी है हाथ लगाओं डर जाएगी बाहर निकालों मर जाएगी पानी में डालों जी जाएगी मछली जल की रानी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":878.387752594,"data":"girl_s12.wav 0.372  मच्छली चलकी राणी है जीवन जयाएं पाओगा जीवन उसका पाणी है जीवन जयाएं पाओगा हाथ लगाओ डर जाएगी बाहर निकाल जाएगी बाहर निकालो मर जाएगी बाहर निकालो जाएगी पानी में डालो जी जाएगी मछल जल की रानी है जीवन जाएगी पाओ ना जीवन उसका पानी है जीवन जाएगी पाओ ना हाथ लगाओ डर जाएगी बाहर निकालो जाएगी बाहर निकालो मर जाएगी बाहर निकालो जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stdout","time":901.930303423,"data":"girl_s13.wav 0.977  मछली जल की राणी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी मछली जल की रानी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stderr","time":924.190261545,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":924.195252154,"data":"girl_s14.wav 0.843  मचली जल्की रानी है जीवन उसका पानी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी मचली जल की रन्नी है हाथ लगाओ डर जाएगी बाहर निकालो मर जाएगी पानी में डालो जी जाएगी\n"}
+,{"stream_name":"stderr","time":953.566724895,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":953.568352332,"data":"  File \"/kaggle/src/script.py\", line 84, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":953.568374036,"data":"    o = asr({\"raw\": a, \"sampling_rate\": 16000}, generate_kwargs={\"language\": \"hindi\", \"task\": \"transcribe\", \"num_beams\": 5}, return_timestamps=\"word\")\n"}
+,{"stream_name":"stderr","time":953.568380565,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 288, in __call__\n"}
+,{"stream_name":"stderr","time":953.568386053,"data":"    return super().__call__(inputs, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.568390521,"data":"           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568394795,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/base.py\", line 1308, in __call__\n"}
+,{"stream_name":"stderr","time":953.568399275,"data":"    return next(\n"}
+,{"stream_name":"stderr","time":953.568403474,"data":"        iter(\n"}
+,{"stream_name":"stderr","time":953.56840772,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.568412045,"data":"        )\n"}
+,{"stream_name":"stderr","time":953.568415945,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.568420055,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/pt_utils.py\", line 126, in __next__\n"}
+,{"stream_name":"stderr","time":953.56842459,"data":"    item = next(self.iterator)\n"}
+,{"stream_name":"stderr","time":953.56842885,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/pt_utils.py\", line 271, in __next__\n"}
+,{"stream_name":"stderr","time":953.568446222,"data":"    processed = self.infer(next(self.iterator), **self.params)\n"}
+,{"stream_name":"stderr","time":953.568450293,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stderr","time":953.568454022,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stderr","time":953.568457623,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stderr","time":953.568461355,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stderr","time":953.568464833,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stderr","time":953.568468661,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stderr","time":953.568472082,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.568475503,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stderr","time":953.56847892,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568482505,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.568485917,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stderr","time":953.568489283,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568492678,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.568495911,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.568499345,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stderr","time":953.568503165,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stderr","time":953.568506635,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.568509987,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stderr","time":953.568513307,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568516652,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.568520488,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stderr","time":953.568523905,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.56852736,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.568530649,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.568535098,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stderr","time":953.568539333,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stderr","time":953.56854328,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.568546827,"data":"        seek_outputs,\n"}
+,{"stream_name":"stderr","time":953.568550181,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568553465,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.568556863,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stderr","time":953.568560312,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568568323,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.568571976,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.568575283,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stderr","time":953.568579072,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stderr","time":953.568582595,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.568607413,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 76.81 MiB is free. Including non-PyTorch memory, this process has 14.48 GiB memory in use. Of the allocated memory 13.71 GiB is allocated by PyTorch, and 655.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":953.568622955,"data":"\n"}
+,{"stream_name":"stderr","time":953.568626703,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":953.568630256,"data":"\n"}
+,{"stream_name":"stderr","time":953.568633402,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":953.571593939,"data":"  File \"/kaggle/src/script.py\", line 87, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":953.571622892,"data":"    o = asr({\"raw\": a, \"sampling_rate\": 16000}, generate_kwargs={\"language\": \"hindi\", \"task\": \"transcribe\"}, return_timestamps=True); words = []\n"}
+,{"stream_name":"stderr","time":953.571629934,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 288, in __call__\n"}
+,{"stream_name":"stderr","time":953.571634233,"data":"    return super().__call__(inputs, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571637899,"data":"           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571641485,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/base.py\", line 1308, in __call__\n"}
+,{"stream_name":"stderr","time":953.571645363,"data":"    return next(\n"}
+,{"stream_name":"stderr","time":953.571648911,"data":"        iter(\n"}
+,{"stream_name":"stderr","time":953.571652594,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.571656681,"data":"        )\n"}
+,{"stream_name":"stderr","time":953.571660207,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.571663692,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/pt_utils.py\", line 126, in __next__\n"}
+,{"stream_name":"stderr","time":953.571667958,"data":"    item = next(self.iterator)\n"}
+,{"stream_name":"stderr","time":953.571671511,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/pt_utils.py\", line 271, in __next__\n"}
+,{"stream_name":"stderr","time":953.57167509,"data":"    processed = self.infer(next(self.iterator), **self.params)\n"}
+,{"stream_name":"stderr","time":953.571679039,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stderr","time":953.571682776,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stderr","time":953.571686263,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stderr","time":953.571698505,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stderr","time":953.571702585,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stderr","time":953.571706424,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stderr","time":953.571710081,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.571713302,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stderr","time":953.571716935,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.57172045,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.571724177,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stderr","time":953.571727809,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571731852,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.571735068,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.571738334,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1027, in generate_with_fallback\n"}
+,{"stream_name":"stderr","time":953.571742056,"data":"    seek_outputs = super().generate(\n"}
+,{"stream_name":"stderr","time":953.571745337,"data":"        segment_input,\n"}
+,{"stream_name":"stderr","time":953.571749177,"data":"    ...\u003c16 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.571753103,"data":"        **generate_kwargs,\n"}
+,{"stream_name":"stderr","time":953.571756537,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.571759754,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":953.571763473,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.5717682,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 2891, in generate\n"}
+,{"stream_name":"stderr","time":953.571772189,"data":"    model_kwargs = self._maybe_prepare_encoder_kwargs_for_generation(\n"}
+,{"stream_name":"stderr","time":953.571776208,"data":"        inputs_tensor, model_kwargs, model_input_name, generation_config\n"}
+,{"stream_name":"stderr","time":953.571780271,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.571783846,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 966, in _maybe_prepare_encoder_kwargs_for_generation\n"}
+,{"stream_name":"stderr","time":953.571788234,"data":"    return self._prepare_text_encoder_decoder_kwargs_for_generation(\n"}
+,{"stream_name":"stderr","time":953.571793364,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.571801383,"data":"        inputs_tensor=inputs_tensor,\n"}
+,{"stream_name":"stderr","time":953.571804481,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571806827,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.571809378,"data":"        generation_config=generation_config,\n"}
+,{"stream_name":"stderr","time":953.571811736,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571814137,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.571816429,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.571818821,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py\", line 1017, in _prepare_text_encoder_decoder_kwargs_for_generation\n"}
+,{"stream_name":"stderr","time":953.571825603,"data":"    model_kwargs[\"encoder_outputs\"]: ModelOutput = encoder(**encoder_kwargs)\n"}
+,{"stream_name":"stderr","time":953.571828247,"data":"                                                   ~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571833385,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":953.571836108,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571838495,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571840861,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":953.571843562,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571869239,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py\", line 1081, in wrapper\n"}
+,{"stream_name":"stderr","time":953.571889725,"data":"    output = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571894412,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py\", line 287, in wrapper\n"}
+,{"stream_name":"stderr","time":953.571898758,"data":"    outputs = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.57190249,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/modeling_whisper.py\", line 633, in forward\n"}
+,{"stream_name":"stderr","time":953.571905857,"data":"    hidden_states = encoder_layer(\n"}
+,{"stream_name":"stderr","time":953.571909469,"data":"        hidden_states,\n"}
+,{"stream_name":"stderr","time":953.571912642,"data":"        None,\n"}
+,{"stream_name":"stderr","time":953.571916213,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":953.571920043,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.571924025,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py\", line 111, in __call__\n"}
+,{"stream_name":"stderr","time":953.571927659,"data":"    return super().__call__(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571931174,"data":"           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571935892,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":953.571940654,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571944752,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.571948665,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1885, in _call_impl\n"}
+,{"stream_name":"stderr","time":953.571952447,"data":"    return inner()\n"}
+,{"stream_name":"stderr","time":953.571955873,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1833, in inner\n"}
+,{"stream_name":"stderr","time":953.5719596,"data":"    result = forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.571964806,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/modeling_whisper.py\", line 395, in forward\n"}
+,{"stream_name":"stderr","time":953.571972261,"data":"    hidden_states, _ = self.self_attn(\n"}
+,{"stream_name":"stderr","time":953.571975241,"data":"                       ~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.571981693,"data":"        hidden_states=hidden_states,\n"}
+,{"stream_name":"stderr","time":953.57199888,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.572003229,"data":"        attention_mask=attention_mask,\n"}
+,{"stream_name":"stderr","time":953.572007037,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.57201025,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":953.572013655,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.572016862,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.572020511,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.572023923,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":953.572027485,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.572031153,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.572034926,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1885, in _call_impl\n"}
+,{"stream_name":"stderr","time":953.572038641,"data":"    return inner()\n"}
+,{"stream_name":"stderr","time":953.57204192,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1833, in inner\n"}
+,{"stream_name":"stderr","time":953.572045701,"data":"    result = forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":953.572048968,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/modeling_whisper.py\", line 343, in forward\n"}
+,{"stream_name":"stderr","time":953.572056046,"data":"    attn_output, attn_weights = attention_interface(\n"}
+,{"stream_name":"stderr","time":953.572059707,"data":"                                ~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.572063505,"data":"        self,\n"}
+,{"stream_name":"stderr","time":953.572067509,"data":"        ^^^^^\n"}
+,{"stream_name":"stderr","time":953.572071287,"data":"    ...\u003c7 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.572074555,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":953.572077765,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.572081256,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.572084403,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.572088073,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/modeling_whisper.py\", line 229, in eager_attention_forward\n"}
+,{"stream_name":"stderr","time":953.572091701,"data":"    attn_weights = torch.matmul(query, key.transpose(2, 3)) * scaling\n"}
+,{"stream_name":"stderr","time":953.572095377,"data":"                   ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.572100283,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 86.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 22.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 13.74 GiB is allocated by PyTorch, and 684.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":961.001265872,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":961.001306607,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":961.214519686,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":961.21456154,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":962.067738864,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":962.986117472,"data":"[NbConvertApp] Writing 300173 bytes to __results__.html\n"}
+]
