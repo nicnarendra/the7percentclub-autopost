@@ -1,12 +1,17 @@
 name: Institutional bulk and block deals daily (timer; runs the report kept on branch claude/project-thread-15rmy3)
 on:
+  # NSE posts the day's bulk/block deals and closing prices in the evening. GitHub starts this
+  # repo's timed runs late or not at all (17 Dec ran at 11:50 PM, 18 Dec not by 8:30 PM), so the
+  # report also rides on other workflows that finish here (posting runs happen many times each
+  # evening). Every start checks the clock: it runs only on weekdays from 6:30 PM to midnight IST,
+  # once per day; all other starts stop within seconds.
   schedule:
-    # NSE posts the day's bulk/block deals and closing prices in the evening. GitHub often starts
-    # timed runs late or skips them, so the slot is retried every 10 minutes from 6:40 PM to
-    # 9:15 PM IST (13:10-15:45 UTC), Mon-Fri. Once today's report is saved, later runs stop at once.
     - cron: "10,20,30,40,50 13 * * 1-5"
     - cron: "0,10,20,30,40,50 14 * * 1-5"
     - cron: "0,15,30,45 15 * * 1-5"
+  workflow_run:
+    workflows: ["Post due videos", "pages build and deployment", "pages-build-deployment"]
+    types: [completed]
   workflow_dispatch:
 concurrency: {group: deals-report, cancel-in-progress: false}
 permissions: {contents: write}
@@ -21,18 +26,16 @@ jobs:
         id: gate
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
+          import json, datetime as dt
+          now = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
           try:
-              done = json.load(open("deals-report/results/latest-summary.json")).get("complete_for_today", False)
+              s = json.load(open("deals-report/results/latest-summary.json"))
+              done = bool(s.get("complete_for_today")) and s["data_date"] == now.strftime("%Y-%m-%d")
           except Exception:
               done = False
-          import datetime as dt
-          today = (dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d")
-          try:
-              done = done and json.load(open("deals-report/results/latest-summary.json"))["data_date"] == today
-          except Exception:
-              done = False
-          print("done=" + ("1" if done and "${{ github.event_name }}" == "schedule" else "0"))
+          out_of_window = now.weekday() >= 5 or now.strftime("%H:%M") < "18:30"
+          manual = "${{ github.event_name }}" == "workflow_dispatch"
+          print("done=" + ("0" if manual else "1" if (done or out_of_window) else "0"))
           PY
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.done != '1'
