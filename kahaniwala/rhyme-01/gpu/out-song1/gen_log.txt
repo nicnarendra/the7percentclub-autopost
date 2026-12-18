@@ -1,0 +1,1490 @@
+2026-12-18 22:16:32.942 | DEBUG    | acestep.core.generation.handler.init_service_memory_basic:_apply_malloc_mmap_threshold:50 - [memory] Set M_MMAP_THRESHOLD=131072 for immediate OS reclaim of large frees
+/tmp/ace/.venv/lib/python3.12/site-packages/torchao/quantization/quant_api.py:1811: SyntaxWarning: invalid escape sequence '\.'
+  """Configuration class for applying different quantization configs to modules or parameters based on their fully qualified names (FQNs).
+2026-12-18 22:16:47.186 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+2026-12-18 22:16:47.304 | INFO     | acestep.model_downloader:_smart_download:249 - [Model Download] Auto-detected: HuggingFace Hub
+2026-12-18 22:16:47.304 | INFO     | acestep.model_downloader:_smart_download:252 - [Model Download] Using HuggingFace Hub...
+2026-12-18 22:16:47.304 | INFO     | acestep.model_downloader:_download_from_huggingface_internal:180 - [Model Download] Downloading from HuggingFace: ACE-Step/Ace-Step1.5 -> /tmp/ace/checkpoints
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /tmp/ace/checkpoints
+This may take a while depending on your internet connection...
+Fetching 28 files:   0%|          | 0/28 [00:00<?, ?it/s]Fetching 28 files:   4%|▎         | 1/28 [00:00<00:05,  5.02it/s]Fetching 28 files:   7%|▋         | 2/28 [00:00<00:04,  6.15it/s]Fetching 28 files:  21%|██▏       | 6/28 [00:44<03:06,  8.49s/it]Fetching 28 files: 100%|██████████| 28/28 [00:44<00:00,  1.58s/it]
+2026-12-18 22:17:38.182 | DEBUG    | acestep.model_downloader:_sync_model_code_files:131 - [Model Sync] Synced modeling_acestep_v15_turbo.py -> /tmp/ace/checkpoints/acestep-v15-turbo/modeling_acestep_v15_turbo.py
+2026-12-18 22:17:38.183 | DEBUG    | acestep.model_downloader:_sync_model_code_files:131 - [Model Sync] Synced configuration_acestep_v15.py -> /tmp/ace/checkpoints/acestep-v15-turbo/configuration_acestep_v15.py
+2026-12-18 22:17:38.183 | INFO     | acestep.model_downloader:download_main_model:489 - [Model Download] Synced code files for acestep-v15-turbo: ['modeling_acestep_v15_turbo.py', 'configuration_acestep_v15.py']
+ckpt /tmp/ace/checkpoints (True, 'Successfully downloaded from HuggingFace: ACE-Step/Ace-Step1.5')
+2026-12-18 22:17:38.229 | INFO     | acestep.gpu_config:get_gpu_memory_gb:578 - CUDA GPU detected: Tesla T4 (14.6 GB)
+2026-12-18 22:17:38.229 | INFO     | acestep.core.generation.handler.init_service_orchestrator:initialize_service:96 - [initialize_service] Pre-Ampere CUDA detected: using float16 instead of bfloat16.
+2026-12-18 22:17:38.483 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:151 - [initialize_service] Pre-Ampere CUDA detected: using eager attention for float16 numerical stability.
+2026-12-18 22:17:38.484 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:174 - [initialize_service] Attempting to load model with attention implementation: eager
+('[OK] Model initialized successfully on cuda\nMain model: /tmp/ace/checkpoints/acestep-v15-turbo\nVAE: /tmp/ace/checkpoints/vae\nText encoder: /tmp/ace/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float16\nAttention: eager\nCompiled: False\nQuantization: Disabled\nOffload to CPU: False\nOffload DiT to CPU: False\nMLX DiT: Disabled\nMLX VAE: Disabled', True)
+LMs ['acestep-5Hz-lm-1.7B']
+2026-12-18 22:17:54.089 | INFO     | acestep.llm_inference:initialize:609 - loading 5Hz LM tokenizer... it may take 80~90s
+2026-12-18 22:18:28.720 | INFO     | acestep.llm_inference:initialize:613 - 5Hz LM tokenizer loaded successfully in 34.63 seconds
+2026-12-18 22:18:28.720 | INFO     | acestep.llm_inference:initialize:618 - Initializing constrained decoding processor...
+2026-12-18 22:18:28.720 | INFO     | acestep.llm_inference:initialize:624 - Setting constrained decoding max_duration to 480s based on GPU config (tier: tier5)
+2026-12-18 22:18:30.277 | DEBUG    | acestep.constrained_logits_processor:_precompute_audio_code_tokens:577 - Found 1535 audio code tokens with values outside valid range [0, 63999]
+2026-12-18 22:18:34.070 | INFO     | acestep.llm_inference:initialize:632 - Constrained processor initialized in 5.35 seconds
+2026-12-18 22:18:34.070 | INFO     | acestep.llm_inference:initialize:659 - flash_attn not installed: disabling CUDA graph capture for nano-vllm (SDPA fallback uses .item() calls in paged-cache decode that are incompatible with CUDA graph capture)
+2026-12-18 22:18:39.296 | INFO     | acestep.llm_inference:_load_pytorch_model:412 - 5Hz LM initialized successfully using PyTorch backend on cuda
+('✅ 5Hz LM initialized successfully\nModel: /tmp/ace/checkpoints/acestep-5Hz-lm-1.7B\nBackend: PyTorch\nDevice: cuda', True)
+2026-12-18 22:18:39.296 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:39.296 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [11])
+2026-12-18 22:18:39.296 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:39.297 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:39.324 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:39.334 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+/pytorch/aten/src/ATen/native/cuda/TensorCompare.cu:109: _assert_async_cuda_kernel: block: [0,0,0], thread: [0,0,0] Assertion `probability tensor contains either `inf`, `nan` or element < 0` failed.
+2026-12-18 22:18:40.893 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2753, in _generate_with_cfg_custom
+    next_tokens = self._sample_tokens(cfg_logits, temperature)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 448, in _sample_tokens
+    return torch.multinomial(probs, num_samples=1).squeeze(1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:41.279 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              │    └ <function LLMHandler._generate_with_cfg_custom at 0x7ba1fa6a9300>
+              └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2753, in _generate_with_cfg_custom
+    next_tokens = self._sample_tokens(cfg_logits, temperature)
+                  │    │              │           └ 0.85
+                  │    │              └ <unprintable Tensor object>
+                  │    └ <function LLMHandler._sample_tokens at 0x7ba1fa6a8400>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 448, in _sample_tokens
+    return torch.multinomial(probs, num_samples=1).squeeze(1)
+           │     │           └ <unprintable Tensor object>
+           │     └ <built-in method multinomial of type object at 0x7ba28cee4b40>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[11], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'girl', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL girl 11 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:41.293 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:41.293 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [12])
+2026-12-18 22:18:41.293 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:41.293 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:41.297 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:41.328 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:42.196 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[12], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'girl', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL girl 12 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:42.204 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:42.204 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [13])
+2026-12-18 22:18:42.204 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:42.204 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:42.207 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:42.210 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:43.325 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[13], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'girl', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL girl 13 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:43.333 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:43.333 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [14])
+2026-12-18 22:18:43.333 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:43.333 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:43.336 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:43.338 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:44.457 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[14], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'girl', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL girl 14 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:44.466 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:44.466 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [21])
+2026-12-18 22:18:44.466 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:44.466 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:44.470 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style children's rhyme, clear Hindi diction, sweet melodic singing, cheerful, dholak, tabla, harmonium, bansuri flute, glockenspiel, claps
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:44.473 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:45.604 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[21], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'woman', 'caption': "Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL woman 21 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:45.612 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:45.612 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [22])
+2026-12-18 22:18:45.612 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:45.612 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:45.615 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style children's rhyme, clear Hindi diction, sweet melodic singing, cheerful, dholak, tabla, harmonium, bansuri flute, glockenspiel, claps
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:45.617 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:46.733 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[22], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'woman', 'caption': "Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL woman 22 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:46.740 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:46.740 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [23])
+2026-12-18 22:18:46.740 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:46.740 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:46.744 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style children's rhyme, clear Hindi diction, sweet melodic singing, cheerful, dholak, tabla, harmonium, bansuri flute, glockenspiel, claps
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:46.746 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:47.867 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[23], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'woman', 'caption': "Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL woman 23 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:47.874 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:47.874 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [31])
+2026-12-18 22:18:47.874 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:47.874 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:47.878 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Interlude]
+
+[Verse 2]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:47.880 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:48.992 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[31], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'roman', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian g...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL roman 31 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:48.998 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:18:48.998 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [32])
+2026-12-18 22:18:48.998 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:18:48.998 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:18:49.001 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Interlude]
+
+[Verse 2]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:18:49.003 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                 ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+2026-12-18 22:18:50.122 | ERROR    | acestep.inference:generate_music:1108 - Music generation failed
+Traceback (most recent call last):
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  │    └ <function LLMHandler._run_pt at 0x7ba1fa6a89a0>
+                  └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           │    └ <function LLMHandler._run_pt_single at 0x7ba1fa6a8900>
+           └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1030, in _run_pt_single
+    inputs = {k: v.to(self.device) for k, v in inputs.items()}
+                      │    │                   │      └ <function Mapping.items at 0x7ba3586fe3e0>
+                      │    │                   └ {'input_ids': tensor([[151644,   8948,    198,      2,  29051,    198,  31115,   7699,  41733,
+                      │    │                               11211,   3118,    38...
+                      │    └ 'cuda'
+                      └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[32], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'roman', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian g...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+> File "/tmp/ace/acestep/inference.py", line 726, in generate_music
+    result = llm_handler.generate_with_stop_condition(
+             │           └ <function LLMHandler.generate_with_stop_condition at 0x7ba1fa6a8b80>
+             └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 1604, in generate_with_stop_condition
+    codes_output_text, status = self.generate_from_formatted_prompt(
+                                │    └ <function LLMHandler.generate_from_formatted_prompt at 0x7ba1fa6a91c0>
+                                └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 2519, in generate_from_formatted_prompt
+    self._clear_accelerator_cache()
+    │    └ <function LLMHandler._clear_accelerator_cache at 0x7ba1fa6cfb00>
+    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+
+  File "/tmp/ace/acestep/llm_inference.py", line 114, in _clear_accelerator_cache
+    torch.cuda.synchronize()
+    │     │    └ <function synchronize at 0x7ba235f67600>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1108, in synchronize
+    return torch._C._cuda_synchronize()
+           │     │  └ <built-in function _cuda_synchronize>
+           │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+           └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL roman 32 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:50.128 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-18 22:18:50.129 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-18 22:18:50.129 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-18 22:18:50.129 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-18 22:18:51.271 | ERROR    | acestep.core.generation.handler.generate_music:generate_music:522 - [generate_music] Generation failed
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[41], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'nolm', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+  File "/tmp/ace/acestep/inference.py", line 916, in generate_music
+    result = dit_handler.generate_music(**filtered_generate_kwargs)
+             │           │                └ {'captions': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi...
+             │           └ <function GenerateMusicMixin.generate_music at 0x7ba22983a340>
+             └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+
+> File "/tmp/ace/acestep/core/generation/handler/generate_music.py", line 401, in generate_music
+    torch.cuda.empty_cache()
+    │     │    └ <function empty_cache at 0x7ba235f03740>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/memory.py", line 280, in empty_cache
+    torch._C._cuda_emptyCache()
+    │     │  └ <built-in function _cuda_emptyCache>
+    │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL nolm 41 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+2026-12-18 22:18:51.272 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-18 22:18:51.272 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-18 22:18:51.272 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-18 22:18:51.272 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-18 22:18:52.422 | ERROR    | acestep.core.generation.handler.generate_music:generate_music:522 - [generate_music] Generation failed
+Traceback (most recent call last):
+
+  File "/tmp/gen.py", line 24, in <module>
+    r = generate_music(dit, llm if j["thinking"] else None, p, c, save_dir="/tmp/gen_out")
+        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[42], lm_batch_chunk_size=8, constrained_de...
+        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...
+        │              │    │      └ {'name': 'nolm', 'caption': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...
+        │              │    └ <acestep.llm_inference.LLMHandler object at 0x7ba1f91c9730>
+        │              └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+        └ <function generate_music at 0x7ba1fa6ab7e0>
+
+  File "/tmp/ace/acestep/inference.py", line 916, in generate_music
+    result = dit_handler.generate_music(**filtered_generate_kwargs)
+             │           │                └ {'captions': "Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi...
+             │           └ <function GenerateMusicMixin.generate_music at 0x7ba22983a340>
+             └ <acestep.handler.AceStepHandler object at 0x7ba1fb3b16a0>
+
+> File "/tmp/ace/acestep/core/generation/handler/generate_music.py", line 401, in generate_music
+    torch.cuda.empty_cache()
+    │     │    └ <function empty_cache at 0x7ba235f03740>
+    │     └ <module 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/memory.py", line 280, in empty_cache
+    torch._C._cuda_emptyCache()
+    │     │  └ <built-in function _cuda_emptyCache>
+    │     └ <module 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'>
+    └ <module 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'>
+
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+FAIL nolm 42 CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

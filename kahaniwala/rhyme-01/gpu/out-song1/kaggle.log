@@ -1,0 +1,191 @@
+[{"stream_name":"stdout","time":1.135360389,"data":"$ nvidia-smi; python -V; df -h /tmp /kaggle/working | tail -3\n"}
+,{"stream_name":"stdout","time":1.604608571,"data":"Fri Dec 18 22:15:14 2026       \n"}
+,{"stream_name":"stdout","time":1.604637036,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.6046429340000001,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.604646819,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.604650344,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.604654063,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.604657859,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.6046615069999999,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.604666998,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.604674314,"data":"| N/A   40C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.6046769159999998,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.604679449,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.604682,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.604684483,"data":"| N/A   39C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.6046871120000001,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.6046897169999998,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.604692775,"data":"\n"}
+,{"stream_name":"stdout","time":1.604695183,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.604697803,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.6047003100000001,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.6047028650000001,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.604705518,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.6047209869999999,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.6047265579999999,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.604731311,"data":"Python 3.13.16\n"}
+,{"stream_name":"stdout","time":1.60473503,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.604739519,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.6047539560000001,"data":"/dev/loop2       20G  116K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.604757986,"data":"\n"}
+,{"stream_name":"stdout","time":1.604761536,"data":"$ pip install -q uv\n"}
+,{"stream_name":"stdout","time":6.8931240339999995,"data":"\n"}
+,{"stream_name":"stdout","time":6.893165704,"data":"$ git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 /tmp/ace\n"}
+,{"stream_name":"stdout","time":7.908382746,"data":"Cloning into '/tmp/ace'...\n"}
+,{"stream_name":"stdout","time":7.908410798,"data":"\n"}
+,{"stream_name":"stdout","time":7.908414963,"data":"$ cd /tmp/ace \u0026\u0026 uv sync 2\u003e\u00261 | tail -60\n"}
+,{"stream_name":"stdout","time":70.123740033,"data":" + pillow==12.1.0\n"}
+,{"stream_name":"stdout","time":70.123774929,"data":" + propcache==0.4.1\n"}
+,{"stream_name":"stdout","time":70.123781263,"data":" + protobuf==6.33.5\n"}
+,{"stream_name":"stdout","time":70.123785762,"data":" + psutil==7.2.1\n"}
+,{"stream_name":"stdout","time":70.123790257,"data":" + pycparser==3.0\n"}
+,{"stream_name":"stdout","time":70.123794618,"data":" + pydantic==2.12.5\n"}
+,{"stream_name":"stdout","time":70.123799061,"data":" + pydantic-core==2.41.5\n"}
+,{"stream_name":"stdout","time":70.123803437,"data":" + pydub==0.25.1\n"}
+,{"stream_name":"stdout","time":70.123815487,"data":" + pygments==2.19.2\n"}
+,{"stream_name":"stdout","time":70.123818732,"data":" + pyparsing==3.3.2\n"}
+,{"stream_name":"stdout","time":70.123821736,"data":" + python-dateutil==2.9.0.post0\n"}
+,{"stream_name":"stdout","time":70.123824855,"data":" + python-dotenv==1.2.1\n"}
+,{"stream_name":"stdout","time":70.123827838,"data":" + python-multipart==0.0.22\n"}
+,{"stream_name":"stdout","time":70.123830984,"data":" + pytorch-lightning==2.6.1\n"}
+,{"stream_name":"stdout","time":70.123845665,"data":" + pytorch-wavelets==1.3.0\n"}
+,{"stream_name":"stdout","time":70.123848473,"data":" + pytz==2025.2\n"}
+,{"stream_name":"stdout","time":70.123851257,"data":" + pywavelets==1.9.0\n"}
+,{"stream_name":"stdout","time":70.123854033,"data":" + pyyaml==6.0.3\n"}
+,{"stream_name":"stdout","time":70.123856728,"data":" + regex==2026.1.15\n"}
+,{"stream_name":"stdout","time":70.123859427,"data":" + requests==2.32.5\n"}
+,{"stream_name":"stdout","time":70.123862122,"data":" + rich==14.3.1\n"}
+,{"stream_name":"stdout","time":70.12386483,"data":" + safehttpx==0.1.7\n"}
+,{"stream_name":"stdout","time":70.123867518,"data":" + safetensors==0.7.0\n"}
+,{"stream_name":"stdout","time":70.123870221,"data":" + scipy==1.17.0\n"}
+,{"stream_name":"stdout","time":70.123872909,"data":" + semantic-version==2.10.0\n"}
+,{"stream_name":"stdout","time":70.123875636,"data":" + setuptools==71.1.0\n"}
+,{"stream_name":"stdout","time":70.123878355,"data":" + shellingham==1.5.4\n"}
+,{"stream_name":"stdout","time":70.123881047,"data":" + six==1.17.0\n"}
+,{"stream_name":"stdout","time":70.123883747,"data":" + soundfile==0.13.1\n"}
+,{"stream_name":"stdout","time":70.123886459,"data":" + starlette==0.50.0\n"}
+,{"stream_name":"stdout","time":70.123889157,"data":" + sympy==1.14.0\n"}
+,{"stream_name":"stdout","time":70.123891825,"data":" + tensorboard==2.20.0\n"}
+,{"stream_name":"stdout","time":70.12389461,"data":" + tensorboard-data-server==0.7.2\n"}
+,{"stream_name":"stdout","time":70.123897418,"data":" + tokenizers==0.22.2\n"}
+,{"stream_name":"stdout","time":70.12390032,"data":" + toml==0.10.2\n"}
+,{"stream_name":"stdout","time":70.123902997,"data":" + tomlkit==0.13.3\n"}
+,{"stream_name":"stdout","time":70.123913438,"data":" + torch==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":70.12391596,"data":" + torchao==0.16.0\n"}
+,{"stream_name":"stdout","time":70.123918115,"data":" + torchaudio==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":70.123920321,"data":" + torchcodec==0.10.0\n"}
+,{"stream_name":"stdout","time":70.123922489,"data":" + torchmetrics==1.8.2\n"}
+,{"stream_name":"stdout","time":70.123924684,"data":" + torchvision==0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":70.123926891,"data":" + tqdm==4.67.1\n"}
+,{"stream_name":"stdout","time":70.123929061,"data":" + transformers==4.57.6\n"}
+,{"stream_name":"stdout","time":70.123931245,"data":" + triton==3.6.0\n"}
+,{"stream_name":"stdout","time":70.123933419,"data":" + typer==0.21.1\n"}
+,{"stream_name":"stdout","time":70.123935594,"data":" + typer-slim==0.21.2\n"}
+,{"stream_name":"stdout","time":70.123937785,"data":" + typing-extensions==4.15.0\n"}
+,{"stream_name":"stdout","time":70.123939984,"data":" + typing-inspection==0.4.2\n"}
+,{"stream_name":"stdout","time":70.123942173,"data":" + tzdata==2025.3\n"}
+,{"stream_name":"stdout","time":70.123944332,"data":" + urllib3==2.6.3\n"}
+,{"stream_name":"stdout","time":70.123946522,"data":" + uvicorn==0.40.0\n"}
+,{"stream_name":"stdout","time":70.123948695,"data":" + uvloop==0.22.1\n"}
+,{"stream_name":"stdout","time":70.12395091,"data":" + vector-quantize-pytorch==1.27.20\n"}
+,{"stream_name":"stdout","time":70.123953204,"data":" + watchfiles==1.1.1\n"}
+,{"stream_name":"stdout","time":70.123955379,"data":" + websockets==16.0\n"}
+,{"stream_name":"stdout","time":70.123957633,"data":" + werkzeug==3.1.5\n"}
+,{"stream_name":"stdout","time":70.123959801,"data":" + xxhash==3.6.0\n"}
+,{"stream_name":"stdout","time":70.123962024,"data":" + yarl==1.22.0\n"}
+,{"stream_name":"stdout","time":70.123964274,"data":" + zipp==3.23.0\n"}
+,{"stream_name":"stdout","time":70.123966683,"data":"\n"}
+,{"stream_name":"stdout","time":70.123968986,"data":"uv sync rc 0 62 s\n"}
+,{"stream_name":"stdout","time":70.124622409,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py \u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; tail -c 6000 /kaggle/working/out/gen_log.txt\n"}
+,{"stream_name":"stdout","time":223.330731501,"data":"└ {'captions': \"Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi...\n"}
+,{"stream_name":"stdout","time":223.330792772,"data":"             │           └ \u003cfunction GenerateMusicMixin.generate_music at 0x7ba22983a340\u003e\n"}
+,{"stream_name":"stdout","time":223.330799876,"data":"             └ \u003cacestep.handler.AceStepHandler object at 0x7ba1fb3b16a0\u003e\n"}
+,{"stream_name":"stdout","time":223.330804477,"data":"\n"}
+,{"stream_name":"stdout","time":223.330808549,"data":"\u003e File \"/tmp/ace/acestep/core/generation/handler/generate_music.py\", line 401, in generate_music\n"}
+,{"stream_name":"stdout","time":223.330813127,"data":"    torch.cuda.empty_cache()\n"}
+,{"stream_name":"stdout","time":223.330818941,"data":"    │     │    └ \u003cfunction empty_cache at 0x7ba235f03740\u003e\n"}
+,{"stream_name":"stdout","time":223.330826651,"data":"    │     └ \u003cmodule 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'\u003e\n"}
+,{"stream_name":"stdout","time":223.330829901,"data":"    └ \u003cmodule 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'\u003e\n"}
+,{"stream_name":"stdout","time":223.330832842,"data":"\n"}
+,{"stream_name":"stdout","time":223.330844739,"data":"  File \"/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/memory.py\", line 280, in empty_cache\n"}
+,{"stream_name":"stdout","time":223.330847443,"data":"    torch._C._cuda_emptyCache()\n"}
+,{"stream_name":"stdout","time":223.330849771,"data":"    │     │  └ \u003cbuilt-in function _cuda_emptyCache\u003e\n"}
+,{"stream_name":"stdout","time":223.330852424,"data":"    │     └ \u003cmodule 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'\u003e\n"}
+,{"stream_name":"stdout","time":223.330854888,"data":"    └ \u003cmodule 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'\u003e\n"}
+,{"stream_name":"stdout","time":223.330857224,"data":"\n"}
+,{"stream_name":"stdout","time":223.330860289,"data":"torch.AcceleratorError: CUDA error: device-side assert triggered\n"}
+,{"stream_name":"stdout","time":223.330875501,"data":"Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n"}
+,{"stream_name":"stdout","time":223.330879759,"data":"CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\n"}
+,{"stream_name":"stdout","time":223.330883725,"data":"For debugging consider passing CUDA_LAUNCH_BLOCKING=1\n"}
+,{"stream_name":"stdout","time":223.330888034,"data":"Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"}
+,{"stream_name":"stdout","time":223.330891991,"data":"\n"}
+,{"stream_name":"stdout","time":223.330895121,"data":"FAIL nolm 41 CUDA error: device-side assert triggered\n"}
+,{"stream_name":"stdout","time":223.330898442,"data":"Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n"}
+,{"stream_name":"stdout","time":223.330901951,"data":"CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\n"}
+,{"stream_name":"stdout","time":223.330905429,"data":"For debugging consider passing CUDA_LAUNCH_BLOCKING=1\n"}
+,{"stream_name":"stdout","time":223.330908777,"data":"Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"}
+,{"stream_name":"stdout","time":223.330912109,"data":"\n"}
+,{"stream_name":"stdout","time":223.330918097,"data":"2026-12-18 22:18:51.272 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False\n"}
+,{"stream_name":"stdout","time":223.330925912,"data":"2026-12-18 22:18:51.272 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -\u003e 1.0 (turbo does not use CFG).\n"}
+,{"stream_name":"stdout","time":223.330929772,"data":"2026-12-18 22:18:51.272 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...\n"}
+,{"stream_name":"stdout","time":223.330933354,"data":"2026-12-18 22:18:51.272 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...\n"}
+,{"stream_name":"stdout","time":223.330938677,"data":"2026-12-18 22:18:52.422 | ERROR    | acestep.core.generation.handler.generate_music:generate_music:522 - [generate_music] Generation failed\n"}
+,{"stream_name":"stdout","time":223.3309476,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":223.330950487,"data":"\n"}
+,{"stream_name":"stdout","time":223.330952572,"data":"  File \"/tmp/gen.py\", line 24, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":223.330982698,"data":"    r = generate_music(dit, llm if j[\"thinking\"] else None, p, c, save_dir=\"/tmp/gen_out\")\n"}
+,{"stream_name":"stdout","time":223.330988502,"data":"        │              │    │      │                        │  └ GenerationConfig(batch_size=1, allow_lm_batch=False, use_random_seed=False, seeds=[42], lm_batch_chunk_size=8, constrained_de...\n"}
+,{"stream_name":"stdout","time":223.330993424,"data":"        │              │    │      │                        └ GenerationParams(task_type='text2music', instruction='Fill the audio semantic mask based on the given conditions:', reference...\n"}
+,{"stream_name":"stdout","time":223.330997817,"data":"        │              │    │      └ {'name': 'nolm', 'caption': \"Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian gi...\n"}
+,{"stream_name":"stdout","time":223.331001687,"data":"        │              │    └ \u003cacestep.llm_inference.LLMHandler object at 0x7ba1f91c9730\u003e\n"}
+,{"stream_name":"stdout","time":223.331005323,"data":"        │              └ \u003cacestep.handler.AceStepHandler object at 0x7ba1fb3b16a0\u003e\n"}
+,{"stream_name":"stdout","time":223.331008882,"data":"        └ \u003cfunction generate_music at 0x7ba1fa6ab7e0\u003e\n"}
+,{"stream_name":"stdout","time":223.331012333,"data":"\n"}
+,{"stream_name":"stdout","time":223.331015451,"data":"  File \"/tmp/ace/acestep/inference.py\", line 916, in generate_music\n"}
+,{"stream_name":"stdout","time":223.331018921,"data":"    result = dit_handler.generate_music(**filtered_generate_kwargs)\n"}
+,{"stream_name":"stdout","time":223.331022785,"data":"             │           │                └ {'captions': \"Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi...\n"}
+,{"stream_name":"stdout","time":223.331026581,"data":"             │           └ \u003cfunction GenerateMusicMixin.generate_music at 0x7ba22983a340\u003e\n"}
+,{"stream_name":"stdout","time":223.331030092,"data":"             └ \u003cacestep.handler.AceStepHandler object at 0x7ba1fb3b16a0\u003e\n"}
+,{"stream_name":"stdout","time":223.331034132,"data":"\n"}
+,{"stream_name":"stdout","time":223.331055571,"data":"\u003e File \"/tmp/ace/acestep/core/generation/handler/generate_music.py\", line 401, in generate_music\n"}
+,{"stream_name":"stdout","time":223.331060268,"data":"    torch.cuda.empty_cache()\n"}
+,{"stream_name":"stdout","time":223.331064463,"data":"    │     │    └ \u003cfunction empty_cache at 0x7ba235f03740\u003e\n"}
+,{"stream_name":"stdout","time":223.331068639,"data":"    │     └ \u003cmodule 'torch.cuda' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py'\u003e\n"}
+,{"stream_name":"stdout","time":223.331072806,"data":"    └ \u003cmodule 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'\u003e\n"}
+,{"stream_name":"stdout","time":223.331076411,"data":"\n"}
+,{"stream_name":"stdout","time":223.331079504,"data":"  File \"/tmp/ace/.venv/lib/python3.12/site-packages/torch/cuda/memory.py\", line 280, in empty_cache\n"}
+,{"stream_name":"stdout","time":223.331083027,"data":"    torch._C._cuda_emptyCache()\n"}
+,{"stream_name":"stdout","time":223.331086223,"data":"    │     │  └ \u003cbuilt-in function _cuda_emptyCache\u003e\n"}
+,{"stream_name":"stdout","time":223.331089704,"data":"    │     └ \u003cmodule 'torch._C' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so'\u003e\n"}
+,{"stream_name":"stdout","time":223.331093379,"data":"    └ \u003cmodule 'torch' from '/tmp/ace/.venv/lib/python3.12/site-packages/torch/__init__.py'\u003e\n"}
+,{"stream_name":"stdout","time":223.331101867,"data":"\n"}
+,{"stream_name":"stdout","time":223.331105134,"data":"torch.AcceleratorError: CUDA error: device-side assert triggered\n"}
+,{"stream_name":"stdout","time":223.331108535,"data":"Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n"}
+,{"stream_name":"stdout","time":223.331112081,"data":"CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\n"}
+,{"stream_name":"stdout","time":223.331115674,"data":"For debugging consider passing CUDA_LAUNCH_BLOCKING=1\n"}
+,{"stream_name":"stdout","time":223.331119091,"data":"Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"}
+,{"stream_name":"stdout","time":223.33112236,"data":"\n"}
+,{"stream_name":"stdout","time":223.33112563,"data":"FAIL nolm 42 CUDA error: device-side assert triggered\n"}
+,{"stream_name":"stdout","time":223.331134469,"data":"Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n"}
+,{"stream_name":"stdout","time":223.331138308,"data":"CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\n"}
+,{"stream_name":"stdout","time":223.331153474,"data":"For debugging consider passing CUDA_LAUNCH_BLOCKING=1\n"}
+,{"stream_name":"stdout","time":223.331157582,"data":"Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"}
+,{"stream_name":"stdout","time":223.331161763,"data":"\n"}
+,{"stream_name":"stdout","time":223.331165617,"data":"\n"}
+,{"stream_name":"stdout","time":223.331169337,"data":"gen 153 s\n"}
+,{"stream_name":"stdout","time":223.331172592,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":223.340687908,"data":"total 100\n"}
+,{"stream_name":"stdout","time":223.340712461,"data":"drwxr-xr-x 2 root root  4096 Dec 18 22:16 .\n"}
+,{"stream_name":"stdout","time":223.340716215,"data":"drwxr-xr-x 3 root root  4096 Dec 18 22:15 ..\n"}
+,{"stream_name":"stdout","time":223.340732419,"data":"-rw-r--r-- 1 root root 93006 Dec 18 22:18 gen_log.txt\n"}
+,{"stream_name":"stdout","time":223.340736434,"data":"\n"}
+,{"stream_name":"stderr","time":253.913828255,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":253.95598829,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":275.097470009,"data":"\rLoading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\rLoading weights:  21%|██        | 264/1259 [00:00\u003c00:00, 2620.55it/s]\rLoading weights:  42%|████▏     | 527/1259 [00:00\u003c00:00, 2526.13it/s]\rLoading weights:  62%|██████▏   | 780/1259 [00:00\u003c00:00, 2499.89it/s]\rLoading weights:  83%|████████▎ | 1041/1259 [00:00\u003c00:00, 2535.90it/s]\rLoading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2548.47it/s]\n"}
+,{"stream_name":"stderr","time":282.852941029,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":282.852967281,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":283.084213401,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":283.084242172,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":283.844357735,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":284.815524267,"data":"[NbConvertApp] Writing 298651 bytes to __results__.html\n"}
+]
