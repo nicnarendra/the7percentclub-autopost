@@ -1,2 +1,2 @@
 sound check: short, 33 s, 5 sections, moods curious, playful, reflective, uplifting, urgent, tracks Prelude and Action, Sneaky Snitch, Inspired, Deliberate Thought, Monkeys Spinning Monkeys
-FAIL: 12 transition sounds in 33 s: that's a whoosh on every line; keep them for real scene turns
+OK

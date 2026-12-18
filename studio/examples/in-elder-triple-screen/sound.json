@@ -45,17 +45,7 @@
    "why": "transition"
   },
   {
-   "t": 8.35,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
    "t": 13.92,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 19.55,
    "sfx": "swish",
    "why": "transition"
   },
@@ -75,17 +65,7 @@
    "why": "transition"
   },
   {
-   "t": 8.8,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
    "t": 14.37,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 20.0,
    "sfx": "pop",
    "why": "transition"
   },
@@ -132,6 +112,6 @@
  },
  "loudness": {
   "I": -14.1,
-  "TP": -1.0
+  "TP": -1.2
  }
 }

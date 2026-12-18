@@ -1,3 +1,2 @@
-sound check: short, 39 s, 5 sections, moods curious, dramatic, playful, reflective, tense, tracks Hidden Agenda, Investigations, Covert Affair, Deliberate Thought, Monkeys Spinning Monkeys
-FAIL: section at 0.0 s has mood 'dramatic', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
-FAIL: 0 s 'hook: in the 1929 crash one man made about 100 mil' is dramatic, but 'Hidden Agenda' is suspense/curious/tense
+sound check: short, 39 s, 5 sections, moods curious, playful, reflective, tense, tracks Hidden Agenda, Investigations, Covert Affair, Deliberate Thought, Monkeys Spinning Monkeys
+OK
