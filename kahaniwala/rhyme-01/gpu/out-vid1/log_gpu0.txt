@@ -1,0 +1,27 @@
+17:52:12 [gpu0] loaded 1280 704 81 [1000, 757, 522] 0 MB
+17:52:35 [gpu0] L4_lift_s1 FAILED OutOfMemoryError('CUDA out of memory. Tried to allocate 1.27 GiB. GPU 0 has a total capacity of 14.56 GiB of which 242.81 MiB is free. Including non-PyTorch memory, this process has 14.32 GiB memory in use. Of the allocated memory 14.14 GiB is allocated by PyTorch, and 56.14 MiB is reserved by PyTor
+17:52:37 [gpu0] falling back to 1024 576
+17:53:38 [gpu0] L4_lift_s3 latents 60 ok
+18:03:18 [gpu0] L4_lift_s3 saved 640 s 83.43889233216782
+18:04:15 [gpu0] L5_back_s3 latents 57 ok
+18:14:00 [gpu0] L5_back_s3 saved 641 s 86.37109740303296
+18:14:57 [gpu0] intro_kids_s1 latents 57 ok
+18:24:42 [gpu0] intro_kids_s1 saved 641 s 85.02843565087107
+18:25:39 [gpu0] L1_fish_s1 latents 57 ok
+18:35:24 [gpu0] L1_fish_s1 saved 640 s 79.9289377891292
+18:36:20 [gpu0] L1_girl_s1 latents 56 ok
+18:46:04 [gpu0] L1_girl_s1 saved 640 s 84.41562221147662
+18:47:01 [gpu0] L2_boy_s1 latents 56 ok
+18:56:44 [gpu0] L2_boy_s1 saved 639 s 86.05857040216385
+18:57:41 [gpu0] L3_reach_s1 latents 56 ok
+19:07:25 [gpu0] L3_reach_s1 saved 640 s 85.30831452008215
+19:08:21 [gpu0] L3_reach_s3 latents 56 ok
+19:18:04 [gpu0] L3_reach_s3 saved 639 s 86.54395244544325
+19:19:01 [gpu0] L3_girl_s2 latents 56 ok
+19:28:45 [gpu0] L3_girl_s2 saved 639 s 83.0132349460265
+19:29:41 [gpu0] outro_s2 latents 56 ok
+19:39:26 [gpu0] outro_s2 saved 640 s 83.32937201214175
+19:40:23 [gpu0] L4_lift_s1 latents 56 ok
+19:50:06 [gpu0] L4_lift_s1 saved 639 s 83.00704443926855
+19:51:02 [gpu0] L5_back_s1 latents 56 ok
+20:00:46 [gpu0] L5_back_s1 saved 640 s 86.01774562511416
