@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:30:52.920247+00:00",
+ "generated_at": "2026-12-18T14:13:22.628163+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "1459",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
-   "videoCount": "27"
+   "videoCount": "28"
   },
   "videos": [
    {
@@ -911,8 +911,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-18T13:30:43+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
+     "reach": 3,
+     "views": 14,
      "saved": 0,
      "shares": 0
     }
