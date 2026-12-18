@@ -1,0 +1,31 @@
+{
+ "id": "hf_digs",
+ "zoom": 10,
+ "center": [
+  42.55,
+  -83.27
+ ],
+ "pins_px": {
+  "redfox": [
+   951.3,
+   543.8
+  ],
+  "milford": [
+   705.1,
+   505.4
+  ],
+  "roseville": [
+   1202.5,
+   592.4
+  ],
+  "oakland": [
+   1069.2,
+   337.0
+  ],
+  "detroit": [
+   1083.8,
+   697.9
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
