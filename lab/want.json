@@ -1,93 +1,120 @@
 {
  "commons": [
-  "Antwerp diamond district",
-  "Hoveniersstraat Antwerpen",
-  "Schupstraat Antwerpen",
-  "Diamantwijk Antwerpen",
-  "Antwerp diamond exchange Beurs voor Diamanthandel",
-  "Pelikaanstraat Antwerpen",
-  "Antwerp Central Station 2003",
-  "bank vault door",
-  "vault safe deposit boxes",
-  "combination lock dial safe",
-  "diamond sorting tweezers loose diamonds",
-  "rough diamonds",
-  "polished diamonds brilliant cut",
-  "E19 motorway Belgium",
-  "Floordambos",
-  "Zoni\u00ebnwoud bos Vilvoorde forest",
-  "salami sandwich",
-  "Turin Torino skyline Mole",
-  "Gerechtshof Antwerpen Palace of Justice",
-  "Belgian police car 2003 federale politie",
-  "passive infrared sensor motion detector",
-  "Charles de Gaulle airport terminal"
+  "Jimmy Hoffa",
+  "Jimmy Hoffa 1965",
+  "Jimmy Hoffa Teamsters",
+  "Machus Red Fox restaurant",
+  "Teamsters truck drivers 1960s",
+  "Hoffa Robert Kennedy hearing",
+  "Lake Orion Michigan",
+  "Telegraph Road Bloomfield Township",
+  "Pulaski Skyway",
+  "Giants Stadium East Rutherford",
+  "Giants Stadium demolition 2010",
+  "Detroit 1975",
+  "pay phone booth 1970s",
+  "Hoffa missing poster",
+  "Frank Sheeran",
+  "Oakland County Michigan farm field",
+  "excavator digging field police search",
+  "newspaper Hoffa missing 1975"
  ],
  "maps": [
   {
-   "id": "an_district",
-   "lat": 51.216,
-   "lon": 4.4195,
-   "zoom": 17,
-   "pins": {
-    "center": [
-     51.21545,
-     4.41935
-    ],
-    "station": [
-     51.2172,
-     4.4211
-    ]
-   }
-  },
-  {
-   "id": "an_e19",
-   "lat": 51.08,
-   "lon": 4.42,
+   "id": "hf_detroit",
+   "lat": 42.66,
+   "lon": -83.27,
    "zoom": 11,
    "pins": {
-    "antwerp": [
-     51.2155,
-     4.419
+    "home": [
+     42.7845,
+     -83.2397
     ],
-    "brussels": [
-     50.8467,
-     4.3525
+    "redfox": [
+     42.5462,
+     -83.282
     ],
-    "woods": [
-     50.946,
-     4.452
+    "pontiac": [
+     42.6389,
+     -83.291
+    ],
+    "detroit": [
+     42.3314,
+     -83.0458
     ]
    }
   },
   {
-   "id": "an_woods",
-   "lat": 50.946,
-   "lon": 4.452,
-   "zoom": 14,
+   "id": "hf_redfox",
+   "lat": 42.5462,
+   "lon": -83.282,
+   "zoom": 16,
    "pins": {
-    "woods": [
-     50.946,
-     4.452
+    "redfox": [
+     42.5462,
+     -83.282
     ]
    }
   },
   {
-   "id": "an_europe",
-   "lat": 48.2,
-   "lon": 6.5,
+   "id": "hf_digs",
+   "lat": 42.55,
+   "lon": -83.27,
+   "zoom": 10,
+   "pins": {
+    "redfox": [
+     42.5462,
+     -83.282
+    ],
+    "milford": [
+     42.585,
+     -83.62
+    ],
+    "roseville": [
+     42.497,
+     -82.937
+    ],
+    "oakland": [
+     42.755,
+     -83.12
+    ],
+    "detroit": [
+     42.39,
+     -83.1
+    ]
+   }
+  },
+  {
+   "id": "hf_nj",
+   "lat": 40.775,
+   "lon": -74.09,
+   "zoom": 13,
+   "pins": {
+    "skyway": [
+     40.735,
+     -74.1
+    ],
+    "stadium": [
+     40.8135,
+     -74.0745
+    ]
+   }
+  },
+  {
+   "id": "hf_usa",
+   "lat": 40.5,
+   "lon": -79.0,
    "zoom": 6,
    "pins": {
-    "antwerp": [
-     51.2155,
-     4.419
+    "detroit": [
+     42.3314,
+     -83.0458
     ],
-    "turin": [
-     45.0703,
-     7.6869
+    "jersey": [
+     40.7282,
+     -74.0776
     ]
    }
   }
- ],
- "music": []
+ ]
 }
