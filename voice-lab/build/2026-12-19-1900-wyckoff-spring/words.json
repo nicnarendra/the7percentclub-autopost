@@ -1,0 +1,532 @@
+[
+ {
+  "text": "Aapka",
+  "start": 0.37,
+  "end": 0.688
+ },
+ {
+  "text": "stop",
+  "start": 0.716,
+  "end": 0.981
+ },
+ {
+  "text": "loss",
+  "start": 1.004,
+  "end": 1.269
+ },
+ {
+  "text": "hit",
+  "start": 1.292,
+  "end": 1.504
+ },
+ {
+  "text": "hua,",
+  "start": 1.522,
+  "end": 1.787
+ },
+ {
+  "text": "aur",
+  "start": 1.81,
+  "end": 2.022
+ },
+ {
+  "text": "agle",
+  "start": 2.041,
+  "end": 2.306
+ },
+ {
+  "text": "hi",
+  "start": 2.329,
+  "end": 2.488
+ },
+ {
+  "text": "pal,",
+  "start": 2.501,
+  "end": 2.766
+ },
+ {
+  "text": "share",
+  "start": 2.789,
+  "end": 3.107
+ },
+ {
+  "text": "wapas",
+  "start": 3.135,
+  "end": 3.453
+ },
+ {
+  "text": "upar",
+  "start": 3.481,
+  "end": 3.746
+ },
+ {
+  "text": "bhaag",
+  "start": 3.769,
+  "end": 4.087
+ },
+ {
+  "text": "gaya?",
+  "start": 4.114,
+  "end": 4.432
+ },
+ {
+  "text": "Ise",
+  "start": 4.51,
+  "end": 4.75
+ },
+ {
+  "text": "Richard",
+  "start": 4.771,
+  "end": 5.25
+ },
+ {
+  "text": "Wyckoff",
+  "start": 5.292,
+  "end": 5.771
+ },
+ {
+  "text": "ne,",
+  "start": 5.813,
+  "end": 6.053
+ },
+ {
+  "text": "lagbhag",
+  "start": 6.073,
+  "end": 6.553
+ },
+ {
+  "text": "100",
+  "start": 6.595,
+  "end": 6.834
+ },
+ {
+  "text": "saal",
+  "start": 6.855,
+  "end": 7.155
+ },
+ {
+  "text": "pehle,",
+  "start": 7.181,
+  "end": 7.6
+ },
+ {
+  "text": "Spring",
+  "start": 7.637,
+  "end": 8.056
+ },
+ {
+  "text": "naam",
+  "start": 8.093,
+  "end": 8.393
+ },
+ {
+  "text": "diya",
+  "start": 8.419,
+  "end": 8.718
+ },
+ {
+  "text": "tha.",
+  "start": 8.744,
+  "end": 9.044
+ },
+ {
+  "text": "Share",
+  "start": 9.12,
+  "end": 9.431
+ },
+ {
+  "text": "kai",
+  "start": 9.458,
+  "end": 9.666
+ },
+ {
+  "text": "din,",
+  "start": 9.684,
+  "end": 9.943
+ },
+ {
+  "text": "ek",
+  "start": 9.966,
+  "end": 10.122
+ },
+ {
+  "text": "range",
+  "start": 10.135,
+  "end": 10.446
+ },
+ {
+  "text": "mein",
+  "start": 10.474,
+  "end": 10.733
+ },
+ {
+  "text": "ghoomta",
+  "start": 10.755,
+  "end": 11.171
+ },
+ {
+  "text": "hai.",
+  "start": 11.207,
+  "end": 11.466
+ },
+ {
+  "text": "Aur",
+  "start": 11.489,
+  "end": 11.696
+ },
+ {
+  "text": "zyaadatar",
+  "start": 11.714,
+  "end": 12.233
+ },
+ {
+  "text": "logon",
+  "start": 12.278,
+  "end": 12.59
+ },
+ {
+  "text": "ke",
+  "start": 12.617,
+  "end": 12.772
+ },
+ {
+  "text": "stop",
+  "start": 12.786,
+  "end": 13.045
+ },
+ {
+  "text": "loss,",
+  "start": 13.068,
+  "end": 13.379
+ },
+ {
+  "text": "support",
+  "start": 13.406,
+  "end": 13.821
+ },
+ {
+  "text": "ke",
+  "start": 13.857,
+  "end": 14.013
+ },
+ {
+  "text": "theek",
+  "start": 14.026,
+  "end": 14.338
+ },
+ {
+  "text": "neeche",
+  "start": 14.365,
+  "end": 14.728
+ },
+ {
+  "text": "hote",
+  "start": 14.76,
+  "end": 15.019
+ },
+ {
+  "text": "hain.",
+  "start": 15.042,
+  "end": 15.353
+ },
+ {
+  "text": "Phir",
+  "start": 15.43,
+  "end": 15.713
+ },
+ {
+  "text": "keemat,",
+  "start": 15.738,
+  "end": 16.192
+ },
+ {
+  "text": "support",
+  "start": 16.231,
+  "end": 16.685
+ },
+ {
+  "text": "todti",
+  "start": 16.724,
+  "end": 17.064
+ },
+ {
+  "text": "hai.",
+  "start": 17.094,
+  "end": 17.377
+ },
+ {
+  "text": "Stop",
+  "start": 17.402,
+  "end": 17.685
+ },
+ {
+  "text": "loss",
+  "start": 17.71,
+  "end": 17.993
+ },
+ {
+  "text": "katte",
+  "start": 18.018,
+  "end": 18.358
+ },
+ {
+  "text": "hain,",
+  "start": 18.388,
+  "end": 18.728
+ },
+ {
+  "text": "aur",
+  "start": 18.757,
+  "end": 18.984
+ },
+ {
+  "text": "bade",
+  "start": 19.004,
+  "end": 19.287
+ },
+ {
+  "text": "khiladi,",
+  "start": 19.312,
+  "end": 19.822
+ },
+ {
+  "text": "wahi",
+  "start": 19.867,
+  "end": 20.15
+ },
+ {
+  "text": "saste",
+  "start": 20.175,
+  "end": 20.515
+ },
+ {
+  "text": "share",
+  "start": 20.544,
+  "end": 20.885
+ },
+ {
+  "text": "utha",
+  "start": 20.914,
+  "end": 21.198
+ },
+ {
+  "text": "lete",
+  "start": 21.222,
+  "end": 21.506
+ },
+ {
+  "text": "hain.",
+  "start": 21.53,
+  "end": 21.87
+ },
+ {
+  "text": "Pehchaan",
+  "start": 21.95,
+  "end": 22.435
+ },
+ {
+  "text": "kaise",
+  "start": 22.477,
+  "end": 22.801
+ },
+ {
+  "text": "karein?",
+  "start": 22.829,
+  "end": 23.26
+ },
+ {
+  "text": "Tootne",
+  "start": 23.298,
+  "end": 23.675
+ },
+ {
+  "text": "wali",
+  "start": 23.708,
+  "end": 23.978
+ },
+ {
+  "text": "candle,",
+  "start": 24.001,
+  "end": 24.433
+ },
+ {
+  "text": "wapas",
+  "start": 24.47,
+  "end": 24.794
+ },
+ {
+  "text": "range",
+  "start": 24.822,
+  "end": 25.145
+ },
+ {
+  "text": "ke",
+  "start": 25.173,
+  "end": 25.335
+ },
+ {
+  "text": "andar",
+  "start": 25.349,
+  "end": 25.673
+ },
+ {
+  "text": "band",
+  "start": 25.701,
+  "end": 25.971
+ },
+ {
+  "text": "ho.",
+  "start": 25.994,
+  "end": 26.21
+ },
+ {
+  "text": "Aur",
+  "start": 26.228,
+  "end": 26.444
+ },
+ {
+  "text": "neeche",
+  "start": 26.463,
+  "end": 26.84
+ },
+ {
+  "text": "jaate",
+  "start": 26.873,
+  "end": 27.197
+ },
+ {
+  "text": "waqt,",
+  "start": 27.225,
+  "end": 27.548
+ },
+ {
+  "text": "volume",
+  "start": 27.576,
+  "end": 27.954
+ },
+ {
+  "text": "halka",
+  "start": 27.987,
+  "end": 28.31
+ },
+ {
+  "text": "rahe.",
+  "start": 28.338,
+  "end": 28.662
+ },
+ {
+  "text": "To",
+  "start": 28.74,
+  "end": 28.902
+ },
+ {
+  "text": "agli",
+  "start": 28.916,
+  "end": 29.186
+ },
+ {
+  "text": "baar,",
+  "start": 29.209,
+  "end": 29.533
+ },
+ {
+  "text": "support",
+  "start": 29.561,
+  "end": 29.993
+ },
+ {
+  "text": "tootte",
+  "start": 30.031,
+  "end": 30.408
+ },
+ {
+  "text": "hi",
+  "start": 30.441,
+  "end": 30.603
+ },
+ {
+  "text": "ghabraao",
+  "start": 30.617,
+  "end": 31.103
+ },
+ {
+  "text": "mat.",
+  "start": 31.145,
+  "end": 31.415
+ },
+ {
+  "text": "Pehle",
+  "start": 31.439,
+  "end": 31.763
+ },
+ {
+  "text": "candle",
+  "start": 31.791,
+  "end": 32.168
+ },
+ {
+  "text": "ka",
+  "start": 32.201,
+  "end": 32.363
+ },
+ {
+  "text": "close",
+  "start": 32.377,
+  "end": 32.701
+ },
+ {
+  "text": "dekho.",
+  "start": 32.729,
+  "end": 33.107
+ },
+ {
+  "text": "Aap",
+  "start": 33.19,
+  "end": 33.391
+ },
+ {
+  "text": "kitni",
+  "start": 33.409,
+  "end": 33.71
+ },
+ {
+  "text": "baar,",
+  "start": 33.736,
+  "end": 34.038
+ },
+ {
+  "text": "aise",
+  "start": 34.064,
+  "end": 34.316
+ },
+ {
+  "text": "trap",
+  "start": 34.338,
+  "end": 34.589
+ },
+ {
+  "text": "mein",
+  "start": 34.611,
+  "end": 34.862
+ },
+ {
+  "text": "phanse",
+  "start": 34.884,
+  "end": 35.236
+ },
+ {
+  "text": "ho?",
+  "start": 35.266,
+  "end": 35.468
+ },
+ {
+  "text": "Comment",
+  "start": 35.485,
+  "end": 35.887
+ },
+ {
+  "text": "karo.",
+  "start": 35.922,
+  "end": 36.224
+ }
+]
