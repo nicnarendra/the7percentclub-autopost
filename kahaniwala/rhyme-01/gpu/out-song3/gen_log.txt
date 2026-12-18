@@ -1,0 +1,1215 @@
+2026-12-18 22:45:12.954 | DEBUG    | acestep.core.generation.handler.init_service_memory_basic:_apply_malloc_mmap_threshold:50 - [memory] Set M_MMAP_THRESHOLD=131072 for immediate OS reclaim of large frees
+/tmp/ace/.venv/lib/python3.12/site-packages/torchao/quantization/quant_api.py:1811: SyntaxWarning: invalid escape sequence '\.'
+  """Configuration class for applying different quantization configs to modules or parameters based on their fully qualified names (FQNs).
+2026-12-18 22:45:27.985 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+2026-12-18 22:45:28.091 | INFO     | acestep.model_downloader:_smart_download:249 - [Model Download] Auto-detected: HuggingFace Hub
+2026-12-18 22:45:28.091 | INFO     | acestep.model_downloader:_smart_download:252 - [Model Download] Using HuggingFace Hub...
+2026-12-18 22:45:28.091 | INFO     | acestep.model_downloader:_download_from_huggingface_internal:180 - [Model Download] Downloading from HuggingFace: ACE-Step/Ace-Step1.5 -> /tmp/ace/checkpoints
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /tmp/ace/checkpoints
+This may take a while depending on your internet connection...
+Fetching 28 files:   0%|          | 0/28 [00:00<?, ?it/s]Fetching 28 files:   4%|▎         | 1/28 [00:00<00:12,  2.10it/s]Fetching 28 files:  21%|██▏       | 6/28 [00:40<02:36,  7.09s/it]Fetching 28 files: 100%|██████████| 28/28 [00:40<00:00,  1.45s/it]
+2026-12-18 22:46:08.949 | DEBUG    | acestep.model_downloader:_sync_model_code_files:131 - [Model Sync] Synced modeling_acestep_v15_turbo.py -> /tmp/ace/checkpoints/acestep-v15-turbo/modeling_acestep_v15_turbo.py
+2026-12-18 22:46:08.949 | DEBUG    | acestep.model_downloader:_sync_model_code_files:131 - [Model Sync] Synced configuration_acestep_v15.py -> /tmp/ace/checkpoints/acestep-v15-turbo/configuration_acestep_v15.py
+2026-12-18 22:46:08.949 | INFO     | acestep.model_downloader:download_main_model:489 - [Model Download] Synced code files for acestep-v15-turbo: ['modeling_acestep_v15_turbo.py', 'configuration_acestep_v15.py']
+ckpt /tmp/ace/checkpoints (True, 'Successfully downloaded from HuggingFace: ACE-Step/Ace-Step1.5')
+2026-12-18 22:46:08.994 | INFO     | acestep.gpu_config:get_gpu_memory_gb:578 - CUDA GPU detected: Tesla T4 (14.6 GB)
+2026-12-18 22:46:08.994 | INFO     | acestep.core.generation.handler.init_service_orchestrator:initialize_service:96 - [initialize_service] Pre-Ampere CUDA detected: using float16 instead of bfloat16.
+2026-12-18 22:46:09.237 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:151 - [initialize_service] Pre-Ampere CUDA detected: using eager attention for float16 numerical stability.
+2026-12-18 22:46:09.237 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:174 - [initialize_service] Attempting to load model with attention implementation: eager
+2026-12-18 22:46:23.357 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:200 - [initialize_service] Keeping main model on cuda (persistent)
+('[OK] Model initialized successfully on cuda\nMain model: /tmp/ace/checkpoints/acestep-v15-turbo\nVAE: /tmp/ace/checkpoints/vae\nText encoder: /tmp/ace/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: eager\nCompiled: False\nQuantization: Disabled\nOffload to CPU: True\nOffload DiT to CPU: False\nMLX DiT: Disabled\nMLX VAE: Disabled', True)
+LMs ['acestep-5Hz-lm-1.7B']
+2026-12-18 22:46:31.155 | INFO     | acestep.llm_inference:initialize:609 - loading 5Hz LM tokenizer... it may take 80~90s
+2026-12-18 22:47:06.993 | INFO     | acestep.llm_inference:initialize:613 - 5Hz LM tokenizer loaded successfully in 35.84 seconds
+2026-12-18 22:47:06.993 | INFO     | acestep.llm_inference:initialize:618 - Initializing constrained decoding processor...
+2026-12-18 22:47:06.993 | INFO     | acestep.llm_inference:initialize:624 - Setting constrained decoding max_duration to 480s based on GPU config (tier: tier5)
+2026-12-18 22:47:08.632 | DEBUG    | acestep.constrained_logits_processor:_precompute_audio_code_tokens:577 - Found 1535 audio code tokens with values outside valid range [0, 63999]
+2026-12-18 22:47:12.640 | INFO     | acestep.llm_inference:initialize:632 - Constrained processor initialized in 5.65 seconds
+2026-12-18 22:47:12.640 | INFO     | acestep.llm_inference:initialize:659 - flash_attn not installed: disabling CUDA graph capture for nano-vllm (SDPA fallback uses .item() calls in paged-cache decode that are incompatible with CUDA graph capture)
+2026-12-18 22:47:16.923 | INFO     | acestep.llm_inference:_load_pytorch_model:412 - 5Hz LM initialized successfully using PyTorch backend on cuda
+('✅ 5Hz LM initialized successfully\nModel: /tmp/ace/checkpoints/acestep-5Hz-lm-1.7B\nBackend: PyTorch\nDevice: cuda', True)
+2026-12-18 22:47:16.924 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:47:16.924 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [11])
+2026-12-18 22:47:16.924 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:47:16.924 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:47:16.953 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:47:16.955 | INFO     | acestep.llm_inference:_load_model_context:4131 - Loading LLM to cuda
+2026-12-18 22:47:18.630 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1029, in _run_pt_single
+    with self._load_model_context():
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 4134, in _load_model_context
+    model.to(self.device).to(self.dtype)
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4343, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1381, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  [Previous line repeated 2 more times]
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 964, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1367, in convert
+    return t.to(
+           ^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+FAIL girl 11 ❌ Error generating from formatted prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-12-18 22:47:19.063 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:47:19.063 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [12])
+2026-12-18 22:47:19.063 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:47:19.063 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:47:19.067 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:47:19.072 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+2026-12-18 22:47:19.312 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2681, in _generate_with_cfg_custom
+    outputs = self._forward_pass(model, generated_ids, model_kwargs, past_key_values, use_cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 477, in _forward_pass
+    outputs = model(
+              ^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    position_embeddings = self.rotary_emb(hidden_states, position_ids)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py", line 87, in wrapper
+    return rope_forward(self, x, position_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 327, in forward
+    freqs = (inv_freq_expanded.float() @ position_ids_expanded.float()).transpose(1, 2)
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+
+FAIL girl 12 ❌ Error generating from formatted prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+2026-12-18 22:47:19.711 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:47:19.711 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [13])
+2026-12-18 22:47:19.711 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:47:19.711 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:47:19.715 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:47:19.720 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+2026-12-18 22:47:19.729 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2681, in _generate_with_cfg_custom
+    outputs = self._forward_pass(model, generated_ids, model_kwargs, past_key_values, use_cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 477, in _forward_pass
+    outputs = model(
+              ^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    position_embeddings = self.rotary_emb(hidden_states, position_ids)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py", line 87, in wrapper
+    return rope_forward(self, x, position_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 327, in forward
+    freqs = (inv_freq_expanded.float() @ position_ids_expanded.float()).transpose(1, 2)
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+
+FAIL girl 13 ❌ Error generating from formatted prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+2026-12-18 22:47:20.137 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:47:20.137 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [14])
+2026-12-18 22:47:20.137 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:47:20.137 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:47:20.141 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:47:20.146 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+2026-12-18 22:47:20.155 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2681, in _generate_with_cfg_custom
+    outputs = self._forward_pass(model, generated_ids, model_kwargs, past_key_values, use_cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 477, in _forward_pass
+    outputs = model(
+              ^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    position_embeddings = self.rotary_emb(hidden_states, position_ids)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py", line 87, in wrapper
+    return rope_forward(self, x, position_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 327, in forward
+    freqs = (inv_freq_expanded.float() @ position_ids_expanded.float()).transpose(1, 2)
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+
+FAIL girl 14 ❌ Error generating from formatted prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+2026-12-18 22:47:27.151 | DEBUG    | acestep.core.generation.handler.init_service_memory_basic:_apply_malloc_mmap_threshold:50 - [memory] Set M_MMAP_THRESHOLD=131072 for immediate OS reclaim of large frees
+2026-12-18 22:47:33.271 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+ckpt /tmp/ace/checkpoints (True, 'Main model is available')
+2026-12-18 22:47:33.538 | INFO     | acestep.gpu_config:get_gpu_memory_gb:578 - CUDA GPU detected: Tesla T4 (14.6 GB)
+2026-12-18 22:47:33.538 | INFO     | acestep.core.generation.handler.init_service_orchestrator:initialize_service:96 - [initialize_service] Pre-Ampere CUDA detected: using float16 instead of bfloat16.
+2026-12-18 22:47:33.730 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:151 - [initialize_service] Pre-Ampere CUDA detected: using eager attention for float16 numerical stability.
+2026-12-18 22:47:33.731 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:174 - [initialize_service] Attempting to load model with attention implementation: eager
+2026-12-18 22:47:37.898 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:200 - [initialize_service] Keeping main model on cuda (persistent)
+('[OK] Model initialized successfully on cuda\nMain model: /tmp/ace/checkpoints/acestep-v15-turbo\nVAE: /tmp/ace/checkpoints/vae\nText encoder: /tmp/ace/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: eager\nCompiled: False\nQuantization: Disabled\nOffload to CPU: True\nOffload DiT to CPU: False\nMLX DiT: Disabled\nMLX VAE: Disabled', True)
+LMs ['acestep-5Hz-lm-1.7B']
+2026-12-18 22:47:43.731 | INFO     | acestep.llm_inference:initialize:609 - loading 5Hz LM tokenizer... it may take 80~90s
+2026-12-18 22:48:18.962 | INFO     | acestep.llm_inference:initialize:613 - 5Hz LM tokenizer loaded successfully in 35.23 seconds
+2026-12-18 22:48:18.962 | INFO     | acestep.llm_inference:initialize:618 - Initializing constrained decoding processor...
+2026-12-18 22:48:18.962 | INFO     | acestep.llm_inference:initialize:624 - Setting constrained decoding max_duration to 480s based on GPU config (tier: tier5)
+2026-12-18 22:48:20.599 | DEBUG    | acestep.constrained_logits_processor:_precompute_audio_code_tokens:577 - Found 1535 audio code tokens with values outside valid range [0, 63999]
+2026-12-18 22:48:24.465 | INFO     | acestep.llm_inference:initialize:632 - Constrained processor initialized in 5.50 seconds
+2026-12-18 22:48:24.465 | INFO     | acestep.llm_inference:initialize:659 - flash_attn not installed: disabling CUDA graph capture for nano-vllm (SDPA fallback uses .item() calls in paged-cache decode that are incompatible with CUDA graph capture)
+2026-12-18 22:48:27.498 | INFO     | acestep.llm_inference:_load_pytorch_model:412 - 5Hz LM initialized successfully using PyTorch backend on cuda
+('✅ 5Hz LM initialized successfully\nModel: /tmp/ace/checkpoints/acestep-5Hz-lm-1.7B\nBackend: PyTorch\nDevice: cuda', True)
+2026-12-18 22:48:27.498 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:48:27.498 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [21])
+2026-12-18 22:48:27.498 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:48:27.498 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:48:27.526 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style children's rhyme, clear Hindi diction, sweet melodic singing, cheerful, dholak, tabla, harmonium, bansuri flute, glockenspiel, claps
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:48:27.528 | INFO     | acestep.llm_inference:_load_model_context:4131 - Loading LLM to cuda
+2026-12-18 22:48:29.179 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1029, in _run_pt_single
+    with self._load_model_context():
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 4134, in _load_model_context
+    model.to(self.device).to(self.dtype)
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4343, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1381, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  [Previous line repeated 2 more times]
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 964, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1367, in convert
+    return t.to(
+           ^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+FAIL woman 21 ❌ Error generating from formatted prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-12-18 22:48:29.568 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:48:29.568 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [22])
+2026-12-18 22:48:29.568 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:48:29.568 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:48:29.572 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style children's rhyme, clear Hindi diction, sweet melodic singing, cheerful, dholak, tabla, harmonium, bansuri flute, glockenspiel, claps
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:48:29.577 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+2026-12-18 22:48:29.708 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2681, in _generate_with_cfg_custom
+    outputs = self._forward_pass(model, generated_ids, model_kwargs, past_key_values, use_cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 477, in _forward_pass
+    outputs = model(
+              ^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    position_embeddings = self.rotary_emb(hidden_states, position_ids)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py", line 87, in wrapper
+    return rope_forward(self, x, position_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 327, in forward
+    freqs = (inv_freq_expanded.float() @ position_ids_expanded.float()).transpose(1, 2)
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+
+FAIL woman 22 ❌ Error generating from formatted prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+2026-12-18 22:48:30.095 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:48:30.095 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [23])
+2026-12-18 22:48:30.095 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:48:30.095 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:48:30.099 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Indian kids song in Hindi, sung by a warm gentle Indian female playback singer, Bollywood style children's rhyme, clear Hindi diction, sweet melodic singing, cheerful, dholak, tabla, harmonium, bansuri flute, glockenspiel, claps
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:48:30.104 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+2026-12-18 22:48:30.113 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2681, in _generate_with_cfg_custom
+    outputs = self._forward_pass(model, generated_ids, model_kwargs, past_key_values, use_cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 477, in _forward_pass
+    outputs = model(
+              ^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    position_embeddings = self.rotary_emb(hidden_states, position_ids)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py", line 87, in wrapper
+    return rope_forward(self, x, position_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 327, in forward
+    freqs = (inv_freq_expanded.float() @ position_ids_expanded.float()).transpose(1, 2)
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+
+FAIL woman 23 ❌ Error generating from formatted prompt: RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+2026-12-18 22:48:34.497 | DEBUG    | acestep.core.generation.handler.init_service_memory_basic:_apply_malloc_mmap_threshold:50 - [memory] Set M_MMAP_THRESHOLD=131072 for immediate OS reclaim of large frees
+2026-12-18 22:48:39.944 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+ckpt /tmp/ace/checkpoints (True, 'Main model is available')
+2026-12-18 22:48:40.219 | INFO     | acestep.gpu_config:get_gpu_memory_gb:578 - CUDA GPU detected: Tesla T4 (14.6 GB)
+2026-12-18 22:48:40.219 | INFO     | acestep.core.generation.handler.init_service_orchestrator:initialize_service:96 - [initialize_service] Pre-Ampere CUDA detected: using float16 instead of bfloat16.
+2026-12-18 22:48:40.413 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:151 - [initialize_service] Pre-Ampere CUDA detected: using eager attention for float16 numerical stability.
+2026-12-18 22:48:40.413 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:174 - [initialize_service] Attempting to load model with attention implementation: eager
+2026-12-18 22:48:44.428 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:200 - [initialize_service] Keeping main model on cuda (persistent)
+('[OK] Model initialized successfully on cuda\nMain model: /tmp/ace/checkpoints/acestep-v15-turbo\nVAE: /tmp/ace/checkpoints/vae\nText encoder: /tmp/ace/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: eager\nCompiled: False\nQuantization: Disabled\nOffload to CPU: True\nOffload DiT to CPU: False\nMLX DiT: Disabled\nMLX VAE: Disabled', True)
+LMs ['acestep-5Hz-lm-1.7B']
+2026-12-18 22:48:50.136 | INFO     | acestep.llm_inference:initialize:609 - loading 5Hz LM tokenizer... it may take 80~90s
+2026-12-18 22:49:25.347 | INFO     | acestep.llm_inference:initialize:613 - 5Hz LM tokenizer loaded successfully in 35.21 seconds
+2026-12-18 22:49:25.348 | INFO     | acestep.llm_inference:initialize:618 - Initializing constrained decoding processor...
+2026-12-18 22:49:25.348 | INFO     | acestep.llm_inference:initialize:624 - Setting constrained decoding max_duration to 480s based on GPU config (tier: tier5)
+2026-12-18 22:49:26.966 | DEBUG    | acestep.constrained_logits_processor:_precompute_audio_code_tokens:577 - Found 1535 audio code tokens with values outside valid range [0, 63999]
+2026-12-18 22:49:30.856 | INFO     | acestep.llm_inference:initialize:632 - Constrained processor initialized in 5.51 seconds
+2026-12-18 22:49:30.856 | INFO     | acestep.llm_inference:initialize:659 - flash_attn not installed: disabling CUDA graph capture for nano-vllm (SDPA fallback uses .item() calls in paged-cache decode that are incompatible with CUDA graph capture)
+2026-12-18 22:49:33.847 | INFO     | acestep.llm_inference:_load_pytorch_model:412 - 5Hz LM initialized successfully using PyTorch backend on cuda
+('✅ 5Hz LM initialized successfully\nModel: /tmp/ace/checkpoints/acestep-5Hz-lm-1.7B\nBackend: PyTorch\nDevice: cuda', True)
+2026-12-18 22:49:33.848 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:49:33.848 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [31])
+2026-12-18 22:49:33.848 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:49:33.848 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:49:33.875 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Interlude]
+
+[Verse 2]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:49:33.877 | INFO     | acestep.llm_inference:_load_model_context:4131 - Loading LLM to cuda
+2026-12-18 22:49:35.532 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1029, in _run_pt_single
+    with self._load_model_context():
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 4134, in _load_model_context
+    model.to(self.device).to(self.dtype)
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4343, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1381, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  [Previous line repeated 2 more times]
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 964, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1367, in convert
+    return t.to(
+           ^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+FAIL roman 31 ❌ Error generating from formatted prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 44.81 MiB is free. Including non-PyTorch memory, this process has 14.52 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 324.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-12-18 22:49:35.922 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-18 22:49:35.922 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [32])
+2026-12-18 22:49:35.922 | INFO     | acestep.llm_inference:generate_with_stop_condition:1428 - Phase 1: Using user-provided metadata (skipping generation)
+2026-12-18 22:49:35.922 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-18 22:49:35.927 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Lyric
+[Intro]
+
+[Verse 1]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Interlude]
+
+[Verse 2]
+Machhli jal ki rani hai
+Jeevan uska paani hai
+Haath lagao dar jayegi
+Bahar nikalo mar jayegi
+Paani mein daalo jee jayegi
+
+[Outro]
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 100
+duration: 72
+keyscale: C major
+timesignature: 4
+</think>
+
+
+2026-12-18 22:49:35.931 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+2026-12-18 22:49:36.062 | ERROR    | acestep.llm_inference:generate_from_formatted_prompt:2501 - Error in generate_from_formatted_prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 20.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 320.22 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/tmp/ace/acestep/llm_inference.py", line 2473, in generate_from_formatted_prompt
+    output_text = self._run_pt(
+                  ^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1223, in _run_pt
+    return self._run_pt_single(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 1072, in _run_pt_single
+    outputs = self._generate_with_cfg_custom(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 2681, in _generate_with_cfg_custom
+    outputs = self._forward_pass(model, generated_ids, model_kwargs, past_key_values, use_cache)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/acestep/llm_inference.py", line 477, in _forward_pass
+    outputs = model(
+              ^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 480, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    position_embeddings = self.rotary_emb(hidden_states, position_ids)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py", line 87, in wrapper
+    return rope_forward(self, x, position_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ace/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 327, in forward
+    freqs = (inv_freq_expanded.float() @ position_ids_expanded.float()).transpose(1, 2)
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 20.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 320.22 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+FAIL roman 32 ❌ Error generating from formatted prompt: OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 20.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.10 GiB is allocated by PyTorch, and 320.22 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-12-18 22:49:40.479 | DEBUG    | acestep.core.generation.handler.init_service_memory_basic:_apply_malloc_mmap_threshold:50 - [memory] Set M_MMAP_THRESHOLD=131072 for immediate OS reclaim of large frees
+2026-12-18 22:49:45.787 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+ckpt /tmp/ace/checkpoints (True, 'Main model is available')
+2026-12-18 22:49:46.062 | INFO     | acestep.gpu_config:get_gpu_memory_gb:578 - CUDA GPU detected: Tesla T4 (14.6 GB)
+2026-12-18 22:49:46.062 | INFO     | acestep.core.generation.handler.init_service_orchestrator:initialize_service:96 - [initialize_service] Pre-Ampere CUDA detected: using float16 instead of bfloat16.
+2026-12-18 22:49:46.256 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:151 - [initialize_service] Pre-Ampere CUDA detected: using eager attention for float16 numerical stability.
+2026-12-18 22:49:46.256 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:174 - [initialize_service] Attempting to load model with attention implementation: eager
+2026-12-18 22:49:50.269 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:200 - [initialize_service] Keeping main model on cuda (persistent)
+('[OK] Model initialized successfully on cuda\nMain model: /tmp/ace/checkpoints/acestep-v15-turbo\nVAE: /tmp/ace/checkpoints/vae\nText encoder: /tmp/ace/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: eager\nCompiled: False\nQuantization: Disabled\nOffload to CPU: True\nOffload DiT to CPU: False\nMLX DiT: Disabled\nMLX VAE: Disabled', True)
+LMs ['acestep-5Hz-lm-1.7B']
+2026-12-18 22:49:55.915 | INFO     | acestep.llm_inference:initialize:609 - loading 5Hz LM tokenizer... it may take 80~90s
+2026-12-18 22:50:31.159 | INFO     | acestep.llm_inference:initialize:613 - 5Hz LM tokenizer loaded successfully in 35.24 seconds
+2026-12-18 22:50:31.159 | INFO     | acestep.llm_inference:initialize:618 - Initializing constrained decoding processor...
+2026-12-18 22:50:31.159 | INFO     | acestep.llm_inference:initialize:624 - Setting constrained decoding max_duration to 480s based on GPU config (tier: tier5)
+2026-12-18 22:50:32.792 | DEBUG    | acestep.constrained_logits_processor:_precompute_audio_code_tokens:577 - Found 1535 audio code tokens with values outside valid range [0, 63999]
+2026-12-18 22:50:36.657 | INFO     | acestep.llm_inference:initialize:632 - Constrained processor initialized in 5.50 seconds
+2026-12-18 22:50:36.658 | INFO     | acestep.llm_inference:initialize:659 - flash_attn not installed: disabling CUDA graph capture for nano-vllm (SDPA fallback uses .item() calls in paged-cache decode that are incompatible with CUDA graph capture)
+2026-12-18 22:50:39.639 | INFO     | acestep.llm_inference:_load_pytorch_model:412 - 5Hz LM initialized successfully using PyTorch backend on cuda
+('✅ 5Hz LM initialized successfully\nModel: /tmp/ace/checkpoints/acestep-5Hz-lm-1.7B\nBackend: PyTorch\nDevice: cuda', True)
+2026-12-18 22:50:39.639 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-18 22:50:39.639 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-18 22:50:39.639 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-18 22:50:39.640 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-18 22:50:40.059 | DEBUG    | acestep.core.generation.handler.generate_music:_vram_preflight_check:133 - [generate_music] VRAM pre-flight: skipping check (offload_to_cpu=True, models loaded one-at-a-time)
+2026-12-18 22:50:40.059 | INFO     | acestep.core.generation.handler.progress:_start_diffusion_progress_estimator:179 - [progress] No timing history — using fallback estimate (2.5s/step for batch_size=1).  This will self-calibrate after the first generation.
+2026-12-18 22:50:40.096 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading vae to cuda (RSS: 11667 MB)
+2026-12-18 22:50:40.820 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded vae to cuda in 0.3310s (RSS: 11667 -> 10997 MB, delta: -670 MB)
+2026-12-18 22:50:40.863 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading vae to CPU (RSS: 11027 MB)
+2026-12-18 22:50:41.907 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded vae to CPU in 0.6372s (RSS: 11027 -> 11670 MB, delta: +644 MB)
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Fill the audio semantic mask based on the given conditions:
+
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Metas
+- bpm: 100
+- timesignature: 4
+- keyscale: C major
+- duration: 72 seconds
+<|endoftext|>
+
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+hi
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]<|endoftext|>
+2026-12-18 22:50:41.962 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-18 22:50:41.975 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading vae to cuda (RSS: 11648 MB)
+2026-12-18 22:50:42.700 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded vae to cuda in 0.3367s (RSS: 11648 -> 11005 MB, delta: -643 MB)
+2026-12-18 22:50:42.729 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading vae to CPU (RSS: 11026 MB)
+2026-12-18 22:50:43.735 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded vae to CPU in 0.6107s (RSS: 11026 -> 11670 MB, delta: +644 MB)
+2026-12-18 22:50:43.736 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+2026-12-18 22:50:43.736 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading text_encoder to cuda (RSS: 11670 MB)
+2026-12-18 22:50:44.910 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded text_encoder to cuda in 0.7798s (RSS: 11670 -> 9397 MB, delta: -2273 MB)
+2026-12-18 22:50:45.319 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-18 22:50:45.319 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading text_encoder to CPU (RSS: 9612 MB)
+2026-12-18 22:50:47.871 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded text_encoder to CPU in 2.0684s (RSS: 9612 -> 11886 MB, delta: +2273 MB)
+2026-12-18 22:50:47.871 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cuda))
+2026-12-18 22:50:48.417 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cuda)...
+2026-12-18 22:50:48.895 | INFO     | acestep.models.common.dcw_correction:__init__:98 - [DCW] Active — mode=double, scaler=0.0500, high_scaler=0.0200, wavelet='haar'
+2026-12-18 22:50:50.488 | INFO     | acestep.models.common.dcw_loader:get:84 - [DCW] Built DWT1D for wavelet='haar' (low-pass filter taps=2, device=cuda:0, dtype=torch.float32).
+2026-12-18 22:50:56.316 | INFO     | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:42 - [generate_music] Model generation completed. Decoding latents...
+2026-12-18 22:50:56.324 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1800, 64]), dtype=torch.float32
+2026-12-18 22:50:56.324 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 0.25849080085754395, 'diffusion_time_cost': 7.639664173126221, 'diffusion_per_step_time_cost': 0.9549580216407776, 'total_time_cost': 7.898154973983765, 'offload_time_cost': 4.7637550830841064}
+2026-12-18 22:50:56.728 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-18 22:50:56.728 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading vae to cuda (RSS: 12200 MB)
+2026-12-18 22:50:57.447 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded vae to cuda in 0.3196s (RSS: 12200 -> 11557 MB, delta: -643 MB)
+2026-12-18 22:50:57.450 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=9.26GB, max=11.22GB
+2026-12-18 22:50:57.450 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 5.17 GB
+2026-12-18 22:50:57.450 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-18 22:50:57.451 | DEBUG    | acestep.core.generation.handler.memory_utils:_get_auto_decode_chunk_size:108 - [_get_auto_decode_chunk_size] Effective free VRAM: 5.17 GB
+2026-12-18 22:50:57.451 | DEBUG    | acestep.core.generation.handler.memory_utils:_should_offload_wav_to_cpu:131 - [_should_offload_wav_to_cpu] Effective free VRAM: 5.17 GB
+2026-12-18 22:50:57.451 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=128, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1800])
+2026-12-18 22:50:57.451 | WARNING  | acestep.core.generation.handler.vae_decode_chunks:_tiled_decode_inner:39 - [tiled_decode] Reduced overlap from 64 to 32 for chunk_size=128
+2026-12-18 22:51:00.678 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=9.42GB, max=11.22GB
+2026-12-18 22:51:00.715 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading vae to CPU (RSS: 11749 MB)
+2026-12-18 22:51:01.718 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded vae to CPU in 0.6058s (RSS: 11749 -> 12392 MB, delta: +643 MB)
+2026-12-18 22:51:02.107 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-18 22:51:02.107 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-18 22:51:02.518 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+2026-12-18 22:51:02.570 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-18 22:51:03.920 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /tmp/gen_out/d003b447-17ff-063e-5aff-6eed8baf3445.wav (wav, 48000Hz)
+OK nolm_s41.wav 24.3 s
+2026-12-18 22:51:03.927 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=True, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-18 22:51:03.928 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-18 22:51:03.928 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-18 22:51:03.928 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-18 22:51:04.343 | DEBUG    | acestep.core.generation.handler.generate_music:_vram_preflight_check:133 - [generate_music] VRAM pre-flight: skipping check (offload_to_cpu=True, models loaded one-at-a-time)
+2026-12-18 22:51:04.362 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading vae to cuda (RSS: 12476 MB)
+2026-12-18 22:51:05.081 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded vae to cuda in 0.3286s (RSS: 12476 -> 11832 MB, delta: -644 MB)
+2026-12-18 22:51:05.088 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading vae to CPU (RSS: 11832 MB)
+2026-12-18 22:51:06.087 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded vae to CPU in 0.6027s (RSS: 11832 -> 12476 MB, delta: +644 MB)
+2026-12-18 22:51:06.120 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-18 22:51:06.121 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-18 22:51:06.121 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-18 22:51:06.121 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Fill the audio semantic mask based on the given conditions:
+
+# Caption
+Hindi children's nursery rhyme, baal geet for toddlers, sung by a sweet cheerful young Indian girl, clear Hindi pronunciation, simple catchy sing-along melody, bouncy and happy, dholak, tabla, harmonium, bansuri flute, xylophone, hand claps, bright playful Indian kids song
+
+# Metas
+- bpm: 100
+- timesignature: 4
+- keyscale: C major
+- duration: 72 seconds
+<|endoftext|>
+
+2026-12-18 22:51:06.121 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-18 22:51:06.121 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+hi
+
+# Lyric
+[Intro]
+
+[Verse 1]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Interlude]
+
+[Verse 2]
+मछली जल की रानी है
+जीवन उसका पानी है
+हाथ लगाओ डर जाएगी
+बाहर निकालो मर जाएगी
+पानी में डालो जी जाएगी
+
+[Outro]<|endoftext|>
+2026-12-18 22:51:06.121 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-18 22:51:06.134 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading vae to cuda (RSS: 12439 MB)
+2026-12-18 22:51:06.867 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded vae to cuda in 0.3304s (RSS: 12439 -> 11795 MB, delta: -644 MB)
+2026-12-18 22:51:06.868 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading vae to CPU (RSS: 11795 MB)
+2026-12-18 22:51:07.870 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded vae to CPU in 0.5993s (RSS: 11795 -> 12439 MB, delta: +644 MB)
+2026-12-18 22:51:07.870 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+2026-12-18 22:51:07.870 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading text_encoder to cuda (RSS: 12439 MB)
+2026-12-18 22:51:09.067 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded text_encoder to cuda in 0.7796s (RSS: 12439 -> 10166 MB, delta: -2273 MB)
+2026-12-18 22:51:09.111 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-18 22:51:09.111 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading text_encoder to CPU (RSS: 10166 MB)
+2026-12-18 22:51:11.649 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded text_encoder to CPU in 2.0542s (RSS: 10166 -> 12439 MB, delta: +2273 MB)
+2026-12-18 22:51:11.649 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cuda))
+2026-12-18 22:51:11.859 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cuda)...
+2026-12-18 22:51:12.473 | INFO     | acestep.models.common.dcw_correction:__init__:98 - [DCW] Active — mode=double, scaler=0.0500, high_scaler=0.0200, wavelet='haar'
+2026-12-18 22:51:19.330 | INFO     | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:42 - [generate_music] Model generation completed. Decoding latents...
+2026-12-18 22:51:19.330 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1800, 64]), dtype=torch.float32
+2026-12-18 22:51:19.330 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 0.39294862747192383, 'diffusion_time_cost': 7.077152967453003, 'diffusion_per_step_time_cost': 0.8846441209316254, 'total_time_cost': 7.470101594924927, 'offload_time_cost': 4.694738149642944}
+2026-12-18 22:51:19.749 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-18 22:51:19.749 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:41 - [_load_model_context] Loading vae to cuda (RSS: 12439 MB)
+2026-12-18 22:51:20.485 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:58 - [_load_model_context] Loaded vae to cuda in 0.3334s (RSS: 12439 -> 11796 MB, delta: -644 MB)
+2026-12-18 22:51:20.487 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=9.42GB, max=11.38GB
+2026-12-18 22:51:20.488 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 5.01 GB
+2026-12-18 22:51:20.488 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-18 22:51:20.488 | DEBUG    | acestep.core.generation.handler.memory_utils:_get_auto_decode_chunk_size:108 - [_get_auto_decode_chunk_size] Effective free VRAM: 5.01 GB
+2026-12-18 22:51:20.489 | DEBUG    | acestep.core.generation.handler.memory_utils:_should_offload_wav_to_cpu:131 - [_should_offload_wav_to_cpu] Effective free VRAM: 5.01 GB
+2026-12-18 22:51:20.489 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=128, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1800])
+2026-12-18 22:51:20.489 | WARNING  | acestep.core.generation.handler.vae_decode_chunks:_tiled_decode_inner:39 - [tiled_decode] Reduced overlap from 64 to 32 for chunk_size=128
+2026-12-18 22:51:23.383 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=9.42GB, max=11.38GB
+2026-12-18 22:51:23.422 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:67 - [_load_model_context] Offloading vae to CPU (RSS: 11823 MB)
+2026-12-18 22:51:24.446 | INFO     | acestep.core.generation.handler.init_service_offload_context:_load_model_context:83 - [_load_model_context] Offloaded vae to CPU in 0.6214s (RSS: 11823 -> 12466 MB, delta: +643 MB)
+2026-12-18 22:51:24.838 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-18 22:51:24.838 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-18 22:51:25.252 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+2026-12-18 22:51:25.299 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-18 22:51:25.323 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /tmp/gen_out/5a5c3676-6730-6d2d-d5d1-13d9a842df1d.wav (wav, 48000Hz)
+OK nolm_s42.wav 21.4 s
