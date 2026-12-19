@@ -5,6 +5,7 @@ def sh(c, tail=4000):
     print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True)
     print((r.stdout + r.stderr)[-tail:], flush=True); return r.returncode
 O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); A = "/tmp/ace"
+os.environ["PYTORCH_ALLOC_CONF"] = "expandable_segments:True"; os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 sh("nvidia-smi; python -V; df -h /tmp /kaggle/working | tail -3")
 sh("pip install -q uv")
 sh(f"git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 {A}")
@@ -42,6 +43,16 @@ open("/tmp/gen.py", "w").write(textwrap.dedent('''
     ck = get_checkpoints_dir(); print("ckpt", ck, ensure_main_model(ck), flush=True)
     dit = AceStepHandler()
     print(dit.initialize_service(project_root=A, config_path="acestep-v15-turbo", device="cuda", offload_to_cpu=False), flush=True)
+    import torch.nn as nn
+    torch.backends.cuda.enable_mem_efficient_sdp(True); nset = 0
+    for _k, _v in list(vars(dit).items()):
+        if isinstance(_v, nn.Module):
+            for _m in _v.modules():
+                _c = getattr(_m, "config", None)
+                if _c is not None and hasattr(_c, "_attn_implementation"):
+                    try: _c._attn_implementation = "sdpa"; nset += 1
+                    except Exception as e: print("attn", _k, e, flush=True)
+    print("sdpa set on", nset, "configs", flush=True)
     llm = LLMHandler(); avail = llm.get_available_5hz_lm_models(); print("LMs", avail, flush=True)
     lm = "acestep-5Hz-lm-1.7B"
     if lm not in avail: print(ensure_lm_model(lm, checkpoints_dir=ck), flush=True)
