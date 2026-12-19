@@ -1,0 +1,439 @@
+[{"stream_name":"stdout","time":1.107973182,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":141.522218149,"data":"dating files:  17% (324/1904)\n"}
+,{"stream_name":"stdout","time":141.522257352,"data":"Updating files:  18% (343/1904)\n"}
+,{"stream_name":"stdout","time":141.522261379,"data":"Updating files:  19% (362/1904)\n"}
+,{"stream_name":"stdout","time":141.522264322,"data":"Updating files:  20% (381/1904)\n"}
+,{"stream_name":"stdout","time":141.522267231,"data":"Updating files:  21% (400/1904)\n"}
+,{"stream_name":"stdout","time":141.522270165,"data":"Updating files:  22% (419/1904)\n"}
+,{"stream_name":"stdout","time":141.522273332,"data":"Updating files:  23% (438/1904)\n"}
+,{"stream_name":"stdout","time":141.522276095,"data":"Updating files:  23% (451/1904)\n"}
+,{"stream_name":"stdout","time":141.522278837,"data":"Updating files:  24% (457/1904)\n"}
+,{"stream_name":"stdout","time":141.522284269,"data":"Updating files:  25% (476/1904)\n"}
+,{"stream_name":"stdout","time":141.522286919,"data":"Updating files:  26% (496/1904)\n"}
+,{"stream_name":"stdout","time":141.522289617,"data":"Updating files:  27% (515/1904)\n"}
+,{"stream_name":"stdout","time":141.522292319,"data":"Updating files:  28% (534/1904)\n"}
+,{"stream_name":"stdout","time":141.52229502,"data":"Updating files:  28% (542/1904)\n"}
+,{"stream_name":"stdout","time":141.522297795,"data":"Updating files:  28% (551/1904)\n"}
+,{"stream_name":"stdout","time":141.522300575,"data":"Updating files:  29% (553/1904)\n"}
+,{"stream_name":"stdout","time":141.522329354,"data":"Updating files:  29% (554/1904)\n"}
+,{"stream_name":"stdout","time":141.522336295,"data":"Updating files:  30% (572/1904)\n"}
+,{"stream_name":"stdout","time":141.522341067,"data":"Updating files:  31% (591/1904)\n"}
+,{"stream_name":"stdout","time":141.52234601,"data":"Updating files:  32% (610/1904)\n"}
+,{"stream_name":"stdout","time":141.522350634,"data":"Updating files:  33% (629/1904)\n"}
+,{"stream_name":"stdout","time":141.522354883,"data":"Updating files:  34% (648/1904)\n"}
+,{"stream_name":"stdout","time":141.522358937,"data":"Updating files:  35% (667/1904)\n"}
+,{"stream_name":"stdout","time":141.522362915,"data":"Updating files:  36% (686/1904)\n"}
+,{"stream_name":"stdout","time":141.522366939,"data":"Updating files:  37% (705/1904)\n"}
+,{"stream_name":"stdout","time":141.522370918,"data":"Updating files:  38% (724/1904)\n"}
+,{"stream_name":"stdout","time":141.52237493,"data":"Updating files:  39% (743/1904)\n"}
+,{"stream_name":"stdout","time":141.52238468,"data":"Updating files:  40% (762/1904)\n"}
+,{"stream_name":"stdout","time":141.52238754,"data":"Updating files:  41% (781/1904)\n"}
+,{"stream_name":"stdout","time":141.522390253,"data":"Updating files:  42% (800/1904)\n"}
+,{"stream_name":"stdout","time":141.522392901,"data":"Updating files:  43% (819/1904)\n"}
+,{"stream_name":"stdout","time":141.522395605,"data":"Updating files:  44% (838/1904)\n"}
+,{"stream_name":"stdout","time":141.522398242,"data":"Updating files:  45% (857/1904)\n"}
+,{"stream_name":"stdout","time":141.52240086,"data":"Updating files:  46% (876/1904)\n"}
+,{"stream_name":"stdout","time":141.52240349,"data":"Updating files:  47% (895/1904)\n"}
+,{"stream_name":"stdout","time":141.522406193,"data":"Updating files:  48% (914/1904)\n"}
+,{"stream_name":"stdout","time":141.522408894,"data":"Updating files:  49% (933/1904)\n"}
+,{"stream_name":"stdout","time":141.522411577,"data":"Updating files:  50% (952/1904)\n"}
+,{"stream_name":"stdout","time":141.522414347,"data":"Updating files:  50% (956/1904)\n"}
+,{"stream_name":"stdout","time":141.522426583,"data":"Updating files:  51% (972/1904)\n"}
+,{"stream_name":"stdout","time":141.522428935,"data":"Updating files:  52% (991/1904)\n"}
+,{"stream_name":"stdout","time":141.522431123,"data":"Updating files:  53% (1010/1904)\n"}
+,{"stream_name":"stdout","time":141.522433576,"data":"Updating files:  54% (1029/1904)\n"}
+,{"stream_name":"stdout","time":141.52243573,"data":"Updating files:  55% (1048/1904)\n"}
+,{"stream_name":"stdout","time":141.52243789,"data":"Updating files:  55% (1051/1904)\n"}
+,{"stream_name":"stdout","time":141.522440225,"data":"Updating files:  56% (1067/1904)\n"}
+,{"stream_name":"stdout","time":141.52244249,"data":"Updating files:  57% (1086/1904)\n"}
+,{"stream_name":"stdout","time":141.52244464,"data":"Updating files:  58% (1105/1904)\n"}
+,{"stream_name":"stdout","time":141.522446795,"data":"Updating files:  59% (1124/1904)\n"}
+,{"stream_name":"stdout","time":141.522448956,"data":"Updating files:  60% (1143/1904)\n"}
+,{"stream_name":"stdout","time":141.522451184,"data":"Updating files:  61% (1162/1904)\n"}
+,{"stream_name":"stdout","time":141.522453337,"data":"Updating files:  62% (1181/1904)\n"}
+,{"stream_name":"stdout","time":141.522455498,"data":"Updating files:  63% (1200/1904)\n"}
+,{"stream_name":"stdout","time":141.522457728,"data":"Updating files:  64% (1219/1904)\n"}
+,{"stream_name":"stdout","time":141.522459884,"data":"Updating files:  65% (1238/1904)\n"}
+,{"stream_name":"stdout","time":141.522462035,"data":"Updating files:  66% (1257/1904)\n"}
+,{"stream_name":"stdout","time":141.522464206,"data":"Updating files:  67% (1276/1904)\n"}
+,{"stream_name":"stdout","time":141.522466446,"data":"Updating files:  68% (1295/1904)\n"}
+,{"stream_name":"stdout","time":141.522468602,"data":"Updating files:  69% (1314/1904)\n"}
+,{"stream_name":"stdout","time":141.52247076,"data":"Updating files:  70% (1333/1904)\n"}
+,{"stream_name":"stdout","time":141.522472912,"data":"Updating files:  71% (1352/1904)\n"}
+,{"stream_name":"stdout","time":141.522475069,"data":"Updating files:  72% (1371/1904)\n"}
+,{"stream_name":"stdout","time":141.52247725,"data":"Updating files:  73% (1390/1904)\n"}
+,{"stream_name":"stdout","time":141.52248111,"data":"Updating files:  74% (1409/1904)\n"}
+,{"stream_name":"stdout","time":141.522483335,"data":"Updating files:  75% (1428/1904)\n"}
+,{"stream_name":"stdout","time":141.522485515,"data":"Updating files:  76% (1448/1904)\n"}
+,{"stream_name":"stdout","time":141.522487697,"data":"Updating files:  77% (1467/1904)\n"}
+,{"stream_name":"stdout","time":141.52248985,"data":"Updating files:  78% (1486/1904)\n"}
+,{"stream_name":"stdout","time":141.522492075,"data":"Updating files:  79% (1505/1904)\n"}
+,{"stream_name":"stdout","time":141.522494274,"data":"Updating files:  79% (1509/1904)\n"}
+,{"stream_name":"stdout","time":141.522496409,"data":"Updating files:  80% (1524/1904)\n"}
+,{"stream_name":"stdout","time":141.522498567,"data":"Updating files:  81% (1543/1904)\n"}
+,{"stream_name":"stdout","time":141.522500724,"data":"Updating files:  82% (1562/1904)\n"}
+,{"stream_name":"stdout","time":141.522502875,"data":"Updating files:  83% (1581/1904)\n"}
+,{"stream_name":"stdout","time":141.522505042,"data":"Updating files:  84% (1600/1904)\n"}
+,{"stream_name":"stdout","time":141.522507191,"data":"Updating files:  85% (1619/1904)\n"}
+,{"stream_name":"stdout","time":141.522509334,"data":"Updating files:  86% (1638/1904)\n"}
+,{"stream_name":"stdout","time":141.522511489,"data":"Updating files:  87% (1657/1904)\n"}
+,{"stream_name":"stdout","time":141.522513638,"data":"Updating files:  88% (1676/1904)\n"}
+,{"stream_name":"stdout","time":141.52251825,"data":"Updating files:  89% (1695/1904)\n"}
+,{"stream_name":"stdout","time":141.522520486,"data":"Updating files:  90% (1714/1904)\n"}
+,{"stream_name":"stdout","time":141.522522651,"data":"Updating files:  91% (1733/1904)\n"}
+,{"stream_name":"stdout","time":141.52252480800001,"data":"Updating files:  92% (1752/1904)\n"}
+,{"stream_name":"stdout","time":141.522526954,"data":"Updating files:  93% (1771/1904)\n"}
+,{"stream_name":"stdout","time":141.522529101,"data":"Updating files:  94% (1790/1904)\n"}
+,{"stream_name":"stdout","time":141.522531258,"data":"Updating files:  95% (1809/1904)\n"}
+,{"stream_name":"stdout","time":141.522533403,"data":"Updating files:  96% (1828/1904)\n"}
+,{"stream_name":"stdout","time":141.522535564,"data":"Updating files:  97% (1847/1904)\n"}
+,{"stream_name":"stdout","time":141.522537718,"data":"Updating files:  98% (1866/1904)\n"}
+,{"stream_name":"stdout","time":141.522539875,"data":"Updating files:  99% (1885/1904)\n"}
+,{"stream_name":"stdout","time":141.522542042,"data":"Updating files: 100% (1904/1904)\n"}
+,{"stream_name":"stdout","time":141.522544214,"data":"Updating files: 100% (1904/1904), done.\n"}
+,{"stream_name":"stdout","time":141.522546447,"data":"\n"}
+,{"stream_name":"stdout","time":141.52254856,"data":"$ pip install -q demucs\n"}
+,{"stream_name":"stdout","time":156.423836403,"data":"\n"}
+,{"stream_name":"stdout","time":156.42387977,"data":"$ mkdir -p /tmp/sep \u0026\u0026 python -m demucs -n htdemucs --two-stems vocals -o /tmp/sep /tmp/repo/kahaniwala/rhyme-01/gpu/out-en3/full_s33.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en3/full_s11.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en3/full_s31.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en3/full_s34.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en3/full_s35.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en3/full_s36.wav\n"}
+,{"stream_name":"stdout","time":277.654542017,"data":"                   | 216.45/304.2 [00:10\u003c00:04, 20.60seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654600253,"data":" 73%|███████████████████████████████████████████                | 222.29999999999998/304.2 [00:10\u003c00:03, 20.61seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654608626,"data":" 75%|████████████████████████████████████████████▎              | 228.14999999999998/304.2 [00:11\u003c00:03, 20.58seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654613909,"data":" 77%|███████████████████████████████████████████████████████▍                | 234.0/304.2 [00:11\u003c00:03, 20.57seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654619466,"data":" 79%|███████████████████████████████████████████████████████▉               | 239.85/304.2 [00:11\u003c00:03, 20.51seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654624132,"data":" 81%|██████████████████████████████████████████████████████████▏             | 245.7/304.2 [00:11\u003c00:02, 20.59seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654629509,"data":" 83%|████████████████████████████████████████████████▊          | 251.54999999999998/304.2 [00:12\u003c00:02, 20.59seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654634454,"data":" 85%|████████████████████████████████████████████████████████████▉           | 257.4/304.2 [00:12\u003c00:02, 20.68seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654652222,"data":" 87%|█████████████████████████████████████████████████████████████▍         | 263.25/304.2 [00:12\u003c00:01, 20.66seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654661805,"data":" 88%|████████████████████████████████████████████████████▏      | 269.09999999999997/304.2 [00:13\u003c00:01, 20.63seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654666881,"data":" 90%|████████████████████████████████████████████████████████████████▏      | 274.95/304.2 [00:13\u003c00:01, 20.61seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654671872,"data":" 92%|██████████████████████████████████████████████████████▍    | 280.79999999999995/304.2 [00:13\u003c00:01, 20.58seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654676172,"data":" 94%|██████████████████████████████████████████████████████████████████▉    | 286.65/304.2 [00:13\u003c00:00, 20.60seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654681291,"data":" 96%|█████████████████████████████████████████████████████████████████████▏  | 292.5/304.2 [00:14\u003c00:00, 20.60seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654685786,"data":" 98%|█████████████████████████████████████████████████████████▊ | 298.34999999999997/304.2 [00:14\u003c00:00, 20.60seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654689747,"data":"100%|████████████████████████████████████████████████████████████████████████| 304.2/304.2 [00:14\u003c00:00, 20.65seconds/s]\n"}
+,{"stream_name":"stdout","time":277.654693877,"data":"100%|████████████████████████████████████████████████████████████████████████| 304.2/304.2 [00:14\u003c00:00, 20.66seconds/s]\n"}
+,{"stream_name":"stdout","time":277.65469862,"data":"\n"}
+,{"stream_name":"stdout","time":277.654810417,"data":"$ python /tmp/one.py full_s33\n"}
+,{"stream_name":"stdout","time":356.422244242,"data":"3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":356.422295368,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":356.422299442,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":356.422302718,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":356.422337641,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":356.422355368,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":356.422358989,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":356.422362224,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":356.422365432,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.422368878,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":356.422377289,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":356.422379509,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.422381635,"data":"    )\n"}
+,{"stream_name":"stdout","time":356.422383891,"data":"    ^\n"}
+,{"stream_name":"stdout","time":356.42238615,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":356.42238861,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":356.422390886,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":356.422393154,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":356.422397624,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.422399826,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":356.422402395,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":356.422404569,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.42240684,"data":"    )\n"}
+,{"stream_name":"stdout","time":356.422408952,"data":"    ^\n"}
+,{"stream_name":"stdout","time":356.422411072,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":356.42241345,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":356.422415837,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":356.422418097,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":356.422420264,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.422422417,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":356.422424701,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":356.422427014,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.422429218,"data":"    )\n"}
+,{"stream_name":"stdout","time":356.422431374,"data":"    ^\n"}
+,{"stream_name":"stdout","time":356.422433607,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":356.422436015,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":356.422438369,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":356.422443644,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 104.81 MiB is free. Including non-PyTorch memory, this process has 14.46 GiB memory in use. Of the allocated memory 13.78 GiB is allocated by PyTorch, and 558.52 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":356.422452792,"data":"\n"}
+,{"stream_name":"stdout","time":356.422455119,"data":"$ python /tmp/one.py full_s33\n"}
+,{"stream_name":"stdout","time":396.124054699,"data":"3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":396.124094248,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":396.124100269,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":396.124106151,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":396.124111501,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":396.124116469,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":396.124121023,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":396.124133185,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":396.124138048,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124142742,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":396.124147373,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":396.124151758,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124156131,"data":"    )\n"}
+,{"stream_name":"stdout","time":396.124160563,"data":"    ^\n"}
+,{"stream_name":"stdout","time":396.124164942,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":396.124169832,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":396.124174316,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":396.124179036,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":396.124183401,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124188047,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":396.124192555,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":396.124196879,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124202026,"data":"    )\n"}
+,{"stream_name":"stdout","time":396.124206262,"data":"    ^\n"}
+,{"stream_name":"stdout","time":396.124210716,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":396.124215278,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":396.124220072,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":396.124225019,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":396.12422965,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124236611,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":396.124251551,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":396.124255569,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124259499,"data":"    )\n"}
+,{"stream_name":"stdout","time":396.124263271,"data":"    ^\n"}
+,{"stream_name":"stdout","time":396.124266737,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":396.124270577,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":396.124274261,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":396.124281121,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 104.81 MiB is free. Including non-PyTorch memory, this process has 14.46 GiB memory in use. Of the allocated memory 13.78 GiB is allocated by PyTorch, and 558.52 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":396.12429093,"data":"\n"}
+,{"stream_name":"stdout","time":396.124294359,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s33/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s33_voc.mp3\n"}
+,{"stream_name":"stdout","time":399.022169394,"data":"\n"}
+,{"stream_name":"stdout","time":399.022214694,"data":"$ python /tmp/one.py full_s11\n"}
+,{"stream_name":"stdout","time":476.127433567,"data":"n3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":476.127489633,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":476.127495595,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":476.127500548,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":476.127504748,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":476.127509339,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":476.127513388,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":476.127519111,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":476.127526971,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.12753006,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":476.127533226,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":476.127536509,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.127553796,"data":"    )\n"}
+,{"stream_name":"stdout","time":476.127558751,"data":"    ^\n"}
+,{"stream_name":"stdout","time":476.127563696,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":476.127569099,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":476.127585269,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":476.127588786,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":476.127591993,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.127595212,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":476.127598529,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":476.127601731,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.12760492,"data":"    )\n"}
+,{"stream_name":"stdout","time":476.127608036,"data":"    ^\n"}
+,{"stream_name":"stdout","time":476.127611139,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":476.127614755,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":476.127618201,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":476.127621579,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":476.127624748,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.127629595,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":476.127637236,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":476.127659805,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.127663937,"data":"    )\n"}
+,{"stream_name":"stdout","time":476.127667566,"data":"    ^\n"}
+,{"stream_name":"stdout","time":476.127670748,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":476.127674444,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":476.127677836,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":476.127685495,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 10.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 13.89 GiB is allocated by PyTorch, and 540.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":476.127693248,"data":"\n"}
+,{"stream_name":"stdout","time":476.12769641,"data":"$ python /tmp/one.py full_s11\n"}
+,{"stream_name":"stdout","time":552.961910011,"data":"n3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":552.961952021,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":552.961957555,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":552.961962574,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":552.961966821,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":552.961987729,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":552.961990425,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":552.961992666,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":552.961994841,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.961997018,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":552.961999633,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":552.962001842,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.962003968,"data":"    )\n"}
+,{"stream_name":"stdout","time":552.962006078,"data":"    ^\n"}
+,{"stream_name":"stdout","time":552.96200826,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":552.962010785,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":552.96201302,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":552.962015276,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":552.962017435,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.962019946,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":552.962022293,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":552.962024476,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.962026659,"data":"    )\n"}
+,{"stream_name":"stdout","time":552.962028764,"data":"    ^\n"}
+,{"stream_name":"stdout","time":552.962030895,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":552.962033323,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":552.962035697,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":552.962037963,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":552.962040126,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.962042276,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":552.962044451,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":552.962046653,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.96204885,"data":"    )\n"}
+,{"stream_name":"stdout","time":552.962050934,"data":"    ^\n"}
+,{"stream_name":"stdout","time":552.962053051,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":552.962055462,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":552.962064138,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":552.962068675,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 10.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 13.89 GiB is allocated by PyTorch, and 540.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":552.962077124,"data":"\n"}
+,{"stream_name":"stdout","time":552.96207938,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s11/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s11_voc.mp3\n"}
+,{"stream_name":"stdout","time":555.963416326,"data":"\n"}
+,{"stream_name":"stdout","time":555.963461623,"data":"$ python /tmp/one.py full_s31\n"}
+,{"stream_name":"stdout","time":655.121483788,"data":"  Yes Papa! Make a splash! Ha ha ha! Johny Johny, yes Pa? Yes Papa! Playing in the sand? Yes Papa! Building a castle? Yes Papa! Show your castle! Ha ha ha! Johny Johny, yes Pa? Yes Papa! Going to the park? Yes Papa! Swinging so high? Yes Papa! Down the slide! Ha ha ha! Johny Johny, yes Papa? Yes Papa\n"}
+,{"stream_name":"stdout","time":655.121531109,"data":"full_s31 246.1 300.0  Watering the flowers? Yes Papa! Helping Papa? Yes Papa! Show your flower! Ha ha ha! Johny Johny, yes Pa? Yes Papa! Time for bed? Yes Papa! Hugging your teddy? Yes Papa! Close your eyes! Good night, Papa!\n"}
+,{"stream_name":"stdout","time":655.121538042,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":655.121542689,"data":"\n"}
+,{"stream_name":"stdout","time":655.121546765,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":655.121551496,"data":"Loading weights:  21%|██        | 262/1259 [00:00\u003c00:00, 2595.79it/s]\n"}
+,{"stream_name":"stdout","time":655.121557268,"data":"Loading weights:  41%|████▏     | 522/1259 [00:00\u003c00:00, 2534.06it/s]\n"}
+,{"stream_name":"stdout","time":655.12156201,"data":"Loading weights:  62%|██████▏   | 777/1259 [00:00\u003c00:00, 2532.05it/s]\n"}
+,{"stream_name":"stdout","time":655.121566556,"data":"Loading weights:  83%|████████▎ | 1041/1259 [00:00\u003c00:00, 2566.96it/s]\n"}
+,{"stream_name":"stdout","time":655.121572542,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2583.20it/s]\n"}
+,{"stream_name":"stdout","time":655.121577146,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":655.121582481,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":655.121587818,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":655.121594498,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":655.121599503,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":655.121617136,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":655.121621545,"data":"\n"}
+,{"stream_name":"stdout","time":655.121624663,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s31/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s31_voc.mp3\n"}
+,{"stream_name":"stdout","time":658.165478129,"data":"\n"}
+,{"stream_name":"stdout","time":658.165530102,"data":"$ python /tmp/one.py full_s34\n"}
+,{"stream_name":"stdout","time":757.397346911,"data":"Papa? Taking a bath? Yes Papa! Washing your hair? No Papa! Make some bubbles! Ha\n"}
+,{"stream_name":"stdout","time":757.397396434,"data":"full_s34 186.4 237.3  Yes Papa! Wearing your boots? Yes Papa! Make a splash! Ha ha ha! Johny Johny, yes Papa? Playing in the sand? Yes Papa! Building a castle? Yes Papa! Show your castle! Ha ha ha! Johny Johny, yes Papa? Going to the park? Yes Papa! Swinging so high? Yes Papa! Down the slide! Ha ha ha! Johny Johny, yes \n"}
+,{"stream_name":"stdout","time":757.397402619,"data":"full_s34 237.3 300.0  Yes Papa! Mixing the dough? Yes Papa! Taste a cookie! Ha ha ha! Johny Johny, yes Papa? Watering the flowers? Yes Papa! Helping Papa? Yo Papa! Show your flower! Ha ha ha! Johny Johny, yes Papa? Time for bed? Yes Papa! Hugging your teddy? Yes Papa! Show your eyes! Good night, Papa! Subtitles by the A\n"}
+,{"stream_name":"stdout","time":757.397406905,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":757.397410526,"data":"\n"}
+,{"stream_name":"stdout","time":757.397413706,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":757.397417805,"data":"Loading weights:  22%|██▏       | 275/1259 [00:00\u003c00:00, 2726.28it/s]\n"}
+,{"stream_name":"stdout","time":757.397422222,"data":"Loading weights:  44%|████▎     | 548/1259 [00:00\u003c00:00, 2607.39it/s]\n"}
+,{"stream_name":"stdout","time":757.397425622,"data":"Loading weights:  64%|██████▍   | 810/1259 [00:00\u003c00:00, 2589.62it/s]\n"}
+,{"stream_name":"stdout","time":757.397429163,"data":"Loading weights:  85%|████████▍ | 1070/1259 [00:00\u003c00:00, 2572.64it/s]\n"}
+,{"stream_name":"stdout","time":757.397432609,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2620.30it/s]\n"}
+,{"stream_name":"stdout","time":757.397436117,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":757.397439917,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":757.397445097,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":757.397448679,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":757.39746329,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":757.39746644,"data":"\n"}
+,{"stream_name":"stdout","time":757.397468932,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s34/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s34_voc.mp3\n"}
+,{"stream_name":"stdout","time":760.429683555,"data":"\n"}
+,{"stream_name":"stdout","time":760.429715646,"data":"$ python /tmp/one.py full_s35\n"}
+,{"stream_name":"stdout","time":856.773000894,"data":" Lift your pillow! Ha ha ha!\n"}
+,{"stream_name":"stdout","time":856.773047707,"data":"full_s35 60.6 112.5  Johny Johny, yes Papa? Taking your teeth? Yes Papa! Telling the truth? Yes Papa! Show your smile! Ha ha ha! Johny Johny, yes Papa? Eating candy? No Papa! Telling lies? No Papa! Open your pocket! Ha ha ha! Johny Johny, yes Papa? Eating your veggies? Yes Papa! Carrots and peas? Yes Papa! Show your pl\n"}
+,{"stream_name":"stdout","time":856.773054407,"data":"full_s35 112.5 185.9  Johny Johny, yes Papa? Drawing on walls? No Papa! Telling lies? No Papa! Show your crayons! Ha ha ha! Johny Johny, yes Papa? Tidy your toys? Yes Papa! Put them away? Yes Papa! Show your room! Ha ha ha! Johny Johny, yes Papa? Taking a bath? Yes Papa! Washing your hair? Yes Papa! Make some bubbles! H\n"}
+,{"stream_name":"stdout","time":856.773060123,"data":"full_s35 185.9 237.9  Jumping in puddles? Yes Papa! Wearing your boots? Yes Papa! Make a splash! Ha ha ha! Johny Johny, yes Papa? Playing in the sand? Yes Papa! Building a castle? Yes Papa! Show your castle! Ha ha ha! Johny Johny, yes Papa? Going to the park? Yes Papa! Swinging so high? Yes Papa! Down the slide? Ha ha h\n"}
+,{"stream_name":"stdout","time":856.773065303,"data":"full_s35 237.9 300.0  Baking with Papa? Yes Papa! Mixing the dough? Yes Papa! Taste a cookie? Ha ha ha! Johny Johny, yes Papa? Watering the flowers? Yes Papa! Helping Papa? Yes Papa! Show your flower? Ha ha ha! Johny Johny, yes Papa? Time for bed? Yes Papa! Hugging your teddy? Yes Papa! Close your eyes! Good night! Ha h\n"}
+,{"stream_name":"stdout","time":856.773070532,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":856.773074917,"data":"\n"}
+,{"stream_name":"stdout","time":856.773079176,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":856.773084328,"data":"Loading weights:  20%|██        | 252/1259 [00:00\u003c00:00, 2517.64it/s]\n"}
+,{"stream_name":"stdout","time":856.773090403,"data":"Loading weights:  40%|████      | 506/1259 [00:00\u003c00:00, 2527.94it/s]\n"}
+,{"stream_name":"stdout","time":856.773095224,"data":"Loading weights:  61%|██████    | 763/1259 [00:00\u003c00:00, 2534.04it/s]\n"}
+,{"stream_name":"stdout","time":856.773100005,"data":"Loading weights:  81%|████████  | 1018/1259 [00:00\u003c00:00, 2532.94it/s]\n"}
+,{"stream_name":"stdout","time":856.773104924,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2555.46it/s]\n"}
+,{"stream_name":"stdout","time":856.773111177,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":856.773128884,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":856.7731333,"data":"\n"}
+,{"stream_name":"stdout","time":856.77313803,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s35/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s35_voc.mp3\n"}
+,{"stream_name":"stdout","time":859.771975389,"data":"\n"}
+,{"stream_name":"stdout","time":859.772010567,"data":"$ python /tmp/one.py full_s36\n"}
+,{"stream_name":"stdout","time":900.448145054,"data":"n3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":900.448187845,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":900.448193938,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":900.448199128,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":900.44820376,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":900.4482086,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":900.448217552,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":900.44822073,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":900.448223624,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.44822658,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":900.448230171,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":900.448233047,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.448235975,"data":"    )\n"}
+,{"stream_name":"stdout","time":900.448238836,"data":"    ^\n"}
+,{"stream_name":"stdout","time":900.448241764,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":900.448244961,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":900.44824817,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":900.448251052,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":900.448253902,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.448256783,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":900.448259776,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":900.448262609,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.448265557,"data":"    )\n"}
+,{"stream_name":"stdout","time":900.448268373,"data":"    ^\n"}
+,{"stream_name":"stdout","time":900.44827118,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":900.448274278,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":900.448289074,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":900.44829181,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":900.448294107,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.448296391,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":900.448298752,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":900.448301084,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.448303448,"data":"    )\n"}
+,{"stream_name":"stdout","time":900.448333462,"data":"    ^\n"}
+,{"stream_name":"stdout","time":900.448337814,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":900.448341853,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":900.448345538,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":900.448354114,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 106.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 54.81 MiB is free. Including non-PyTorch memory, this process has 14.51 GiB memory in use. Of the allocated memory 13.91 GiB is allocated by PyTorch, and 477.34 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":900.448361228,"data":"\n"}
+,{"stream_name":"stdout","time":900.448364489,"data":"$ python /tmp/one.py full_s36\n"}
+,{"stream_name":"stdout","time":941.13437393,"data":"n3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":941.13442528,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":941.134431746,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":941.134436916,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":941.134441464,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":941.134448044,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":941.13445879,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":941.134461756,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":941.13446471,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.134496601,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":941.134500414,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":941.134503341,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.134506361,"data":"    )\n"}
+,{"stream_name":"stdout","time":941.134509741,"data":"    ^\n"}
+,{"stream_name":"stdout","time":941.134528058,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":941.134558484,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":941.1345794,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":941.134583294,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":941.134598605,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.134602299,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":941.134604782,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":941.134607191,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.134610009,"data":"    )\n"}
+,{"stream_name":"stdout","time":941.134627326,"data":"    ^\n"}
+,{"stream_name":"stdout","time":941.134631499,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":941.134635848,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":941.134642096,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":941.134645736,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":941.134650874,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.134655073,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":941.134658738,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":941.134663246,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.1346672,"data":"    )\n"}
+,{"stream_name":"stdout","time":941.134670947,"data":"    ^\n"}
+,{"stream_name":"stdout","time":941.134674351,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":941.134678352,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":941.134681958,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":941.134687866,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 106.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 54.81 MiB is free. Including non-PyTorch memory, this process has 14.51 GiB memory in use. Of the allocated memory 13.91 GiB is allocated by PyTorch, and 477.34 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":941.134693292,"data":"\n"}
+,{"stream_name":"stdout","time":941.134697824,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s36/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s36_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.237379179,"data":"\n"}
+,{"stream_name":"stdout","time":944.237406892,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":944.24857891,"data":"total 14280\n"}
+,{"stream_name":"stdout","time":944.248600886,"data":"drwxr-xr-x 2 root root    4096 Dec 19 19:35 .\n"}
+,{"stream_name":"stdout","time":944.248604076,"data":"drwxr-xr-x 3 root root    4096 Dec 19 19:20 ..\n"}
+,{"stream_name":"stdout","time":944.248606473,"data":"-rw-r--r-- 1 root root  188242 Dec 19 19:34 align.json\n"}
+,{"stream_name":"stdout","time":944.248616553,"data":"-rw-r--r-- 1 root root 2400801 Dec 19 19:29 full_s11_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.248618933,"data":"-rw-r--r-- 1 root root 2400801 Dec 19 19:31 full_s31_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.248621131,"data":"-rw-r--r-- 1 root root 2400801 Dec 19 19:26 full_s33_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.248623323,"data":"-rw-r--r-- 1 root root 2400801 Dec 19 19:32 full_s34_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.248625574,"data":"-rw-r--r-- 1 root root 2400801 Dec 19 19:34 full_s35_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.248627802,"data":"-rw-r--r-- 1 root root 2400801 Dec 19 19:35 full_s36_voc.mp3\n"}
+,{"stream_name":"stdout","time":944.24863001,"data":"\n"}
+,{"stream_name":"stderr","time":946.372348608,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":946.372376531,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":946.619000006,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":946.619023835,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":947.426882197,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":948.424808961,"data":"[NbConvertApp] Writing 283739 bytes to __results__.html\n"}
+]
