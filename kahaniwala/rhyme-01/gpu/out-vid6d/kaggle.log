@@ -1,0 +1,273 @@
+[{"stream_name":"stdout","time":1.144409841,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc; df -h /root /kaggle/working | tail -2\n"}
+,{"stream_name":"stdout","time":1.246905544,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.246932335,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.246937476,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.246941589,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.246945315,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.246948942,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.246952347,"data":"4\n"}
+,{"stream_name":"stdout","time":1.2469555190000001,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.246958806,"data":"/dev/loop2       20G  124K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.246962207,"data":"\n"}
+,{"stream_name":"stdout","time":1.246967111,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":252.555678165,"data":"ing files:  16% (330/2059)\n"}
+,{"stream_name":"stdout","time":252.555731827,"data":"Updating files:  17% (351/2059)\n"}
+,{"stream_name":"stdout","time":252.555738423,"data":"Updating files:  18% (371/2059)\n"}
+,{"stream_name":"stdout","time":252.555742895,"data":"Updating files:  19% (392/2059)\n"}
+,{"stream_name":"stdout","time":252.555747044,"data":"Updating files:  20% (412/2059)\n"}
+,{"stream_name":"stdout","time":252.555751139,"data":"Updating files:  21% (433/2059)\n"}
+,{"stream_name":"stdout","time":252.555755312,"data":"Updating files:  21% (452/2059)\n"}
+,{"stream_name":"stdout","time":252.55575945,"data":"Updating files:  22% (453/2059)\n"}
+,{"stream_name":"stdout","time":252.555765555,"data":"Updating files:  23% (474/2059)\n"}
+,{"stream_name":"stdout","time":252.555773064,"data":"Updating files:  24% (495/2059)\n"}
+,{"stream_name":"stdout","time":252.55577591,"data":"Updating files:  25% (515/2059)\n"}
+,{"stream_name":"stdout","time":252.555778767,"data":"Updating files:  26% (536/2059)\n"}
+,{"stream_name":"stdout","time":252.55578166,"data":"Updating files:  26% (550/2059)\n"}
+,{"stream_name":"stdout","time":252.55578448,"data":"Updating files:  27% (556/2059)\n"}
+,{"stream_name":"stdout","time":252.555787476,"data":"Updating files:  27% (559/2059)\n"}
+,{"stream_name":"stdout","time":252.555790404,"data":"Updating files:  27% (562/2059)\n"}
+,{"stream_name":"stdout","time":252.555793142,"data":"Updating files:  28% (577/2059)\n"}
+,{"stream_name":"stdout","time":252.55579588,"data":"Updating files:  29% (598/2059)\n"}
+,{"stream_name":"stdout","time":252.555798596,"data":"Updating files:  30% (618/2059)\n"}
+,{"stream_name":"stdout","time":252.555801395,"data":"Updating files:  31% (639/2059)\n"}
+,{"stream_name":"stdout","time":252.55580477,"data":"Updating files:  32% (659/2059)\n"}
+,{"stream_name":"stdout","time":252.555822329,"data":"Updating files:  33% (680/2059)\n"}
+,{"stream_name":"stdout","time":252.55582739,"data":"Updating files:  34% (701/2059)\n"}
+,{"stream_name":"stdout","time":252.555832149,"data":"Updating files:  35% (721/2059)\n"}
+,{"stream_name":"stdout","time":252.555837002,"data":"Updating files:  36% (742/2059)\n"}
+,{"stream_name":"stdout","time":252.555841167,"data":"Updating files:  37% (762/2059)\n"}
+,{"stream_name":"stdout","time":252.555845319,"data":"Updating files:  38% (783/2059)\n"}
+,{"stream_name":"stdout","time":252.555860957,"data":"Updating files:  39% (804/2059)\n"}
+,{"stream_name":"stdout","time":252.55586433,"data":"Updating files:  40% (824/2059)\n"}
+,{"stream_name":"stdout","time":252.555867647,"data":"Updating files:  41% (845/2059)\n"}
+,{"stream_name":"stdout","time":252.555870815,"data":"Updating files:  42% (865/2059)\n"}
+,{"stream_name":"stdout","time":252.5558741,"data":"Updating files:  43% (886/2059)\n"}
+,{"stream_name":"stdout","time":252.555877289,"data":"Updating files:  44% (906/2059)\n"}
+,{"stream_name":"stdout","time":252.555880682,"data":"Updating files:  45% (927/2059)\n"}
+,{"stream_name":"stdout","time":252.555888854,"data":"Updating files:  46% (948/2059)\n"}
+,{"stream_name":"stdout","time":252.555891692,"data":"Updating files:  46% (964/2059)\n"}
+,{"stream_name":"stdout","time":252.555893907,"data":"Updating files:  47% (968/2059)\n"}
+,{"stream_name":"stdout","time":252.555896134,"data":"Updating files:  48% (989/2059)\n"}
+,{"stream_name":"stdout","time":252.555898387,"data":"Updating files:  49% (1009/2059)\n"}
+,{"stream_name":"stdout","time":252.555900715,"data":"Updating files:  50% (1030/2059)\n"}
+,{"stream_name":"stdout","time":252.555903325,"data":"Updating files:  51% (1051/2059)\n"}
+,{"stream_name":"stdout","time":252.555918384,"data":"Updating files:  52% (1071/2059)\n"}
+,{"stream_name":"stdout","time":252.555922684,"data":"Updating files:  53% (1092/2059)\n"}
+,{"stream_name":"stdout","time":252.555926384,"data":"Updating files:  54% (1112/2059)\n"}
+,{"stream_name":"stdout","time":252.555929962,"data":"Updating files:  55% (1133/2059)\n"}
+,{"stream_name":"stdout","time":252.555934048,"data":"Updating files:  56% (1154/2059)\n"}
+,{"stream_name":"stdout","time":252.55593745,"data":"Updating files:  57% (1174/2059)\n"}
+,{"stream_name":"stdout","time":252.555940772,"data":"Updating files:  58% (1195/2059)\n"}
+,{"stream_name":"stdout","time":252.555944007,"data":"Updating files:  59% (1215/2059)\n"}
+,{"stream_name":"stdout","time":252.555947225,"data":"Updating files:  60% (1236/2059)\n"}
+,{"stream_name":"stdout","time":252.555950482,"data":"Updating files:  61% (1256/2059)\n"}
+,{"stream_name":"stdout","time":252.555953676,"data":"Updating files:  62% (1277/2059)\n"}
+,{"stream_name":"stdout","time":252.555956919,"data":"Updating files:  63% (1298/2059)\n"}
+,{"stream_name":"stdout","time":252.555960189,"data":"Updating files:  64% (1318/2059)\n"}
+,{"stream_name":"stdout","time":252.555963438,"data":"Updating files:  65% (1339/2059)\n"}
+,{"stream_name":"stdout","time":252.555966673,"data":"Updating files:  66% (1359/2059)\n"}
+,{"stream_name":"stdout","time":252.555969891,"data":"Updating files:  67% (1380/2059)\n"}
+,{"stream_name":"stdout","time":252.555973117,"data":"Updating files:  68% (1401/2059)\n"}
+,{"stream_name":"stdout","time":252.555976329,"data":"Updating files:  69% (1421/2059)\n"}
+,{"stream_name":"stdout","time":252.555979585,"data":"Updating files:  70% (1442/2059)\n"}
+,{"stream_name":"stdout","time":252.555982796,"data":"Updating files:  71% (1462/2059)\n"}
+,{"stream_name":"stdout","time":252.555985994,"data":"Updating files:  72% (1483/2059)\n"}
+,{"stream_name":"stdout","time":252.555989293,"data":"Updating files:  73% (1504/2059)\n"}
+,{"stream_name":"stdout","time":252.555999597,"data":"Updating files:  74% (1524/2059)\n"}
+,{"stream_name":"stdout","time":252.556013999,"data":"Updating files:  75% (1545/2059)\n"}
+,{"stream_name":"stdout","time":252.556017777,"data":"Updating files:  76% (1565/2059)\n"}
+,{"stream_name":"stdout","time":252.556021822,"data":"Updating files:  76% (1570/2059)\n"}
+,{"stream_name":"stdout","time":252.556030355,"data":"Updating files:  77% (1586/2059)\n"}
+,{"stream_name":"stdout","time":252.556033938,"data":"Updating files:  78% (1607/2059)\n"}
+,{"stream_name":"stdout","time":252.556037169,"data":"Updating files:  79% (1627/2059)\n"}
+,{"stream_name":"stdout","time":252.556040414,"data":"Updating files:  80% (1648/2059)\n"}
+,{"stream_name":"stdout","time":252.556043609,"data":"Updating files:  81% (1668/2059)\n"}
+,{"stream_name":"stdout","time":252.556046931,"data":"Updating files:  82% (1689/2059)\n"}
+,{"stream_name":"stdout","time":252.556050145,"data":"Updating files:  83% (1709/2059)\n"}
+,{"stream_name":"stdout","time":252.556053403,"data":"Updating files:  84% (1730/2059)\n"}
+,{"stream_name":"stdout","time":252.556056639,"data":"Updating files:  85% (1751/2059)\n"}
+,{"stream_name":"stdout","time":252.556059864,"data":"Updating files:  86% (1771/2059)\n"}
+,{"stream_name":"stdout","time":252.556064641,"data":"Updating files:  87% (1792/2059)\n"}
+,{"stream_name":"stdout","time":252.556067976,"data":"Updating files:  88% (1812/2059)\n"}
+,{"stream_name":"stdout","time":252.556071307,"data":"Updating files:  89% (1833/2059)\n"}
+,{"stream_name":"stdout","time":252.556074521,"data":"Updating files:  90% (1854/2059)\n"}
+,{"stream_name":"stdout","time":252.556077746,"data":"Updating files:  91% (1874/2059)\n"}
+,{"stream_name":"stdout","time":252.556080962,"data":"Updating files:  92% (1895/2059)\n"}
+,{"stream_name":"stdout","time":252.55608422,"data":"Updating files:  93% (1915/2059)\n"}
+,{"stream_name":"stdout","time":252.556092692,"data":"Updating files:  94% (1936/2059)\n"}
+,{"stream_name":"stdout","time":252.556096027,"data":"Updating files:  95% (1957/2059)\n"}
+,{"stream_name":"stdout","time":252.556110288,"data":"Updating files:  96% (1977/2059)\n"}
+,{"stream_name":"stdout","time":252.556114456,"data":"Updating files:  97% (1998/2059)\n"}
+,{"stream_name":"stdout","time":252.556118221,"data":"Updating files:  98% (2018/2059)\n"}
+,{"stream_name":"stdout","time":252.556121715,"data":"Updating files:  99% (2039/2059)\n"}
+,{"stream_name":"stdout","time":252.55612577,"data":"Updating files: 100% (2059/2059)\n"}
+,{"stream_name":"stdout","time":252.556129215,"data":"Updating files: 100% (2059/2059), done.\n"}
+,{"stream_name":"stdout","time":252.55613254,"data":"\n"}
+,{"stream_name":"stdout","time":252.556135677,"data":"$ pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg faster-whisper\n"}
+,{"stream_name":"stdout","time":297.225596179,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":297.225638789,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":297.225646032,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":297.225651014,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":297.225656058,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":297.225661334,"data":"\n"}
+,{"stream_name":"stdout","time":305.478444692,"data":"GPUs 2 using 1 worker\n"}
+,{"stream_name":"stderr","time":316.462785523,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":380.004046221,"data":"\rFetching 3 files:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rFetching 3 files:  33%|███▎      | 1/3 [00:19\u003c00:39, 19.68s/it]\rFetching 3 files:  67%|██████▋   | 2/3 [00:55\u003c00:29, 29.02s/it]\rFetching 3 files: 100%|██████████| 3/3 [00:55\u003c00:00, 18.41s/it]\n"}
+,{"stream_name":"stderr","time":380.382599447,"data":"\rLoading weights:   0%|          | 0/242 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 242/242 [00:00\u003c00:00, 2527.64it/s]\n"}
+,{"stream_name":"stdout","time":1823.263471634,"data":"emb {'v06_call': 1.59, 'v06_intro2': 1.46, 'v07_q2': 1.5, 'v08_q2': 1.65, 'v10_call': 1.53, 'v11_call': 1.52, 'v11_laugh': 1.2, 'v12_q2': 1.34, 'v14_call': 1.29, 'v14_laugh': 1.88, 'v15_laugh': 1.69, 'v15_q2': 1.64, 'v16_intro2': 1.77, 'v16_yes': 1.1}\n"}
+,{"stream_name":"stderr","time":1876.85411089,"data":"\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rFetching 2 files:  50%|█████     | 1/2 [00:00\u003c00:00,  4.15it/s]\rFetching 2 files: 100%|██████████| 2/2 [00:52\u003c00:00, 31.05s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:52\u003c00:00, 26.43s/it]\n"}
+,{"stream_name":"stderr","time":1895.230621202,"data":"\rFetching 8 files:   0%|          | 0/8 [00:00\u003c?, ?it/s]\rFetching 8 files:  62%|██████▎   | 5/8 [00:00\u003c00:00, 20.16it/s]\rFetching 8 files:  88%|████████▊ | 7/8 [00:13\u003c00:00, 20.16it/s]\rFetching 8 files: 100%|██████████| 8/8 [00:18\u003c00:00,  2.78s/it]\rFetching 8 files: 100%|██████████| 8/8 [00:18\u003c00:00,  2.26s/it]\n"}
+,{"stream_name":"stderr","time":1912.198250662,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":1912.198289612,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":1919.465998978,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":1919.466026023,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1919.568760067,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":1919.568783754,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1919.701015799,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":1919.702766911,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":1919.80514971,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":1921.864052247,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":1960.033451368,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":1960.067087422,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":1960.067117587,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":1962.710828901,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  33%|███▎      | 1/3 [00:02\u003c00:04,  2.11s/it]\rLoading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.39it/s]\n"}
+,{"stream_name":"stdout","time":1962.745110477,"data":"21:45:13 [gpu0] loaded 1024 576 57 [1000, 757, 522] 0 MB\n"}
+,{"stream_name":"stderr","time":1993.20497047,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:09\u003c00:18,  9.44s/it]\r 67%|██████▋   | 2/3 [00:15\u003c00:07,  7.72s/it]\r100%|██████████| 3/3 [00:22\u003c00:00,  7.19s/it]\r100%|██████████| 3/3 [00:22\u003c00:00,  7.50s/it]\n"}
+,{"stream_name":"stdout","time":2002.059578785,"data":"21:45:52 [gpu0] v06_call_s1 latents 39 ok\n"}
+,{"stream_name":"stdout","time":2002.067609189,"data":"21:45:52 [gpu0] v06_call_s1 queued\n"}
+,{"stream_name":"stderr","time":2042.424859562,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:15\u003c00:30, 15.46s/it]\r 67%|██████▋   | 2/3 [00:27\u003c00:13, 13.39s/it]\r100%|██████████| 3/3 [00:39\u003c00:00, 12.78s/it]\r100%|██████████| 3/3 [00:39\u003c00:00, 13.15s/it]\n"}
+,{"stream_name":"stdout","time":2053.490915603,"data":"21:46:44 [gpu0] v06_intro2_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":2053.500054632,"data":"21:46:44 [gpu0] v06_intro2_s1 queued\n"}
+,{"stream_name":"stderr","time":2079.097434818,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.71s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.54s/it][vost#0:0/libx264 @ 0x5648df00a580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stderr","time":2079.163549583,"data":"\r100%|██████████| 3/3 [00:24\u003c00:00,  7.86s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.26s/it]\n"}
+,{"stream_name":"stdout","time":2082.637131749,"data":"21:47:13 [dec] v06_call_s1 saved 75 s 75.36895776368654\n"}
+,{"stream_name":"stdout","time":2087.852919731,"data":"21:47:18 [gpu0] v07_q2_s1 latents 34 ok\n"}
+,{"stream_name":"stdout","time":2087.859795351,"data":"21:47:18 [gpu0] v07_q2_s1 queued\n"}
+,{"stream_name":"stderr","time":2114.018759558,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.81s/it]\r 67%|██████▋   | 2/3 [00:18\u003c00:08,  8.69s/it]\r100%|██████████| 3/3 [00:25\u003c00:00,  8.04s/it]\r100%|██████████| 3/3 [00:25\u003c00:00,  8.43s/it]\n"}
+,{"stream_name":"stdout","time":2121.528253725,"data":"21:47:52 [gpu0] v08_q2_s1 latents 34 ok\n"}
+,{"stream_name":"stdout","time":2121.534869372,"data":"21:47:52 [gpu0] v08_q2_s1 queued\n"}
+,{"stream_name":"stderr","time":2147.222665349,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.72s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.57s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  7.86s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.27s/it]\n"}
+,{"stream_name":"stdout","time":2154.581272367,"data":"21:48:25 [gpu0] v10_call_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":2154.587577033,"data":"21:48:25 [gpu0] v10_call_s1 queued\n"}
+,{"stream_name":"stderr","time":2180.415395084,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.75s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.59s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  7.92s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.31s/it]\n"}
+,{"stream_name":"stdout","time":2187.842671146,"data":"21:48:58 [gpu0] v11_call_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":2187.849233067,"data":"21:48:58 [gpu0] v11_call_s1 queued\n"}
+,{"stream_name":"stderr","time":2195.367378833,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x59d4a634e580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2200.119120631,"data":"21:49:10 [dec] v06_intro2_s1 saved 117 s 83.06764265999401\n"}
+,{"stream_name":"stderr","time":2229.954627563,"data":"\r 33%|███▎      | 1/3 [00:16\u003c00:32, 16.14s/it]\r 67%|██████▋   | 2/3 [00:28\u003c00:13, 13.99s/it]\r100%|██████████| 3/3 [00:41\u003c00:00, 13.36s/it]\r100%|██████████| 3/3 [00:41\u003c00:00, 13.75s/it]\n"}
+,{"stream_name":"stdout","time":2237.158275676,"data":"21:49:47 [gpu0] v11_laugh_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":2237.166845684,"data":"21:49:47 [gpu0] v11_laugh_s1 queued\n"}
+,{"stream_name":"stderr","time":2262.842362165,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.74s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.57s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  7.87s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.27s/it]\n"}
+,{"stream_name":"stdout","time":2270.187708234,"data":"21:50:20 [gpu0] v12_q2_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":2270.194041814,"data":"21:50:20 [gpu0] v12_q2_s1 queued\n"}
+,{"stream_name":"stderr","time":2279.749277951,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x56c07e7f9580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2283.251732315,"data":"21:50:33 [dec] v07_q2_s1 saved 83 s 80.17640376220858\n"}
+,{"stream_name":"stderr","time":2295.899127282,"data":"\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.74s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.55s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  7.88s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.28s/it]\n"}
+,{"stream_name":"stdout","time":2303.248790587,"data":"21:50:53 [gpu0] v14_call_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":2303.255008159,"data":"21:50:53 [gpu0] v14_call_s1 queued\n"}
+,{"stream_name":"stderr","time":2344.903978454,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:32, 16.10s/it]\r 67%|██████▋   | 2/3 [00:28\u003c00:13, 13.90s/it]\r100%|██████████| 3/3 [00:40\u003c00:00, 13.17s/it]\r100%|██████████| 3/3 [00:40\u003c00:00, 13.59s/it]\n"}
+,{"stream_name":"stdout","time":2352.182236582,"data":"21:51:42 [gpu0] v14_laugh_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":2352.191516431,"data":"21:51:42 [gpu0] v14_laugh_s1 queued\n"}
+,{"stream_name":"stderr","time":2362.949440113,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x59e75a95c580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2366.228206173,"data":"21:51:56 [dec] v08_q2_s1 saved 83 s 84.0760250917949\n"}
+,{"stream_name":"stderr","time":2394.099881017,"data":"\r 33%|███▎      | 1/3 [00:16\u003c00:32, 16.01s/it]\r 67%|██████▋   | 2/3 [00:28\u003c00:13, 13.91s/it]\r100%|██████████| 3/3 [00:40\u003c00:00, 13.29s/it]\r100%|██████████| 3/3 [00:40\u003c00:00, 13.66s/it]\n"}
+,{"stream_name":"stdout","time":2401.419481374,"data":"21:52:32 [gpu0] v15_laugh_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":2401.428035004,"data":"21:52:32 [gpu0] v15_laugh_s1 queued\n"}
+,{"stream_name":"stderr","time":2427.209625627,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.77s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.60s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  7.90s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.31s/it]\n"}
+,{"stream_name":"stdout","time":2434.495284664,"data":"21:53:05 [gpu0] v15_q2_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":2434.501891561,"data":"21:53:05 [gpu0] v15_q2_s1 queued\n"}
+,{"stream_name":"stderr","time":2445.85556009,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x58451a9e2580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2449.100062553,"data":"21:53:19 [dec] v10_call_s1 saved 82 s 83.65584098384939\n"}
+,{"stream_name":"stderr","time":2476.339076595,"data":"\r 33%|███▎      | 1/3 [00:16\u003c00:32, 16.07s/it]\r 67%|██████▋   | 2/3 [00:28\u003c00:13, 13.91s/it]\r100%|██████████| 3/3 [00:40\u003c00:00, 13.26s/it]\r100%|██████████| 3/3 [00:40\u003c00:00, 13.65s/it]\n"}
+,{"stream_name":"stdout","time":2483.658088725,"data":"21:53:54 [gpu0] v16_intro2_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":2483.666871792,"data":"21:53:54 [gpu0] v16_intro2_s1 queued\n"}
+,{"stream_name":"stderr","time":2509.512470934,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:10\u003c00:21, 10.81s/it]\r 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.62s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  7.91s/it]\r100%|██████████| 3/3 [00:24\u003c00:00,  8.32s/it]\n"}
+,{"stream_name":"stdout","time":2516.804150412,"data":"21:54:27 [gpu0] v16_yes_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":2516.81037138,"data":"21:54:27 [gpu0] v16_yes_s1 queued\n"}
+,{"stream_name":"stderr","time":2528.339734435,"data":"[vost#0:0/libx264 @ 0x5687252cf580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2531.297917269,"data":"21:54:42 [dec] v11_call_s1 saved 82 s 81.95490685411829\n"}
+,{"stream_name":"stderr","time":2643.434214596,"data":"[vost#0:0/libx264 @ 0x587b8db40580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2647.774439165,"data":"21:56:38 [dec] v11_laugh_s1 saved 116 s 79.441247302915\n"}
+,{"stream_name":"stderr","time":2726.867185761,"data":"[vost#0:0/libx264 @ 0x566dfe110580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2729.727639937,"data":"21:58:00 [dec] v12_q2_s1 saved 82 s 86.75498085286009\n"}
+,{"stream_name":"stderr","time":2808.764233621,"data":"[vost#0:0/libx264 @ 0x57af13f9c580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2811.673715965,"data":"21:59:22 [dec] v14_call_s1 saved 81 s 81.06262203078074\n"}
+,{"stream_name":"stderr","time":2923.505563754,"data":"[vost#0:0/libx264 @ 0x5659b98d7580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2927.200689392,"data":"22:01:17 [dec] v14_laugh_s1 saved 115 s 84.64354995868423\n"}
+,{"stream_name":"stderr","time":3039.247409919,"data":"[vost#0:0/libx264 @ 0x5c981613f580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3044.016699734,"data":"22:03:14 [dec] v15_laugh_s1 saved 116 s 87.3253398132672\n"}
+,{"stream_name":"stderr","time":3123.117074051,"data":"[vost#0:0/libx264 @ 0x583fd2446580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3125.90250477,"data":"22:04:36 [dec] v15_q2_s1 saved 81 s 87.47117588864792\n"}
+,{"stream_name":"stderr","time":3237.689787814,"data":"[vost#0:0/libx264 @ 0x585a48a17580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3241.992920083,"data":"22:06:32 [dec] v16_intro2_s1 saved 115 s 67.07769339352724\n"}
+,{"stream_name":"stderr","time":3321.166775548,"data":"[vost#0:0/libx264 @ 0x5970a5e68580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3324.172120931,"data":"22:07:54 [dec] v16_yes_s1 saved 82 s 77.43137144195592\n"}
+,{"stream_name":"stdout","time":3325.633037605,"data":"$ ls -la /kaggle/working/out; cat /kaggle/working/out/log_gpu*.txt /kaggle/working/out/log_dec.txt\n"}
+,{"stream_name":"stdout","time":3325.851310001,"data":"-r--r-- 1 root root    95234 Dec 19 21:59 v14_call_s1_mid.jpg\n"}
+,{"stream_name":"stdout","time":3325.851337405,"data":"-rw-r--r-- 1 root root  4518670 Dec 19 21:59 v14_call_s1.mp4\n"}
+,{"stream_name":"stdout","time":3325.851355044,"data":"-rw-r--r-- 1 root root   144943 Dec 19 22:01 v14_laugh_s1_last.jpg\n"}
+,{"stream_name":"stdout","time":3325.851359925,"data":"-rw-r--r-- 1 root root   107279 Dec 19 22:01 v14_laugh_s1_mid.jpg\n"}
+,{"stream_name":"stdout","time":3325.851364735,"data":"-rw-r--r-- 1 root root  6833458 Dec 19 22:01 v14_laugh_s1.mp4\n"}
+,{"stream_name":"stdout","time":3325.851368797,"data":"-rw-r--r-- 1 root root   152181 Dec 19 22:03 v15_laugh_s1_last.jpg\n"}
+,{"stream_name":"stdout","time":3325.851373351,"data":"-rw-r--r-- 1 root root   120126 Dec 19 22:03 v15_laugh_s1_mid.jpg\n"}
+,{"stream_name":"stdout","time":3325.851377448,"data":"-rw-r--r-- 1 root root 10582762 Dec 19 22:03 v15_laugh_s1.mp4\n"}
+,{"stream_name":"stdout","time":3325.851381751,"data":"-rw-r--r-- 1 root root   164381 Dec 19 22:04 v15_q2_s1_last.jpg\n"}
+,{"stream_name":"stdout","time":3325.851386046,"data":"-rw-r--r-- 1 root root   121707 Dec 19 22:04 v15_q2_s1_mid.jpg\n"}
+,{"stream_name":"stdout","time":3325.851390726,"data":"-rw-r--r-- 1 root root  5770290 Dec 19 22:04 v15_q2_s1.mp4\n"}
+,{"stream_name":"stdout","time":3325.851395262,"data":"-rw-r--r-- 1 root root   105326 Dec 19 22:06 v16_intro2_s1_last.jpg\n"}
+,{"stream_name":"stdout","time":3325.851399913,"data":"-rw-r--r-- 1 root root    88005 Dec 19 22:06 v16_intro2_s1_mid.jpg\n"}
+,{"stream_name":"stdout","time":3325.851404092,"data":"-rw-r--r-- 1 root root  7254279 Dec 19 22:06 v16_intro2_s1.mp4\n"}
+,{"stream_name":"stdout","time":3325.851409171,"data":"-rw-r--r-- 1 root root   131623 Dec 19 22:07 v16_yes_s1_last.jpg\n"}
+,{"stream_name":"stdout","time":3325.851424791,"data":"-rw-r--r-- 1 root root    93609 Dec 19 22:07 v16_yes_s1_mid.jpg\n"}
+,{"stream_name":"stdout","time":3325.851428653,"data":"-rw-r--r-- 1 root root  5074299 Dec 19 22:07 v16_yes_s1.mp4\n"}
+,{"stream_name":"stdout","time":3325.851432248,"data":"21:45:13 [gpu0] loaded 1024 576 57 [1000, 757, 522] 0 MB\n"}
+,{"stream_name":"stdout","time":3325.851435893,"data":"21:45:52 [gpu0] v06_call_s1 latents 39 ok\n"}
+,{"stream_name":"stdout","time":3325.851439327,"data":"21:45:52 [gpu0] v06_call_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851442203,"data":"21:46:44 [gpu0] v06_intro2_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3325.851445389,"data":"21:46:44 [gpu0] v06_intro2_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851448986,"data":"21:47:18 [gpu0] v07_q2_s1 latents 34 ok\n"}
+,{"stream_name":"stdout","time":3325.851452422,"data":"21:47:18 [gpu0] v07_q2_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851455595,"data":"21:47:52 [gpu0] v08_q2_s1 latents 34 ok\n"}
+,{"stream_name":"stdout","time":3325.851459092,"data":"21:47:52 [gpu0] v08_q2_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851462028,"data":"21:48:25 [gpu0] v10_call_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":3325.851465732,"data":"21:48:25 [gpu0] v10_call_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851469145,"data":"21:48:58 [gpu0] v11_call_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":3325.851472863,"data":"21:48:58 [gpu0] v11_call_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851475974,"data":"21:49:47 [gpu0] v11_laugh_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":3325.851478996,"data":"21:49:47 [gpu0] v11_laugh_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851482342,"data":"21:50:20 [gpu0] v12_q2_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":3325.851485733,"data":"21:50:20 [gpu0] v12_q2_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851489045,"data":"21:50:53 [gpu0] v14_call_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":3325.851492328,"data":"21:50:53 [gpu0] v14_call_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851496125,"data":"21:51:42 [gpu0] v14_laugh_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":3325.851500032,"data":"21:51:42 [gpu0] v14_laugh_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851502882,"data":"21:52:32 [gpu0] v15_laugh_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":3325.851506554,"data":"21:52:32 [gpu0] v15_laugh_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851510641,"data":"21:53:05 [gpu0] v15_q2_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":3325.851515678,"data":"21:53:05 [gpu0] v15_q2_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.85151939,"data":"21:53:54 [gpu0] v16_intro2_s1 latents 49 ok\n"}
+,{"stream_name":"stdout","time":3325.851523168,"data":"21:53:54 [gpu0] v16_intro2_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.851526469,"data":"21:54:27 [gpu0] v16_yes_s1 latents 33 ok\n"}
+,{"stream_name":"stdout","time":3325.851551941,"data":"21:54:27 [gpu0] v16_yes_s1 queued\n"}
+,{"stream_name":"stdout","time":3325.85155542,"data":"21:47:13 [dec] v06_call_s1 saved 75 s 75.36895776368654\n"}
+,{"stream_name":"stdout","time":3325.851558704,"data":"21:49:10 [dec] v06_intro2_s1 saved 117 s 83.06764265999401\n"}
+,{"stream_name":"stdout","time":3325.85156191,"data":"21:50:33 [dec] v07_q2_s1 saved 83 s 80.17640376220858\n"}
+,{"stream_name":"stdout","time":3325.851565396,"data":"21:51:56 [dec] v08_q2_s1 saved 83 s 84.0760250917949\n"}
+,{"stream_name":"stdout","time":3325.851568774,"data":"21:53:19 [dec] v10_call_s1 saved 82 s 83.65584098384939\n"}
+,{"stream_name":"stdout","time":3325.851589643,"data":"21:54:42 [dec] v11_call_s1 saved 82 s 81.95490685411829\n"}
+,{"stream_name":"stdout","time":3325.8515939,"data":"21:56:38 [dec] v11_laugh_s1 saved 116 s 79.441247302915\n"}
+,{"stream_name":"stdout","time":3325.851597393,"data":"21:58:00 [dec] v12_q2_s1 saved 82 s 86.75498085286009\n"}
+,{"stream_name":"stdout","time":3325.85160078,"data":"21:59:22 [dec] v14_call_s1 saved 81 s 81.06262203078074\n"}
+,{"stream_name":"stdout","time":3325.851604398,"data":"22:01:17 [dec] v14_laugh_s1 saved 115 s 84.64354995868423\n"}
+,{"stream_name":"stdout","time":3325.851608347,"data":"22:03:14 [dec] v15_laugh_s1 saved 116 s 87.3253398132672\n"}
+,{"stream_name":"stdout","time":3325.851611657,"data":"22:04:36 [dec] v15_q2_s1 saved 81 s 87.47117588864792\n"}
+,{"stream_name":"stdout","time":3325.851615071,"data":"22:06:32 [dec] v16_intro2_s1 saved 115 s 67.07769339352724\n"}
+,{"stream_name":"stdout","time":3325.851618738,"data":"22:07:54 [dec] v16_yes_s1 saved 82 s 77.43137144195592\n"}
+,{"stream_name":"stdout","time":3325.851621909,"data":"\n"}
+,{"stream_name":"stderr","time":3329.686252649,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3329.686290254,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3330.027270974,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3330.02729869,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3331.515496357,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3332.736811091,"data":"[NbConvertApp] Writing 344318 bytes to __results__.html\n"}
+]

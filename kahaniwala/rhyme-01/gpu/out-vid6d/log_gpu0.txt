@@ -1,0 +1,29 @@
+21:45:13 [gpu0] loaded 1024 576 57 [1000, 757, 522] 0 MB
+21:45:52 [gpu0] v06_call_s1 latents 39 ok
+21:45:52 [gpu0] v06_call_s1 queued
+21:46:44 [gpu0] v06_intro2_s1 latents 51 ok
+21:46:44 [gpu0] v06_intro2_s1 queued
+21:47:18 [gpu0] v07_q2_s1 latents 34 ok
+21:47:18 [gpu0] v07_q2_s1 queued
+21:47:52 [gpu0] v08_q2_s1 latents 34 ok
+21:47:52 [gpu0] v08_q2_s1 queued
+21:48:25 [gpu0] v10_call_s1 latents 33 ok
+21:48:25 [gpu0] v10_call_s1 queued
+21:48:58 [gpu0] v11_call_s1 latents 33 ok
+21:48:58 [gpu0] v11_call_s1 queued
+21:49:47 [gpu0] v11_laugh_s1 latents 49 ok
+21:49:47 [gpu0] v11_laugh_s1 queued
+21:50:20 [gpu0] v12_q2_s1 latents 33 ok
+21:50:20 [gpu0] v12_q2_s1 queued
+21:50:53 [gpu0] v14_call_s1 latents 33 ok
+21:50:53 [gpu0] v14_call_s1 queued
+21:51:42 [gpu0] v14_laugh_s1 latents 49 ok
+21:51:42 [gpu0] v14_laugh_s1 queued
+21:52:32 [gpu0] v15_laugh_s1 latents 49 ok
+21:52:32 [gpu0] v15_laugh_s1 queued
+21:53:05 [gpu0] v15_q2_s1 latents 33 ok
+21:53:05 [gpu0] v15_q2_s1 queued
+21:53:54 [gpu0] v16_intro2_s1 latents 49 ok
+21:53:54 [gpu0] v16_intro2_s1 queued
+21:54:27 [gpu0] v16_yes_s1 latents 33 ok
+21:54:27 [gpu0] v16_yes_s1 queued
