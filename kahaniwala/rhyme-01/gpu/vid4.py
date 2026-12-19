@@ -157,8 +157,8 @@ for j in jobs:
 os.makedirs("/tmp/lat", exist_ok=True)
 nexp = sum(len(c["shots"]) * len(c["seeds"]) for c in S["chains"])
 dg = 1 if torch.cuda.device_count() > 1 else 0
-pd = subprocess.Popen([sys.executable, G + "vid3.py", "decoder", str(dg), str(nexp)])
-pg = subprocess.Popen([sys.executable, G + "vid3.py", "worker", "0", json.dumps(jobs)])
+pd = subprocess.Popen([sys.executable, G + "vid4.py", "decoder", str(dg), str(nexp)])
+pg = subprocess.Popen([sys.executable, G + "vid4.py", "worker", "0", json.dumps(jobs)])
 pg.wait(); open("/tmp/lat/GEN_DONE", "w").write("1")
 ps = [pd]
 for p in ps: p.wait()
