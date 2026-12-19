@@ -1,0 +1,29 @@
+13:33:44 [gpu0] loaded 1024 576 81 [1000, 757, 522] 0 MB
+13:34:36 [gpu0] b_no_s1 latents 51 ok
+13:34:36 [gpu0] b_no_s1 queued
+13:35:26 [gpu0] b_lean_s1 latents 49 ok
+13:35:26 [gpu0] b_lean_s1 queued
+13:36:14 [gpu0] b_no2_s1 latents 48 ok
+13:36:14 [gpu0] b_no2_s1 queued
+13:37:04 [gpu0] b_pillow_s1 latents 50 ok
+13:37:04 [gpu0] b_pillow_s1 queued
+13:37:53 [gpu0] b_laugh_s1 latents 49 ok
+13:37:53 [gpu0] b_laugh_s1 queued
+13:38:43 [gpu0] t_brush_s1 latents 49 ok
+13:38:43 [gpu0] t_brush_s1 queued
+13:39:33 [gpu0] t_papa_s1 latents 50 ok
+13:39:33 [gpu0] t_papa_s1 queued
+13:40:22 [gpu0] t_yes_s1 latents 49 ok
+13:40:22 [gpu0] t_yes_s1 queued
+13:41:13 [gpu0] t_both_s1 latents 51 ok
+13:41:13 [gpu0] t_both_s1 queued
+13:42:03 [gpu0] t_papa2_s1 latents 50 ok
+13:42:03 [gpu0] t_papa2_s1 queued
+13:42:52 [gpu0] t_yes2_s1 latents 49 ok
+13:42:52 [gpu0] t_yes2_s1 queued
+13:43:42 [gpu0] t_smile_s1 latents 49 ok
+13:43:42 [gpu0] t_smile_s1 queued
+13:44:32 [gpu0] t_hug_s1 latents 50 ok
+13:44:32 [gpu0] t_hug_s1 queued
+13:45:21 [gpu0] t_wave_s1 latents 49 ok
+13:45:21 [gpu0] t_wave_s1 queued
