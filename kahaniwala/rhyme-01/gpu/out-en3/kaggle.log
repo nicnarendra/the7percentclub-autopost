@@ -1,0 +1,134 @@
+[{"stream_name":"stdout","time":0.766564388,"data":"$ nvidia-smi; python -V; df -h /tmp /kaggle/working | tail -3\n"}
+,{"stream_name":"stdout","time":1.204207393,"data":"Sat Dec 19 15:06:10 2026       \n"}
+,{"stream_name":"stdout","time":1.204236202,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.204240561,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.204245882,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.204252548,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.204255078,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.204257308,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.204259669,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.204262095,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.20426445,"data":"| N/A   58C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.204266663,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.20426888,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.204271111,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.204273417,"data":"| N/A   59C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.204275637,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.20427787,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.204280132,"data":"\n"}
+,{"stream_name":"stdout","time":1.204282331,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.204284664,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.204286886,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.204289109,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.204291466,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.204293699,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.2042969590000001,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.2042992080000001,"data":"Python 3.13.16\n"}
+,{"stream_name":"stdout","time":1.204301349,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.204303524,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.2043144940000001,"data":"/dev/loop2       20G  124K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.204317043,"data":"\n"}
+,{"stream_name":"stdout","time":1.204319148,"data":"$ pip install -q uv\n"}
+,{"stream_name":"stdout","time":6.081668822,"data":"\n"}
+,{"stream_name":"stdout","time":6.081710062,"data":"$ git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 /tmp/ace\n"}
+,{"stream_name":"stdout","time":7.572487219,"data":"Cloning into '/tmp/ace'...\n"}
+,{"stream_name":"stdout","time":7.572513223,"data":"\n"}
+,{"stream_name":"stdout","time":7.572518682,"data":"$ sed -i 's/self.dtype = torch.float16/self.dtype = torch.float32/' /tmp/ace/acestep/core/generation/handler/init_service_orchestrator.py \u0026\u0026 grep -n 'torch.float32$' /tmp/ace/acestep/core/generation/handler/init_service_orchestrator.py\n"}
+,{"stream_name":"stdout","time":7.5828224859999995,"data":"41:        dtype = torch.float32\n"}
+,{"stream_name":"stdout","time":7.58284522,"data":"95:                    self.dtype = torch.float32\n"}
+,{"stream_name":"stdout","time":7.582851709,"data":"101:                self.dtype = torch.bfloat16 if resolved_device == \"xpu\" else torch.float32\n"}
+,{"stream_name":"stdout","time":7.582856797,"data":"\n"}
+,{"stream_name":"stdout","time":7.582861096,"data":"$ cd /tmp/ace \u0026\u0026 uv sync 2\u003e\u00261 | tail -60\n"}
+,{"stream_name":"stdout","time":68.291534806,"data":" + pillow==12.1.0\n"}
+,{"stream_name":"stdout","time":68.291596519,"data":" + propcache==0.4.1\n"}
+,{"stream_name":"stdout","time":68.291604884,"data":" + protobuf==6.33.5\n"}
+,{"stream_name":"stdout","time":68.29161109,"data":" + psutil==7.2.1\n"}
+,{"stream_name":"stdout","time":68.291616272,"data":" + pycparser==3.0\n"}
+,{"stream_name":"stdout","time":68.291621032,"data":" + pydantic==2.12.5\n"}
+,{"stream_name":"stdout","time":68.291625792,"data":" + pydantic-core==2.41.5\n"}
+,{"stream_name":"stdout","time":68.291630808,"data":" + pydub==0.25.1\n"}
+,{"stream_name":"stdout","time":68.291635492,"data":" + pygments==2.19.2\n"}
+,{"stream_name":"stdout","time":68.291646952,"data":" + pyparsing==3.3.2\n"}
+,{"stream_name":"stdout","time":68.291650585,"data":" + python-dateutil==2.9.0.post0\n"}
+,{"stream_name":"stdout","time":68.291653822,"data":" + python-dotenv==1.2.1\n"}
+,{"stream_name":"stdout","time":68.291657006,"data":" + python-multipart==0.0.22\n"}
+,{"stream_name":"stdout","time":68.291660246,"data":" + pytorch-lightning==2.6.1\n"}
+,{"stream_name":"stdout","time":68.291663385,"data":" + pytorch-wavelets==1.3.0\n"}
+,{"stream_name":"stdout","time":68.291667084,"data":" + pytz==2025.2\n"}
+,{"stream_name":"stdout","time":68.291672055,"data":" + pywavelets==1.9.0\n"}
+,{"stream_name":"stdout","time":68.291675846,"data":" + pyyaml==6.0.3\n"}
+,{"stream_name":"stdout","time":68.291693745,"data":" + regex==2026.1.15\n"}
+,{"stream_name":"stdout","time":68.291700214,"data":" + requests==2.32.5\n"}
+,{"stream_name":"stdout","time":68.291705977,"data":" + rich==14.3.1\n"}
+,{"stream_name":"stdout","time":68.291711446,"data":" + safehttpx==0.1.7\n"}
+,{"stream_name":"stdout","time":68.291716604,"data":" + safetensors==0.7.0\n"}
+,{"stream_name":"stdout","time":68.291721357,"data":" + scipy==1.17.0\n"}
+,{"stream_name":"stdout","time":68.291725952,"data":" + semantic-version==2.10.0\n"}
+,{"stream_name":"stdout","time":68.291730581,"data":" + setuptools==71.1.0\n"}
+,{"stream_name":"stdout","time":68.291735208,"data":" + shellingham==1.5.4\n"}
+,{"stream_name":"stdout","time":68.291748291,"data":" + six==1.17.0\n"}
+,{"stream_name":"stdout","time":68.291752185,"data":" + soundfile==0.13.1\n"}
+,{"stream_name":"stdout","time":68.291755954,"data":" + starlette==0.50.0\n"}
+,{"stream_name":"stdout","time":68.291761998,"data":" + sympy==1.14.0\n"}
+,{"stream_name":"stdout","time":68.291769706,"data":" + tensorboard==2.20.0\n"}
+,{"stream_name":"stdout","time":68.291773703,"data":" + tensorboard-data-server==0.7.2\n"}
+,{"stream_name":"stdout","time":68.291776339,"data":" + tokenizers==0.22.2\n"}
+,{"stream_name":"stdout","time":68.291780007,"data":" + toml==0.10.2\n"}
+,{"stream_name":"stdout","time":68.29179718,"data":" + tomlkit==0.13.3\n"}
+,{"stream_name":"stdout","time":68.291802002,"data":" + torch==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":68.291806382,"data":" + torchao==0.16.0\n"}
+,{"stream_name":"stdout","time":68.29181113,"data":" + torchaudio==2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":68.291815545,"data":" + torchcodec==0.10.0\n"}
+,{"stream_name":"stdout","time":68.2918193,"data":" + torchmetrics==1.8.2\n"}
+,{"stream_name":"stdout","time":68.291823002,"data":" + torchvision==0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":68.291826779,"data":" + tqdm==4.67.1\n"}
+,{"stream_name":"stdout","time":68.291830434,"data":" + transformers==4.57.6\n"}
+,{"stream_name":"stdout","time":68.291834123,"data":" + triton==3.6.0\n"}
+,{"stream_name":"stdout","time":68.291838207,"data":" + typer==0.21.1\n"}
+,{"stream_name":"stdout","time":68.291841899,"data":" + typer-slim==0.21.2\n"}
+,{"stream_name":"stdout","time":68.291845632,"data":" + typing-extensions==4.15.0\n"}
+,{"stream_name":"stdout","time":68.291849385,"data":" + typing-inspection==0.4.2\n"}
+,{"stream_name":"stdout","time":68.2918531,"data":" + tzdata==2025.3\n"}
+,{"stream_name":"stdout","time":68.291856761,"data":" + urllib3==2.6.3\n"}
+,{"stream_name":"stdout","time":68.291860439,"data":" + uvicorn==0.40.0\n"}
+,{"stream_name":"stdout","time":68.29186424,"data":" + uvloop==0.22.1\n"}
+,{"stream_name":"stdout","time":68.291867918,"data":" + vector-quantize-pytorch==1.27.20\n"}
+,{"stream_name":"stdout","time":68.291873858,"data":" + watchfiles==1.1.1\n"}
+,{"stream_name":"stdout","time":68.29188181,"data":" + websockets==16.0\n"}
+,{"stream_name":"stdout","time":68.291898424,"data":" + werkzeug==3.1.5\n"}
+,{"stream_name":"stdout","time":68.291903036,"data":" + xxhash==3.6.0\n"}
+,{"stream_name":"stdout","time":68.291907361,"data":" + yarl==1.22.0\n"}
+,{"stream_name":"stdout","time":68.291911408,"data":" + zipp==3.23.0\n"}
+,{"stream_name":"stdout","time":68.29191614,"data":"\n"}
+,{"stream_name":"stdout","time":68.291919932,"data":"uv sync rc 0 61 s\n"}
+,{"stream_name":"stdout","time":68.292347035,"data":"$ cd /tmp/ace \u0026\u0026 uv run --no-sync python /tmp/gen.py 0 \u003e\u003e /kaggle/working/out/gen_log.txt 2\u003e\u00261; grep -a '^OK\\|^FAIL\\|^ERR\\|Error' /kaggle/working/out/gen_log.txt | grep -v audio_code | tail -20\n"}
+,{"stream_name":"stdout","time":905.855223093,"data":"mory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.855294127,"data":"          └ {'exc': OutOfMemoryError('CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which ...\n"}
+,{"stream_name":"stdout","time":905.855300239,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 694.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 12.85 GiB is allocated by PyTorch, and 924.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.85532223,"data":"FAIL full 34 CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 694.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 12.85 GiB is allocated by PyTorch, and 924.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.855340676,"data":"          └ {'exc': OutOfMemoryError('CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which ...\n"}
+,{"stream_name":"stdout","time":905.855351207,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 694.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 12.85 GiB is allocated by PyTorch, and 924.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.855357573,"data":"FAIL full 35 CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 694.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 12.85 GiB is allocated by PyTorch, and 924.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.855362842,"data":"          └ {'exc': OutOfMemoryError('CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which ...\n"}
+,{"stream_name":"stdout","time":905.855366441,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 694.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 12.85 GiB is allocated by PyTorch, and 924.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.855371279,"data":"FAIL full 36 CUDA out of memory. Tried to allocate 860.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 694.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 12.85 GiB is allocated by PyTorch, and 924.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"}
+,{"stream_name":"stdout","time":905.85537621,"data":"\n"}
+,{"stream_name":"stdout","time":905.855383646,"data":"gen 838 s\n"}
+,{"stream_name":"stdout","time":905.855386973,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":905.860812877,"data":"total 320\n"}
+,{"stream_name":"stdout","time":905.860832663,"data":"drwxr-xr-x 2 root root   4096 Dec 19 15:07 .\n"}
+,{"stream_name":"stdout","time":905.860837747,"data":"drwxr-xr-x 3 root root   4096 Dec 19 15:06 ..\n"}
+,{"stream_name":"stdout","time":905.860842012,"data":"-rw-r--r-- 1 root root 316149 Dec 19 15:21 gen_log.txt\n"}
+,{"stream_name":"stdout","time":905.86084606,"data":"\n"}
+,{"stream_name":"stdout","time":905.860849485,"data":"$ pip install -q demucs librosa\n"}
+,{"stream_name":"stdout","time":909.716859154,"data":"\n"}
+,{"stream_name":"stdout","time":909.717609352,"data":"$ mkdir -p /tmp/sep \u0026\u0026 python -m demucs -n htdemucs --two-stems vocals -o /tmp/sep \n"}
+,{"stream_name":"stdout","time":917.12364448,"data":"error: the following arguments are required: tracks\n"}
+,{"stream_name":"stdout","time":917.123693774,"data":"\n"}
+,{"stream_name":"stderr","time":919.154139739,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":919.154166197,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":919.373016782,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":919.373045349,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":920.105894711,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":921.033319424,"data":"[NbConvertApp] Writing 298785 bytes to __results__.html\n"}
+]
