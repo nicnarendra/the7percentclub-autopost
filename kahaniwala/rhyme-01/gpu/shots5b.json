@@ -24,8 +24,8 @@
    "shots": [
     {
      "name": "b_lean",
-     "img": "out-img4/b_lean_1.jpg",
-     "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night leans over the bed, squints one eye suspiciously, wags one finger slowly, then smiles, his mouth moving as he sings."
+     "img": "out-img4/b_cover_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night covers his mouth with both hands, eyes darting left and right nervously, cookie crumbs on the blanket."
     }
    ]
   },
@@ -49,7 +49,7 @@
     {
      "name": "b_pillow",
      "img": "out-img4/b_pillow_1.jpg",
-     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night slowly lifts his pillow to reveal a pile of chocolate chip cookies, then giggles sheepishly."
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night proudly holds up a big pile of hidden chocolate chip cookies from under his pillow and giggles sheepishly."
     }
    ]
   },
@@ -84,7 +84,7 @@
    "shots": [
     {
      "name": "t_papa",
-     "img": "out-img4/t_papa_1.jpg",
+     "img": "out-img4/t_papa_2.jpg",
      "prompt": "a young bearded dad in a green and white checked shirt in a bright bathroom in the morning leans in through the doorway, smiles proudly and calls out, his mouth moving as he sings."
     }
    ]
@@ -121,7 +121,7 @@
     {
      "name": "t_papa2",
      "img": "out-img4/t_papa_2.jpg",
-     "prompt": "a young bearded dad in a green and white checked shirt in a bright bathroom in the morning gives a proud thumbs up and nods, smiling warmly, his mouth moving as he asks a question."
+     "prompt": "a young bearded dad in a green and white checked shirt in a bright bathroom in the morning nods slowly with a warm proud smile and raises his eyebrows, his mouth moving as he asks a question."
     }
    ]
   },
@@ -132,7 +132,7 @@
    "shots": [
     {
      "name": "t_yes2",
-     "img": "out-img4/t_brush_2.jpg",
+     "img": "out-img4/t_yes_2.jpg",
      "prompt": "a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning nods yes again and again with a foamy smile, then rinses his mouth and grins."
     }
    ]
@@ -144,7 +144,7 @@
    "shots": [
     {
      "name": "t_smile",
-     "img": "out-img4/t_smile_1.jpg",
+     "img": "out-img4/t_smile_2.jpg",
      "prompt": "a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning shows a huge proud smile with sparkling clean teeth, his eyes squeeze happily and a little sparkle twinkles on his teeth."
     }
    ]
@@ -168,7 +168,7 @@
    "shots": [
     {
      "name": "t_wave",
-     "img": "out-img4/t_wave_1.jpg",
+     "img": "out-img4/t_wave_2.jpg",
      "prompt": "a young bearded dad in a green and white checked shirt holds a chubby curly-haired toddler boy in small orange overalls on his hip in a bright bathroom in the morning and both wave happily at the camera with big smiles, bouncing to the music."
     }
    ]

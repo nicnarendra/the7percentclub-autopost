@@ -36,8 +36,8 @@
    "shots": [
     {
      "name": "g_papa",
-     "img": "out-img4/g_papa_1.jpg",
-     "prompt": "a young bearded dad in a green and white checked shirt in a sunny back garden with a picnic blanket looks up, raises one eyebrow, smiles knowingly and calls out, waving one hand, his mouth moving as he sings."
+     "img": "out-img4/g_lean_2.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt lying on the grass in a sunny back garden with a picnic blanket lifts his head, raises one eyebrow, smiles knowingly and calls out, his mouth moving as he sings."
     }
    ]
   },
@@ -49,7 +49,7 @@
     {
      "name": "g_turn",
      "img": "out-img4/g_turn_1.jpg",
-     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket freezes, hides the ice cream cone behind his back, smiles a big innocent smile and blinks sweetly, his mouth moving as he sings yes."
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket freezes, clutches the ice cream cone close to his chest, smiles a big innocent smile and blinks sweetly, his mouth moving as he sings yes."
     }
    ]
   },
@@ -60,7 +60,7 @@
    "shots": [
     {
      "name": "g_point",
-     "img": "out-img4/g_point_1.jpg",
+     "img": "out-img4/g_point_2.jpg",
      "prompt": "a young bearded dad in a green and white checked shirt in a sunny back garden with a picnic blanket points his finger playfully, tilts his head and raises his eyebrows, his mouth moving as he asks a question."
     }
    ]
@@ -73,7 +73,7 @@
     {
      "name": "g_no",
      "img": "out-img4/g_turn_2.jpg",
-     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket shakes his head left and right quickly saying no, eyes wide, pink ice cream on his nose, keeping one hand behind his back."
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket shakes his head left and right quickly saying no, eyes wide, pink ice cream on his nose, holding the ice cream cone."
     }
    ]
   },
@@ -97,7 +97,7 @@
     {
      "name": "g_no2",
      "img": "out-img4/g_eat_2.jpg",
-     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket quickly hides the ice cream and shakes his head no with puffed cheeks and big round eyes, then gives a tiny guilty smile."
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket licks the ice cream, then shakes his head no with puffed cheeks and big round eyes, then gives a tiny guilty smile."
     }
    ]
   },
@@ -108,8 +108,8 @@
    "shots": [
     {
      "name": "g_hands",
-     "img": "out-img4/g_hands_1.jpg",
-     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket slowly holds up both hands to show sticky pink melted ice cream on his palms, then bursts into giggles."
+     "img": "out-img4/g_hands_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket waves both sticky little hands in the air, pink ice cream smeared on his face, then bursts into giggles."
     }
    ]
   },
@@ -132,7 +132,7 @@
    "shots": [
     {
      "name": "b_sneak",
-     "img": "out-img4/b_sneak_1.jpg",
+     "img": "out-img4/b_sneak_2.jpg",
      "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night sits up in bed and nibbles a chocolate chip cookie, crumbs fall on the blanket, he looks around cheekily."
     }
    ]
@@ -144,7 +144,7 @@
    "shots": [
     {
      "name": "b_papa",
-     "img": "out-img4/b_papa_1.jpg",
+     "img": "out-img4/b_papa_2.jpg",
      "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night opens the bedroom door, light spills in, he raises one eyebrow and smiles, his mouth moving as he sings."
     }
    ]
@@ -168,8 +168,8 @@
    "shots": [
     {
      "name": "b_point",
-     "img": "out-img4/b_point_1.jpg",
-     "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night points at the cookie crumbs on the blanket, tilts his head and raises his eyebrows, his mouth moving as he asks a question."
+     "img": "out-img4/b_lean_2.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night leans on the bed, lifts one hand and points at the cookie crumbs, tilts his head and raises his eyebrows, his mouth moving as he asks a question."
     }
    ]
   }
