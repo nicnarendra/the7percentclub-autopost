@@ -1,0 +1,45 @@
+22:37:58 [gpu0] loaded 1024 576 81 [1000, 757, 522] 0 MB
+22:39:05 [gpu0] x_fish_leap_s1 latents 67 ok
+22:39:38 [gpu0] decode OOM, tiling on
+22:39:42 [gpu0] x_fish_leap_s1 FAILED OutOfMemoryError('CUDA out of memory. Tried to allocate 200.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 184.81 MiB is free. Including non-PyTorch memory, this process has 14.38 GiB memory in use. Of the allocated memory 13.95 GiB is allocated by PyTorch, and 300.63 MiB is reserved by Py
+22:39:50 [gpu0] x_fish_leap_s2 FAILED OutOfMemoryError('CUDA out of memory. Tried to allocate 332.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 282.81 MiB is free. Including non-PyTorch memory, this process has 14.28 GiB memory in use. Of the allocated memory 13.94 GiB is allocated by PyTorch, and 218.33 MiB is reserved by Py
+22:40:21 [gpu0] x_fish_bubbles_s1 FAILED OutOfMemoryError('CUDA out of memory. Tried to allocate 332.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 322.81 MiB is free. Including non-PyTorch memory, this process has 14.24 GiB memory in use. Of the allocated memory 13.95 GiB is allocated by PyTorch, and 165.04 MiB is reserved by Py
+22:41:21 [gpu0] v2_point_s1 latents 60 ok
+22:50:48 [gpu0] v2_point_s1 decoded 626
+22:50:55 [gpu0] v2_point_s1 saved 633 s 85.74318751936386
+22:51:50 [gpu0] v2_swim_s1 latents 55 ok
+23:01:17 [gpu0] v2_swim_s1 decoded 622
+23:01:25 [gpu0] v2_swim_s1 saved 629 s 81.04021458903996
+23:02:20 [gpu0] v2_touch_s1 latents 55 ok
+23:11:47 [gpu0] v2_touch_s1 decoded 621
+23:11:53 [gpu0] v2_touch_s1 saved 628 s 89.92338495964476
+23:12:49 [gpu0] v2_no_s1 latents 55 ok
+23:22:17 [gpu0] v2_no_s1 decoded 623
+23:22:24 [gpu0] v2_no_s1 saved 630 s 86.38254793316155
+23:23:19 [gpu0] v2_cheer_s1 latents 55 ok
+23:32:47 [gpu0] v2_cheer_s1 decoded 623
+23:32:55 [gpu0] v2_cheer_s1 saved 630 s 87.45847437587261
+23:33:50 [gpu0] v2_cheer_s2 latents 55 ok
+23:43:18 [gpu0] v2_cheer_s2 decoded 623
+23:43:25 [gpu0] v2_cheer_s2 saved 629 s 86.45318663585185
+23:44:20 [gpu0] x_fish_twirl_s1 latents 55 ok
+23:53:49 [gpu0] x_fish_twirl_s1 decoded 623
+23:53:55 [gpu0] x_fish_twirl_s1 saved 630 s 78.13471002806217
+23:54:50 [gpu0] x_dance_s1 latents 55 ok
+00:04:18 [gpu0] x_dance_s1 decoded 622
+00:04:25 [gpu0] x_dance_s1 saved 629 s 86.36022346250708
+00:05:20 [gpu0] x_dance_s2 latents 54 ok
+00:14:47 [gpu0] x_dance_s2 decoded 622
+00:14:54 [gpu0] x_dance_s2 saved 628 s 86.876481710719
+00:15:49 [gpu0] x_bye_s1 latents 55 ok
+00:25:16 [gpu0] x_bye_s1 decoded 622
+00:25:23 [gpu0] x_bye_s1 saved 628 s 86.0477725430888
+00:26:18 [gpu0] x_fish_leap_s1 latents 55 ok
+00:35:46 [gpu0] x_fish_leap_s1 decoded 623
+00:35:53 [gpu0] x_fish_leap_s1 saved 630 s 85.17776090813544
+00:36:49 [gpu0] x_fish_leap_s2 latents 55 ok
+00:46:16 [gpu0] x_fish_leap_s2 decoded 622
+00:46:24 [gpu0] x_fish_leap_s2 saved 629 s 83.66324265938154
+00:47:19 [gpu0] x_fish_bubbles_s1 latents 55 ok
+00:56:45 [gpu0] x_fish_bubbles_s1 decoded 621
+00:56:52 [gpu0] x_fish_bubbles_s1 saved 628 s 84.55852627186496
