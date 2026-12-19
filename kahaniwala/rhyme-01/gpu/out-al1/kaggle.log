@@ -1,299 +1,280 @@
-[{"stream_name":"stdout","time":0.726783939,"data":"$ pip install -q demucs\n"}
-,{"stream_name":"stdout","time":5.420657717,"data":"\n"}
-,{"stream_name":"stdout","time":5.420696813,"data":"$ mkdir -p /tmp/sep \u0026\u0026 python -m demucs -n htdemucs --two-stems vocals -o /tmp/sep /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s33.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s37.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s11.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s34.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s35.wav\n"}
-,{"stream_name":"stdout","time":15.580765053,"data":"Selected model is a bag of 1 models. You will see that many progress bars per track.\n"}
-,{"stream_name":"stdout","time":15.580807832,"data":"Separated tracks will be stored in /tmp/sep/htdemucs\n"}
-,{"stream_name":"stdout","time":15.580815032,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stdout","time":15.580820595,"data":"File /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s33.wav does not exist. If the path contains spaces, please try again after surrounding the entire path with quotes \"\".\n"}
-,{"stream_name":"stdout","time":15.580825837,"data":"File /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s37.wav does not exist. If the path contains spaces, please try again after surrounding the entire path with quotes \"\".\n"}
-,{"stream_name":"stdout","time":15.580830531,"data":"File /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s11.wav does not exist. If the path contains spaces, please try again after surrounding the entire path with quotes \"\".\n"}
-,{"stream_name":"stdout","time":15.580836095,"data":"File /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s34.wav does not exist. If the path contains spaces, please try again after surrounding the entire path with quotes \"\".\n"}
-,{"stream_name":"stdout","time":15.580841168,"data":"File /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s35.wav does not exist. If the path contains spaces, please try again after surrounding the entire path with quotes \"\".\n"}
-,{"stream_name":"stdout","time":15.580846273,"data":"\n"}
-,{"stream_name":"stdout","time":15.580886165,"data":"$ python /tmp/one.py full_s33\n"}
-,{"stream_name":"stdout","time":60.799464768,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stdout","time":60.799499888,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":60.799506308,"data":"\n"}
-,{"stream_name":"stdout","time":60.79951135,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":60.799516503,"data":"Loading weights:  23%|██▎       | 287/1259 [00:00\u003c00:00, 2817.28it/s]\n"}
-,{"stream_name":"stdout","time":60.799521742,"data":"Loading weights:  45%|████▌     | 569/1259 [00:00\u003c00:00, 2711.93it/s]\n"}
-,{"stream_name":"stdout","time":60.799527316,"data":"Loading weights:  67%|██████▋   | 841/1259 [00:00\u003c00:00, 2694.39it/s]\n"}
-,{"stream_name":"stdout","time":60.799532548,"data":"Loading weights:  88%|████████▊ | 1111/1259 [00:00\u003c00:00, 2662.06it/s]\n"}
-,{"stream_name":"stdout","time":60.799538217,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2688.44it/s]\n"}
-,{"stream_name":"stdout","time":60.799543354,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":60.799548427,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":60.7995531,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":60.799572011,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":60.79957622,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":60.799579959,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":60.799584229,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":60.799588254,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":60.799592587,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":60.799596183,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":60.799600128,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":60.79960364,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":60.799607418,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":60.7996113,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":60.799615305,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s33/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":60.799618911,"data":"\n"}
-,{"stream_name":"stdout","time":60.799623062,"data":"$ python /tmp/one.py full_s33\n"}
-,{"stream_name":"stdout","time":72.221712511,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":72.221750048,"data":"\n"}
-,{"stream_name":"stdout","time":72.221754749,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":72.221758666,"data":"Loading weights:  22%|██▏       | 272/1259 [00:00\u003c00:00, 2705.57it/s]\n"}
-,{"stream_name":"stdout","time":72.22176379,"data":"Loading weights:  43%|████▎     | 543/1259 [00:00\u003c00:00, 2618.09it/s]\n"}
-,{"stream_name":"stdout","time":72.221767486,"data":"Loading weights:  64%|██████▍   | 812/1259 [00:00\u003c00:00, 2648.14it/s]\n"}
-,{"stream_name":"stdout","time":72.221771285,"data":"Loading weights:  86%|████████▌ | 1077/1259 [00:00\u003c00:00, 2622.68it/s]\n"}
-,{"stream_name":"stdout","time":72.221775066,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2644.44it/s]\n"}
-,{"stream_name":"stdout","time":72.221778885,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":72.221782503,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":72.221786545,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":72.221790825,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":72.221794755,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":72.221798548,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":72.221802288,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":72.221805928,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":72.221822738,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":72.221826303,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":72.221829953,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":72.221833392,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":72.221837318,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":72.221841025,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":72.221844857,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s33/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":72.221848645,"data":"\n"}
-,{"stream_name":"stdout","time":72.221851946,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s33/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s33_voc.mp3\n"}
-,{"stream_name":"stdout","time":72.783544688,"data":"[in#0 @ 0x582a87f6b1c0] Error opening input: No such file or directory\n"}
-,{"stream_name":"stdout","time":72.78357904,"data":"Error opening input file /tmp/sep/htdemucs/full_s33/vocals.wav.\n"}
-,{"stream_name":"stdout","time":72.783583753,"data":"Error opening input files: No such file or directory\n"}
-,{"stream_name":"stdout","time":72.7835873,"data":"\n"}
-,{"stream_name":"stdout","time":72.783592283,"data":"$ python /tmp/one.py full_s37\n"}
-,{"stream_name":"stdout","time":84.026421514,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":84.026457106,"data":"\n"}
-,{"stream_name":"stdout","time":84.026461783,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":84.026471521,"data":"Loading weights:  21%|██▏       | 269/1259 [00:00\u003c00:00, 2688.66it/s]\n"}
-,{"stream_name":"stdout","time":84.026475133,"data":"Loading weights:  46%|████▌     | 580/1259 [00:00\u003c00:00, 2932.39it/s]\n"}
-,{"stream_name":"stdout","time":84.026477689,"data":"Loading weights:  69%|██████▉   | 874/1259 [00:00\u003c00:00, 2625.06it/s]\n"}
-,{"stream_name":"stdout","time":84.026480187,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 3244.30it/s]\n"}
-,{"stream_name":"stdout","time":84.026482658,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":84.026484859,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":84.026487383,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":84.026489777,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":84.026492573,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":84.026508075,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":84.026511988,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":84.026515934,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":84.026519635,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":84.026523731,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":84.026538494,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":84.026542065,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":84.026545262,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":84.026548708,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":84.026552223,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s37/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":84.026555682,"data":"\n"}
-,{"stream_name":"stdout","time":84.026558732,"data":"$ python /tmp/one.py full_s37\n"}
-,{"stream_name":"stdout","time":95.39413023,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":95.394165725,"data":"\n"}
-,{"stream_name":"stdout","time":95.394175106,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":95.394178617,"data":"Loading weights:  22%|██▏       | 282/1259 [00:00\u003c00:00, 2818.37it/s]\n"}
-,{"stream_name":"stdout","time":95.394182332,"data":"Loading weights:  45%|████▍     | 564/1259 [00:00\u003c00:00, 2693.99it/s]\n"}
-,{"stream_name":"stdout","time":95.394185249,"data":"Loading weights:  66%|██████▌   | 834/1259 [00:00\u003c00:00, 2628.13it/s]\n"}
-,{"stream_name":"stdout","time":95.394188104,"data":"Loading weights:  87%|████████▋ | 1098/1259 [00:00\u003c00:00, 2577.85it/s]\n"}
-,{"stream_name":"stdout","time":95.394191055,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2619.62it/s]\n"}
-,{"stream_name":"stdout","time":95.394193919,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":95.394196836,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":95.394199705,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":95.394202701,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":95.394205407,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":95.394208222,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":95.394210903,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":95.394213577,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":95.394216255,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":95.394218912,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":95.394221675,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":95.394224335,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":95.39422702,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":95.394229805,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":95.394232618,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s37/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":95.394247009,"data":"\n"}
-,{"stream_name":"stdout","time":95.394249406,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s37/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s37_voc.mp3\n"}
-,{"stream_name":"stdout","time":95.488904983,"data":"[in#0 @ 0x5b2931a311c0] Error opening input: No such file or directory\n"}
-,{"stream_name":"stdout","time":95.488940076,"data":"Error opening input file /tmp/sep/htdemucs/full_s37/vocals.wav.\n"}
-,{"stream_name":"stdout","time":95.488943552,"data":"Error opening input files: No such file or directory\n"}
-,{"stream_name":"stdout","time":95.48894634,"data":"\n"}
-,{"stream_name":"stdout","time":95.488948518,"data":"$ python /tmp/one.py full_s11\n"}
-,{"stream_name":"stdout","time":106.820637831,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":106.820672139,"data":"\n"}
-,{"stream_name":"stdout","time":106.820676183,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":106.820680109,"data":"Loading weights:  22%|██▏       | 272/1259 [00:00\u003c00:00, 2717.06it/s]\n"}
-,{"stream_name":"stdout","time":106.820685586,"data":"Loading weights:  43%|████▎     | 544/1259 [00:00\u003c00:00, 2654.06it/s]\n"}
-,{"stream_name":"stdout","time":106.820689829,"data":"Loading weights:  64%|██████▍   | 810/1259 [00:00\u003c00:00, 2631.27it/s]\n"}
-,{"stream_name":"stdout","time":106.820693796,"data":"Loading weights:  85%|████████▌ | 1074/1259 [00:00\u003c00:00, 2627.73it/s]\n"}
-,{"stream_name":"stdout","time":106.82069825,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2656.69it/s]\n"}
-,{"stream_name":"stdout","time":106.82070186199999,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":106.820705105,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":106.820708663,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":106.820712206,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":106.820715626,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":106.820719081,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":106.820722323,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":106.820725646,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":106.820728875,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":106.820732156,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":106.820735516,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":106.820738734,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":106.820742061,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":106.820747074,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":106.820754638,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s11/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":106.820757559,"data":"\n"}
-,{"stream_name":"stdout","time":106.820786241,"data":"$ python /tmp/one.py full_s11\n"}
-,{"stream_name":"stdout","time":118.221759002,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":118.221792027,"data":"\n"}
-,{"stream_name":"stdout","time":118.221797955,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":118.221803553,"data":"Loading weights:  23%|██▎       | 286/1259 [00:00\u003c00:00, 2858.29it/s]\n"}
-,{"stream_name":"stdout","time":118.221808868,"data":"Loading weights:  45%|████▌     | 572/1259 [00:00\u003c00:00, 2633.98it/s]\n"}
-,{"stream_name":"stdout","time":118.221813509,"data":"Loading weights:  66%|██████▋   | 837/1259 [00:00\u003c00:00, 2568.42it/s]\n"}
-,{"stream_name":"stdout","time":118.221818242,"data":"Loading weights:  87%|████████▋ | 1095/1259 [00:00\u003c00:00, 2532.72it/s]\n"}
-,{"stream_name":"stdout","time":118.221823048,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2556.71it/s]\n"}
-,{"stream_name":"stdout","time":118.221827775,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":118.221832096,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":118.221836823,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":118.221841649,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":118.22184601,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":118.221850777,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":118.22185526,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":118.221859773,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":118.221864081,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":118.221868565,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":118.221873187,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":118.221878808,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":118.221887582,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":118.221903603,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":118.221906513,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s11/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":118.221909418,"data":"\n"}
-,{"stream_name":"stdout","time":118.221911956,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s11/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s11_voc.mp3\n"}
-,{"stream_name":"stdout","time":118.315934278,"data":"[in#0 @ 0x5c4993cca1c0] Error opening input: No such file or directory\n"}
-,{"stream_name":"stdout","time":118.315961297,"data":"Error opening input file /tmp/sep/htdemucs/full_s11/vocals.wav.\n"}
-,{"stream_name":"stdout","time":118.315966983,"data":"Error opening input files: No such file or directory\n"}
-,{"stream_name":"stdout","time":118.315971571,"data":"\n"}
-,{"stream_name":"stdout","time":118.315974988,"data":"$ python /tmp/one.py full_s34\n"}
-,{"stream_name":"stdout","time":129.621351173,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":129.621409489,"data":"\n"}
-,{"stream_name":"stdout","time":129.621418246,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":129.621423883,"data":"Loading weights:  22%|██▏       | 272/1259 [00:00\u003c00:00, 2718.13it/s]\n"}
-,{"stream_name":"stdout","time":129.621429271,"data":"Loading weights:  43%|████▎     | 544/1259 [00:00\u003c00:00, 2649.09it/s]\n"}
-,{"stream_name":"stdout","time":129.621433797,"data":"Loading weights:  64%|██████▍   | 810/1259 [00:00\u003c00:00, 2474.60it/s]\n"}
-,{"stream_name":"stdout","time":129.621438135,"data":"Loading weights:  85%|████████▍ | 1066/1259 [00:00\u003c00:00, 2497.11it/s]\n"}
-,{"stream_name":"stdout","time":129.621442615,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2576.94it/s]\n"}
-,{"stream_name":"stdout","time":129.621446961,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":129.621450957,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":129.621455225,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":129.621459607,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":129.621463649,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":129.621468067,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":129.621477477,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":129.62148046,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":129.621483236,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":129.621486445,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":129.621503902,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":129.621509155,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":129.62151464,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":129.621519653,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":129.621524465,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s34/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":129.62152877,"data":"\n"}
-,{"stream_name":"stdout","time":129.62153307,"data":"$ python /tmp/one.py full_s34\n"}
-,{"stream_name":"stdout","time":141.185152599,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":141.185181147,"data":"\n"}
-,{"stream_name":"stdout","time":141.18518986,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":141.185193412,"data":"Loading weights:  22%|██▏       | 272/1259 [00:00\u003c00:00, 2715.23it/s]\n"}
-,{"stream_name":"stdout","time":141.18521171,"data":"Loading weights:  43%|████▎     | 544/1259 [00:00\u003c00:00, 2567.36it/s]\n"}
-,{"stream_name":"stdout","time":141.18521686,"data":"Loading weights:  64%|██████▎   | 802/1259 [00:00\u003c00:00, 2549.93it/s]\n"}
-,{"stream_name":"stdout","time":141.185231975,"data":"Loading weights:  84%|████████▍ | 1060/1259 [00:00\u003c00:00, 2548.51it/s]\n"}
-,{"stream_name":"stdout","time":141.185235872,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2592.23it/s]\n"}
-,{"stream_name":"stdout","time":141.18523948,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":141.185242782,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":141.185246347,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":141.185251759,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":141.185258639,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":141.185261155,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":141.185263401,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":141.185265559,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":141.18526772,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":141.185269892,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":141.185272229,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":141.185274379,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":141.185276547,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":141.185278814,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":141.185281289,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s34/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":141.185283596,"data":"\n"}
-,{"stream_name":"stdout","time":141.185285738,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s34/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s34_voc.mp3\n"}
-,{"stream_name":"stdout","time":141.278524765,"data":"[in#0 @ 0x557f1def11c0] Error opening input: No such file or directory\n"}
-,{"stream_name":"stdout","time":141.278547455,"data":"Error opening input file /tmp/sep/htdemucs/full_s34/vocals.wav.\n"}
-,{"stream_name":"stdout","time":141.278558109,"data":"Error opening input files: No such file or directory\n"}
-,{"stream_name":"stdout","time":141.278560764,"data":"\n"}
-,{"stream_name":"stdout","time":141.278563016,"data":"$ python /tmp/one.py full_s35\n"}
-,{"stream_name":"stdout","time":152.512225595,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":152.51225927,"data":"\n"}
-,{"stream_name":"stdout","time":152.512270005,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":152.512273252,"data":"Loading weights:  21%|██▏       | 270/1259 [00:00\u003c00:00, 2693.80it/s]\n"}
-,{"stream_name":"stdout","time":152.512276541,"data":"Loading weights:  43%|████▎     | 540/1259 [00:00\u003c00:00, 2679.34it/s]\n"}
-,{"stream_name":"stdout","time":152.51227896,"data":"Loading weights:  65%|██████▍   | 816/1259 [00:00\u003c00:00, 2708.62it/s]\n"}
-,{"stream_name":"stdout","time":152.512291609,"data":"Loading weights:  86%|████████▋ | 1087/1259 [00:00\u003c00:00, 2687.16it/s]\n"}
-,{"stream_name":"stdout","time":152.512294108,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2692.57it/s]\n"}
-,{"stream_name":"stdout","time":152.512296476,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":152.512298629,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":152.512301101,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":152.512303517,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":152.512306059,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":152.512308362,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":152.512310636,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":152.512312871,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":152.512315051,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":152.512317309,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":152.512319547,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":152.512321712,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":152.512323874,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":152.512326239,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":152.512328552,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s35/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":152.512330861,"data":"\n"}
-,{"stream_name":"stdout","time":152.512332946,"data":"$ python /tmp/one.py full_s35\n"}
-,{"stream_name":"stdout","time":163.864429772,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":163.864478408,"data":"\n"}
-,{"stream_name":"stdout","time":163.864485018,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":163.864489935,"data":"Loading weights:  23%|██▎       | 287/1259 [00:00\u003c00:00, 2869.39it/s]\n"}
-,{"stream_name":"stdout","time":163.864495388,"data":"Loading weights:  46%|████▌     | 574/1259 [00:00\u003c00:00, 2649.98it/s]\n"}
-,{"stream_name":"stdout","time":163.864499496,"data":"Loading weights:  67%|██████▋   | 841/1259 [00:00\u003c00:00, 2560.96it/s]\n"}
-,{"stream_name":"stdout","time":163.864504153,"data":"Loading weights:  90%|████████▉ | 1130/1259 [00:00\u003c00:00, 2681.33it/s]\n"}
-,{"stream_name":"stdout","time":163.864508432,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2778.74it/s]\n"}
-,{"stream_name":"stdout","time":163.864513023,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stdout","time":163.864517471,"data":"  File \"/tmp/one.py\", line 7, in \u003cmodule\u003e\n"}
-,{"stream_name":"stdout","time":163.864521843,"data":"    v, sr = sf.read(f\"/tmp/sep/htdemucs/{k}/vocals.wav\"); v1 = v.mean(1) if v.ndim \u003e 1 else v\n"}
-,{"stream_name":"stdout","time":163.864538983,"data":"            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":163.864543003,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 313, in read\n"}
-,{"stream_name":"stdout","time":163.864547391,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
-,{"stream_name":"stdout","time":163.864551747,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":163.864555235,"data":"                   subtype, endian, format, closefd) as f:\n"}
-,{"stream_name":"stdout","time":163.864558742,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":163.864562385,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 708, in __init__\n"}
-,{"stream_name":"stdout","time":163.864566186,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
-,{"stream_name":"stdout","time":163.864569672,"data":"                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
-,{"stream_name":"stdout","time":163.86457317,"data":"  File \"/usr/local/lib/python3.13/dist-packages/soundfile.py\", line 1296, in _open\n"}
-,{"stream_name":"stdout","time":163.86457725,"data":"    raise LibsndfileError(err, prefix=f\"Error opening {self.name!r}: \")\n"}
-,{"stream_name":"stdout","time":163.864580873,"data":"soundfile.LibsndfileError: Error opening '/tmp/sep/htdemucs/full_s35/vocals.wav': System error.\n"}
-,{"stream_name":"stdout","time":163.864584538,"data":"\n"}
-,{"stream_name":"stdout","time":163.86458798500001,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s35/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s35_voc.mp3\n"}
-,{"stream_name":"stdout","time":163.958233732,"data":"[in#0 @ 0x5caa0e4331c0] Error opening input: No such file or directory\n"}
-,{"stream_name":"stdout","time":163.958264112,"data":"Error opening input file /tmp/sep/htdemucs/full_s35/vocals.wav.\n"}
-,{"stream_name":"stdout","time":163.958269259,"data":"Error opening input files: No such file or directory\n"}
-,{"stream_name":"stdout","time":163.958272789,"data":"\n"}
-,{"stream_name":"stdout","time":163.958276147,"data":"$ ls -la /kaggle/working/out\n"}
-,{"stream_name":"stdout","time":163.963163775,"data":"total 8\n"}
-,{"stream_name":"stdout","time":163.963202034,"data":"drwxr-xr-x 2 root root 4096 Dec 19 12:08 .\n"}
-,{"stream_name":"stdout","time":163.96320742,"data":"drwxr-xr-x 3 root root 4096 Dec 19 12:08 ..\n"}
-,{"stream_name":"stdout","time":163.963211478,"data":"\n"}
-,{"stream_name":"stderr","time":165.915512708,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":165.915538962,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":166.099459858,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":166.099482336,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":166.841460732,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":167.688409167,"data":"[NbConvertApp] Writing 280250 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.104342839,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":109.795688116,"data":"% (198/1514)\n"}
+,{"stream_name":"stdout","time":109.79572385,"data":"Updating files:  14% (212/1514)\n"}
+,{"stream_name":"stdout","time":109.795730273,"data":"Updating files:  15% (228/1514)\n"}
+,{"stream_name":"stdout","time":109.795735145,"data":"Updating files:  16% (243/1514)\n"}
+,{"stream_name":"stdout","time":109.795739873,"data":"Updating files:  17% (258/1514)\n"}
+,{"stream_name":"stdout","time":109.795744701,"data":"Updating files:  18% (273/1514)\n"}
+,{"stream_name":"stdout","time":109.795749533,"data":"Updating files:  19% (288/1514)\n"}
+,{"stream_name":"stdout","time":109.795758339,"data":"Updating files:  20% (303/1514)\n"}
+,{"stream_name":"stdout","time":109.795761573,"data":"Updating files:  21% (318/1514)\n"}
+,{"stream_name":"stdout","time":109.795764699,"data":"Updating files:  22% (334/1514)\n"}
+,{"stream_name":"stdout","time":109.79576803,"data":"Updating files:  23% (349/1514)\n"}
+,{"stream_name":"stdout","time":109.795771278,"data":"Updating files:  24% (364/1514)\n"}
+,{"stream_name":"stdout","time":109.7957745,"data":"Updating files:  25% (379/1514)\n"}
+,{"stream_name":"stdout","time":109.795777656,"data":"Updating files:  26% (394/1514)\n"}
+,{"stream_name":"stdout","time":109.795780891,"data":"Updating files:  27% (409/1514)\n"}
+,{"stream_name":"stdout","time":109.79578485,"data":"Updating files:  28% (424/1514)\n"}
+,{"stream_name":"stdout","time":109.795802066,"data":"Updating files:  29% (440/1514)\n"}
+,{"stream_name":"stdout","time":109.795807656,"data":"Updating files:  29% (451/1514)\n"}
+,{"stream_name":"stdout","time":109.795813148,"data":"Updating files:  30% (455/1514)\n"}
+,{"stream_name":"stdout","time":109.795818974,"data":"Updating files:  31% (470/1514)\n"}
+,{"stream_name":"stdout","time":109.795823833,"data":"Updating files:  32% (485/1514)\n"}
+,{"stream_name":"stdout","time":109.795828515,"data":"Updating files:  33% (500/1514)\n"}
+,{"stream_name":"stdout","time":109.795833186,"data":"Updating files:  34% (515/1514)\n"}
+,{"stream_name":"stdout","time":109.795837964,"data":"Updating files:  34% (528/1514)\n"}
+,{"stream_name":"stdout","time":109.795865017,"data":"Updating files:  35% (530/1514)\n"}
+,{"stream_name":"stdout","time":109.795872962,"data":"Updating files:  36% (546/1514)\n"}
+,{"stream_name":"stdout","time":109.795878106,"data":"Updating files:  37% (561/1514)\n"}
+,{"stream_name":"stdout","time":109.795882857,"data":"Updating files:  38% (576/1514)\n"}
+,{"stream_name":"stdout","time":109.795887482,"data":"Updating files:  39% (591/1514)\n"}
+,{"stream_name":"stdout","time":109.795892149,"data":"Updating files:  40% (606/1514)\n"}
+,{"stream_name":"stdout","time":109.795896978,"data":"Updating files:  41% (621/1514)\n"}
+,{"stream_name":"stdout","time":109.795901681,"data":"Updating files:  42% (636/1514)\n"}
+,{"stream_name":"stdout","time":109.795906283,"data":"Updating files:  43% (652/1514)\n"}
+,{"stream_name":"stdout","time":109.795911016,"data":"Updating files:  44% (667/1514)\n"}
+,{"stream_name":"stdout","time":109.795915713,"data":"Updating files:  44% (672/1514)\n"}
+,{"stream_name":"stdout","time":109.795925425,"data":"Updating files:  45% (682/1514)\n"}
+,{"stream_name":"stdout","time":109.795952343,"data":"Updating files:  46% (697/1514)\n"}
+,{"stream_name":"stdout","time":109.79595835,"data":"Updating files:  47% (712/1514)\n"}
+,{"stream_name":"stdout","time":109.79596403,"data":"Updating files:  48% (727/1514)\n"}
+,{"stream_name":"stdout","time":109.795979244,"data":"Updating files:  49% (742/1514)\n"}
+,{"stream_name":"stdout","time":109.795983401,"data":"Updating files:  50% (757/1514)\n"}
+,{"stream_name":"stdout","time":109.795987254,"data":"Updating files:  51% (773/1514)\n"}
+,{"stream_name":"stdout","time":109.795990999,"data":"Updating files:  52% (788/1514)\n"}
+,{"stream_name":"stdout","time":109.795994728,"data":"Updating files:  53% (803/1514)\n"}
+,{"stream_name":"stdout","time":109.795998468,"data":"Updating files:  54% (818/1514)\n"}
+,{"stream_name":"stdout","time":109.796002312,"data":"Updating files:  55% (833/1514)\n"}
+,{"stream_name":"stdout","time":109.796006097,"data":"Updating files:  56% (848/1514)\n"}
+,{"stream_name":"stdout","time":109.79600999,"data":"Updating files:  57% (863/1514)\n"}
+,{"stream_name":"stdout","time":109.796013802,"data":"Updating files:  58% (879/1514)\n"}
+,{"stream_name":"stdout","time":109.796017587,"data":"Updating files:  59% (894/1514)\n"}
+,{"stream_name":"stdout","time":109.796021296,"data":"Updating files:  59% (898/1514)\n"}
+,{"stream_name":"stdout","time":109.796025043,"data":"Updating files:  60% (909/1514)\n"}
+,{"stream_name":"stdout","time":109.796032995,"data":"Updating files:  61% (924/1514)\n"}
+,{"stream_name":"stdout","time":109.796037007,"data":"Updating files:  62% (939/1514)\n"}
+,{"stream_name":"stdout","time":109.796051847,"data":"Updating files:  63% (954/1514)\n"}
+,{"stream_name":"stdout","time":109.796056539,"data":"Updating files:  64% (969/1514)\n"}
+,{"stream_name":"stdout","time":109.796060881,"data":"Updating files:  65% (985/1514)\n"}
+,{"stream_name":"stdout","time":109.79606503,"data":"Updating files:  66% (1000/1514)\n"}
+,{"stream_name":"stdout","time":109.796070346,"data":"Updating files:  67% (1015/1514)\n"}
+,{"stream_name":"stdout","time":109.796074299,"data":"Updating files:  68% (1030/1514)\n"}
+,{"stream_name":"stdout","time":109.79608396,"data":"Updating files:  69% (1045/1514)\n"}
+,{"stream_name":"stdout","time":109.796087795,"data":"Updating files:  70% (1060/1514)\n"}
+,{"stream_name":"stdout","time":109.796091534,"data":"Updating files:  71% (1075/1514)\n"}
+,{"stream_name":"stdout","time":109.796095327,"data":"Updating files:  72% (1091/1514)\n"}
+,{"stream_name":"stdout","time":109.796101353,"data":"Updating files:  73% (1106/1514)\n"}
+,{"stream_name":"stdout","time":109.796105179,"data":"Updating files:  74% (1121/1514)\n"}
+,{"stream_name":"stdout","time":109.796108998,"data":"Updating files:  75% (1136/1514)\n"}
+,{"stream_name":"stdout","time":109.796112728,"data":"Updating files:  76% (1151/1514)\n"}
+,{"stream_name":"stdout","time":109.796120512,"data":"Updating files:  77% (1166/1514)\n"}
+,{"stream_name":"stdout","time":109.796124382,"data":"Updating files:  78% (1181/1514)\n"}
+,{"stream_name":"stdout","time":109.796131638,"data":"Updating files:  79% (1197/1514)\n"}
+,{"stream_name":"stdout","time":109.796135437,"data":"Updating files:  80% (1212/1514)\n"}
+,{"stream_name":"stdout","time":109.796152082,"data":"Updating files:  81% (1227/1514)\n"}
+,{"stream_name":"stdout","time":109.796156882,"data":"Updating files:  82% (1242/1514)\n"}
+,{"stream_name":"stdout","time":109.796161607,"data":"Updating files:  83% (1257/1514)\n"}
+,{"stream_name":"stdout","time":109.79616637,"data":"Updating files:  84% (1272/1514)\n"}
+,{"stream_name":"stdout","time":109.796170789,"data":"Updating files:  85% (1287/1514)\n"}
+,{"stream_name":"stdout","time":109.796174625,"data":"Updating files:  86% (1303/1514)\n"}
+,{"stream_name":"stdout","time":109.796178427,"data":"Updating files:  87% (1318/1514)\n"}
+,{"stream_name":"stdout","time":109.796187539,"data":"Updating files:  88% (1333/1514)\n"}
+,{"stream_name":"stdout","time":109.796191425,"data":"Updating files:  89% (1348/1514)\n"}
+,{"stream_name":"stdout","time":109.796195172,"data":"Updating files:  90% (1363/1514)\n"}
+,{"stream_name":"stdout","time":109.796198956,"data":"Updating files:  91% (1378/1514)\n"}
+,{"stream_name":"stdout","time":109.796202649,"data":"Updating files:  92% (1393/1514)\n"}
+,{"stream_name":"stdout","time":109.796206441,"data":"Updating files:  93% (1409/1514)\n"}
+,{"stream_name":"stdout","time":109.796210212,"data":"Updating files:  94% (1424/1514)\n"}
+,{"stream_name":"stdout","time":109.796213992,"data":"Updating files:  95% (1439/1514)\n"}
+,{"stream_name":"stdout","time":109.796217756,"data":"Updating files:  96% (1454/1514)\n"}
+,{"stream_name":"stdout","time":109.796221527,"data":"Updating files:  97% (1469/1514)\n"}
+,{"stream_name":"stdout","time":109.79622541,"data":"Updating files:  98% (1484/1514)\n"}
+,{"stream_name":"stdout","time":109.796234533,"data":"Updating files:  99% (1499/1514)\n"}
+,{"stream_name":"stdout","time":109.79625756,"data":"Updating files: 100% (1514/1514)\n"}
+,{"stream_name":"stdout","time":109.796262112,"data":"Updating files: 100% (1514/1514), done.\n"}
+,{"stream_name":"stdout","time":109.796266856,"data":"\n"}
+,{"stream_name":"stdout","time":109.796270636,"data":"$ pip install -q demucs\n"}
+,{"stream_name":"stdout","time":122.661524861,"data":"\n"}
+,{"stream_name":"stdout","time":122.661567183,"data":"$ mkdir -p /tmp/sep \u0026\u0026 python -m demucs -n htdemucs --two-stems vocals -o /tmp/sep /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s33.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s37.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s11.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s34.wav /tmp/repo/kahaniwala/rhyme-01/gpu/out-en2/full_s35.wav\n"}
+,{"stream_name":"stdout","time":162.576294885,"data":"89999999999999/81.89999999999999 [00:03\u003c00:00, 22.98seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576325572,"data":"\n"}
+,{"stream_name":"stdout","time":162.576330497,"data":"  0%|                                                                      | 0.0/81.89999999999999 [00:00\u003c?, ?seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576336174,"data":"  7%|████▎                                                        | 5.85/81.89999999999999 [00:00\u003c00:03, 23.14seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576341481,"data":" 14%|████████▋                                                    | 11.7/81.89999999999999 [00:00\u003c00:03, 23.04seconds/s]\n"}
+,{"stream_name":"stdout","time":162.57634567,"data":" 21%|██████████                                     | 17.549999999999997/81.89999999999999 [00:00\u003c00:02, 23.02seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576350254,"data":" 29%|█████████████████▍                                           | 23.4/81.89999999999999 [00:01\u003c00:02, 23.02seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576354891,"data":" 36%|█████████████████████▍                                      | 29.25/81.89999999999999 [00:01\u003c00:02, 23.00seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576359959,"data":" 43%|████████████████████▏                          | 35.099999999999994/81.89999999999999 [00:01\u003c00:02, 22.98seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576364449,"data":" 50%|███████████████████████▌                       | 40.949999999999996/81.89999999999999 [00:01\u003c00:01, 22.93seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576379404,"data":" 57%|██████████████████████████████████▊                          | 46.8/81.89999999999999 [00:02\u003c00:01, 22.97seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576385617,"data":" 64%|██████████████████████████████████████▌                     | 52.65/81.89999999999999 [00:02\u003c00:01, 22.96seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576390624,"data":" 71%|███████████████████████████████████████████▌                 | 58.5/81.89999999999999 [00:02\u003c00:01, 22.93seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576395987,"data":" 79%|███████████████████████████████████████████████▏            | 64.35/81.89999999999999 [00:02\u003c00:00, 22.89seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576400317,"data":" 86%|█████████████████████████████████████████▏      | 70.19999999999999/81.89999999999999 [00:03\u003c00:00, 22.89seconds/s]\n"}
+,{"stream_name":"stdout","time":162.5764046,"data":" 93%|███████████████████████████████████████████████████████▋    | 76.05/81.89999999999999 [00:03\u003c00:00, 22.86seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576408317,"data":"100%|████████████████████████████████████████████████| 81.89999999999999/81.89999999999999 [00:03\u003c00:00, 22.88seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576412199,"data":"100%|████████████████████████████████████████████████| 81.89999999999999/81.89999999999999 [00:03\u003c00:00, 22.94seconds/s]\n"}
+,{"stream_name":"stdout","time":162.576416555,"data":"\n"}
+,{"stream_name":"stdout","time":162.576508197,"data":"$ python /tmp/one.py full_s33\n"}
+,{"stream_name":"stdout","time":236.792550893,"data":"full_s33  Johny, Johny, yes Papa? Eating sugar? No Papa! Telling lies? No Papa! Open your mouth! Ha ha ha! Johny, Johny, yes Papa? Eating ice cream? No Papa! Telling lies? No Papa! Show your hands! Ha ha ha! Johny Johny, yes Papa? Eating cookies? No Papa! Telling lies? No Papa! Lift your pillow! Ha ha ha! Johnny Johny, yes Papa? Brushing your teeth? Yes Papa! Telling the truth? Yes Papa! Show your smile? H\n"}
+,{"stream_name":"stdout","time":236.792605486,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":236.792610043,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":236.792613116,"data":"\n"}
+,{"stream_name":"stdout","time":236.792615867,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":236.792619027,"data":"Loading weights:  21%|██        | 260/1259 [00:00\u003c00:00, 2597.90it/s]\n"}
+,{"stream_name":"stdout","time":236.792622466,"data":"Loading weights:  41%|████▏     | 520/1259 [00:00\u003c00:00, 2489.60it/s]\n"}
+,{"stream_name":"stdout","time":236.792625576,"data":"Loading weights:  61%|██████▏   | 772/1259 [00:00\u003c00:00, 2496.93it/s]\n"}
+,{"stream_name":"stdout","time":236.792628566,"data":"Loading weights:  82%|████████▏ | 1030/1259 [00:00\u003c00:00, 2528.58it/s]\n"}
+,{"stream_name":"stdout","time":236.79264483,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2538.69it/s]\n"}
+,{"stream_name":"stdout","time":236.79264755,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":236.792650252,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":236.792653072,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":236.792655526,"data":"\n"}
+,{"stream_name":"stdout","time":236.792659056,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s33/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s33_voc.mp3\n"}
+,{"stream_name":"stdout","time":237.811200811,"data":"\n"}
+,{"stream_name":"stdout","time":237.811230973,"data":"$ python /tmp/one.py full_s37\n"}
+,{"stream_name":"stdout","time":272.013713662,"data":"full_s37  Johny, Johny, yes Papa? Eating sugar? No Papa! Telling lies? No Papa! Open your mouth! Ha ha ha! Johny Johny, yes Papa? Eating ice cream? No Papa! Telling lies? No Papa! Show your hands! Ha ha ha! Johny Johny, yes Papa? Eating cookies? No Papa! Telling lies? No Papa! Lift your pillow! Ha ha ha! Johny Johny, yes Papa? Brushing your teeth? Yes Papa! Telling the truth? Yes Papa! Show your smile! Ha \n"}
+,{"stream_name":"stdout","time":272.013756174,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":272.013762698,"data":"\n"}
+,{"stream_name":"stdout","time":272.01376792,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":272.013773171,"data":"Loading weights:  21%|██        | 263/1259 [00:00\u003c00:00, 2610.25it/s]\n"}
+,{"stream_name":"stdout","time":272.013779058,"data":"Loading weights:  42%|████▏     | 530/1259 [00:00\u003c00:00, 2643.52it/s]\n"}
+,{"stream_name":"stdout","time":272.013784282,"data":"Loading weights:  63%|██████▎   | 795/1259 [00:00\u003c00:00, 2600.01it/s]\n"}
+,{"stream_name":"stdout","time":272.013789915,"data":"Loading weights:  84%|████████▍ | 1056/1259 [00:00\u003c00:00, 2599.40it/s]\n"}
+,{"stream_name":"stdout","time":272.013794714,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2616.18it/s]\n"}
+,{"stream_name":"stdout","time":272.013800182,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":272.013805577,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":272.013822991,"data":"\n"}
+,{"stream_name":"stdout","time":272.01382724,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s37/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s37_voc.mp3\n"}
+,{"stream_name":"stdout","time":272.918300176,"data":"\n"}
+,{"stream_name":"stdout","time":272.918329416,"data":"$ python /tmp/one.py full_s11\n"}
+,{"stream_name":"stdout","time":326.409888241,"data":"3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":326.409942223,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":326.409946553,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":326.409949917,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":326.409952748,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":326.409955817,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":326.409958678,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":326.40996142,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":326.409964157,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.40996684,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":326.409969945,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":326.409972685,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.409975315,"data":"    )\n"}
+,{"stream_name":"stdout","time":326.409978175,"data":"    ^\n"}
+,{"stream_name":"stdout","time":326.409980873,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":326.409985754,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":326.409988725,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":326.409991721,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":326.409994383,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.409997132,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":326.409999878,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":326.410002627,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.410005317,"data":"    )\n"}
+,{"stream_name":"stdout","time":326.410007948,"data":"    ^\n"}
+,{"stream_name":"stdout","time":326.410010684,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":326.410013578,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":326.410016525,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":326.410019292,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":326.410021941,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.410024633,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":326.410038072,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":326.410040546,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.410042882,"data":"    )\n"}
+,{"stream_name":"stdout","time":326.410044989,"data":"    ^\n"}
+,{"stream_name":"stdout","time":326.410047201,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":326.410049636,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":326.410052074,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":326.410055926,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 104.81 MiB is free. Including non-PyTorch memory, this process has 14.46 GiB memory in use. Of the allocated memory 13.69 GiB is allocated by PyTorch, and 646.49 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":326.410062421,"data":"\n"}
+,{"stream_name":"stdout","time":326.410064618,"data":"$ python /tmp/one.py full_s11\n"}
+,{"stream_name":"stdout","time":380.417816659,"data":"3.13/dist-packages/transformers/pipelines/base.py\", line 1205, in forward\n"}
+,{"stream_name":"stdout","time":380.417887063,"data":"    model_outputs = self._forward(model_inputs, **forward_params)\n"}
+,{"stream_name":"stdout","time":380.417894114,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/pipelines/automatic_speech_recognition.py\", line 570, in _forward\n"}
+,{"stream_name":"stdout","time":380.417899174,"data":"    tokens = self.model.generate(**generate_kwargs)\n"}
+,{"stream_name":"stdout","time":380.417903962,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 855, in generate\n"}
+,{"stream_name":"stdout","time":380.417908984,"data":"    ) = self.generate_with_fallback(\n"}
+,{"stream_name":"stdout","time":380.417913911,"data":"        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":380.417918958,"data":"        segment_input=segment_input,\n"}
+,{"stream_name":"stdout","time":380.417923724,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.417927991,"data":"    ...\u003c15 lines\u003e...\n"}
+,{"stream_name":"stdout","time":380.417932561,"data":"        kwargs=kwargs,\n"}
+,{"stream_name":"stdout","time":380.417936563,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.417942333,"data":"    )\n"}
+,{"stream_name":"stdout","time":380.417951136,"data":"    ^\n"}
+,{"stream_name":"stdout","time":380.417954298,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1051, in generate_with_fallback\n"}
+,{"stream_name":"stdout","time":380.417957242,"data":"    seek_sequences, seek_outputs = self._postprocess_outputs(\n"}
+,{"stream_name":"stdout","time":380.417960036,"data":"                                   ~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":380.417963183,"data":"        seek_outputs=seek_outputs,\n"}
+,{"stream_name":"stdout","time":380.41797701,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.417979434,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stdout","time":380.417981708,"data":"        batch_idx_map=batch_idx_map,\n"}
+,{"stream_name":"stdout","time":380.417983869,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.417986125,"data":"    )\n"}
+,{"stream_name":"stdout","time":380.417988236,"data":"    ^\n"}
+,{"stream_name":"stdout","time":380.417990391,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 1161, in _postprocess_outputs\n"}
+,{"stream_name":"stdout","time":380.417992808,"data":"    seek_outputs[\"token_timestamps\"] = self._extract_token_timestamps(\n"}
+,{"stream_name":"stdout","time":380.41799523,"data":"                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":380.417997485,"data":"        seek_outputs,\n"}
+,{"stream_name":"stdout","time":380.417999642,"data":"        ^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.418001826,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":380.418004148,"data":"        num_input_ids=decoder_input_ids.shape[-1],\n"}
+,{"stream_name":"stdout","time":380.418006345,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.418008543,"data":"    )\n"}
+,{"stream_name":"stdout","time":380.41801064,"data":"    ^\n"}
+,{"stream_name":"stdout","time":380.418012837,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/whisper/generation_whisper.py\", line 256, in _extract_token_timestamps\n"}
+,{"stream_name":"stdout","time":380.418015247,"data":"    cross_attentions.append(torch.cat([x[i] for x in generate_outputs.cross_attentions], dim=2))\n"}
+,{"stream_name":"stdout","time":380.418017566,"data":"                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":380.418042013,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 104.81 MiB is free. Including non-PyTorch memory, this process has 14.46 GiB memory in use. Of the allocated memory 13.69 GiB is allocated by PyTorch, and 646.49 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":380.418056826,"data":"\n"}
+,{"stream_name":"stdout","time":380.418060165,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s11/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s11_voc.mp3\n"}
+,{"stream_name":"stdout","time":381.377284277,"data":"\n"}
+,{"stream_name":"stdout","time":381.377311744,"data":"$ python /tmp/one.py full_s34\n"}
+,{"stream_name":"stdout","time":413.249620596,"data":"full_s34  Johny, Johny, yes Papa? Eating sugar? No Papa! Telling lies? No Papa! Open your mouth! Ha ha ha! Johny, Johny, yes Papa? Eating ice cream? No Papa! Telling lies? No Papa! Show your hands! Ha ha ha! Johny, Johny, yes Papa? Eating cookies? No Papa! Telling lies? No Papa! Lift your pillow? Ha ha ha! Johny, Johny, yes Papa? Brushing your teeth? Yes Papa! Telling the truth? Yes Papa! Show your smile? \n"}
+,{"stream_name":"stdout","time":413.24966435,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":413.24966869,"data":"\n"}
+,{"stream_name":"stdout","time":413.249681832,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":413.249684742,"data":"Loading weights:  22%|██▏       | 283/1259 [00:00\u003c00:00, 2813.68it/s]\n"}
+,{"stream_name":"stdout","time":413.249688153,"data":"Loading weights:  45%|████▍     | 565/1259 [00:00\u003c00:00, 2621.98it/s]\n"}
+,{"stream_name":"stdout","time":413.249690466,"data":"Loading weights:  66%|██████▌   | 829/1259 [00:00\u003c00:00, 2585.07it/s]\n"}
+,{"stream_name":"stdout","time":413.249692899,"data":"Loading weights:  86%|████████▋ | 1088/1259 [00:00\u003c00:00, 2582.09it/s]\n"}
+,{"stream_name":"stdout","time":413.249695343,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2607.66it/s]\n"}
+,{"stream_name":"stdout","time":413.249697737,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":413.249700483,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":413.249703297,"data":"\n"}
+,{"stream_name":"stdout","time":413.24970549,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s34/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s34_voc.mp3\n"}
+,{"stream_name":"stdout","time":414.153964839,"data":"\n"}
+,{"stream_name":"stdout","time":414.153990804,"data":"$ python /tmp/one.py full_s35\n"}
+,{"stream_name":"stdout","time":446.276254872,"data":"full_s35  Johny, Johny, yes Papa? Eating sugar? No Papa! Telling lies? No Papa! Open your mouth! Ha ha ha! Johny, Johny, yes Papa? Eating ice cream? No Papa! Johny Johny, yes Papa? Telling lies? No Papa! Show your hands! Ha ha ha! Johny Johny, yes Papa? Eating cookies? No Papa! Telling lies? No Papa! Lift your pillow! Ha ha ha! Johny, Johny, yes Papa? Brushing your teeth? Yes Papa! Telling the truth? Yes P\n"}
+,{"stream_name":"stdout","time":446.276300465,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":446.276304908,"data":"\n"}
+,{"stream_name":"stdout","time":446.276307784,"data":"Loading weights:   0%|          | 0/1259 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":446.276311034,"data":"Loading weights:  21%|██        | 265/1259 [00:00\u003c00:00, 2648.75it/s]\n"}
+,{"stream_name":"stdout","time":446.276314518,"data":"Loading weights:  42%|████▏     | 530/1259 [00:00\u003c00:00, 2597.46it/s]\n"}
+,{"stream_name":"stdout","time":446.276317437,"data":"Loading weights:  63%|██████▎   | 790/1259 [00:00\u003c00:00, 2583.72it/s]\n"}
+,{"stream_name":"stdout","time":446.276320334,"data":"Loading weights:  84%|████████▎ | 1053/1259 [00:00\u003c00:00, 2600.84it/s]\n"}
+,{"stream_name":"stdout","time":446.276323209,"data":"Loading weights: 100%|██████████| 1259/1259 [00:00\u003c00:00, 2615.31it/s]\n"}
+,{"stream_name":"stdout","time":446.276326315,"data":"[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.\n"}
+,{"stream_name":"stdout","time":446.276339536,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":446.276342818,"data":"[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.\n"}
+,{"stream_name":"stdout","time":446.276345324,"data":"\n"}
+,{"stream_name":"stdout","time":446.276347604,"data":"$ ffmpeg -y -loglevel error -i /tmp/sep/htdemucs/full_s35/vocals.wav -ac 1 -ar 22050 -b:a 64k /kaggle/working/out/full_s35_voc.mp3\n"}
+,{"stream_name":"stdout","time":447.211169004,"data":"\n"}
+,{"stream_name":"stdout","time":447.211194288,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":447.218318551,"data":"total 3212\n"}
+,{"stream_name":"stdout","time":447.218342071,"data":"drwxr-xr-x 2 root root   4096 Dec 19 12:41 .\n"}
+,{"stream_name":"stdout","time":447.218346688,"data":"drwxr-xr-x 3 root root   4096 Dec 19 12:34 ..\n"}
+,{"stream_name":"stdout","time":447.218360831,"data":"-rw-r--r-- 1 root root  64629 Dec 19 12:41 align.json\n"}
+,{"stream_name":"stdout","time":447.218364245,"data":"-rw-r--r-- 1 root root 640775 Dec 19 12:40 full_s11_voc.mp3\n"}
+,{"stream_name":"stdout","time":447.218367815,"data":"-rw-r--r-- 1 root root 640775 Dec 19 12:37 full_s33_voc.mp3\n"}
+,{"stream_name":"stdout","time":447.218371513,"data":"-rw-r--r-- 1 root root 640775 Dec 19 12:40 full_s34_voc.mp3\n"}
+,{"stream_name":"stdout","time":447.218374856,"data":"-rw-r--r-- 1 root root 640775 Dec 19 12:41 full_s35_voc.mp3\n"}
+,{"stream_name":"stdout","time":447.218378479,"data":"-rw-r--r-- 1 root root 640775 Dec 19 12:38 full_s37_voc.mp3\n"}
+,{"stream_name":"stdout","time":447.218381914,"data":"\n"}
+,{"stream_name":"stderr","time":449.314532062,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":449.314567992,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":449.550074647,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":449.550115741,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":450.32323855,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":451.346918076,"data":"[NbConvertApp] Writing 280467 bytes to __results__.html\n"}
 ]
