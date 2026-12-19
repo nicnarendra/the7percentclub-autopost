@@ -1,23 +1,23 @@
-08:29:47 [gpu0] loaded 1024 576 81 [1000, 757, 522] 0 MB
-08:30:43 [gpu0] j_sneak_s1 latents 56 ok
-08:30:43 [gpu0] j_sneak_s1 queued
-08:31:39 [gpu0] j_eat_s1 latents 55 ok
-08:31:39 [gpu0] j_eat_s1 queued
-08:32:37 [gpu0] p_door_s1 latents 58 ok
-08:32:37 [gpu0] p_door_s1 queued
-08:33:35 [gpu0] j_turn_s1 latents 58 ok
-08:33:35 [gpu0] j_turn_s1 queued
-08:34:29 [gpu0] p_point_s1 latents 54 ok
-08:34:29 [gpu0] p_point_s1 queued
-08:35:24 [gpu0] j_no_s1 latents 55 ok
-08:35:24 [gpu0] j_no_s1 queued
-08:36:17 [gpu0] p_lean_s1 latents 54 ok
-08:36:17 [gpu0] p_lean_s1 queued
-08:37:12 [gpu0] j_no2_s1 latents 54 ok
-08:37:12 [gpu0] j_no2_s1 queued
-08:38:06 [gpu0] two_mouth_s1 latents 54 ok
-08:38:06 [gpu0] two_mouth_s1 queued
-08:38:59 [gpu0] laugh_s1 latents 53 ok
-08:38:59 [gpu0] laugh_s1 queued
-08:39:54 [gpu0] hug_s1 latents 55 ok
-08:39:54 [gpu0] hug_s1 queued
+09:38:15 [gpu0] loaded 1024 576 81 [1000, 757, 522] 0 MB
+09:39:07 [gpu0] j_sneak_s1 latents 52 ok
+09:39:07 [gpu0] j_sneak_s1 queued
+09:39:58 [gpu0] j_eat_s1 latents 51 ok
+09:39:58 [gpu0] j_eat_s1 queued
+09:40:48 [gpu0] p_door_s1 latents 50 ok
+09:40:48 [gpu0] p_door_s1 queued
+09:41:40 [gpu0] j_turn_s1 latents 51 ok
+09:41:40 [gpu0] j_turn_s1 queued
+09:42:30 [gpu0] p_point_s1 latents 50 ok
+09:42:30 [gpu0] p_point_s1 queued
+09:43:21 [gpu0] j_no_s1 latents 52 ok
+09:43:21 [gpu0] j_no_s1 queued
+09:44:11 [gpu0] p_lean_s1 latents 50 ok
+09:44:11 [gpu0] p_lean_s1 queued
+09:45:00 [gpu0] j_no2_s1 latents 49 ok
+09:45:00 [gpu0] j_no2_s1 queued
+09:45:50 [gpu0] two_mouth_s1 latents 49 ok
+09:45:50 [gpu0] two_mouth_s1 queued
+09:46:39 [gpu0] laugh_s1 latents 50 ok
+09:46:39 [gpu0] laugh_s1 queued
+09:47:28 [gpu0] hug_s1 latents 49 ok
+09:47:28 [gpu0] hug_s1 queued
