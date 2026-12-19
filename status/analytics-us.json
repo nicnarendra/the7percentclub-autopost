@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:53:45.477862+00:00",
+ "generated_at": "2026-12-19T22:52:42.569437+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-19"
   ],
   "channel": {
-   "viewCount": "5006",
+   "viewCount": "5083",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "30"
@@ -30,7 +30,7 @@
    },
    {
     "video": "oFRYAAgUP90",
-    "views": 1003,
+    "views": 1004,
     "estimatedMinutesWatched": 195,
     "averageViewDuration": 25,
     "averageViewPercentage": 61.4,
@@ -134,11 +134,26 @@
     "publish_at": "2026-12-10T19:00:00-05:00"
    },
    {
+    "video": "TEn8_O-Dtr0",
+    "views": 96,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 45.9,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "83% of People Who Asked Got a Lower Credit Card Rate. Say This #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-16T19:00:00-05:00"
+   },
+   {
     "video": "N22-yT9R9rc",
-    "views": 77,
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 55.50000000000001,
+    "views": 83,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 56.330000000000005,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -179,21 +194,6 @@
     "publish_at": "2026-11-27T15:00:00-05:00"
    },
    {
-    "video": "TEn8_O-Dtr0",
-    "views": 68,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 49.29,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "83% of People Who Asked Got a Lower Credit Card Rate. Say This #Shorts",
-    "format": "short",
-    "playlist": "debt",
-    "publish_at": "2026-12-16T19:00:00-05:00"
-   },
-   {
     "video": "eP8xH8Y5JRc",
     "views": 59,
     "estimatedMinutesWatched": 8,
@@ -222,6 +222,21 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-12-09T19:00:00-05:00"
+   },
+   {
+    "video": "w03o5qSMD2c",
+    "views": 49,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 38,
+    "averageViewPercentage": 83.44,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Netflix Asked Blockbuster for $50 Million. Blockbuster Said No #Shorts",
+    "format": "short",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-17T19:00:00-05:00"
    },
    {
     "video": "m2WiM33Cc_4",
@@ -269,6 +284,21 @@
     "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
+    "video": "JDSeJEy4AsU",
+    "views": 16,
+    "estimatedMinutesWatched": 47,
+    "averageViewDuration": 283,
+    "averageViewPercentage": 76.21,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T15:00:00-05:00"
+   },
+   {
     "video": "7zc5DZWGj5o",
     "views": 15,
     "estimatedMinutesWatched": 5,
@@ -282,21 +312,6 @@
     "format": "short",
     "playlist": "scams",
     "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
-    "video": "JDSeJEy4AsU",
-    "views": 15,
-    "estimatedMinutesWatched": 47,
-    "averageViewDuration": 283,
-    "averageViewPercentage": 76.21,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-05T15:00:00-05:00"
    },
    {
     "video": "v7iHDkJ7QN8",
@@ -437,15 +452,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4574
+    4648
    ],
    [
     "YT_SEARCH",
-    126
+    135
    ],
    [
     "YT_OTHER_PAGE",
-    123
+    125
    ],
    [
     "SUBSCRIBER",
@@ -804,7 +819,7 @@
    "format": "short",
    "title": "Arizona Iced Tea Has Cost 99 Cents Since 1992. How? #Shorts",
    "publish_at": "2026-12-21T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "-d4xU_VVg2M",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
