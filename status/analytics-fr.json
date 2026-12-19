@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T06:45:20.041487+00:00",
+ "generated_at": "2026-12-19T00:53:44.153153+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-20",
-   "2026-12-18"
+   "2026-11-21",
+   "2026-12-19"
   ],
   "channel": {
-   "viewCount": "4010",
+   "viewCount": "4525",
    "subscriberCount": "8",
    "hiddenSubscriberCount": false,
-   "videoCount": "16"
+   "videoCount": "17"
   },
   "videos": [
    {
@@ -30,18 +30,33 @@
    },
    {
     "video": "WLI6XSZ3SqM",
-    "views": 325,
-    "estimatedMinutesWatched": 102,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 56.99999999999999,
-    "subscribersGained": 0,
-    "likes": 5,
-    "comments": 0,
-    "shares": 1,
+    "views": 1115,
+    "estimatedMinutesWatched": 400,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 61.3,
+    "subscribersGained": 5,
+    "likes": 16,
+    "comments": 2,
+    "shares": 2,
     "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
+    "video": "u4-kEjMicXM",
+    "views": 282,
+    "estimatedMinutesWatched": 90,
+    "averageViewDuration": 39,
+    "averageViewPercentage": 74.63,
+    "subscribersGained": 0,
+    "likes": 8,
+    "comments": 1,
+    "shares": 0,
+    "title": "The real heist behind Goodfellas #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-16T19:00:00-05:00"
    },
    {
     "video": "FZluVzo9suM",
@@ -75,10 +90,10 @@
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 77,
-    "estimatedMinutesWatched": 522,
-    "averageViewDuration": 475,
-    "averageViewPercentage": 51.06,
+    "views": 81,
+    "estimatedMinutesWatched": 528,
+    "averageViewDuration": 473,
+    "averageViewPercentage": 50.88,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -105,7 +120,7 @@
    },
    {
     "video": "mgl6vX3Y-_k",
-    "views": 55,
+    "views": 56,
     "estimatedMinutesWatched": 157,
     "averageViewDuration": 587,
     "averageViewPercentage": 1174.95,
@@ -150,10 +165,10 @@
    },
    {
     "video": "ZQb5edYnJIk",
-    "views": 10,
-    "estimatedMinutesWatched": 27,
-    "averageViewDuration": 182,
-    "averageViewPercentage": 33.07,
+    "views": 12,
+    "estimatedMinutesWatched": 36,
+    "averageViewDuration": 201,
+    "averageViewPercentage": 36.41,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -197,8 +212,8 @@
     "video": "oPA7XoQBY_I",
     "views": 6,
     "estimatedMinutesWatched": 2,
-    "averageViewDuration": 67,
-    "averageViewPercentage": 122.83,
+    "averageViewDuration": 72,
+    "averageViewPercentage": 131.37,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -210,10 +225,10 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 4,
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 233,
-    "averageViewPercentage": 31.03,
+    "views": 5,
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 314,
+    "averageViewPercentage": 41.77,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -222,47 +237,32 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-14T19:00:00-05:00"
-   },
-   {
-    "video": "u4-kEjMicXM",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "The real heist behind Goodfellas #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-16T19:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    2153
-   ],
-   [
-    "RELATED_VIDEO",
-    68
+    3189
    ],
    [
     "YT_SEARCH",
-    50
+    76
+   ],
+   [
+    "RELATED_VIDEO",
+    71
    ],
    [
     "SUBSCRIBER",
-    20
+    23
    ],
    [
     "YT_CHANNEL",
-    19
+    20
    ],
    [
     "YT_OTHER_PAGE",
-    8
+    16
    ],
    [
     "NO_LINK_OTHER",
@@ -270,7 +270,11 @@
    ],
    [
     "SOUND_PAGE",
-    4
+    5
+   ],
+   [
+    "EXT_URL",
+    1
    ],
    [
     "PLAYLIST",
