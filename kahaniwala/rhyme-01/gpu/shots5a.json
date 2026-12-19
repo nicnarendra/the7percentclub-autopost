@@ -1,0 +1,177 @@
+{
+ "W": 1024,
+ "H": 576,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated preschool cartoon with human characters, smooth lively character animation, big expressive faces, bright saturated colours, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_sneak",
+     "img": "out-img4/g_sneak_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket tiptoes across the grass, opens the little cooler box, pulls out a big pink ice cream cone and grins cheekily."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_eat",
+     "img": "out-img4/g_eat_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket licks a big pink ice cream cone happily, ice cream smears on his nose, he giggles and licks again."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_papa",
+     "img": "out-img4/g_papa_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a sunny back garden with a picnic blanket looks up, raises one eyebrow, smiles knowingly and calls out, waving one hand, his mouth moving as he sings."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_turn",
+     "img": "out-img4/g_turn_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket freezes, hides the ice cream cone behind his back, smiles a big innocent smile and blinks sweetly, his mouth moving as he sings yes."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_point",
+     "img": "out-img4/g_point_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a sunny back garden with a picnic blanket points his finger playfully, tilts his head and raises his eyebrows, his mouth moving as he asks a question."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_no",
+     "img": "out-img4/g_turn_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket shakes his head left and right quickly saying no, eyes wide, pink ice cream on his nose, keeping one hand behind his back."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_lean",
+     "img": "out-img4/g_lean_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a sunny back garden with a picnic blanket bends down closer, squints one eye suspiciously, wags one finger slowly, then smiles, his mouth moving as he sings."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_no2",
+     "img": "out-img4/g_eat_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket quickly hides the ice cream and shakes his head no with puffed cheeks and big round eyes, then gives a tiny guilty smile."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_hands",
+     "img": "out-img4/g_hands_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket slowly holds up both hands to show sticky pink melted ice cream on his palms, then bursts into giggles."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "g_laugh",
+     "img": "out-img4/g_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls in a sunny back garden with a picnic blanket both burst out laughing, heads tilted back, the toddler kicks his little legs, flower petals float in the breeze."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_sneak",
+     "img": "out-img4/b_sneak_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night sits up in bed and nibbles a chocolate chip cookie, crumbs fall on the blanket, he looks around cheekily."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_papa",
+     "img": "out-img4/b_papa_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night opens the bedroom door, light spills in, he raises one eyebrow and smiles, his mouth moving as he sings."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_turn",
+     "img": "out-img4/b_turn_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night lies in bed pretending to sleep, then opens one eye and smiles innocently, his mouth moving as he sings yes."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_point",
+     "img": "out-img4/b_point_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night points at the cookie crumbs on the blanket, tilts his head and raises his eyebrows, his mouth moving as he asks a question."
+    }
+   ]
+  }
+ ]
+}

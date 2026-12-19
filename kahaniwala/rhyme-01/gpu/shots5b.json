@@ -1,0 +1,177 @@
+{
+ "W": 1024,
+ "H": 576,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated preschool cartoon with human characters, smooth lively character animation, big expressive faces, bright saturated colours, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_no",
+     "img": "out-img4/b_turn_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night pulls the blanket up to his nose and shakes his head no quickly, eyes wide, crumbs on his cheek."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_lean",
+     "img": "out-img4/b_lean_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a cosy bedroom at night leans over the bed, squints one eye suspiciously, wags one finger slowly, then smiles, his mouth moving as he sings."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_no2",
+     "img": "out-img4/b_cover_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night covers his mouth with both hands and shakes his head no, cheeks puffed, then peeks out with a tiny guilty smile."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_pillow",
+     "img": "out-img4/b_pillow_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night slowly lifts his pillow to reveal a pile of chocolate chip cookies, then giggles sheepishly."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "b_laugh",
+     "img": "out-img4/b_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in light blue star pyjamas in a cosy bedroom at night hug and laugh together on the bed, shoulders shaking, the moon twinkles in the window."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_brush",
+     "img": "out-img4/t_brush_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning stands on a step stool brushing his teeth up and down with a little blue toothbrush, white foam bubbles, happy and bouncy."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_papa",
+     "img": "out-img4/t_papa_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a bright bathroom in the morning leans in through the doorway, smiles proudly and calls out, his mouth moving as he sings."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_yes",
+     "img": "out-img4/t_yes_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning nods happily with toothpaste foam on his mouth and gives a big thumbs up, his mouth moving as he sings yes."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_both",
+     "img": "out-img4/t_both_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning brush their teeth side by side at the sink, bobbing their heads to the music and smiling at each other in the mirror."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_papa2",
+     "img": "out-img4/t_papa_2.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a bright bathroom in the morning gives a proud thumbs up and nods, smiling warmly, his mouth moving as he asks a question."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_yes2",
+     "img": "out-img4/t_brush_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning nods yes again and again with a foamy smile, then rinses his mouth and grins."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_smile",
+     "img": "out-img4/t_smile_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in a bright bathroom in the morning shows a huge proud smile with sparkling clean teeth, his eyes squeeze happily and a little sparkle twinkles on his teeth."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_hug",
+     "img": "out-img4/t_hug_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt in a bright bathroom in the morning lifts a chubby curly-haired toddler boy in small orange overalls up high and spins him around once, then hugs him close, both laughing happily."
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "t_wave",
+     "img": "out-img4/t_wave_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt holds a chubby curly-haired toddler boy in small orange overalls on his hip in a bright bathroom in the morning and both wave happily at the camera with big smiles, bouncing to the music."
+    }
+   ]
+  }
+ ]
+}
