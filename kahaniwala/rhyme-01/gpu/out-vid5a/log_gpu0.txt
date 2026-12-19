@@ -1,0 +1,29 @@
+13:05:53 [gpu0] loaded 1024 576 81 [1000, 757, 522] 0 MB
+13:06:48 [gpu0] g_sneak_s1 latents 55 ok
+13:06:48 [gpu0] g_sneak_s1 queued
+13:07:41 [gpu0] g_eat_s1 latents 54 ok
+13:07:41 [gpu0] g_eat_s1 queued
+13:08:36 [gpu0] g_papa_s1 latents 54 ok
+13:08:36 [gpu0] g_papa_s1 queued
+13:09:29 [gpu0] g_turn_s1 latents 54 ok
+13:09:29 [gpu0] g_turn_s1 queued
+13:10:22 [gpu0] g_point_s1 latents 53 ok
+13:10:22 [gpu0] g_point_s1 queued
+13:11:15 [gpu0] g_no_s1 latents 53 ok
+13:11:15 [gpu0] g_no_s1 queued
+13:12:07 [gpu0] g_lean_s1 latents 52 ok
+13:12:07 [gpu0] g_lean_s1 queued
+13:12:59 [gpu0] g_no2_s1 latents 52 ok
+13:12:59 [gpu0] g_no2_s1 queued
+13:13:52 [gpu0] g_hands_s1 latents 53 ok
+13:13:52 [gpu0] g_hands_s1 queued
+13:14:44 [gpu0] g_laugh_s1 latents 52 ok
+13:14:44 [gpu0] g_laugh_s1 queued
+13:15:37 [gpu0] b_sneak_s1 latents 53 ok
+13:15:37 [gpu0] b_sneak_s1 queued
+13:16:29 [gpu0] b_papa_s1 latents 52 ok
+13:16:29 [gpu0] b_papa_s1 queued
+13:17:22 [gpu0] b_turn_s1 latents 52 ok
+13:17:22 [gpu0] b_turn_s1 queued
+13:18:14 [gpu0] b_point_s1 latents 52 ok
+13:18:14 [gpu0] b_point_s1 queued
