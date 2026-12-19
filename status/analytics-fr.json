@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:53:44.153153+00:00",
+ "generated_at": "2026-12-19T22:52:30.525503+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-19"
   ],
   "channel": {
-   "viewCount": "4525",
-   "subscriberCount": "8",
+   "viewCount": "4956",
+   "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "17"
+   "videoCount": "18"
   },
   "videos": [
    {
@@ -30,12 +30,12 @@
    },
    {
     "video": "WLI6XSZ3SqM",
-    "views": 1115,
-    "estimatedMinutesWatched": 400,
+    "views": 1177,
+    "estimatedMinutesWatched": 418,
     "averageViewDuration": 33,
-    "averageViewPercentage": 61.3,
+    "averageViewPercentage": 61.36000000000001,
     "subscribersGained": 5,
-    "likes": 16,
+    "likes": 18,
     "comments": 2,
     "shares": 2,
     "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
@@ -45,12 +45,12 @@
    },
    {
     "video": "u4-kEjMicXM",
-    "views": 282,
-    "estimatedMinutesWatched": 90,
-    "averageViewDuration": 39,
-    "averageViewPercentage": 74.63,
-    "subscribersGained": 0,
-    "likes": 8,
+    "views": 1124,
+    "estimatedMinutesWatched": 507,
+    "averageViewDuration": 51,
+    "averageViewPercentage": 96.76,
+    "subscribersGained": 1,
+    "likes": 23,
     "comments": 1,
     "shares": 0,
     "title": "The real heist behind Goodfellas #shorts",
@@ -87,6 +87,21 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-10T21:30:00+05:30"
+   },
+   {
+    "video": "2TbHn4tm1jY",
+    "views": 153,
+    "estimatedMinutesWatched": 50,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 54.39000000000001,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "A dead man on a beach, and no one knew his name (Part 1) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-17T19:00:00-05:00"
    },
    {
     "video": "eud_W7ovaYo",
@@ -149,8 +164,23 @@
     "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
+    "video": "ZQb5edYnJIk",
+    "views": 16,
+    "estimatedMinutesWatched": 58,
+    "averageViewDuration": 232,
+    "averageViewPercentage": 42.11,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "format": "long",
+    "playlist": "escapes",
+    "publish_at": "2026-12-05T22:25:30+05:30"
+   },
+   {
     "video": "6788HzCJGBs",
-    "views": 13,
+    "views": 14,
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 89,
     "averageViewPercentage": 12.6,
@@ -164,19 +194,19 @@
     "publish_at": "2026-12-11T15:00:00-05:00"
    },
    {
-    "video": "ZQb5edYnJIk",
-    "views": 12,
-    "estimatedMinutesWatched": 36,
-    "averageViewDuration": 201,
-    "averageViewPercentage": 36.41,
+    "video": "Sx4e0YdhkX4",
+    "views": 7,
+    "estimatedMinutesWatched": 40,
+    "averageViewDuration": 346,
+    "averageViewPercentage": 81.81,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "title": "Two Fake Cops Stole $500 Million in Art. It's Still Missing.",
     "format": "long",
-    "playlist": "escapes",
-    "publish_at": "2026-12-05T22:25:30+05:30"
+    "playlist": "heists",
+    "publish_at": "2026-12-08T20:30:00+05:30"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -192,21 +222,6 @@
     "format": null,
     "playlist": null,
     "publish_at": null
-   },
-   {
-    "video": "Sx4e0YdhkX4",
-    "views": 6,
-    "estimatedMinutesWatched": 33,
-    "averageViewDuration": 330,
-    "averageViewPercentage": 78.19,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Two Fake Cops Stole $500 Million in Art. It's Still Missing.",
-    "format": "long",
-    "playlist": "heists",
-    "publish_at": "2026-12-08T20:30:00+05:30"
    },
    {
     "video": "oPA7XoQBY_I",
@@ -225,13 +240,13 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 5,
-    "estimatedMinutesWatched": 20,
-    "averageViewDuration": 314,
-    "averageViewPercentage": 41.77,
+    "views": 6,
+    "estimatedMinutesWatched": 28,
+    "averageViewDuration": 347,
+    "averageViewPercentage": 46.08,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
     "format": "long",
@@ -242,15 +257,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3189
+    4186
    ],
    [
     "YT_SEARCH",
-    76
+    114
    ],
    [
     "RELATED_VIDEO",
-    71
+    76
+   ],
+   [
+    "YT_OTHER_PAGE",
+    31
    ],
    [
     "SUBSCRIBER",
@@ -258,11 +277,7 @@
    ],
    [
     "YT_CHANNEL",
-    20
-   ],
-   [
-    "YT_OTHER_PAGE",
-    16
+    21
    ],
    [
     "NO_LINK_OTHER",

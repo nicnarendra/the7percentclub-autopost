@@ -39,15 +39,17 @@
     "youtube": {
       "id": "wG25S6oC8i8",
       "url": "https://youtube.com/watch?v=wG25S6oC8i8",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-19T15:00:00-05:00",
       "thumbnail": "set",
       "posted_at": "2026-12-15T12:06:32.007869+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "cracked"
-      }
+        "playlist": "cracked",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-20T04:22:28.999212+05:30"
     }
   }
 }
