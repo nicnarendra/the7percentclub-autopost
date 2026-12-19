@@ -136,18 +136,30 @@ def prompt(v, k):
     a = a.replace("J ", j + " ", 1).replace(" J ", " " + j + " ").replace("J's", "the toddler's").replace(" P ", " " + P + " ").replace("P's", "the dad's")
     return f"{a}, {place}."
 vs = sorted(D)
-def write(name, items, nf):
-    shots = [{"name": n, "img": i, "prompt": p} for n, i, p in items]
-    json.dump({"W": 1024, "H": 576, "NF": nf, "whisper": False,
+import os
+NOVERSE = {"v05", "v07", "v10"}   # only the "No Papa" verses get a separate head-shake answer shot
+PEND = set(json.load(open("pend6.json"))) if os.path.exists("pend6.json") else set()
+ALL = []
+for v in vs:
+    for k in ["call", "yes", "ans", "q1", "q2", "reveal"]:
+        if k == "ans" and v not in NOVERSE: continue
+        ALL.append((f"{v}_{k}", src(v, k), prompt(v, k), 57))
+    ALL.append((f"{v}_laugh", src(v, "laugh"), prompt(v, "laugh"), 81))
+    for s_ in (1, 2):
+        p = pick.get(f"{v}_intro{s_}", f"{v}_intro_{s_}")
+        ALL.append((f"{v}_intro{s_}", p + ".jpg" if "/" in p else f"{'out-img5a' if int(v[1:]) <= 10 else 'out-img5b'}/{p}.jpg", prompt(v, "intro"), 81))
+def write(name, items):
+    shots = [{"name": n, "img": i, "prompt": p, "nf": nf} for n, i, p, nf in items]
+    json.dump({"W": 1024, "H": 576, "NF": 57, "whisper": False,
                "style": "3D animated preschool cartoon with human characters, smooth lively character animation, big expressive faces, bright saturated colours, static camera. ",
                "chains": [{"seeds": [1], "shots": shots}]}, open(name, "w"), indent=1)
-    print(name, nf, len(shots))
-for i, grp in enumerate([vs[0:4], vs[4:8], vs[8:12]]):
-    write(f"shots6{'abc'[i]}.json", [(f"{v}_{k}", src(v, k), prompt(v, k)) for v in grp for k in ["call", "yes", "ans", "q1", "q2", "reveal"]], 57)
-for i, grp in enumerate([vs[0:6], vs[6:12]]):
-    items = []
-    for v in grp:
-        items.append((f"{v}_laugh", src(v, "laugh"), prompt(v, "laugh")))
-        for s in (1, 2):
-            items.append((f"{v}_intro{s}", (lambda p: p + ".jpg" if "/" in p else f"{'out-img5a' if int(v[1:]) <= 10 else 'out-img5b'}/{p}.jpg")(pick.get(f'{v}_intro{s}', f'{v}_intro_{s}')), prompt(v, "intro")))
-    write(f"shots6{'de'[i]}.json", items, 81)
+    print(name, len(shots), "shots, cost", round(sum(3.5 if x[3] == 57 else 5.3 for x in items)), "min")
+mode = sys.argv[2] if len(sys.argv) > 2 else "ready"
+sel = [x for x in ALL if (x[0] in PEND) == (mode == "pending")]
+missing = [x for x in sel if not os.path.exists(x[1])]
+if missing: print("MISSING", [(x[0], x[1]) for x in missing])
+names = sys.argv[3].split(",")
+bins = [[] for _ in names]; cost = [0.0] * len(names)
+for x in sorted(sel, key=lambda x: -x[3]):
+    k = cost.index(min(cost)); bins[k].append(x); cost[k] += 3.5 if x[3] == 57 else 5.3
+for n, b in zip(names, bins): write(f"shots{n}.json", sorted(b, key=lambda x: x[0]))
