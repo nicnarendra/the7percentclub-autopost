@@ -40,5 +40,25 @@
   },
   "approved": true,
   "hold": false,
-  "approved_note": "Owner said \"Post all 7\" in the app on 19 Dec 2026, 10:58 AM IST, after the preview with the new trading-style music."
+  "approved_note": "Owner said \"Post all 7\" in the app on 19 Dec 2026, 10:58 AM IST, after the preview with the new trading-style music.",
+  "results": {
+    "youtube": {
+      "id": "FWUfH9DBsGw",
+      "url": "https://youtube.com/shorts/FWUfH9DBsGw",
+      "privacy": "private",
+      "scheduled_for": "2026-12-21T19:00:00+05:30",
+      "posted_at": "2026-12-19T19:00:51.956722+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "trading-lessons"
+      }
+    },
+    "facebook": {
+      "id": "1462193319273705",
+      "url": "https://www.facebook.com/reel/1462193319273705",
+      "scheduled_for": "2026-12-21T19:00:00+05:30",
+      "posted_at": "2026-12-19T19:01:03.210715+05:30"
+    }
+  }
 }
