@@ -1,0 +1,47 @@
+20:28:38 [gpu0] loaded 1024 576 57 [1000, 757, 522] 0 MB
+20:29:21 [gpu0] v05_ans_s1 latents 42 ok
+20:29:21 [gpu0] v05_ans_s1 queued
+20:30:12 [gpu0] v05_intro1_s1 latents 51 ok
+20:30:12 [gpu0] v05_intro1_s1 queued
+20:31:02 [gpu0] v06_intro1_s1 latents 50 ok
+20:31:02 [gpu0] v06_intro1_s1 queued
+20:31:37 [gpu0] v06_reveal_s1 latents 35 ok
+20:31:37 [gpu0] v06_reveal_s1 queued
+20:32:10 [gpu0] v06_yes_s1 latents 33 ok
+20:32:10 [gpu0] v06_yes_s1 queued
+20:33:00 [gpu0] v07_intro2_s1 latents 50 ok
+20:33:00 [gpu0] v07_intro2_s1 queued
+20:33:35 [gpu0] v07_q1_s1 latents 34 ok
+20:33:35 [gpu0] v07_q1_s1 queued
+20:34:24 [gpu0] v08_intro2_s1 latents 49 ok
+20:34:24 [gpu0] v08_intro2_s1 queued
+20:34:59 [gpu0] v08_q1_s1 latents 35 ok
+20:34:59 [gpu0] v08_q1_s1 queued
+20:35:49 [gpu0] v09_intro2_s1 latents 50 ok
+20:35:49 [gpu0] v09_intro2_s1 queued
+20:36:23 [gpu0] v09_q1_s1 latents 34 ok
+20:36:23 [gpu0] v09_q1_s1 queued
+20:36:57 [gpu0] v10_reveal_s1 latents 34 ok
+20:36:57 [gpu0] v10_reveal_s1 queued
+20:37:31 [gpu0] v10_yes_s1 latents 34 ok
+20:37:31 [gpu0] v10_yes_s1 queued
+20:38:20 [gpu0] v11_intro1_s1 latents 49 ok
+20:38:20 [gpu0] v11_intro1_s1 queued
+20:38:54 [gpu0] v11_q2_s1 latents 34 ok
+20:38:54 [gpu0] v11_q2_s1 queued
+20:39:43 [gpu0] v12_intro2_s1 latents 49 ok
+20:39:43 [gpu0] v12_intro2_s1 queued
+20:40:17 [gpu0] v12_q1_s1 latents 34 ok
+20:40:17 [gpu0] v12_q1_s1 queued
+20:41:07 [gpu0] v13_intro2_s1 latents 50 ok
+20:41:07 [gpu0] v13_intro2_s1 queued
+20:41:40 [gpu0] v13_q1_s1 latents 33 ok
+20:41:40 [gpu0] v13_q1_s1 queued
+20:42:14 [gpu0] v14_reveal_s1 latents 34 ok
+20:42:14 [gpu0] v14_reveal_s1 queued
+20:42:48 [gpu0] v14_yes_s1 latents 33 ok
+20:42:48 [gpu0] v14_yes_s1 queued
+20:43:38 [gpu0] v15_intro2_s1 latents 51 ok
+20:43:38 [gpu0] v15_intro2_s1 queued
+20:44:13 [gpu0] v15_reveal_s1 latents 34 ok
+20:44:13 [gpu0] v15_reveal_s1 queued
