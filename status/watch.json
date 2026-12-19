@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-19T15:09:46.826555+05:30",
- "checked_at_ist": "19 Dec 15:09 IST",
+ "checked_at": "2026-12-19T19:05:15.649898+05:30",
+ "checked_at_ist": "19 Dec 19:05 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-17-1900-short-blockbuster-netflix",
-   "slot_ist": "18 Dec 05:30 IST",
-   "slot": "2026-12-17T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=w03o5qSMD2c",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=w03o5qSMD2c&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-17-1900-short-somerton-part1",
-   "slot_ist": "18 Dec 05:30 IST",
-   "slot": "2026-12-17T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-18-1900-nse-share-2494",
@@ -96,12 +72,12 @@
    "item": "2026-12-19-1900-fno-loss-117k",
    "slot_ist": "19 Dec 19:00 IST",
    "slot": "2026-12-19T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -109,12 +85,12 @@
    "item": "2026-12-19-1900-nifty-golden-cross",
    "slot_ist": "19 Dec 19:00 IST",
    "slot": "2026-12-19T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -122,13 +98,15 @@
    "item": "2026-12-19-1900-wyckoff-spring",
    "slot_ist": "19 Dec 19:00 IST",
    "slot": "2026-12-19T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "partly_live",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=42eqHPEd2_8",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=42eqHPEd2_8&format=json"
   },
   {
    "channel": "The Boring Rich Club",
@@ -211,6 +189,32 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-21-1900-ctc-20-lakh-in-hand",
+   "slot_ist": "21 Dec 19:00 IST",
+   "slot": "2026-12-21T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-21-1900-darvas-box",
+   "slot_ist": "21 Dec 19:00 IST",
+   "slot": "2026-12-21T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
    }
   }
  ]
