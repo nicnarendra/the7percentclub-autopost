@@ -1,0 +1,20 @@
+{
+ "checked_at": "2026-12-20T18:57:02.946364Z",
+ "token_status": 200,
+ "scopes": [
+  "https://www.googleapis.com/auth/youtube.readonly",
+  "https://www.googleapis.com/auth/youtube.upload",
+  "https://www.googleapis.com/auth/yt-analytics.readonly",
+  "https://www.googleapis.com/auth/youtube.force-ssl"
+ ],
+ "channels_status": 200,
+ "channels": [
+  {
+   "id": "UCvq7anRqO7gcZML4ZJzx88A",
+   "title": "Kahani Wala",
+   "handle": "@kahaniwala-nps",
+   "madeForKids": true,
+   "videos": "34"
+  }
+ ]
+}
