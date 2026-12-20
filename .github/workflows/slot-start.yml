@@ -1,0 +1,101 @@
+name: Slot start (all channels)
+
+# Starts the posting robot at the minute of every queued slot and 3 minutes later (live check),
+# plus every 2 hours, because GitHub's own timer often skips runs for hours (20 Dec 2026: no check
+# ran from 05:31 to 07:49 IST). It covers 24 hours, then starts its own next run. Five jobs of
+# 5.5 h each. The cron lines restart it if the chain ever breaks; a newer run replaces an older one.
+
+on:
+  workflow_dispatch:
+    inputs:
+      times:
+        description: "UTC times, space separated (empty = all queued slots in the next 24 h, plus every 2 h)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 4 * * *"
+    - cron: "43 11 * * *"
+    - cron: "29 18 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: slot-start
+  cancel-in-progress: true
+
+env:
+  TIMES: ${{ github.event.inputs.times }}
+  GH_TOKEN: ${{ github.token }}
+  REPO: ${{ github.repository }}
+
+jobs:
+  wait1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            queue
+            channels
+      - name: Wait for each slot, then start the posting robot
+        run: bash scripts/slot_start.sh
+  wait2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    needs: wait1
+    if: ${{ !cancelled() }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            queue
+            channels
+      - name: Wait for each slot, then start the posting robot
+        run: bash scripts/slot_start.sh
+  wait3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    needs: wait2
+    if: ${{ !cancelled() }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            queue
+            channels
+      - name: Wait for each slot, then start the posting robot
+        run: bash scripts/slot_start.sh
+  wait4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    needs: wait3
+    if: ${{ !cancelled() }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            queue
+            channels
+      - name: Wait for each slot, then start the posting robot
+        run: bash scripts/slot_start.sh
+  wait5:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    needs: wait4
+    if: ${{ !cancelled() }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            queue
+            channels
+      - name: Wait for each slot, then start the posting robot
+        run: bash scripts/slot_start.sh

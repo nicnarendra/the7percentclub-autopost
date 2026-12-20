@@ -38,7 +38,35 @@
     "trend_led": "Trading skill lesson: Wyckoff spring (owner's 18 Dec brief: traps, book concepts)",
     "no_teaser_ending": true
   },
-  "approved": false,
-  "hold": true,
-  "hold_note": "Waiting for Narendra's yes on the preview (asked for in the 19 to 25 Dec Shorts thread)."
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"Post all 7\" in the app on 19 Dec 2026, 10:58 AM IST, after the preview with the new trading-style music.",
+  "results": {
+    "youtube": {
+      "id": "42eqHPEd2_8",
+      "url": "https://youtube.com/shorts/42eqHPEd2_8",
+      "privacy": "public",
+      "scheduled_for": "2026-12-19T19:00:00+05:30",
+      "posted_at": "2026-12-19T14:30:00.841099+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "trading-lessons",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-19T19:17:13.839423+05:30"
+    },
+    "facebook": {
+      "id": "2140231924046055",
+      "url": "https://www.facebook.com/reel/2140231924046055",
+      "scheduled_for": "2026-12-19T19:00:00+05:30",
+      "posted_at": "2026-12-19T14:30:14.150881+05:30",
+      "live_confirmed": "2026-12-19T19:17:14.222397+05:30"
+    },
+    "instagram": {
+      "id": "17996651147859783",
+      "url": "https://www.instagram.com/reel/DhIcGZuomH_/",
+      "posted_at": "2026-12-19T19:00:49.038292+05:30"
+    }
+  }
 }

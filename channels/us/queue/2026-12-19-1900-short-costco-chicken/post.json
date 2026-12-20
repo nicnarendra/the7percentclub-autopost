@@ -31,14 +31,16 @@
     "youtube": {
       "id": "GUB47pMtM7M",
       "url": "https://youtube.com/shorts/GUB47pMtM7M",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-19T19:00:00-05:00",
       "posted_at": "2026-12-18T03:58:50.236129+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "money-mistakes"
-      }
+        "playlist": "money-mistakes",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-20T07:51:21.654489+05:30"
     }
   }
 }

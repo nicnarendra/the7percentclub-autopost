@@ -1,0 +1,44 @@
+{
+ "day": 38,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2027-01-01T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "Bollinger Band Chhua To Bech Do? Galat #Trading #Shorts",
+  "description": "John Bollinger khud kehte hain: band ko chhoona signal nahi hai.\n\n• Tez uptrend mein keemat upar waale band ke saath chalti hai: walking the band\n• Wahan bechna matlab trend ke khilaaf jaana\n• Asli ishaara squeeze hai: bands patle, phir badi chaal; disha breakout batata hai\n\nConcept: John Bollinger, Bollinger on Bollinger Bands (2001). Charts are illustrations.\n\nAap Bollinger bands use karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\", \"Chillin Hard\", \"Digital Lemonade\", \"Half Mystery\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #BollingerBands #TechnicalAnalysis #StockMarket #TradingBooks #the7percentclub",
+  "tags": [
+   "bollinger bands",
+   "john bollinger",
+   "bollinger squeeze",
+   "walking the band",
+   "indicators hindi",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-lessons"
+ },
+ "caption": "John Bollinger khud kehte hain: band ko chhoona signal nahi hai.\n\n• Tez uptrend mein keemat upar waale band ke saath chalti hai: walking the band\n• Wahan bechna matlab trend ke khilaaf jaana\n• Asli ishaara squeeze hai: bands patle, phir badi chaal; disha breakout batata hai\n\nAap Bollinger bands use karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: John Bollinger, Bollinger on Bollinger Bands (2001). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\", \"Chillin Hard\", \"Digital Lemonade\", \"Half Mystery\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #BollingerBands #TechnicalAnalysis #StockMarket #TradingBooks #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; every line re-heard on its own)",
+ "question": "Aap Bollinger bands use karte ho? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Trading skill lesson: Bollinger Band Chhua To Bech Do? Galat (owner's 18 Dec brief)",
+  "no_teaser_ending": true
+ },
+ "approved": true,
+ "hold": false,
+ "approved_note": "Owner said \"Yes to both\" in the app at 2026-12-20 12:04 IST (06:34 UTC), answering: schedule the 7 trading lessons for 7 PM IST, 26 Dec to 1 Jan."
+}

@@ -1188,6 +1188,22 @@
    "beat_in": 9.26,
    "style": "trading beat (hip hop / trap / dark electronic)",
    "credit": "\"Enter the Maze\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "Decisions": {
+   "file": "studio/assets/audio/audio/music/bgm-decisions.mp3",
+   "moods": [
+    "reflective",
+    "hopeful",
+    "calm"
+   ],
+   "features": {
+    "tempo": 161,
+    "energy": -21.8,
+    "bright": 815,
+    "mode": "major"
+   },
+   "sec": 88,
+   "credit": "\"Decisions\" Kevin MacLeod (incompetech.com), CC BY 4.0"
   }
  }
 }

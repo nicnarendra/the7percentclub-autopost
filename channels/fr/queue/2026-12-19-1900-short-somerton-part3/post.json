@@ -27,13 +27,15 @@
     "youtube": {
       "id": "b54MzhxUqi0",
       "url": "https://youtube.com/shorts/b54MzhxUqi0",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-19T19:00:00-05:00",
       "posted_at": "2026-12-15T12:06:34.722162+05:30",
       "seo": {
         "metadata": true,
-        "playlist": "shorts"
-      }
+        "playlist": "shorts",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-20T07:51:46.122665+05:30"
     }
   }
 }

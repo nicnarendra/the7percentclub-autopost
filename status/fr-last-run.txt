@@ -1,17 +1,7 @@
-mode=post channel=fr at 2026-12-18T06:45:03Z
+mode=post channel=fr at 2026-12-20T02:21:45Z
 Channel: The Fileroom (fr)
-== 2026-12-23-1900-short-hoffa-part1: scheduling now on youtube; they publish it themselves at 2026-12-23T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/5XmYL1ifp7M
-== 2026-12-24-1900-short-hoffa-part2: scheduling now on youtube; they publish it themselves at 2026-12-24T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/f-gYFOdStmc
-== 2026-12-25-1900-short-hoffa-part3: scheduling now on youtube; they publish it themselves at 2026-12-25T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/EEgeCMVEy3w
+== 2026-12-19-1900-short-somerton-part3: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-23-1900-short-hoffa-part1: title/description/tags updated
-2026-12-23-1900-short-hoffa-part1: added to playlist 'Case Files in 60 Seconds'
-2026-12-24-1900-short-hoffa-part2: title/description/tags updated
-2026-12-24-1900-short-hoffa-part2: added to playlist 'Case Files in 60 Seconds'
-2026-12-25-1900-short-hoffa-part3: title/description/tags updated
-2026-12-25-1900-short-hoffa-part3: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 8, videos 16, views 4010
-Analytics saved to status/analytics-fr.json: 15 videos with data
+2026-12-19-1900-short-somerton-part3: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 19, views 4956
+Analytics saved to status/analytics-fr.json: 16 videos with data

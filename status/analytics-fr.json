@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T06:45:20.041487+00:00",
+ "generated_at": "2026-12-20T02:21:47.704469+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-20",
-   "2026-12-18"
+   "2026-11-22",
+   "2026-12-20"
   ],
   "channel": {
-   "viewCount": "4010",
-   "subscriberCount": "8",
+   "viewCount": "4956",
+   "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "16"
+   "videoCount": "19"
   },
   "videos": [
    {
@@ -30,18 +30,33 @@
    },
    {
     "video": "WLI6XSZ3SqM",
-    "views": 325,
-    "estimatedMinutesWatched": 102,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 56.99999999999999,
-    "subscribersGained": 0,
-    "likes": 5,
-    "comments": 0,
-    "shares": 1,
+    "views": 1177,
+    "estimatedMinutesWatched": 418,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 61.36000000000001,
+    "subscribersGained": 5,
+    "likes": 18,
+    "comments": 2,
+    "shares": 2,
     "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
+    "video": "u4-kEjMicXM",
+    "views": 1124,
+    "estimatedMinutesWatched": 507,
+    "averageViewDuration": 51,
+    "averageViewPercentage": 96.76,
+    "subscribersGained": 1,
+    "likes": 23,
+    "comments": 1,
+    "shares": 0,
+    "title": "The real heist behind Goodfellas #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-16T19:00:00-05:00"
    },
    {
     "video": "FZluVzo9suM",
@@ -74,11 +89,26 @@
     "publish_at": "2026-12-10T21:30:00+05:30"
    },
    {
+    "video": "2TbHn4tm1jY",
+    "views": 153,
+    "estimatedMinutesWatched": 50,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 54.39000000000001,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "A dead man on a beach, and no one knew his name (Part 1) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-17T19:00:00-05:00"
+   },
+   {
     "video": "eud_W7ovaYo",
-    "views": 77,
-    "estimatedMinutesWatched": 522,
-    "averageViewDuration": 475,
-    "averageViewPercentage": 51.06,
+    "views": 81,
+    "estimatedMinutesWatched": 528,
+    "averageViewDuration": 473,
+    "averageViewPercentage": 50.88,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -105,7 +135,7 @@
    },
    {
     "video": "mgl6vX3Y-_k",
-    "views": 55,
+    "views": 56,
     "estimatedMinutesWatched": 157,
     "averageViewDuration": 587,
     "averageViewPercentage": 1174.95,
@@ -134,8 +164,23 @@
     "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
+    "video": "ZQb5edYnJIk",
+    "views": 16,
+    "estimatedMinutesWatched": 58,
+    "averageViewDuration": 232,
+    "averageViewPercentage": 42.11,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "format": "long",
+    "playlist": "escapes",
+    "publish_at": "2026-12-05T22:25:30+05:30"
+   },
+   {
     "video": "6788HzCJGBs",
-    "views": 13,
+    "views": 14,
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 89,
     "averageViewPercentage": 12.6,
@@ -149,19 +194,19 @@
     "publish_at": "2026-12-11T15:00:00-05:00"
    },
    {
-    "video": "ZQb5edYnJIk",
-    "views": 10,
-    "estimatedMinutesWatched": 27,
-    "averageViewDuration": 182,
-    "averageViewPercentage": 33.07,
+    "video": "Sx4e0YdhkX4",
+    "views": 7,
+    "estimatedMinutesWatched": 40,
+    "averageViewDuration": 346,
+    "averageViewPercentage": 81.81,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "They Left Fake Heads in Their Beds and Vanished Forever | Escape From Alcatraz",
+    "title": "Two Fake Cops Stole $500 Million in Art. It's Still Missing.",
     "format": "long",
-    "playlist": "escapes",
-    "publish_at": "2026-12-05T22:25:30+05:30"
+    "playlist": "heists",
+    "publish_at": "2026-12-08T20:30:00+05:30"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -179,26 +224,11 @@
     "publish_at": null
    },
    {
-    "video": "Sx4e0YdhkX4",
-    "views": 6,
-    "estimatedMinutesWatched": 33,
-    "averageViewDuration": 330,
-    "averageViewPercentage": 78.19,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Two Fake Cops Stole $500 Million in Art. It's Still Missing.",
-    "format": "long",
-    "playlist": "heists",
-    "publish_at": "2026-12-08T20:30:00+05:30"
-   },
-   {
     "video": "oPA7XoQBY_I",
     "views": 6,
     "estimatedMinutesWatched": 2,
-    "averageViewDuration": 67,
-    "averageViewPercentage": 122.83,
+    "averageViewDuration": 72,
+    "averageViewPercentage": 131.37,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -210,59 +240,44 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 4,
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 233,
-    "averageViewPercentage": 31.03,
+    "views": 6,
+    "estimatedMinutesWatched": 28,
+    "averageViewDuration": 347,
+    "averageViewPercentage": 46.08,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-14T19:00:00-05:00"
-   },
-   {
-    "video": "u4-kEjMicXM",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "The real heist behind Goodfellas #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-16T19:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    2153
-   ],
-   [
-    "RELATED_VIDEO",
-    68
+    4186
    ],
    [
     "YT_SEARCH",
-    50
+    114
    ],
    [
-    "SUBSCRIBER",
-    20
-   ],
-   [
-    "YT_CHANNEL",
-    19
+    "RELATED_VIDEO",
+    76
    ],
    [
     "YT_OTHER_PAGE",
-    8
+    31
+   ],
+   [
+    "SUBSCRIBER",
+    23
+   ],
+   [
+    "YT_CHANNEL",
+    21
    ],
    [
     "NO_LINK_OTHER",
@@ -270,7 +285,11 @@
    ],
    [
     "SOUND_PAGE",
-    4
+    5
+   ],
+   [
+    "EXT_URL",
+    1
    ],
    [
     "PLAYLIST",

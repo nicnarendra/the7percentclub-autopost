@@ -1,0 +1,617 @@
+[
+{
+"text": "In",
+"start": 0.0,
+"end": 0.279
+},
+{
+"text": "2006,",
+"start": 0.303,
+"end": 0.721
+},
+{
+"text": "Ford",
+"start": 0.757,
+"end": 1.175
+},
+{
+"text": "pawned",
+"start": 1.211,
+"end": 1.769
+},
+{
+"text": "its",
+"start": 1.817,
+"end": 2.165
+},
+{
+"text": "own",
+"start": 2.196,
+"end": 2.544
+},
+{
+"text": "logo.",
+"start": 2.574,
+"end": 2.992
+},
+{
+"text": "The",
+"start": 3.309,
+"end": 3.56
+},
+{
+"text": "blue",
+"start": 3.581,
+"end": 3.882
+},
+{
+"text": "oval.",
+"start": 3.909,
+"end": 4.21
+},
+{
+"text": "The",
+"start": 4.236,
+"end": 4.487
+},
+{
+"text": "Mustang",
+"start": 4.509,
+"end": 4.96
+},
+{
+"text": "name.",
+"start": 5.0,
+"end": 5.301
+},
+{
+"text": "Its",
+"start": 5.327,
+"end": 5.578
+},
+{
+"text": "factories.",
+"start": 5.6,
+"end": 6.152
+},
+{
+"text": "In",
+"start": 6.48,
+"end": 6.778
+},
+{
+"text": "return,",
+"start": 6.804,
+"end": 7.399
+},
+{
+"text": "banks",
+"start": 7.451,
+"end": 7.973
+},
+{
+"text": "lent",
+"start": 8.018,
+"end": 8.465
+},
+{
+"text": "it",
+"start": 8.504,
+"end": 8.802
+},
+{
+"text": "about",
+"start": 8.828,
+"end": 9.349
+},
+{
+"text": "$23.5",
+"start": 9.395,
+"end": 9.767
+},
+{
+"text": "billion.",
+"start": 9.799,
+"end": 10.47
+},
+{
+"text": "Ford",
+"start": 10.808,
+"end": 11.087
+},
+{
+"text": "said",
+"start": 11.111,
+"end": 11.39
+},
+{
+"text": "the",
+"start": 11.415,
+"end": 11.647
+},
+{
+"text": "money",
+"start": 11.667,
+"end": 11.993
+},
+{
+"text": "was",
+"start": 12.021,
+"end": 12.254
+},
+{
+"text": "protection",
+"start": 12.274,
+"end": 12.832
+},
+{
+"text": "against",
+"start": 12.88,
+"end": 13.299
+},
+{
+"text": "a",
+"start": 13.335,
+"end": 13.475
+},
+{
+"text": "recession.",
+"start": 13.487,
+"end": 13.998
+},
+{
+"text": "Two",
+"start": 14.323,
+"end": 14.53
+},
+{
+"text": "years",
+"start": 14.548,
+"end": 14.839
+},
+{
+"text": "later,",
+"start": 14.864,
+"end": 15.155
+},
+{
+"text": "the",
+"start": 15.18,
+"end": 15.387
+},
+{
+"text": "recession",
+"start": 15.406,
+"end": 15.862
+},
+{
+"text": "came.",
+"start": 15.902,
+"end": 16.151
+},
+{
+"text": "GM",
+"start": 16.452,
+"end": 16.654
+},
+{
+"text": "and",
+"start": 16.672,
+"end": 16.924
+},
+{
+"text": "Chrysler",
+"start": 16.946,
+"end": 17.45
+},
+{
+"text": "went",
+"start": 17.494,
+"end": 17.796
+},
+{
+"text": "bankrupt",
+"start": 17.822,
+"end": 18.326
+},
+{
+"text": "and",
+"start": 18.37,
+"end": 18.622
+},
+{
+"text": "took",
+"start": 18.644,
+"end": 18.947
+},
+{
+"text": "government",
+"start": 18.973,
+"end": 19.578
+},
+{
+"text": "bailouts.",
+"start": 19.631,
+"end": 20.135
+},
+{
+"text": "Ford",
+"start": 20.459,
+"end": 20.815
+},
+{
+"text": "didn't.",
+"start": 20.846,
+"end": 21.262
+},
+{
+"text": "No",
+"start": 21.299,
+"end": 21.536
+},
+{
+"text": "bailout.",
+"start": 21.557,
+"end": 22.092
+},
+{
+"text": "No",
+"start": 22.139,
+"end": 22.376
+},
+{
+"text": "bankruptcy.",
+"start": 22.397,
+"end": 23.111
+},
+{
+"text": "That",
+"start": 23.453,
+"end": 23.762
+},
+{
+"text": "cash",
+"start": 23.789,
+"end": 24.098
+},
+{
+"text": "helped",
+"start": 24.125,
+"end": 24.537
+},
+{
+"text": "carry",
+"start": 24.573,
+"end": 24.934
+},
+{
+"text": "it",
+"start": 24.965,
+"end": 25.171
+},
+{
+"text": "through",
+"start": 25.189,
+"end": 25.653
+},
+{
+"text": "more",
+"start": 25.693,
+"end": 26.002
+},
+{
+"text": "than",
+"start": 26.029,
+"end": 26.338
+},
+{
+"text": "$30",
+"start": 26.365,
+"end": 26.571
+},
+{
+"text": "billion",
+"start": 26.589,
+"end": 27.053
+},
+{
+"text": "of",
+"start": 27.093,
+"end": 27.3
+},
+{
+"text": "losses.",
+"start": 27.318,
+"end": 27.73
+},
+{
+"text": "In",
+"start": 28.046,
+"end": 28.268
+},
+{
+"text": "2012,",
+"start": 28.288,
+"end": 28.622
+},
+{
+"text": "its",
+"start": 28.651,
+"end": 28.93
+},
+{
+"text": "credit",
+"start": 28.954,
+"end": 29.4
+},
+{
+"text": "was",
+"start": 29.439,
+"end": 29.717
+},
+{
+"text": "strong",
+"start": 29.741,
+"end": 30.187
+},
+{
+"text": "again.",
+"start": 30.226,
+"end": 30.616
+},
+{
+"text": "And",
+"start": 30.65,
+"end": 30.928
+},
+{
+"text": "Ford",
+"start": 30.953,
+"end": 31.287
+},
+{
+"text": "got",
+"start": 31.316,
+"end": 31.595
+},
+{
+"text": "its",
+"start": 31.619,
+"end": 31.897
+},
+{
+"text": "logo",
+"start": 31.922,
+"end": 32.256
+},
+{
+"text": "back.",
+"start": 32.285,
+"end": 32.619
+},
+{
+"text": "The",
+"start": 32.928,
+"end": 33.137
+},
+{
+"text": "chairman",
+"start": 33.155,
+"end": 33.571
+},
+{
+"text": "said",
+"start": 33.607,
+"end": 33.857
+},
+{
+"text": "the",
+"start": 33.879,
+"end": 34.087
+},
+{
+"text": "blue",
+"start": 34.105,
+"end": 34.355
+},
+{
+"text": "oval",
+"start": 34.377,
+"end": 34.627
+},
+{
+"text": "was",
+"start": 34.649,
+"end": 34.857
+},
+{
+"text": "back",
+"start": 34.875,
+"end": 35.125
+},
+{
+"text": "where",
+"start": 35.147,
+"end": 35.438
+},
+{
+"text": "it",
+"start": 35.464,
+"end": 35.63
+},
+{
+"text": "belongs.",
+"start": 35.645,
+"end": 36.02
+},
+{
+"text": "The",
+"start": 36.332,
+"end": 36.563
+},
+{
+"text": "lesson?",
+"start": 36.583,
+"end": 36.951
+},
+{
+"text": "Build",
+"start": 36.983,
+"end": 37.306
+},
+{
+"text": "your",
+"start": 37.334,
+"end": 37.611
+},
+{
+"text": "safety",
+"start": 37.635,
+"end": 38.003
+},
+{
+"text": "net",
+"start": 38.035,
+"end": 38.266
+},
+{
+"text": "before",
+"start": 38.286,
+"end": 38.655
+},
+{
+"text": "the",
+"start": 38.687,
+"end": 38.917
+},
+{
+"text": "storm.",
+"start": 38.937,
+"end": 39.26
+},
+{
+"text": "When",
+"start": 39.568,
+"end": 39.854
+},
+{
+"text": "you",
+"start": 39.879,
+"end": 40.118
+},
+{
+"text": "need",
+"start": 40.139,
+"end": 40.425
+},
+{
+"text": "money",
+"start": 40.45,
+"end": 40.784
+},
+{
+"text": "most,",
+"start": 40.813,
+"end": 41.099
+},
+{
+"text": "it's",
+"start": 41.124,
+"end": 41.363
+},
+{
+"text": "hardest",
+"start": 41.384,
+"end": 41.813
+},
+{
+"text": "to",
+"start": 41.85,
+"end": 42.041
+},
+{
+"text": "get.",
+"start": 42.058,
+"end": 42.296
+},
+{
+"text": "So",
+"start": 42.317,
+"end": 42.508
+},
+{
+"text": "save",
+"start": 42.525,
+"end": 42.811
+},
+{
+"text": "while",
+"start": 42.836,
+"end": 43.17
+},
+{
+"text": "your",
+"start": 43.199,
+"end": 43.485
+},
+{
+"text": "paycheck",
+"start": 43.51,
+"end": 43.988
+},
+{
+"text": "is",
+"start": 44.029,
+"end": 44.22
+},
+{
+"text": "steady.",
+"start": 44.237,
+"end": 44.618
+},
+{
+"text": "How",
+"start": 44.931,
+"end": 45.106
+},
+{
+"text": "many",
+"start": 45.122,
+"end": 45.331
+},
+{
+"text": "months",
+"start": 45.35,
+"end": 45.629
+},
+{
+"text": "could",
+"start": 45.654,
+"end": 45.899
+},
+{
+"text": "you",
+"start": 45.92,
+"end": 46.095
+},
+{
+"text": "last",
+"start": 46.11,
+"end": 46.32
+},
+{
+"text": "without",
+"start": 46.338,
+"end": 46.653
+},
+{
+"text": "a",
+"start": 46.68,
+"end": 46.785
+},
+{
+"text": "paycheck?",
+"start": 46.794,
+"end": 47.144
+}
+]

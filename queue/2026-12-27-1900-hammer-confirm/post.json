@@ -1,0 +1,43 @@
+{
+ "day": 33,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-27T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "Hammer Candle Dekh Ke Turant Mat Kharido #Trading #Shorts",
+  "description": "Steve Nison, jinhone Japanese candlesticks ko duniya tak pahunchaya, kehte hain: hammer ko confirmation chahiye.\n\n• Hammer akela kaafi nahi, girte bazaar mein bahut hammer fail hote hain\n• Agli candle hammer ke upar close kare, tab confirmation\n• Stop loss hammer ke low ke neeche\n\nConcept: Steve Nison, Japanese Candlestick Charting Techniques (1991). Charts are illustrations.\n\nAapne kabhi hammer dekh ke jaldi entry li hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Secrets of the Schoolyard\", \"Chillin Hard\", \"Half Mystery\", \"One Sly Move\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #Candlesticks #PriceAction #StockMarket #TradingBooks #the7percentclub",
+  "tags": [
+   "hammer candlestick",
+   "steve nison",
+   "candlestick patterns hindi",
+   "price action hindi",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-lessons"
+ },
+ "caption": "Steve Nison, jinhone Japanese candlesticks ko duniya tak pahunchaya, kehte hain: hammer ko confirmation chahiye.\n\n• Hammer akela kaafi nahi, girte bazaar mein bahut hammer fail hote hain\n• Agli candle hammer ke upar close kare, tab confirmation\n• Stop loss hammer ke low ke neeche\n\nAapne kabhi hammer dekh ke jaldi entry li hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Steve Nison, Japanese Candlestick Charting Techniques (1991). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Secrets of the Schoolyard\", \"Chillin Hard\", \"Half Mystery\", \"One Sly Move\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #Candlesticks #PriceAction #StockMarket #TradingBooks #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; every line re-heard on its own)",
+ "question": "Aapne kabhi hammer dekh ke jaldi entry li hai? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Trading skill lesson: Hammer Candle Dekh Ke Turant Mat Kharido (owner's 18 Dec brief)",
+  "no_teaser_ending": true
+ },
+ "approved": true,
+ "hold": false,
+ "approved_note": "Owner said \"Yes to both\" in the app at 2026-12-20 12:04 IST (06:34 UTC), answering: schedule the 7 trading lessons for 7 PM IST, 26 Dec to 1 Jan."
+}

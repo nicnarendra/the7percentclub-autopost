@@ -1,0 +1,32 @@
+{
+ "day": 70,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-25T19:00:00-05:00",
+ "platforms": [
+  "youtube"
+ ],
+ "youtube": {
+  "title": "Toys R Us Paid $400 Million a Year in Interest. Then Came Its Last Christmas #Shorts",
+  "description": "Toys R Us was America's biggest toy store chain. Then a 2005 buyout, paid for mostly with borrowed money, put about $5 billion of debt on the company, and roughly $400 million a year went to interest instead of the stores. Here's how that debt played out, and the one money lesson it leaves.\n\nNumbers in this video:\n• 2005 buyout for $6.6 billion by KKR, Bain Capital and Vornado; about $5 billion of debt and roughly $400 million a year in interest: Fox Business/Reuters; Fortune (March 9, 2018)\n• $400 million ÷ 365 days = about $1.1 million a day (simple division)\n• Chapter 11 bankruptcy filed September 18, 2017: CNBC\n• Holiday sales \"well below worst case projections\"; all 735 US stores to close or be sold; about 31,000 jobs: CNN Money (March 14, 2018)\n• Amazon and online shopping also hurt the chain; the video asks which mattered more\n\nWhat really killed Toys R Us? The debt, or Amazon? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Gathering Darkness\", \"The Descent\", \"Dark Times\", \"Lightless Dawn\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #toysrus #debt #personalfinance",
+  "tags": [
+   "toys r us",
+   "toys r us bankruptcy",
+   "leveraged buyout",
+   "debt",
+   "interest",
+   "private equity",
+   "money lessons",
+   "the boring rich club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "debt",
+  "synthetic": false
+ },
+ "question": "What really killed Toys R Us? The debt, or Amazon?",
+ "approved": true,
+ "approved_note": "Owner approved swap into this slot (Yes to both, 20 Dec 2026, 12:04 IST); replaces the earlier queued Short",
+ "script": "plans/scripts/scripts-us-2026-12-20.md",
+ "checks": "originality ok (no repeat of posted/queued stories); layouts new; voice am_michael one voice; sound_check OK; synthetic false; sources: Fox Business/Reuters; Fortune; CNBC; CNN Money"
+}

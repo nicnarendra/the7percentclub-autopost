@@ -1,0 +1,32 @@
+{
+ "day": 71,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-26T19:00:00-05:00",
+ "platforms": [
+  "youtube"
+ ],
+ "youtube": {
+  "title": "Ford Pawned Its Own Logo for $23.5 Billion. Then the Crash Came #Shorts",
+  "description": "In 2006, Ford borrowed about $23.5 billion and put up nearly everything as collateral, even its blue oval logo and the Mustang name. Two years later the recession hit. GM and Chrysler went bankrupt and took bailouts; Ford didn't. Here's how that safety net worked, and what it means for your own money.\n\nNumbers in this video:\n• About $23.5 billion of credit in late 2006, secured by nearly all of Ford's North American assets, logo and trademarks included: CNN Money\n• Ford said the financing was \"to protect against a recession or other unanticipated events\": Ford's November 2006 SEC filing\n• GM and Chrysler went through bankruptcy in 2009 and received government bailout money; Ford took no bailout (it did take a separate $5.9 billion Energy Department loan in 2009 to retool plants): FactCheck.org (September 2011)\n• The loan cash helped Ford through more than $30 billion of losses from 2006 to 2008: Bloomberg (May 17, 2012)\n• Logo and assets released after Moody's investment-grade upgrade, May 22, 2012; Bill Ford's quote: CNN Money (May 22, 2012)\n\nHow many months could you last without a paycheck? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Investigations\", \"The Descent\", \"Decisions\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #ford #emergencyfund #personalfinance",
+  "tags": [
+   "ford",
+   "ford logo",
+   "ford 2006 loan",
+   "2008 recession",
+   "emergency fund",
+   "safety net",
+   "money lessons",
+   "the boring rich club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "start-here",
+  "synthetic": false
+ },
+ "question": "How many months could you last without a paycheck?",
+ "approved": true,
+ "approved_note": "Owner approved swap into this slot (Yes to both, 20 Dec 2026, 12:04 IST); replaces the earlier queued Short",
+ "script": "plans/scripts/scripts-us-2026-12-20.md",
+ "checks": "originality ok (no repeat of posted/queued stories); layouts new; voice am_michael one voice; sound_check OK; synthetic false; sources: CNN Money; Ford SEC 8-K Nov 2006; FactCheck.org; Bloomberg"
+}

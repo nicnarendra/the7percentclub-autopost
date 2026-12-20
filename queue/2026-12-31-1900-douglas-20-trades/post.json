@@ -1,0 +1,43 @@
+{
+ "day": 37,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-31T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "Ek Loss Ke Baad Darr? 20 Trades Ka Sabak #Trading #Shorts",
+  "description": "Mark Douglas ki kitaab Trading in the Zone ka sabak: ek trade nahi, 20 trades ki series mein socho.\n\n• Casino ek baazi haar sakta hai, par bahut saari baaziyon mein jeet-ta hai\n• Pehle se likho: setup kya hai, stop kahan hai\n• 20 trades tak rule mat badlo, aur hisaab 20 ke baad lagao\n\nConcept: Mark Douglas, Trading in the Zone (2000). The 20 trades shown are an illustration, not real results.\n\nNaye saal mein aapke agle 20 trades ka plan kya hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Basic Implosion\", \"Chillin Hard\", \"Enter the Maze\", \"Lewis and Dekalb\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #TradingPsychology #TradingBooks #StockMarket #TradingBooks #the7percentclub",
+  "tags": [
+   "trading in the zone",
+   "mark douglas",
+   "trading psychology hindi",
+   "trading discipline",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-lessons"
+ },
+ "caption": "Mark Douglas ki kitaab Trading in the Zone ka sabak: ek trade nahi, 20 trades ki series mein socho.\n\n• Casino ek baazi haar sakta hai, par bahut saari baaziyon mein jeet-ta hai\n• Pehle se likho: setup kya hai, stop kahan hai\n• 20 trades tak rule mat badlo, aur hisaab 20 ke baad lagao\n\nNaye saal mein aapke agle 20 trades ka plan kya hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Mark Douglas, Trading in the Zone (2000). The 20 trades shown are an illustration, not real results.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Basic Implosion\", \"Chillin Hard\", \"Enter the Maze\", \"Lewis and Dekalb\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #TradingPsychology #TradingBooks #StockMarket #TradingBooks #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; every line re-heard on its own)",
+ "question": "Naye saal mein aapke agle 20 trades ka plan kya hai? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Trading skill lesson: Ek Loss Ke Baad Darr? 20 Trades Ka Sabak (owner's 18 Dec brief)",
+  "no_teaser_ending": true
+ },
+ "approved": true,
+ "hold": false,
+ "approved_note": "Owner said \"Yes to both\" in the app at 2026-12-20 12:04 IST (06:34 UTC), answering: schedule the 7 trading lessons for 7 PM IST, 26 Dec to 1 Jan."
+}

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T02:54:49.578277+00:00",
+ "generated_at": "2026-12-20T02:21:24.772141+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-20",
-   "2026-12-18"
+   "2026-11-22",
+   "2026-12-20"
   ],
   "channel": {
-   "viewCount": "4947",
+   "viewCount": "5083",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
-   "videoCount": "29"
+   "videoCount": "31"
   },
   "videos": [
    {
@@ -30,12 +30,12 @@
    },
    {
     "video": "oFRYAAgUP90",
-    "views": 1006,
-    "estimatedMinutesWatched": 196,
+    "views": 1004,
+    "estimatedMinutesWatched": 195,
     "averageViewDuration": 25,
-    "averageViewPercentage": 61.44,
+    "averageViewPercentage": 61.4,
     "subscribersGained": 0,
-    "likes": 16,
+    "likes": 15,
     "comments": 1,
     "shares": 1,
     "title": "Costco's Founder Threatened the CEO Over a $1.50 Hot Dog #Shorts",
@@ -134,6 +134,36 @@
     "publish_at": "2026-12-10T19:00:00-05:00"
    },
    {
+    "video": "TEn8_O-Dtr0",
+    "views": 96,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 45.9,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "83% of People Who Asked Got a Lower Credit Card Rate. Say This #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-16T19:00:00-05:00"
+   },
+   {
+    "video": "N22-yT9R9rc",
+    "views": 83,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 56.330000000000005,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-15T19:00:00-05:00"
+   },
+   {
     "video": "tsLnFrBlq_Y",
     "views": 74,
     "estimatedMinutesWatched": 23,
@@ -194,6 +224,21 @@
     "publish_at": "2026-12-09T19:00:00-05:00"
    },
    {
+    "video": "w03o5qSMD2c",
+    "views": 49,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 38,
+    "averageViewPercentage": 83.44,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Netflix Asked Blockbuster for $50 Million. Blockbuster Said No #Shorts",
+    "format": "short",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-17T19:00:00-05:00"
+   },
+   {
     "video": "m2WiM33Cc_4",
     "views": 48,
     "estimatedMinutesWatched": 4,
@@ -207,21 +252,6 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-12-05T19:00:00-05:00"
-   },
-   {
-    "video": "N22-yT9R9rc",
-    "views": 38,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 44.49,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
-    "format": "short",
-    "playlist": "debt",
-    "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
@@ -240,10 +270,10 @@
    },
    {
     "video": "ZHSF6b_0MdU",
-    "views": 20,
+    "views": 21,
     "estimatedMinutesWatched": 5,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 61.33,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 57.67,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -254,26 +284,11 @@
     "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
-    "video": "7zc5DZWGj5o",
-    "views": 16,
-    "estimatedMinutesWatched": 5,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 70.11,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
-    "format": "short",
-    "playlist": "scams",
-    "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
     "video": "JDSeJEy4AsU",
-    "views": 14,
-    "estimatedMinutesWatched": 41,
-    "averageViewDuration": 273,
-    "averageViewPercentage": 73.59,
+    "views": 16,
+    "estimatedMinutesWatched": 47,
+    "averageViewDuration": 283,
+    "averageViewPercentage": 76.21,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -282,6 +297,21 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-12-05T15:00:00-05:00"
+   },
+   {
+    "video": "7zc5DZWGj5o",
+    "views": 15,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 70.11,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "He Knew Madoff Was a Fraud in 5 Minutes. Nobody Listened for 9 Years #Shorts",
+    "format": "short",
+    "playlist": "scams",
+    "publish_at": "2026-12-13T19:00:00-05:00"
    },
    {
     "video": "v7iHDkJ7QN8",
@@ -422,15 +452,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4482
-   ],
-   [
-    "YT_OTHER_PAGE",
-    121
+    4648
    ],
    [
     "YT_SEARCH",
-    112
+    135
+   ],
+   [
+    "YT_OTHER_PAGE",
+    125
    ],
    [
     "SUBSCRIBER",
@@ -438,7 +468,7 @@
    ],
    [
     "RELATED_VIDEO",
-    30
+    31
    ],
    [
     "YT_CHANNEL",
@@ -779,7 +809,7 @@
    "format": "short",
    "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
    "publish_at": "2026-12-20T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "VnYUBcb6HgU",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
@@ -789,7 +819,7 @@
    "format": "short",
    "title": "Arizona Iced Tea Has Cost 99 Cents Since 1992. How? #Shorts",
    "publish_at": "2026-12-21T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "-d4xU_VVg2M",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"

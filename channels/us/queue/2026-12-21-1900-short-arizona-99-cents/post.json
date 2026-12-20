@@ -27,5 +27,19 @@
   "question": "What price would make you riot if it went up?",
   "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-15.md",
-  "checks": "originality ok; layouts new; synthetic false; sources: BLS Nov 2026; Minneapolis Fed; Fox Business 2025; TODAY 2025; Upworthy 2022; Quirks 2026; PLMA Q1 2026"
+  "checks": "originality ok; layouts new; synthetic false; sources: BLS Nov 2026; Minneapolis Fed; Fox Business 2025; TODAY 2025; Upworthy 2022; Quirks 2026; PLMA Q1 2026",
+  "results": {
+    "youtube": {
+      "id": "-d4xU_VVg2M",
+      "url": "https://youtube.com/shorts/-d4xU_VVg2M",
+      "privacy": "private",
+      "scheduled_for": "2026-12-21T19:00:00-05:00",
+      "posted_at": "2026-12-20T04:22:38.544329+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }
