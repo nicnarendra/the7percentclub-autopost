@@ -1,0 +1,127 @@
+{
+ "kind": "short",
+ "duration": 69.5,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 9.68,
+   "story": "hook: one sum before every trade",
+   "mood": "reflective",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 9.68,
+   "end": 21.7,
+   "story": "the 1% rule",
+   "mood": "reflective",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 21.7,
+   "end": 43.66,
+   "story": "working out the position size",
+   "mood": "reflective",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 43.66,
+   "end": 59.6,
+   "story": "what it saves after 10 losses vs 10% risk",
+   "mood": "reflective",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 59.6,
+   "end": 64.06,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "reflective",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 64.06,
+   "end": 69.5,
+   "story": "comment ask",
+   "mood": "reflective",
+   "music": "Half Mystery"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.84,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 14.049,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 21.43,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 28.526,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 31.316,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 42.299,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 49.733,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 59.313,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 59.97,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 63.657,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 66.82,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  14.049,
+  31.316,
+  49.733,
+  59.97
+ ],
+ "bed": {
+  "track": "Half Mystery",
+  "start": 329.6,
+  "beat_fit": 0.63,
+  "why": "A calm, thoughtful pulse for a lesson that is mostly arithmetic: it keeps the head clear while the sum is worked out, and leaves room for the 'tike rahoge' line",
+  "loudness_5s_spread_db": 0.8,
+  "credit": "\"Half Mystery\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -47.0
+ },
+ "loudness": {
+  "I": -14.1,
+  "TP": -0.6
+ }
+}

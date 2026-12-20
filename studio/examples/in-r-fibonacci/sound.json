@@ -1,0 +1,133 @@
+{
+ "kind": "short",
+ "duration": 62.5,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.54,
+   "story": "hook: how far does price pull back?",
+   "mood": "curious",
+   "music": "Galactic Rap"
+  },
+  {
+   "start": 7.54,
+   "end": 17.59,
+   "story": "the old answer: Fibonacci, and how to draw it",
+   "mood": "curious",
+   "music": "Galactic Rap"
+  },
+  {
+   "start": 17.59,
+   "end": 34.92,
+   "story": "the levels: 38.2, the golden zone",
+   "mood": "curious",
+   "music": "Galactic Rap"
+  },
+  {
+   "start": 34.92,
+   "end": 52.64,
+   "story": "wait for a candle, stop loss, when it fails",
+   "mood": "curious",
+   "music": "Galactic Rap"
+  },
+  {
+   "start": 52.64,
+   "end": 56.74,
+   "story": "the rule: a map, not a guarantee (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Galactic Rap"
+  },
+  {
+   "start": 56.74,
+   "end": 62.5,
+   "story": "comment ask",
+   "mood": "curious",
+   "music": "Galactic Rap"
+  }
+ ],
+ "cues": [
+  {
+   "t": 6.932,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 9.932,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 19.152,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 22.023,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 22.373,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 22.723,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 25.41,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 33.525,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 37.274,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 49.464,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 53.01,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 59.81,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  6.932,
+  9.932,
+  33.525,
+  49.464,
+  53.01
+ ],
+ "bed": {
+  "track": "Galactic Rap",
+  "start": 65.46,
+  "beat_fit": 0.48,
+  "why": "A slow, spacey hip-hop beat at 60 BPM: an old idea with a touch of mystery (the golden spiral), calm enough to follow each level",
+  "loudness_5s_spread_db": 1.4,
+  "credit": "\"Galactic Rap\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -28.2,
+  "music_db": -46.7
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.1
+ }
+}

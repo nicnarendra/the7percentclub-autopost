@@ -1,0 +1,135 @@
+{
+ "kind": "short",
+ "duration": 72.0,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 13.39,
+   "story": "hook: 1985, \u20b95,000, a young man walks into the market",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 13.39,
+   "end": 21.22,
+   "story": "the first big trade: Tata Tea",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 21.22,
+   "end": 38.94,
+   "story": "the real wealth: holding Titan for years through falls",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 38.94,
+   "end": 53.98,
+   "story": "the result and his passing",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 53.98,
+   "end": 57.74,
+   "story": "the Big Bull",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 57.74,
+   "end": 65.52,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 65.52,
+   "end": 72.0,
+   "story": "comment ask",
+   "mood": "uplifting",
+   "music": "Digital Lemonade"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.36,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 2.636,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 13.8,
+   "sfx": "page",
+   "why": "hit"
+  },
+  {
+   "t": 19.91,
+   "sfx": "coin",
+   "why": "turn"
+  },
+  {
+   "t": 24.477,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 32.394,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 39.35,
+   "sfx": "page",
+   "why": "hit"
+  },
+  {
+   "t": 43.767,
+   "sfx": "coin",
+   "why": "turn"
+  },
+  {
+   "t": 56.152,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 58.11,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 69.272,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  19.91,
+  32.394,
+  43.767,
+  56.152,
+  58.11
+ ],
+ "bed": {
+  "track": "Digital Lemonade",
+  "start": 23.78,
+  "beat_fit": 0.61,
+  "why": "A bright, hopeful major-key groove at 123 BPM: a rags-to-riches story about patience; it lifts without getting loud, and dips for the lesson",
+  "loudness_5s_spread_db": 2.0,
+  "credit": "\"Digital Lemonade\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -47.4
+ },
+ "loudness": {
+  "I": -14.1,
+  "TP": -0.6
+ }
+}

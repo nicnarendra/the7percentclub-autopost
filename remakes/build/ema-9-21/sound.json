@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 68.0,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.84,
+   "story": "hook: two lines that show the trend",
+   "mood": "curious",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 5.84,
+   "end": 18.92,
+   "story": "what EMA is: fast and slow",
+   "mood": "curious",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 18.92,
+   "end": 40.04,
+   "story": "up trend, down trend, where to enter",
+   "mood": "curious",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 40.04,
+   "end": 58.44,
+   "story": "the weakness: crossings in a range and small losses",
+   "mood": "curious",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 58.44,
+   "end": 62.44,
+   "story": "the rule (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 62.44,
+   "end": 68.0,
+   "story": "comment ask",
+   "mood": "curious",
+   "music": "Electro Sketch"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.46,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 4.98,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 24.27,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 34.119,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 39.501,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 40.45,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 45.232,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 45.382,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 45.532,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 45.682,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 58.012,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 58.81,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 65.233,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  4.98,
+  24.27,
+  40.45,
+  58.81
+ ],
+ "bed": {
+  "track": "Electro Sketch",
+  "start": 92.68,
+  "beat_fit": 0.71,
+  "why": "A light, curious electronic groove at 112 BPM: a clean how-to on two lines, calm enough to read the chart, with a beat for the crossings",
+  "loudness_5s_spread_db": 3.6,
+  "credit": "\"Electro Sketch\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -46.9
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.1
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "kind": "short",
+ "duration": 78.4,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.1,
+   "story": "hook: \u20b9200 to \u20b99,000 in 3 months",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 7.1,
+   "end": 20.5,
+   "story": "the Big Bull and the crowd that followed",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 20.5,
+   "end": 41.32,
+   "story": "where the money came from: bank receipts with nothing behind",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 41.32,
+   "end": 55.9,
+   "story": "the expos\u00e9 and the crash",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 55.9,
+   "end": 63.1,
+   "story": "arrest and the end",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 63.1,
+   "end": 71.08,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 71.08,
+   "end": 78.4,
+   "story": "comment ask",
+   "mood": "suspense",
+   "music": "Enter the Maze"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.36,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 6.438,
+   "sfx": "bell",
+   "why": "turn"
+  },
+  {
+   "t": 14.15,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 16.621,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 19.182,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 23.015,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 41.382,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 41.73,
+   "sfx": "page",
+   "why": "hit"
+  },
+  {
+   "t": 45.463,
+   "sfx": "page",
+   "why": "turn"
+  },
+  {
+   "t": 51.643,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 57.468,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 63.47,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 75.712,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  6.438,
+  16.621,
+  23.015,
+  41.382,
+  45.463,
+  51.643,
+  57.468,
+  63.47
+ ],
+ "bed": {
+  "track": "Enter the Maze",
+  "start": 22.5,
+  "beat_fit": 0.62,
+  "why": "A dark, mysterious beat at 92 BPM: a true story of a rise that hides something, building to the fall; steady enough for one bed",
+  "loudness_5s_spread_db": 8.3,
+  "credit": "\"Enter the Maze\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.6,
+  "music_db": -47.1
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.1
+ }
+}

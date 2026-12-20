@@ -1,0 +1,75 @@
+[
+ {
+  "t": 6.932,
+  "sfx": "pop",
+  "gain": 0.35,
+  "why": "turn"
+ },
+ {
+  "t": 9.932,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "turn"
+ },
+ {
+  "t": 19.152,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "hit"
+ },
+ {
+  "t": 22.023,
+  "sfx": "click",
+  "gain": 0.22,
+  "why": "hit"
+ },
+ {
+  "t": 22.373,
+  "sfx": "click",
+  "gain": 0.22,
+  "why": "hit"
+ },
+ {
+  "t": 22.723,
+  "sfx": "click",
+  "gain": 0.22,
+  "why": "hit"
+ },
+ {
+  "t": 25.41,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "hit"
+ },
+ {
+  "t": 33.525,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "turn"
+ },
+ {
+  "t": 37.274,
+  "sfx": "error",
+  "gain": 0.3,
+  "why": "hit"
+ },
+ {
+  "t": 49.464,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "turn"
+ },
+ {
+  "t": 53.01,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "turn",
+  "cut": 0.7
+ },
+ {
+  "t": 59.81,
+  "sfx": "pop",
+  "gain": 0.35,
+  "why": "hit"
+ }
+]

@@ -1,0 +1,138 @@
+{
+ "kind": "short",
+ "duration": 72.5,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 8.22,
+   "story": "hook: the big green first candle that traps buyers",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 8.22,
+   "end": 24.64,
+   "story": "why: overnight orders and the big player",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 24.64,
+   "end": 37.8,
+   "story": "the fix: wait 15 minutes and mark the range",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 37.8,
+   "end": 61.86,
+   "story": "breakout, retest and the stop inside the range",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 61.86,
+   "end": 65.92,
+   "story": "the rule: the first candle is news, not a signal (music drops out for a beat)",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 65.92,
+   "end": 72.5,
+   "story": "comment ask",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.848,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 6.343,
+   "sfx": "error",
+   "why": "turn"
+  },
+  {
+   "t": 10.809,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 15.666,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 24.595,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 28.801,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 36.967,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 43.377,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 50.492,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 57.491,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 61.681,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 62.23,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 69.803,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  6.343,
+  24.595,
+  36.967,
+  50.492,
+  62.23
+ ],
+ "bed": {
+  "track": "Basic Implosion",
+  "start": 25.5,
+  "beat_fit": 0.63,
+  "why": "A dark, even trap beat at 96 BPM: the open feels like a trap being set, but it stays steady under a step-by-step rule",
+  "loudness_5s_spread_db": 1.5,
+  "credit": "\"Basic Implosion\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -46.5
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.0
+ }
+}

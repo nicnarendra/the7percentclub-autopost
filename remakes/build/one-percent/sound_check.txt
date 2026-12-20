@@ -1,0 +1,3 @@
+sound check: short, 70 s, 6 sections, moods reflective, tracks Half Mystery
+note: a Short with one mood all through: check the script really has no turn
+FAIL: true peak -0.6 dBTP; keep it at -1 or lower

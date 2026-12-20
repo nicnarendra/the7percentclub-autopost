@@ -1,0 +1,194 @@
+{
+ "kind": "short",
+ "duration": 71.07,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.74,
+   "story": "hook: 7 patterns on one sheet, save this",
+   "mood": "playful",
+   "music": "Vicious"
+  },
+  {
+   "start": 7.74,
+   "end": 34.1,
+   "story": "reversal patterns 1 to 4",
+   "mood": "playful",
+   "music": "Vicious"
+  },
+  {
+   "start": 34.1,
+   "end": 56.5,
+   "story": "continuation patterns 5 to 7",
+   "mood": "playful",
+   "music": "Vicious"
+  },
+  {
+   "start": 56.5,
+   "end": 65.26,
+   "story": "the rule: only a close past the line counts (music drops out for a beat)",
+   "mood": "playful",
+   "music": "Vicious"
+  },
+  {
+   "start": 65.26,
+   "end": 71.07,
+   "story": "comment ask",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.36,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 0.62,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 0.82,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 1.02,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 1.22,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 1.42,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 1.62,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 1.82,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 7.02,
+   "sfx": "page",
+   "why": "hit"
+  },
+  {
+   "t": 8.13,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 13.555,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 15.84,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 20.799,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 22.91,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 27.001,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 28.46,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 32.691,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 34.49,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 40.072,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 42.45,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 47.885,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 50.2,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 54.893,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 56.87,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 68.468,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  8.13,
+  15.84,
+  22.91,
+  28.46,
+  34.49,
+  42.45,
+  50.2,
+  56.87
+ ],
+ "bed": {
+  "track": "Vicious",
+  "start": 11.7,
+  "beat_fit": 0.61,
+  "why": "A bright, bouncy beat at 161 BPM with almost no swell: a quick cheat-sheet you save, the card swings land on its beat, same feel to the end",
+  "loudness_5s_spread_db": 0.6,
+  "credit": "\"Vicious\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.3,
+  "music_db": -45.9
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.0
+ }
+}

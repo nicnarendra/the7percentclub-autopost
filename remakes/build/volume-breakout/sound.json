@@ -1,0 +1,107 @@
+{
+ "kind": "short",
+ "duration": 67.43,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.92,
+   "story": "hook: you bought the breakout and it fell back",
+   "mood": "action",
+   "music": "Level Up"
+  },
+  {
+   "start": 7.92,
+   "end": 19.72,
+   "story": "what volume is: how many people believed it",
+   "mood": "action",
+   "music": "Level Up"
+  },
+  {
+   "start": 19.72,
+   "end": 37.48,
+   "story": "two breakouts side by side: weak and strong",
+   "mood": "action",
+   "music": "Level Up"
+  },
+  {
+   "start": 37.48,
+   "end": 56.4,
+   "story": "the 20-day rule, quiet pullbacks, the red warning",
+   "mood": "action",
+   "music": "Level Up"
+  },
+  {
+   "start": 56.4,
+   "end": 61.5,
+   "story": "the rule: a car with no petrol (music drops out for a beat)",
+   "mood": "action",
+   "music": "Level Up"
+  },
+  {
+   "start": 61.5,
+   "end": 67.43,
+   "story": "comment ask",
+   "mood": "action",
+   "music": "Level Up"
+  }
+ ],
+ "cues": [
+  {
+   "t": 7.653,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 31.354,
+   "sfx": "error",
+   "why": "turn"
+  },
+  {
+   "t": 35.962,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 42.338,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 55.587,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 56.77,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 64.678,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  7.653,
+  31.354,
+  55.587,
+  56.77
+ ],
+ "bed": {
+  "track": "Level Up",
+  "start": 149.76,
+  "beat_fit": 0.75,
+  "why": "A punchy, driving beat at 112 BPM: breakouts are about energy and fuel, the beat pushes like a breakout that has volume behind it",
+  "loudness_5s_spread_db": 1.9,
+  "credit": "\"Level Up\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -47.1
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}

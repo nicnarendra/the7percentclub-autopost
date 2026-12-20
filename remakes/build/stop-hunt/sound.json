@@ -1,0 +1,128 @@
+{
+ "kind": "short",
+ "duration": 72.83,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.94,
+   "story": "hook: your stop gets hit and the price runs your way",
+   "mood": "suspense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 6.94,
+   "end": 17.36,
+   "story": "where everyone's stops sit: the pool of liquidity",
+   "mood": "suspense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 17.36,
+   "end": 40.1,
+   "story": "the big buyer needs sellers, the sweep, the rocket",
+   "mood": "suspense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 40.1,
+   "end": 60.54,
+   "story": "how to spot it, wait, place stops better",
+   "mood": "suspense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 60.54,
+   "end": 67.4,
+   "story": "the honest exception: wait for the close (music drops out for a beat)",
+   "mood": "suspense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 67.4,
+   "end": 72.83,
+   "story": "comment ask",
+   "mood": "suspense",
+   "music": "Dream Catcher"
+  }
+ ],
+ "cues": [
+  {
+   "t": 1.439,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 6.007,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 8.983,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 16.899,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 28.719,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 38.505,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 39.901,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 46.128,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 48.243,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 60.91,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 70.215,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  6.007,
+  16.899,
+  28.719,
+  39.901,
+  60.91
+ ],
+ "bed": {
+  "track": "Dream Catcher",
+  "start": 172.34,
+  "beat_fit": 0.64,
+  "why": "A driving minor-key electronic beat at 136 BPM: a hunt being set up, quick and a little menacing, steady enough to teach under",
+  "loudness_5s_spread_db": 1.9,
+  "credit": "\"Dream Catcher\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -28.0,
+  "music_db": -46.2
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.1
+ }
+}
