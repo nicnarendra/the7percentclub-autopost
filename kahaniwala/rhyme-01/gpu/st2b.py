@@ -46,7 +46,7 @@ def worker(gi, jobs):
         for sh_ in chain["shots"]:
             name = f"{sh_['name']}_s{seed}"; T0 = time.time()
             try:
-                im = prev if sh_["img"] == "@prev" else Image.open(G + sh_["img"]).convert("RGB")
+                im = prev if sh_["img"] == "@prev" else Image.open(sh_["img"] if sh_["img"].startswith("/") else G + sh_["img"]).convert("RGB")
                 W, H = chain.get("W", S["W"]), chain.get("H", S["H"])
                 im = prep(im, None if sh_["img"] == "@prev" else sh_.get("crop"), W, H)
                 gen[0] = torch.Generator().manual_seed(7000 + seed * 101 + ci)
@@ -142,7 +142,11 @@ def enc(text):
     m = x.attention_mask; L = int(m.sum())
     with torch.no_grad(): e = te(x.input_ids, m).last_hidden_state.float()
     e = e[:, :L]; return torch.cat([e, e.new_zeros(1, 512 - L, e.shape[-1])], 1)
-emb = {s["name"]: enc(STY + s["prompt"]) for c in S["chains"] for s in c["shots"]}
+_ec = {}
+def encc(t):
+    if t not in _ec: _ec[t] = enc(t)
+    return _ec[t]
+emb = {s["name"]: encc(STY + s["prompt"]) for c in S["chains"] for s in c["shots"]}
 torch.save(emb, "/tmp/emb.pt"); print("emb", {k: round(float(v.abs().max()), 2) for k, v in emb.items()}, flush=True)
 del te; import gc; gc.collect()
 from huggingface_hub import snapshot_download

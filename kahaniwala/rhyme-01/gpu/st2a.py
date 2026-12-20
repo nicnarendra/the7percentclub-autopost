@@ -29,7 +29,7 @@ def worker(gi, keys):
     vae = AutoencoderKL.from_pretrained(MID, subfolder="vae", torch_dtype=torch.float32).to(dev); proc = VaeImageProcessor(vae_scale_factor=16)
     for k in keys:
         pe, pp = E[k]; Wd, Hd = (1344, 768) if S[k] else (768, 1344)
-        for s in [1, 2]:
+        for s in [1]:
             t0 = time.time()
             try:
                 lat = pipe(prompt_embeds=pe.to(dev), pooled_prompt_embeds=pp.to(dev), guidance_scale=0.0, num_inference_steps=4, height=Hd, width=Wd,
@@ -116,7 +116,29 @@ for f in sorted(glob.glob("/kaggle/working/out/nar_*_1.wav")) + sorted(glob.glob
 ''')
 PW = subprocess.Popen(f"{sys.executable} /tmp/w.py > {O}/whisper_log.txt 2>&1", shell=True)
 P0 = wk(0, "/tmp/k0.json")
-P0.wait(); P1.wait(); PW.wait()
+P0.wait(); P1.wait()
+# ---- C. plan the animation from the narration lengths, then animate every line (st2b.py, one worker + decoder)
+import soundfile as sf
+chains = []
+for st in STORIES:
+    g = {}; exec(open(K + st + "/prompts.py", encoding="utf-8").read(), g); keys = list(g["P"]); wide = g["WIDE"]
+    v = json.load(open(K + st + "/voice.json", encoding="utf-8")); li = 0
+    for pi, lines in enumerate(v["parts"]):
+        f = f"{O}/nar_{st[-2:]}_p{pi+1}_1.wav"
+        try: D = sf.info(f).duration
+        except Exception: D = 5.0 * len(lines)
+        tot = sum(len(l) for l in lines)
+        for l in lines:
+            d = D * len(l) / tot + 0.4; key = keys[li]; li += 1; nm = f"{st[-2:]}_{key}"
+            shots = [dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=g["A"][key], nf=81)]; have = 81 / 24 * 1.3; n = 0
+            while have < d and n < 2:
+                n += 1; shots.append(dict(name=f"{nm}_x{n}", img="@prev", prompt=g["A"][key] + " the motion continues smoothly.", nf=57)); have += 57 / 24 * 1.3
+            chains.append(dict(seeds=[1], shots=shots, W=1024 if wide else 576, H=576 if wide else 1024))
+cfg = {"W": 576, "H": 1024, "NF": 81, "whisper": False, "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ", "chains": chains}
+json.dump(cfg, open(K + "rhyme-01/gpu/st2b.json", "w"), ensure_ascii=False, indent=1); json.dump(cfg, open(O + "/st2b.json", "w"), ensure_ascii=False, indent=1)
+print("animating", len(chains), "lines", sum(len(c["shots"]) for c in chains), "clips", flush=True)
+sh(f"{sys.executable} {K}rhyme-01/gpu/st2b.py")
+PW.wait()
 for f in ("job.py", "units.json"):
     try: os.remove(f"{W0}/{f}")
     except Exception: pass

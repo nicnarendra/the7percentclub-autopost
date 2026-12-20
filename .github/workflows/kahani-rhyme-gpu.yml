@@ -27,7 +27,12 @@ jobs:
            "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON
-          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+          for i in $(seq 1 90); do
+            kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4 2>&1 | tail -3; sleep 25
+            st=$(kaggle kernels status "$U/kw-rhyme-$JOB" 2>&1 | tail -1); echo "$(date -u +%T) $st"
+            case "$st" in *RUNNING*|*QUEUED*|*COMPLETE*) break;; esac
+            echo "push not accepted yet (another GPU session may be running), retrying"; sleep 60
+          done
       - name: Wait
         run: |
           sleep 60; for i in $(seq 1 700); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
