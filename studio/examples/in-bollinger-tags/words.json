@@ -1,0 +1,447 @@
+[
+ {
+  "text": "Keemat",
+  "start": 0.05,
+  "end": 0.439
+ },
+ {
+  "text": "upar",
+  "start": 0.473,
+  "end": 0.751
+ },
+ {
+  "text": "waala",
+  "start": 0.775,
+  "end": 1.108
+ },
+ {
+  "text": "Bollinger",
+  "start": 1.137,
+  "end": 1.693
+ },
+ {
+  "text": "band",
+  "start": 1.742,
+  "end": 2.019
+ },
+ {
+  "text": "chhooti",
+  "start": 2.044,
+  "end": 2.488
+ },
+ {
+  "text": "hai,",
+  "start": 2.527,
+  "end": 2.805
+ },
+ {
+  "text": "aur",
+  "start": 2.829,
+  "end": 3.051
+ },
+ {
+  "text": "aap",
+  "start": 3.071,
+  "end": 3.293
+ },
+ {
+  "text": "bech",
+  "start": 3.312,
+  "end": 3.59
+ },
+ {
+  "text": "dete",
+  "start": 3.614,
+  "end": 3.892
+ },
+ {
+  "text": "ho?",
+  "start": 3.916,
+  "end": 4.139
+ },
+ {
+  "text": "John",
+  "start": 4.158,
+  "end": 4.436
+ },
+ {
+  "text": "Bollinger",
+  "start": 4.46,
+  "end": 5.016
+ },
+ {
+  "text": "khud",
+  "start": 5.064,
+  "end": 5.342
+ },
+ {
+  "text": "kehte",
+  "start": 5.366,
+  "end": 5.7
+ },
+ {
+  "text": "hain,",
+  "start": 5.729,
+  "end": 6.062
+ },
+ {
+  "text": "yeh",
+  "start": 6.091,
+  "end": 6.314
+ },
+ {
+  "text": "signal",
+  "start": 6.333,
+  "end": 6.722
+ },
+ {
+  "text": "nahi",
+  "start": 6.756,
+  "end": 7.034
+ },
+ {
+  "text": "hai.",
+  "start": 7.058,
+  "end": 7.336
+ },
+ {
+  "text": "Unka",
+  "start": 7.41,
+  "end": 7.761
+ },
+ {
+  "text": "niyam:",
+  "start": 7.792,
+  "end": 8.284
+ },
+ {
+  "text": "band",
+  "start": 8.327,
+  "end": 8.678
+ },
+ {
+  "text": "ko",
+  "start": 8.709,
+  "end": 8.919
+ },
+ {
+  "text": "chhoona,",
+  "start": 8.938,
+  "end": 9.57
+ },
+ {
+  "text": "sirf",
+  "start": 9.625,
+  "end": 9.976
+ },
+ {
+  "text": "chhoona",
+  "start": 10.007,
+  "end": 10.569
+ },
+ {
+  "text": "hai.",
+  "start": 10.618,
+  "end": 10.969
+ },
+ {
+  "text": "Tez",
+  "start": 11.05,
+  "end": 11.276
+ },
+ {
+  "text": "uptrend",
+  "start": 11.295,
+  "end": 11.747
+ },
+ {
+  "text": "mein",
+  "start": 11.786,
+  "end": 12.068
+ },
+ {
+  "text": "keemat,",
+  "start": 12.093,
+  "end": 12.544
+ },
+ {
+  "text": "kai",
+  "start": 12.584,
+  "end": 12.809
+ },
+ {
+  "text": "din",
+  "start": 12.829,
+  "end": 13.055
+ },
+ {
+  "text": "upar",
+  "start": 13.074,
+  "end": 13.357
+ },
+ {
+  "text": "waale",
+  "start": 13.381,
+  "end": 13.72
+ },
+ {
+  "text": "band",
+  "start": 13.749,
+  "end": 14.031
+ },
+ {
+  "text": "ke",
+  "start": 14.056,
+  "end": 14.225
+ },
+ {
+  "text": "saath",
+  "start": 14.24,
+  "end": 14.579
+ },
+ {
+  "text": "chalti",
+  "start": 14.608,
+  "end": 15.003
+ },
+ {
+  "text": "hai.",
+  "start": 15.038,
+  "end": 15.32
+ },
+ {
+  "text": "Ise",
+  "start": 15.344,
+  "end": 15.57
+ },
+ {
+  "text": "kehte",
+  "start": 15.59,
+  "end": 15.928
+ },
+ {
+  "text": "hain,",
+  "start": 15.958,
+  "end": 16.296
+ },
+ {
+  "text": "walking",
+  "start": 16.326,
+  "end": 16.777
+ },
+ {
+  "text": "the",
+  "start": 16.817,
+  "end": 17.042
+ },
+ {
+  "text": "band.",
+  "start": 17.062,
+  "end": 17.401
+ },
+ {
+  "text": "Wahan",
+  "start": 17.48,
+  "end": 17.836
+ },
+ {
+  "text": "bechna,",
+  "start": 17.867,
+  "end": 18.341
+ },
+ {
+  "text": "matlab",
+  "start": 18.382,
+  "end": 18.797
+ },
+ {
+  "text": "trend",
+  "start": 18.833,
+  "end": 19.189
+ },
+ {
+  "text": "ke",
+  "start": 19.22,
+  "end": 19.398
+ },
+ {
+  "text": "khilaaf",
+  "start": 19.413,
+  "end": 19.888
+ },
+ {
+  "text": "jaana.",
+  "start": 19.929,
+  "end": 20.344
+ },
+ {
+  "text": "Asli",
+  "start": 20.43,
+  "end": 20.76
+ },
+ {
+  "text": "ishaara",
+  "start": 20.788,
+  "end": 21.316
+ },
+ {
+  "text": "tab,",
+  "start": 21.361,
+  "end": 21.691
+ },
+ {
+  "text": "jab",
+  "start": 21.72,
+  "end": 21.983
+ },
+ {
+  "text": "bands",
+  "start": 22.006,
+  "end": 22.402
+ },
+ {
+  "text": "sikud",
+  "start": 22.436,
+  "end": 22.832
+ },
+ {
+  "text": "ke",
+  "start": 22.866,
+  "end": 23.064
+ },
+ {
+  "text": "patle",
+  "start": 23.081,
+  "end": 23.476
+ },
+ {
+  "text": "ho",
+  "start": 23.511,
+  "end": 23.709
+ },
+ {
+  "text": "jaayein.",
+  "start": 23.726,
+  "end": 24.319
+ },
+ {
+  "text": "Ise",
+  "start": 24.371,
+  "end": 24.634
+ },
+ {
+  "text": "squeeze",
+  "start": 24.657,
+  "end": 25.184
+ },
+ {
+  "text": "kehte",
+  "start": 25.23,
+  "end": 25.626
+ },
+ {
+  "text": "hain.",
+  "start": 25.66,
+  "end": 26.056
+ },
+ {
+  "text": "Squeeze",
+  "start": 26.14,
+  "end": 26.659
+ },
+ {
+  "text": "ke",
+  "start": 26.704,
+  "end": 26.899
+ },
+ {
+  "text": "baad,",
+  "start": 26.916,
+  "end": 27.306
+ },
+ {
+  "text": "aksar",
+  "start": 27.339,
+  "end": 27.729
+ },
+ {
+  "text": "badi",
+  "start": 27.763,
+  "end": 28.087
+ },
+ {
+  "text": "chaal",
+  "start": 28.116,
+  "end": 28.505
+ },
+ {
+  "text": "aati",
+  "start": 28.539,
+  "end": 28.863
+ },
+ {
+  "text": "hai.",
+  "start": 28.892,
+  "end": 29.216
+ },
+ {
+  "text": "Disha,",
+  "start": 29.244,
+  "end": 29.699
+ },
+ {
+  "text": "breakout",
+  "start": 29.738,
+  "end": 30.323
+ },
+ {
+  "text": "batata",
+  "start": 30.373,
+  "end": 30.828
+ },
+ {
+  "text": "hai.",
+  "start": 30.867,
+  "end": 31.192
+ },
+ {
+  "text": "Aap",
+  "start": 31.27,
+  "end": 31.52
+ },
+ {
+  "text": "Bollinger",
+  "start": 31.542,
+  "end": 32.166
+ },
+ {
+  "text": "bands",
+  "start": 32.221,
+  "end": 32.596
+ },
+ {
+  "text": "use",
+  "start": 32.628,
+  "end": 32.878
+ },
+ {
+  "text": "karte",
+  "start": 32.9,
+  "end": 33.275
+ },
+ {
+  "text": "ho?",
+  "start": 33.307,
+  "end": 33.557
+ },
+ {
+  "text": "Comment",
+  "start": 33.579,
+  "end": 34.079
+ },
+ {
+  "text": "karo.",
+  "start": 34.123,
+  "end": 34.497
+ }
+]

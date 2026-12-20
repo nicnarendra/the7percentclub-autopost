@@ -1,0 +1,53 @@
+{
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: where to enter a fast trend; Linda Raschke Holy Grail",
+   "mood": "curious",
+   "music": "One Sly Move",
+   "offset": 0.67
+  },
+  {
+   "line": 1,
+   "story": "ADX above 30 means the trend is strong",
+   "mood": "driving",
+   "music": "Level Up",
+   "offset": 12.17
+  },
+  {
+   "line": 2,
+   "story": "wait for the first pullback to the 20 EMA; the trend is breathing",
+   "mood": "suspense",
+   "music": "Secrets of the Schoolyard",
+   "offset": 0.65
+  },
+  {
+   "line": 4,
+   "story": "enter when the touch candle high breaks; stop below the pullback low",
+   "mood": "steady",
+   "music": "Electro Sketch",
+   "offset": 2.21
+  },
+  {
+   "line": 6,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious",
+   "offset": 1.56
+  }
+ ],
+ "turns": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "transitions": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ]
+}

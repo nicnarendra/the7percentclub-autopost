@@ -1,0 +1,497 @@
+[
+ {
+  "text": "Intraday",
+  "start": 0.05,
+  "end": 0.645
+ },
+ {
+  "text": "karte",
+  "start": 0.696,
+  "end": 1.093
+ },
+ {
+  "text": "ho?",
+  "start": 1.127,
+  "end": 1.392
+ },
+ {
+  "text": "Trade",
+  "start": 1.415,
+  "end": 1.811
+ },
+ {
+  "text": "se",
+  "start": 1.845,
+  "end": 2.044
+ },
+ {
+  "text": "pehle,",
+  "start": 2.061,
+  "end": 2.523
+ },
+ {
+  "text": "subah",
+  "start": 2.564,
+  "end": 2.96
+ },
+ {
+  "text": "ki",
+  "start": 2.995,
+  "end": 3.193
+ },
+ {
+  "text": "yeh",
+  "start": 3.21,
+  "end": 3.474
+ },
+ {
+  "text": "2",
+  "start": 3.497,
+  "end": 3.629
+ },
+ {
+  "text": "lines",
+  "start": 3.641,
+  "end": 4.037
+ },
+ {
+  "text": "kheencho.",
+  "start": 4.072,
+  "end": 4.733
+ },
+ {
+  "text": "9:15",
+  "start": 4.84,
+  "end": 5.186
+ },
+ {
+  "text": "se",
+  "start": 5.216,
+  "end": 5.424
+ },
+ {
+  "text": "9:30",
+  "start": 5.442,
+  "end": 5.788
+ },
+ {
+  "text": "tak",
+  "start": 5.818,
+  "end": 6.095
+ },
+ {
+  "text": "ka,",
+  "start": 6.119,
+  "end": 6.396
+ },
+ {
+  "text": "sabse",
+  "start": 6.421,
+  "end": 6.836
+ },
+ {
+  "text": "ooncha",
+  "start": 6.872,
+  "end": 7.357
+ },
+ {
+  "text": "bhaav,",
+  "start": 7.399,
+  "end": 7.884
+ },
+ {
+  "text": "aur",
+  "start": 7.926,
+  "end": 8.203
+ },
+ {
+  "text": "sabse",
+  "start": 8.227,
+  "end": 8.642
+ },
+ {
+  "text": "neecha",
+  "start": 8.678,
+  "end": 9.163
+ },
+ {
+  "text": "bhaav.",
+  "start": 9.205,
+  "end": 9.69
+ },
+ {
+  "text": "Ise",
+  "start": 9.732,
+  "end": 10.009
+ },
+ {
+  "text": "kehte",
+  "start": 10.033,
+  "end": 10.449
+ },
+ {
+  "text": "hain",
+  "start": 10.485,
+  "end": 10.831
+ },
+ {
+  "text": "Opening",
+  "start": 10.861,
+  "end": 11.415
+ },
+ {
+  "text": "Range.",
+  "start": 11.463,
+  "end": 11.948
+ },
+ {
+  "text": "Toby",
+  "start": 12.04,
+  "end": 12.44
+ },
+ {
+  "text": "Crabel",
+  "start": 12.475,
+  "end": 13.036
+ },
+ {
+  "text": "ne,",
+  "start": 13.084,
+  "end": 13.405
+ },
+ {
+  "text": "1990",
+  "start": 13.433,
+  "end": 13.833
+ },
+ {
+  "text": "mein,",
+  "start": 13.868,
+  "end": 14.348
+ },
+ {
+  "text": "is",
+  "start": 14.39,
+  "end": 14.63
+ },
+ {
+  "text": "par",
+  "start": 14.651,
+  "end": 14.971
+ },
+ {
+  "text": "poori",
+  "start": 14.999,
+  "end": 15.48
+ },
+ {
+  "text": "kitaab",
+  "start": 15.521,
+  "end": 16.082
+ },
+ {
+  "text": "likhi.",
+  "start": 16.131,
+  "end": 16.691
+ },
+ {
+  "text": "Range",
+  "start": 16.79,
+  "end": 17.18
+ },
+ {
+  "text": "ke",
+  "start": 17.214,
+  "end": 17.409
+ },
+ {
+  "text": "andar",
+  "start": 17.426,
+  "end": 17.816
+ },
+ {
+  "text": "keemat,",
+  "start": 17.85,
+  "end": 18.37
+ },
+ {
+  "text": "upar",
+  "start": 18.416,
+  "end": 18.741
+ },
+ {
+  "text": "neeche",
+  "start": 18.769,
+  "end": 19.224
+ },
+ {
+  "text": "jhoolti",
+  "start": 19.264,
+  "end": 19.784
+ },
+ {
+  "text": "hai.",
+  "start": 19.829,
+  "end": 20.154
+ },
+ {
+  "text": "Yahan",
+  "start": 20.182,
+  "end": 20.572
+ },
+ {
+  "text": "trade,",
+  "start": 20.606,
+  "end": 21.062
+ },
+ {
+  "text": "matlab",
+  "start": 21.101,
+  "end": 21.556
+ },
+ {
+  "text": "baar",
+  "start": 21.596,
+  "end": 21.921
+ },
+ {
+  "text": "baar",
+  "start": 21.949,
+  "end": 22.274
+ },
+ {
+  "text": "stop",
+  "start": 22.303,
+  "end": 22.628
+ },
+ {
+  "text": "loss.",
+  "start": 22.656,
+  "end": 23.046
+ },
+ {
+  "text": "Keemat",
+  "start": 23.13,
+  "end": 23.61
+ },
+ {
+  "text": "range",
+  "start": 23.651,
+  "end": 24.063
+ },
+ {
+  "text": "ke",
+  "start": 24.098,
+  "end": 24.304
+ },
+ {
+  "text": "upar",
+  "start": 24.322,
+  "end": 24.665
+ },
+ {
+  "text": "nikle,",
+  "start": 24.694,
+  "end": 25.174
+ },
+ {
+  "text": "to",
+  "start": 25.216,
+  "end": 25.422
+ },
+ {
+  "text": "khareedaar",
+  "start": 25.439,
+  "end": 26.193
+ },
+ {
+  "text": "jeete.",
+  "start": 26.259,
+  "end": 26.739
+ },
+ {
+  "text": "Neeche",
+  "start": 26.78,
+  "end": 27.26
+ },
+ {
+  "text": "nikle,",
+  "start": 27.302,
+  "end": 27.782
+ },
+ {
+  "text": "to",
+  "start": 27.823,
+  "end": 28.029
+ },
+ {
+  "text": "bechne",
+  "start": 28.047,
+  "end": 28.527
+ },
+ {
+  "text": "waale.",
+  "start": 28.569,
+  "end": 29.048
+ },
+ {
+  "text": "Aur",
+  "start": 29.14,
+  "end": 29.381
+ },
+ {
+  "text": "breakout",
+  "start": 29.401,
+  "end": 29.943
+ },
+ {
+  "text": "ke",
+  "start": 29.99,
+  "end": 30.17
+ },
+ {
+  "text": "baad",
+  "start": 30.186,
+  "end": 30.486
+ },
+ {
+  "text": "keemat,",
+  "start": 30.513,
+  "end": 30.994
+ },
+ {
+  "text": "wapas",
+  "start": 31.035,
+  "end": 31.396
+ },
+ {
+  "text": "range",
+  "start": 31.428,
+  "end": 31.788
+ },
+ {
+  "text": "ke",
+  "start": 31.82,
+  "end": 32.0
+ },
+ {
+  "text": "andar",
+  "start": 32.016,
+  "end": 32.377
+ },
+ {
+  "text": "aa",
+  "start": 32.408,
+  "end": 32.588
+ },
+ {
+  "text": "jaaye,",
+  "start": 32.604,
+  "end": 33.025
+ },
+ {
+  "text": "to",
+  "start": 33.062,
+  "end": 33.242
+ },
+ {
+  "text": "saavdhaan.",
+  "start": 33.258,
+  "end": 33.919
+ },
+ {
+  "text": "Woh",
+  "start": 33.977,
+  "end": 34.217
+ },
+ {
+  "text": "fake",
+  "start": 34.238,
+  "end": 34.539
+ },
+ {
+  "text": "ho",
+  "start": 34.565,
+  "end": 34.745
+ },
+ {
+  "text": "sakta",
+  "start": 34.761,
+  "end": 35.122
+ },
+ {
+  "text": "hai.",
+  "start": 35.153,
+  "end": 35.454
+ },
+ {
+  "text": "Aap",
+  "start": 35.53,
+  "end": 35.785
+ },
+ {
+  "text": "pehle",
+  "start": 35.807,
+  "end": 36.189
+ },
+ {
+  "text": "15",
+  "start": 36.222,
+  "end": 36.413
+ },
+ {
+  "text": "minute",
+  "start": 36.429,
+  "end": 36.875
+ },
+ {
+  "text": "mein",
+  "start": 36.914,
+  "end": 37.232
+ },
+ {
+  "text": "trade",
+  "start": 37.259,
+  "end": 37.641
+ },
+ {
+  "text": "karte",
+  "start": 37.675,
+  "end": 38.056
+ },
+ {
+  "text": "ho,",
+  "start": 38.09,
+  "end": 38.344
+ },
+ {
+  "text": "ya",
+  "start": 38.366,
+  "end": 38.557
+ },
+ {
+  "text": "range",
+  "start": 38.574,
+  "end": 38.956
+ },
+ {
+  "text": "ka",
+  "start": 38.989,
+  "end": 39.18
+ },
+ {
+  "text": "wait?",
+  "start": 39.196,
+  "end": 39.578
+ },
+ {
+  "text": "Comment",
+  "start": 39.612,
+  "end": 40.121
+ },
+ {
+  "text": "karo.",
+  "start": 40.165,
+  "end": 40.547
+ }
+]

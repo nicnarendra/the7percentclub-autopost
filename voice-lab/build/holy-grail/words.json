@@ -1,0 +1,402 @@
+[
+ {
+  "text": "Tez",
+  "start": 0.41,
+  "end": 0.653
+ },
+ {
+  "text": "trend",
+  "start": 0.674,
+  "end": 1.037
+ },
+ {
+  "text": "mein",
+  "start": 1.069,
+  "end": 1.372
+ },
+ {
+  "text": "entry",
+  "start": 1.398,
+  "end": 1.762
+ },
+ {
+  "text": "kahan",
+  "start": 1.794,
+  "end": 2.158
+ },
+ {
+  "text": "lein?",
+  "start": 2.189,
+  "end": 2.553
+ },
+ {
+  "text": "Linda",
+  "start": 2.585,
+  "end": 2.948
+ },
+ {
+  "text": "Raschke",
+  "start": 2.98,
+  "end": 3.465
+ },
+ {
+  "text": "ka",
+  "start": 3.507,
+  "end": 3.689
+ },
+ {
+  "text": "setup,",
+  "start": 3.705,
+  "end": 4.129
+ },
+ {
+  "text": "naam",
+  "start": 4.166,
+  "end": 4.469
+ },
+ {
+  "text": "hai",
+  "start": 4.496,
+  "end": 4.738
+ },
+ {
+  "text": "Holy",
+  "start": 4.759,
+  "end": 5.062
+ },
+ {
+  "text": "Grail.",
+  "start": 5.089,
+  "end": 5.513
+ },
+ {
+  "text": "Pehle",
+  "start": 5.6,
+  "end": 6.067
+ },
+ {
+  "text": "dekho,",
+  "start": 6.107,
+  "end": 6.651
+ },
+ {
+  "text": "trend",
+  "start": 6.699,
+  "end": 7.165
+ },
+ {
+  "text": "sach",
+  "start": 7.206,
+  "end": 7.595
+ },
+ {
+  "text": "mein",
+  "start": 7.628,
+  "end": 8.017
+ },
+ {
+  "text": "tez",
+  "start": 8.051,
+  "end": 8.362
+ },
+ {
+  "text": "hai",
+  "start": 8.389,
+  "end": 8.7
+ },
+ {
+  "text": "ya",
+  "start": 8.727,
+  "end": 8.961
+ },
+ {
+  "text": "nahi.",
+  "start": 8.981,
+  "end": 9.447
+ },
+ {
+  "text": "Iske",
+  "start": 9.488,
+  "end": 9.877
+ },
+ {
+  "text": "liye",
+  "start": 9.911,
+  "end": 10.299
+ },
+ {
+  "text": "ADX,",
+  "start": 10.333,
+  "end": 10.722
+ },
+ {
+  "text": "30",
+  "start": 10.756,
+  "end": 10.989
+ },
+ {
+  "text": "ke",
+  "start": 11.009,
+  "end": 11.243
+ },
+ {
+  "text": "upar.",
+  "start": 11.263,
+  "end": 11.729
+ },
+ {
+  "text": "Phir",
+  "start": 11.82,
+  "end": 12.176
+ },
+ {
+  "text": "wait",
+  "start": 12.207,
+  "end": 12.562
+ },
+ {
+  "text": "karo.",
+  "start": 12.593,
+  "end": 13.02
+ },
+ {
+  "text": "Keemat,",
+  "start": 13.057,
+  "end": 13.626
+ },
+ {
+  "text": "jab",
+  "start": 13.675,
+  "end": 13.96
+ },
+ {
+  "text": "pehli",
+  "start": 13.984,
+  "end": 14.411
+ },
+ {
+  "text": "baar,",
+  "start": 14.448,
+  "end": 14.875
+ },
+ {
+  "text": "20",
+  "start": 14.912,
+  "end": 15.125
+ },
+ {
+  "text": "EMA",
+  "start": 15.144,
+  "end": 15.428
+ },
+ {
+  "text": "tak",
+  "start": 15.453,
+  "end": 15.738
+ },
+ {
+  "text": "wapas",
+  "start": 15.762,
+  "end": 16.189
+ },
+ {
+  "text": "aaye.",
+  "start": 16.226,
+  "end": 16.653
+ },
+ {
+  "text": "Yeh",
+  "start": 16.74,
+  "end": 16.967
+ },
+ {
+  "text": "trend",
+  "start": 16.987,
+  "end": 17.328
+ },
+ {
+  "text": "ka",
+  "start": 17.358,
+  "end": 17.528
+ },
+ {
+  "text": "khatam",
+  "start": 17.543,
+  "end": 17.941
+ },
+ {
+  "text": "hona",
+  "start": 17.975,
+  "end": 18.259
+ },
+ {
+  "text": "nahi,",
+  "start": 18.284,
+  "end": 18.625
+ },
+ {
+  "text": "trend",
+  "start": 18.655,
+  "end": 18.996
+ },
+ {
+  "text": "ki",
+  "start": 19.025,
+  "end": 19.196
+ },
+ {
+  "text": "saans",
+  "start": 19.211,
+  "end": 19.552
+ },
+ {
+  "text": "hai.",
+  "start": 19.581,
+  "end": 19.865
+ },
+ {
+  "text": "Jis",
+  "start": 19.94,
+  "end": 20.233
+ },
+ {
+  "text": "candle",
+  "start": 20.259,
+  "end": 20.771
+ },
+ {
+  "text": "ne",
+  "start": 20.816,
+  "end": 21.036
+ },
+ {
+  "text": "EMA",
+  "start": 21.055,
+  "end": 21.348
+ },
+ {
+  "text": "chhua,",
+  "start": 21.373,
+  "end": 21.886
+ },
+ {
+  "text": "uska",
+  "start": 21.931,
+  "end": 22.297
+ },
+ {
+  "text": "high",
+  "start": 22.329,
+  "end": 22.695
+ },
+ {
+  "text": "toote,",
+  "start": 22.727,
+  "end": 23.24
+ },
+ {
+  "text": "wahin",
+  "start": 23.285,
+  "end": 23.724
+ },
+ {
+  "text": "entry.",
+  "start": 23.763,
+  "end": 24.275
+ },
+ {
+  "text": "Aur",
+  "start": 24.37,
+  "end": 24.61
+ },
+ {
+  "text": "stop",
+  "start": 24.63,
+  "end": 24.93
+ },
+ {
+  "text": "loss,",
+  "start": 24.956,
+  "end": 25.315
+ },
+ {
+  "text": "us",
+  "start": 25.347,
+  "end": 25.526
+ },
+ {
+  "text": "pullback",
+  "start": 25.542,
+  "end": 26.081
+ },
+ {
+  "text": "ke",
+  "start": 26.128,
+  "end": 26.308
+ },
+ {
+  "text": "low",
+  "start": 26.323,
+  "end": 26.563
+ },
+ {
+  "text": "ke",
+  "start": 26.584,
+  "end": 26.763
+ },
+ {
+  "text": "neeche.",
+  "start": 26.779,
+  "end": 27.258
+ },
+ {
+  "text": "Aap",
+  "start": 27.35,
+  "end": 27.576
+ },
+ {
+  "text": "trend",
+  "start": 27.596,
+  "end": 27.935
+ },
+ {
+  "text": "mein,",
+  "start": 27.964,
+  "end": 28.303
+ },
+ {
+  "text": "pullback",
+  "start": 28.332,
+  "end": 28.841
+ },
+ {
+  "text": "ka",
+  "start": 28.885,
+  "end": 29.055
+ },
+ {
+  "text": "wait",
+  "start": 29.069,
+  "end": 29.352
+ },
+ {
+  "text": "karte",
+  "start": 29.376,
+  "end": 29.715
+ },
+ {
+  "text": "ho?",
+  "start": 29.745,
+  "end": 29.971
+ },
+ {
+  "text": "Comment",
+  "start": 29.99,
+  "end": 30.442
+ },
+ {
+  "text": "karo.",
+  "start": 30.482,
+  "end": 30.821
+ }
+]

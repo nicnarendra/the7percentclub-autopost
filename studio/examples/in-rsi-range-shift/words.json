@@ -1,0 +1,452 @@
+[
+ {
+  "text": "RSI",
+  "start": 0.05,
+  "end": 0.325
+ },
+ {
+  "text": "70",
+  "start": 0.348,
+  "end": 0.554
+ },
+ {
+  "text": "pe",
+  "start": 0.572,
+  "end": 0.778
+ },
+ {
+  "text": "pahuncha,",
+  "start": 0.796,
+  "end": 1.482
+ },
+ {
+  "text": "aapne",
+  "start": 1.542,
+  "end": 1.954
+ },
+ {
+  "text": "bech",
+  "start": 1.99,
+  "end": 2.333
+ },
+ {
+  "text": "diya,",
+  "start": 2.363,
+  "end": 2.775
+ },
+ {
+  "text": "aur",
+  "start": 2.81,
+  "end": 3.085
+ },
+ {
+  "text": "share",
+  "start": 3.109,
+  "end": 3.521
+ },
+ {
+  "text": "chalta",
+  "start": 3.556,
+  "end": 4.037
+ },
+ {
+  "text": "hi",
+  "start": 4.079,
+  "end": 4.284
+ },
+ {
+  "text": "gaya?",
+  "start": 4.302,
+  "end": 4.714
+ },
+ {
+  "text": "RSI",
+  "start": 4.8,
+  "end": 5.078
+ },
+ {
+  "text": "ka",
+  "start": 5.103,
+  "end": 5.311
+ },
+ {
+  "text": "30",
+  "start": 5.33,
+  "end": 5.538
+ },
+ {
+  "text": "aur",
+  "start": 5.556,
+  "end": 5.835
+ },
+ {
+  "text": "70",
+  "start": 5.859,
+  "end": 6.068
+ },
+ {
+  "text": "waala",
+  "start": 6.086,
+  "end": 6.504
+ },
+ {
+  "text": "rule,",
+  "start": 6.54,
+  "end": 6.957
+ },
+ {
+  "text": "har",
+  "start": 6.994,
+  "end": 7.272
+ },
+ {
+  "text": "market",
+  "start": 7.296,
+  "end": 7.783
+ },
+ {
+  "text": "mein",
+  "start": 7.826,
+  "end": 8.174
+ },
+ {
+  "text": "kaam",
+  "start": 8.204,
+  "end": 8.552
+ },
+ {
+  "text": "nahi",
+  "start": 8.582,
+  "end": 8.93
+ },
+ {
+  "text": "karta.",
+  "start": 8.96,
+  "end": 9.448
+ },
+ {
+  "text": "Constance",
+  "start": 9.54,
+  "end": 10.2
+ },
+ {
+  "text": "Brown",
+  "start": 10.257,
+  "end": 10.653
+ },
+ {
+  "text": "ne",
+  "start": 10.687,
+  "end": 10.885
+ },
+ {
+  "text": "apni",
+  "start": 10.903,
+  "end": 11.233
+ },
+ {
+  "text": "kitaab",
+  "start": 11.261,
+  "end": 11.723
+ },
+ {
+  "text": "mein",
+  "start": 11.763,
+  "end": 12.093
+ },
+ {
+  "text": "dikhaya:",
+  "start": 12.122,
+  "end": 12.716
+ },
+ {
+  "text": "tez",
+  "start": 12.767,
+  "end": 13.031
+ },
+ {
+  "text": "uptrend",
+  "start": 13.054,
+  "end": 13.582
+ },
+ {
+  "text": "mein",
+  "start": 13.628,
+  "end": 13.958
+ },
+ {
+  "text": "RSI,",
+  "start": 13.986,
+  "end": 14.316
+ },
+ {
+  "text": "40",
+  "start": 14.345,
+  "end": 14.543
+ },
+ {
+  "text": "aur",
+  "start": 14.56,
+  "end": 14.824
+ },
+ {
+  "text": "80",
+  "start": 14.847,
+  "end": 15.045
+ },
+ {
+  "text": "ke",
+  "start": 15.062,
+  "end": 15.26
+ },
+ {
+  "text": "beech",
+  "start": 15.277,
+  "end": 15.673
+ },
+ {
+  "text": "ghoomta",
+  "start": 15.708,
+  "end": 16.236
+ },
+ {
+  "text": "hai.",
+  "start": 16.281,
+  "end": 16.611
+ },
+ {
+  "text": "Wahan",
+  "start": 16.69,
+  "end": 17.089
+ },
+ {
+  "text": "70",
+  "start": 17.123,
+  "end": 17.323
+ },
+ {
+  "text": "ka",
+  "start": 17.34,
+  "end": 17.539
+ },
+ {
+  "text": "matlab",
+  "start": 17.557,
+  "end": 18.022
+ },
+ {
+  "text": "mehenga",
+  "start": 18.062,
+  "end": 18.594
+ },
+ {
+  "text": "nahi,",
+  "start": 18.64,
+  "end": 19.039
+ },
+ {
+  "text": "taakat",
+  "start": 19.073,
+  "end": 19.538
+ },
+ {
+  "text": "hai.",
+  "start": 19.579,
+  "end": 19.911
+ },
+ {
+  "text": "Aur",
+  "start": 19.99,
+  "end": 20.286
+ },
+ {
+  "text": "khareedne",
+  "start": 20.312,
+  "end": 21.052
+ },
+ {
+  "text": "ka",
+  "start": 21.117,
+  "end": 21.339
+ },
+ {
+  "text": "mauka,",
+  "start": 21.358,
+  "end": 21.877
+ },
+ {
+  "text": "30",
+  "start": 21.922,
+  "end": 22.144
+ },
+ {
+  "text": "pe",
+  "start": 22.163,
+  "end": 22.385
+ },
+ {
+  "text": "nahi,",
+  "start": 22.405,
+  "end": 22.849
+ },
+ {
+  "text": "40",
+  "start": 22.888,
+  "end": 23.11
+ },
+ {
+  "text": "ke",
+  "start": 23.129,
+  "end": 23.351
+ },
+ {
+  "text": "aas",
+  "start": 23.371,
+  "end": 23.667
+ },
+ {
+  "text": "paas",
+  "start": 23.693,
+  "end": 24.063
+ },
+ {
+  "text": "aata",
+  "start": 24.095,
+  "end": 24.465
+ },
+ {
+  "text": "hai.",
+  "start": 24.498,
+  "end": 24.868
+ },
+ {
+  "text": "Downtrend",
+  "start": 24.95,
+  "end": 25.749
+ },
+ {
+  "text": "mein",
+  "start": 25.818,
+  "end": 26.218
+ },
+ {
+  "text": "ulta.",
+  "start": 26.253,
+  "end": 26.732
+ },
+ {
+  "text": "RSI,",
+  "start": 26.774,
+  "end": 27.173
+ },
+ {
+  "text": "20",
+  "start": 27.208,
+  "end": 27.448
+ },
+ {
+  "text": "aur",
+  "start": 27.468,
+  "end": 27.788
+ },
+ {
+  "text": "60",
+  "start": 27.816,
+  "end": 28.055
+ },
+ {
+  "text": "ke",
+  "start": 28.076,
+  "end": 28.316
+ },
+ {
+  "text": "beech,",
+  "start": 28.337,
+  "end": 28.896
+ },
+ {
+  "text": "aur",
+  "start": 28.945,
+  "end": 29.264
+ },
+ {
+  "text": "60",
+  "start": 29.292,
+  "end": 29.532
+ },
+ {
+  "text": "se",
+  "start": 29.553,
+  "end": 29.792
+ },
+ {
+  "text": "hi",
+  "start": 29.813,
+  "end": 30.053
+ },
+ {
+  "text": "wapas",
+  "start": 30.074,
+  "end": 30.553
+ },
+ {
+  "text": "girta",
+  "start": 30.595,
+  "end": 31.074
+ },
+ {
+  "text": "hai.",
+  "start": 31.116,
+  "end": 31.515
+ },
+ {
+  "text": "Aap",
+  "start": 31.6,
+  "end": 31.811
+ },
+ {
+  "text": "RSI",
+  "start": 31.83,
+  "end": 32.041
+ },
+ {
+  "text": "ka",
+  "start": 32.059,
+  "end": 32.218
+ },
+ {
+  "text": "kaun",
+  "start": 32.231,
+  "end": 32.495
+ },
+ {
+  "text": "sa",
+  "start": 32.518,
+  "end": 32.677
+ },
+ {
+  "text": "level",
+  "start": 32.691,
+  "end": 33.007
+ },
+ {
+  "text": "dekhte",
+  "start": 33.035,
+  "end": 33.405
+ },
+ {
+  "text": "ho?",
+  "start": 33.437,
+  "end": 33.648
+ },
+ {
+  "text": "Comment",
+  "start": 33.666,
+  "end": 34.089
+ },
+ {
+  "text": "karo.",
+  "start": 34.126,
+  "end": 34.442
+ }
+]

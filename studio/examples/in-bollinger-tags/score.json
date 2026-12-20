@@ -1,0 +1,53 @@
+{
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: price tags the upper band and you sell; Bollinger says it is not a signal",
+   "mood": "tense",
+   "music": "Dream Catcher",
+   "offset": 3.07
+  },
+  {
+   "line": 1,
+   "story": "a tag is just a tag",
+   "mood": "curious",
+   "music": "Chillin Hard",
+   "offset": 2.32
+  },
+  {
+   "line": 2,
+   "story": "in strong trends price walks the band; selling there fights the trend",
+   "mood": "driving",
+   "music": "Digital Lemonade",
+   "offset": 16.04
+  },
+  {
+   "line": 4,
+   "story": "the real clue: the squeeze, then a big move; the breakout shows the direction",
+   "mood": "suspense",
+   "music": "Half Mystery",
+   "offset": 0.63
+  },
+  {
+   "line": 6,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious",
+   "offset": 1.56
+  }
+ ],
+ "turns": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "transitions": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ]
+}

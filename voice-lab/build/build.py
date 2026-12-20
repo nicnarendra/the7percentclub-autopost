@@ -10,7 +10,9 @@ cap = json.load(open(f"{ex}/display.json", encoding="utf-8"))
 def score(m): return m["speaker_sim_min"] * 100 - 0.5 * m["pitch_spread_pct"] - 0.5 * m["pace_spread_pct"]
 ok = {k: v for k, v in M.items() if v["dur"] <= 45 and len(v["lines"]) == len(cap)}
 if not ok: sys.exit("no take under 45 s with all lines")
-best = max(ok, key=lambda k: score(ok[k])); m = ok[best]
+best = os.environ.get("TAKE") or max(ok, key=lambda k: score(ok[k])); m = ok[best]  # TAKE=maya_Abhay_N.wav forces a take checked line by line
+for kv in filter(None, os.environ.get("FIX", "").split(",")):  # FIX=k:t moves the end of line k (and start of k+1) to t s, from the per-line speech check
+    k, t = kv.split(":"); k = int(k); m["lines"][k]["end"] = float(t); m["lines"][k + 1]["start"] = float(t)
 print("picked", best, {k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct")})
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/{best}", "-ar", "48000", "-ac", "1", f"{ex}/voice.wav"], check=True)
 seg, words = [], []
