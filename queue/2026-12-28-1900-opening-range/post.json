@@ -1,0 +1,43 @@
+{
+ "day": 34,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-28T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "Intraday Mein Pehle 15 Minute Ka Asli Use #Trading #Shorts",
+  "description": "Toby Crabel ne opening range par research ki: din ke pehle hisse ki range aage ka raasta dikhati hai.\n\n• 9:15 se 9:30 ka high aur low mark karo, yahi opening range hai\n• Range ke andar trade nahi; range toote tabhi entry\n• Stop loss range ke doosri taraf\n\nConcept: Toby Crabel, Day Trading with Short Term Price Patterns and Opening Range Breakout (1990). Charts are illustrations.\n\nAap market khulte hi trade lete ho ya wait karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Basic Implosion\", \"Chillin Hard\", \"Lewis and Dekalb\", \"Electro Sketch\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #Intraday #DayTrading #StockMarket #TradingBooks #the7percentclub",
+  "tags": [
+   "opening range breakout",
+   "orb strategy",
+   "toby crabel",
+   "intraday trading hindi",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-lessons"
+ },
+ "caption": "Toby Crabel ne opening range par research ki: din ke pehle hisse ki range aage ka raasta dikhati hai.\n\n• 9:15 se 9:30 ka high aur low mark karo, yahi opening range hai\n• Range ke andar trade nahi; range toote tabhi entry\n• Stop loss range ke doosri taraf\n\nAap market khulte hi trade lete ho ya wait karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Toby Crabel, Day Trading with Short Term Price Patterns and Opening Range Breakout (1990). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Basic Implosion\", \"Chillin Hard\", \"Lewis and Dekalb\", \"Electro Sketch\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #Intraday #DayTrading #StockMarket #TradingBooks #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_4.wav; every line re-heard on its own)",
+ "question": "Aap market khulte hi trade lete ho ya wait karte ho? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Trading skill lesson: Intraday Mein Pehle 15 Minute Ka Asli Use (owner's 18 Dec brief)",
+  "no_teaser_ending": true
+ },
+ "approved": false,
+ "hold": true,
+ "hold_note": "Waiting for the owner's yes in the app before posting."
+}

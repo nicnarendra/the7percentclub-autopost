@@ -1,0 +1,28 @@
+1
+00:00:00,410 --> 00:00:05,600
+Tez trend mein entry kahan lein? Linda Raschke ka setup, naam hai Holy Grail.
+
+2
+00:00:05,600 --> 00:00:11,820
+Pehle dekho, trend sach mein tez hai ya nahi. Iske liye ADX, 30 ke upar.
+
+3
+00:00:11,820 --> 00:00:16,740
+Phir wait karo. Keemat, jab pehli baar, 20 EMA tak wapas aaye.
+
+4
+00:00:16,740 --> 00:00:19,940
+Yeh trend ka khatam hona nahi, trend ki saans hai.
+
+5
+00:00:19,940 --> 00:00:24,370
+Jis candle ne EMA chhua, uska high toote, wahin entry.
+
+6
+00:00:24,370 --> 00:00:27,350
+Aur stop loss, us pullback ke low ke neeche.
+
+7
+00:00:27,350 --> 00:00:30,900
+Aap trend mein, pullback ka wait karte ho? Comment karo.
+
