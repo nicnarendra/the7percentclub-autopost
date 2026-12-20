@@ -66,7 +66,7 @@ with wave.open(f"{D}/music_bed.wav", "wb") as w:
 # 3. mix: voice EQ + compressor on top, bed levelled (slow compressor) and ducked under the voice, hits on the picture
 inp = ["-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/music_bed.wav"]
 fl = [f"[1:a]aresample=48000,highpass=f=80,equalizer=f=3000:t=q:w=1.2:g=3,acompressor=threshold=-20dB:ratio=3:attack=5:release=150:makeup=4dB,adelay={int(a.lead*1000)}:all=1,apad=whole_dur={dur},asplit=3[vo][vk][vs]",
-      f"[2:a]aresample=48000,acompressor=threshold=-30dB:ratio=2.5:attack=200:release=1200,volume=0.15[m0]",
+      f"[2:a]aresample=48000,acompressor=threshold=-30dB:ratio=2.5:attack=200:release=1200,volume=0.3[m0]",
       "[m0][vk]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=500,asplit=2[mu][ms]"]
 mx = ["[vo]", "[mu]"]; i = 3
 for c in cues:

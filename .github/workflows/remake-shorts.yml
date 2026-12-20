@@ -23,11 +23,11 @@ jobs:
       - run: pip install -q kaggle six
       - name: Push voice job to Kaggle (private, GPU T4)
         run: |
-          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-remakes" >> $GITHUB_ENV
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); KN=$(cat remakes/kernel.txt 2>/dev/null || echo seven-club-remakes); echo "KID=$U/$KN" >> $GITHUB_ENV; echo "KU=$U" >> $GITHUB_ENV
           mkdir -p /tmp/k && cp remakes/maya.py /tmp/k/run.py; echo "DAYS=$(grep -v "^#" remakes/go.txt | tr '\n' ' ')" >> $GITHUB_ENV
           if [ -f remakes/reuse ]; then echo "REUSE=1" >> $GITHUB_ENV; echo "reusing last Kaggle output"; exit 0; fi
           cat > /tmp/k/kernel-metadata.json <<JSON
-          {"id": "$U/seven-club-remakes", "title": "seven-club-remakes", "code_file": "run.py", "language": "python",
+          {"id": "$U/$KN", "title": "$KN", "code_file": "run.py", "language": "python",
            "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON
@@ -38,15 +38,18 @@ jobs:
             case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
       - name: Download
         run: |
-          mkdir -p /tmp/o && kaggle kernels output "$KID" -p /tmp/o --force || true; ls -la /tmp/o
-          for d in $DAYS; do mkdir -p remakes/$d/out; cp /tmp/o/*.log remakes/$d/out/kaggle.log 2>/dev/null || true
-            for f in /tmp/o/${d}_maya_*.wav; do [ -e "$f" ] && cp "$f" "remakes/$d/out/$(basename "$f" | sed "s/^${d}_//")"; done; ls remakes/$d/out; done
+          # every kernel's last output (the 2 first remakes live in seven-club-remakes, the week in seven-club-week)
+          for k in seven-club-remakes seven-club-week; do mkdir -p /tmp/o/$k && kaggle kernels output "$KU/$k" -p /tmp/o/$k --force || true; done; ls -la /tmp/o/*
+          for d in $(cut -d" " -f1 remakes/builds.txt) $DAYS; do mkdir -p remakes/$d/out
+            for k in seven-club-remakes seven-club-week; do ls /tmp/o/$k/${d}_maya_*.wav >/dev/null 2>&1 || continue
+              cp /tmp/o/$k/*.log remakes/$d/out/kaggle.log 2>/dev/null || true
+              for f in /tmp/o/$k/${d}_maya_*.wav; do cp "$f" "remakes/$d/out/$(basename "$f" | sed "s/^${d}_//")"; done; done; ls remakes/$d/out; done
       - run: sudo rm -f /etc/apt/sources.list.d/microsoft* /etc/apt/sources.list.d/*azure*; for i in 1 2 3 4; do sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg && break; sleep 25; done; which ffmpeg
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing numpy pillow && pip install -q --no-deps resemblyzer
       - name: Measure takes
-        run: for d in $DAYS; do if [ -n "$REUSE" ] && [ -f remakes/$d/out/measure.json ]; then echo "keep measure $d"; continue; fi; python remakes/$d/measure.py || true; done
+        run: for d in $DAYS; do if [ -f remakes/$d/out/measure.json ] && { [ -n "$REUSE" ] || [ -f remakes/$d/keep ]; }; then echo "keep measure $d"; continue; fi; python remakes/$d/measure.py || true; done
       - run: cd studio && (npm ci --silent || npm install --silent)
       - name: Real map for the story
         run: python remakes/fetch_map.py studio/examples/in-r-flash-crash || echo "map fetch failed, drawn map used"

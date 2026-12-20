@@ -5,7 +5,7 @@ W = "/kaggle/working"
 def sh(c):
     print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True); print((r.stdout + r.stderr)[-3000:], flush=True); return r.returncode
 sh("git clone --depth 1 -b claude/project-thread-qvxdrz https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo")
-days = open("/tmp/repo/remakes/go.txt").read().split()
+days = [l.strip() for l in open("/tmp/repo/remakes/go.txt") if l.strip() and not l.startswith("#")]
 def chunks(L, n=4):  # long scripts go in a few chunks of about 4 lines (25-30 s each), same voice and settings, joined with a short pause
     return [" ".join(L[i:i + n]) for i in range(0, len(L), n)]
 S = {d: chunks(json.load(open(f"/tmp/repo/remakes/{d}/lines.json", encoding="utf-8"))["voice"]) for d in days}
