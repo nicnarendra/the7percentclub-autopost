@@ -1,0 +1,25 @@
+"""Kahani Wala key check: which channel does YT_REFRESH_TOKEN_KW upload to? Prints no secrets."""
+import json, os, requests, datetime as dt
+out = {"checked_at": dt.datetime.utcnow().isoformat() + "Z"}
+try:
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ.get("YT_REFRESH_TOKEN_KW", "").strip(), "grant_type": "refresh_token"}, timeout=30)
+    out["token_status"] = r.status_code
+    if r.status_code != 200:
+        out["token_error"] = r.json().get("error") if r.headers.get("content-type", "").startswith("application/json") else r.text[:200]
+    else:
+        j = r.json(); tok = j["access_token"]; out["scopes"] = j.get("scope", "").split()
+        c = requests.get("https://www.googleapis.com/youtube/v3/channels",
+                         params={"part": "snippet,status,statistics", "mine": "true"},
+                         headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        out["channels_status"] = c.status_code
+        items = c.json().get("items", []) if c.status_code == 200 else []
+        out["channels"] = [{"id": i["id"], "title": i["snippet"].get("title"), "handle": i["snippet"].get("customUrl"),
+                            "madeForKids": i.get("status", {}).get("madeForKids"),
+                            "videos": i.get("statistics", {}).get("videoCount")} for i in items]
+        if c.status_code != 200: out["channels_error"] = c.text[:300]
+except Exception as e:
+    out["error"] = str(e)[:300]
+print(json.dumps(out, indent=1))
+json.dump(out, open("kahaniwala/yt/check-result.json", "w"), indent=1)
