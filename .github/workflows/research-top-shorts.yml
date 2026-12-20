@@ -2,7 +2,7 @@ name: Research top Shorts (read-only)
 on:
   push:
     branches: [claude/project-thread-qvxdrz]
-    paths: [research/*.py, research/go.txt, .github/workflows/research-top-shorts.yml]
+    paths: [research/go.txt, .github/workflows/research-top-shorts.yml]
 permissions:
   contents: write
 jobs:
