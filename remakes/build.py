@@ -44,6 +44,14 @@ for lim in (0.85, 0.78, 0.72, 0.66):
                     f"volume={g:.2f}dB,alimiter=limit={lim}:level=disabled", "-c:a", "aac", "-b:a", "192k", "-map_metadata", "-1",
                     "-movflags", "+faststart", f"{ex}/final2.mp4"], check=True)
     os.replace(f"{ex}/final2.mp4", f"{ex}/final.mp4"); I, TP = meas(f"{ex}/final.mp4")
+if not (abs(I + 14) <= 0.4 and TP <= -1.0):  # two-pass linear loudnorm keeps -14 LUFS with true peak under -1
+    ln = subprocess.run(["ffmpeg", "-nostats", "-i", f"{ex}/final.mp4", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    j = json.loads(ln[ln.rindex("{"):ln.rindex("}") + 1])
+    af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
+          f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=48000")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{ex}/final.mp4", "-map", "0:v", "-map", "0:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k",
+                    "-map_metadata", "-1", "-movflags", "+faststart", f"{ex}/final2.mp4"], check=True)
+    os.replace(f"{ex}/final2.mp4", f"{ex}/final.mp4"); I, TP = meas(f"{ex}/final.mp4")
 s = json.load(open(f"{ex}/sound.json")); s["loudness"] = {"I": I, "TP": TP}; json.dump(s, open(f"{ex}/sound.json", "w"), indent=1)
 r = subprocess.run(["python", "main/tools/sound_check.py", f"{ex}/sound.json"], capture_output=True, text=True); print(r.stdout, r.stderr)
 O = f"remakes/build/{slug}"; os.makedirs(O, exist_ok=True)
