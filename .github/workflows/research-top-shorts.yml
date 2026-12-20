@@ -2,9 +2,9 @@ name: Research top Shorts (read-only)
 on:
   push:
     branches: [claude/project-thread-qvxdrz]
-    paths: [research/**, .github/workflows/research-top-shorts.yml]
+    paths: [research/*.py, research/go.txt, .github/workflows/research-top-shorts.yml]
 permissions:
-  contents: read
+  contents: write
 jobs:
   research:
     runs-on: ubuntu-latest
@@ -19,5 +19,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python research/yt_top_shorts.py
-      - uses: actions/upload-artifact@v4
-        with: {name: research-out, path: research/out}
+      - name: Save
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f research/out; git commit -m "Research output" && git push origin HEAD:claude/project-thread-qvxdrz

@@ -10,7 +10,8 @@ H = {"Authorization": f"Bearer {tok}"}
 API = "https://www.googleapis.com/youtube/v3"
 after = (datetime.now(timezone.utc) - timedelta(days=150)).strftime("%Y-%m-%dT00:00:00Z")
 queries = ["trading #shorts", "stock market #shorts hindi", "price action #shorts", "option trading #shorts",
-           "intraday trading #shorts", "trading psychology #shorts", "nifty #shorts", "share market #shorts"]
+           "intraday trading #shorts", "trading psychology #shorts", "share market #shorts", "trader #shorts",
+           "scalping #shorts", "candlestick pattern #shorts", "stock market facts #shorts", "trading strategy hindi #shorts"]
 ids, src = [], {}
 for q in queries:
     r = requests.get(f"{API}/search", headers=H, params={"part": "id", "q": q, "type": "video", "videoDuration": "short",
