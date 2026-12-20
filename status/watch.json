@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-21T03:27:47.871710+05:30",
- "checked_at_ist": "21 Dec 03:27 IST",
+ "checked_at": "2026-12-21T04:46:26.514182+05:30",
+ "checked_at_ist": "21 Dec 04:46 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -213,6 +213,28 @@
     "youtube": "scheduled",
     "facebook": "scheduled",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-22-1900-short-kodak-digital-camera",
+   "slot_ist": "23 Dec 05:30 IST",
+   "slot": "2026-12-22T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-22-1900-short-antwerp-part3",
+   "slot_ist": "23 Dec 05:30 IST",
+   "slot": "2026-12-22T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
