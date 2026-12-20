@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 36.63,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.75,
+   "story": "hook: you sold at RSI 70 and the stock kept running",
+   "mood": "tense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 4.75,
+   "end": 16.64,
+   "story": "Constance Brown and Andrew Cardwell: RSI ranges shift with the trend",
+   "mood": "curious",
+   "music": "Chillin Hard"
+  },
+  {
+   "start": 16.64,
+   "end": 24.9,
+   "story": "uptrend RSI lives between 40 and 80; buy dips near 40",
+   "mood": "driving",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 24.9,
+   "end": 31.55,
+   "story": "downtrend RSI lives between 20 and 60; rallies fail near 60",
+   "mood": "suspense",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 31.55,
+   "end": 36.63,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.95,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 9.69,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 16.84,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 20.14,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.1,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 31.75,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.4,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 10.14,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 17.29,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.59,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 25.55,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 32.2,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.05,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 16.94,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 25.2,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 31.85,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.1,
+  16.99,
+  25.25,
+  31.9
+ ],
+ "speech": {
+  "voice_db": -27.9,
+  "music_db": -42.2
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.3
+ }
+}

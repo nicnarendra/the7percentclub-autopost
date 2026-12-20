@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 32.7,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.25,
+   "story": "hook: where to enter a fast trend; Linda Raschke Holy Grail",
+   "mood": "curious",
+   "music": "One Sly Move"
+  },
+  {
+   "start": 5.25,
+   "end": 11.47,
+   "story": "ADX above 30 means the trend is strong",
+   "mood": "driving",
+   "music": "Level Up"
+  },
+  {
+   "start": 11.47,
+   "end": 19.59,
+   "story": "wait for the first pullback to the 20 EMA; the trend is breathing",
+   "mood": "suspense",
+   "music": "Secrets of the Schoolyard"
+  },
+  {
+   "start": 19.59,
+   "end": 27.0,
+   "story": "enter when the touch candle high breaks; stop below the pullback low",
+   "mood": "steady",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 27.0,
+   "end": 32.7,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.45,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.67,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 16.59,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 19.79,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 24.22,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 27.2,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.9,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 12.12,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 17.04,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.24,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 24.67,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 27.65,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.55,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 11.77,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 19.89,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 27.3,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.6,
+  11.82,
+  19.94,
+  27.35
+ ],
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -41.7
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.2
+ }
+}

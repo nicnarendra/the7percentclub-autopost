@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 36.67,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.36,
+   "story": "hook: price tags the upper band and you sell; Bollinger says it is not a signal",
+   "mood": "tense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 7.36,
+   "end": 11.0,
+   "story": "a tag is just a tag",
+   "mood": "curious",
+   "music": "Chillin Hard"
+  },
+  {
+   "start": 11.0,
+   "end": 20.38,
+   "story": "in strong trends price walks the band; selling there fights the trend",
+   "mood": "driving",
+   "music": "Digital Lemonade"
+  },
+  {
+   "start": 20.38,
+   "end": 31.22,
+   "story": "the real clue: the squeeze, then a big move; the breakout shows the direction",
+   "mood": "suspense",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 31.22,
+   "end": 36.67,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 7.56,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.2,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 17.63,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 20.58,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 26.29,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 31.42,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 8.01,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 11.65,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 18.08,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 21.03,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.74,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 31.87,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 7.66,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 11.3,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 20.68,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 31.52,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  7.71,
+  11.35,
+  20.73,
+  31.57
+ ],
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -41.9
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.1
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 34.93,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.56,
+   "story": "hook: after a loss you trade scared and the month goes bad",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 4.56,
+   "end": 8.73,
+   "story": "Mark Douglas, Trading in the Zone",
+   "mood": "curious",
+   "music": "Chillin Hard"
+  },
+  {
+   "start": 8.73,
+   "end": 18.25,
+   "story": "the casino loses single bets and wins over many; your edge is the same",
+   "mood": "steady",
+   "music": "Enter the Maze"
+  },
+  {
+   "start": 18.25,
+   "end": 28.45,
+   "story": "write the plan first and keep the rules for 20 trades; judge after 20",
+   "mood": "driving",
+   "music": "Lewis and Dekalb"
+  },
+  {
+   "start": 28.45,
+   "end": 34.93,
+   "story": "new year question: your plan for the next 20 trades? comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.76,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 8.93,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 15.31,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 18.45,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.19,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 28.65,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.21,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 9.38,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 15.76,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 18.9,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 25.64,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 29.1,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 4.86,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 9.03,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 18.55,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 28.75,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  4.91,
+  9.08,
+  18.6,
+  28.8
+ ],
+ "speech": {
+  "voice_db": -27.2,
+  "music_db": -42.0
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.1
+ }
+}

@@ -1,0 +1,3 @@
+sound check: short, 37 s, 5 sections, moods curious, driving, playful, suspense, tense, tracks Dream Catcher, Chillin Hard, Digital Lemonade, Half Mystery, Vicious
+FAIL: section at 16.6 s has mood 'driving', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: 17 s 'uptrend RSI lives between 40 and 80; buy dips near' is driving, but 'Digital Lemonade' is uplifting/playful/hopeful

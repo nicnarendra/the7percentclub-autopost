@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 35.97,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.89,
+   "story": "hook: you bought the hammer and price kept falling",
+   "mood": "tense",
+   "music": "Secrets of the Schoolyard"
+  },
+  {
+   "start": 4.89,
+   "end": 13.1,
+   "story": "Steve Nison: a hammer needs confirmation",
+   "mood": "curious",
+   "music": "Chillin Hard"
+  },
+  {
+   "start": 13.1,
+   "end": 23.97,
+   "story": "wait for the next candle to close above the hammer",
+   "mood": "suspense",
+   "music": "Half Mystery"
+  },
+  {
+   "start": 23.97,
+   "end": 28.88,
+   "story": "enter on confirmation, stop below the hammer low",
+   "mood": "steady",
+   "music": "One Sly Move"
+  },
+  {
+   "start": 28.88,
+   "end": 35.97,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.09,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 8.72,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 13.3,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 19.74,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 24.17,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 29.08,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.54,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 9.17,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 13.75,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.19,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 24.62,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 29.53,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.19,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 13.4,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 24.27,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.18,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.24,
+  13.45,
+  24.32,
+  29.23
+ ],
+ "speech": {
+  "voice_db": -27.5,
+  "music_db": -42.1
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.2
+ }
+}

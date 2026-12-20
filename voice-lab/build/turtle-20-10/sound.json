@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 38.07,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 8.35,
+   "story": "hook: the breakout you bought fails or you miss the real one",
+   "mood": "tense",
+   "music": "Dream Catcher"
+  },
+  {
+   "start": 8.35,
+   "end": 13.05,
+   "story": "Richard Dennis and the Turtle traders, 1983",
+   "mood": "curious",
+   "music": "Chillin Hard"
+  },
+  {
+   "start": 13.05,
+   "end": 22.91,
+   "story": "buy when price breaks the 20-day high",
+   "mood": "driving",
+   "music": "Level Up"
+  },
+  {
+   "start": 22.91,
+   "end": 30.82,
+   "story": "exit when price breaks the 10-day low; small losses, rare big trends",
+   "mood": "steady",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 30.82,
+   "end": 38.07,
+   "story": "question to viewers: do you follow a fixed breakout rule? comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 8.55,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 13.25,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 18.21,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 23.11,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 26.86,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 31.02,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 9.0,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 13.7,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 18.66,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 23.56,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 27.31,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 31.47,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 8.65,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 13.35,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 23.21,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 31.12,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  8.7,
+  13.4,
+  23.26,
+  31.17
+ ],
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -41.8
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}

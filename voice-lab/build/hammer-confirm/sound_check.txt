@@ -1,0 +1,4 @@
+sound check: short, 36 s, 5 sections, moods curious, playful, steady, suspense, tense, tracks Secrets of the Schoolyard, Chillin Hard, Half Mystery, One Sly Move, Vicious
+FAIL: section at 24.0 s has mood 'steady', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: 24 s 'enter on confirmation, stop below the hammer low' is steady, but 'One Sly Move' is curious/suspense
+FAIL: 12 transition sounds in 36 s: that's a whoosh on every line; keep them for real scene turns

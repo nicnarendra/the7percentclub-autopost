@@ -1,0 +1,137 @@
+{
+ "kind": "short",
+ "duration": 42.73,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.79,
+   "story": "hook: you trade the first five minutes and get whipsawed",
+   "mood": "tense",
+   "music": "Basic Implosion"
+  },
+  {
+   "start": 4.79,
+   "end": 16.74,
+   "story": "Toby Crabel: mark the 9:15 to 9:30 opening range",
+   "mood": "curious",
+   "music": "Chillin Hard"
+  },
+  {
+   "start": 16.74,
+   "end": 29.09,
+   "story": "trade only the break of the range, with the stop on the other side",
+   "mood": "driving",
+   "music": "Lewis and Dekalb"
+  },
+  {
+   "start": 29.09,
+   "end": 35.48,
+   "story": "the breakdown works the same way down",
+   "mood": "steady",
+   "music": "Electro Sketch"
+  },
+  {
+   "start": 35.48,
+   "end": 42.73,
+   "story": "question to viewers: comment",
+   "mood": "playful",
+   "music": "Vicious"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.99,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 12.19,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 16.94,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 23.28,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 29.29,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 35.68,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 5.44,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 12.64,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 17.39,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 23.73,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 29.74,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 36.13,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 5.09,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 17.04,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.39,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 35.78,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  5.14,
+  17.09,
+  29.44,
+  35.83
+ ],
+ "speech": {
+  "voice_db": -27.4,
+  "music_db": -41.7
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.1
+ }
+}
