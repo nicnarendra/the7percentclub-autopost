@@ -88,7 +88,7 @@ function s3(ctx, t) { // Baaki trader ye deewaar dekhkar dar jaate, aur bechne l
     fig(ctx, { x: x - (scared ? run * 0.2 : 0), y: 1000, s: 0.55, seed: 360 + k, t, c: CH, mood: scared ? 'shock' : 'neutral', arms: scared ? [[-60, -170], [60, -170]] : [[-20, -10], [20, 10]], lean: scared ? -10 : 0 });
     if (t > tb) { box(ctx, x - 50, 640, 100, 60, { fill: RED, c: RED, lw: 3, seed: 370 + k }); text(ctx, 'SELL', x, 682, { size: 30, c: '#ffffff' }); } }
   if (t > tg - 0.2) { const p = ramp(t, tg, 0.9), pts = [[120, 1120], [300, 1140], [480, 1220], [660, 1330], [840, 1420]];
-    strokePath(ctx, pts.slice(0, 1 + Math.ceil(p * 4)), { w: 9, c: RED, seed: 381 }); label(ctx, 'BHAAV GIRA', 300, 1400, RED, { size: 46, alpha: p }); }
+    strokePath(ctx, pts, { w: 9, c: RED, seed: 381, prog: Math.max(0.02, p) }); label(ctx, 'BHAAV GIRA', 300, 1400, RED, { size: 46, alpha: p }); }
   if (t > tk - 0.2) { man(ctx, t, 900, 1400, 'grin', [[-140, -160], [40, 10]], 391, 0.5, { c: GRN });
     scaleIn(ctx, pop(t, tk, 0.3), 880, 1080, () => { box(ctx, -110, -46, 220, 92, { fill: GRN, c: GRN, lw: 4, seed: 392 }); text(ctx, 'BUY', 0, 18, { size: 54, c: '#ffffff' }); }); }
 }
