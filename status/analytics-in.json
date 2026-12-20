@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19T13:47:16.703252+00:00",
+ "generated_at": "2026-12-20T12:14:21.938794+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-21",
-   "2026-12-19"
+   "2026-11-22",
+   "2026-12-20"
   ],
   "channel": {
-   "viewCount": "1548",
+   "viewCount": "1615",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
    "videoCount": "29"
@@ -75,7 +75,7 @@
    },
    {
     "video": "i2fugX2E_l0",
-    "views": 67,
+    "views": 68,
     "estimatedMinutesWatched": 10,
     "averageViewDuration": 25,
     "averageViewPercentage": 42.55,
@@ -90,10 +90,10 @@
    },
    {
     "video": "hPSYvc7XsXs",
-    "views": 65,
+    "views": 67,
     "estimatedMinutesWatched": 22,
     "averageViewDuration": 37,
-    "averageViewPercentage": 61.1,
+    "averageViewPercentage": 60.69,
     "subscribersGained": 1,
     "likes": 2,
     "comments": 1,
@@ -209,6 +209,21 @@
     "publish_at": "2026-11-28T08:30:00+05:30"
    },
    {
+    "video": "s5OIGHQqS2c",
+    "views": 35,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 51.44,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Support Aur Resistance Kaise Pehchanein? Chart Seekho #1 #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-12-15T19:00:00+05:30"
+   },
+   {
     "video": "_owPjELZqVU",
     "views": 34,
     "estimatedMinutesWatched": 4,
@@ -222,21 +237,6 @@
     "format": "short",
     "playlist": "money-traps",
     "publish_at": "2026-11-30T19:00:00+05:30"
-   },
-   {
-    "video": "s5OIGHQqS2c",
-    "views": 33,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 51.44,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Support Aur Resistance Kaise Pehchanein? Chart Seekho #1 #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-12-15T19:00:00+05:30"
    },
    {
     "video": "LGuXwMTNeqA",
@@ -314,6 +314,36 @@
     "publish_at": "2026-12-03T19:00:00+05:30"
    },
    {
+    "video": "qB7XMJ_vUkI",
+    "views": 19,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 36.71,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-12-17T19:00:00+05:30"
+   },
+   {
+    "video": "SLgtFDjZqPM",
+    "views": 18,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 6,
+    "averageViewPercentage": 14.04,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
+    "format": "short",
+    "playlist": "tax",
+    "publish_at": "2026-12-14T19:00:00+05:30"
+   },
+   {
     "video": "vX7UGKhP_x4",
     "views": 17,
     "estimatedMinutesWatched": 1,
@@ -327,21 +357,6 @@
     "format": "short",
     "playlist": "tax",
     "publish_at": "2026-12-05T19:00:00+05:30"
-   },
-   {
-    "video": "SLgtFDjZqPM",
-    "views": 16,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 6,
-    "averageViewPercentage": 14.04,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
-    "format": "short",
-    "playlist": "tax",
-    "publish_at": "2026-12-14T19:00:00+05:30"
    },
    {
     "video": "HtenfUEBcNU",
@@ -407,11 +422,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1064
+    1081
    ],
    [
     "YT_SEARCH",
-    333
+    342
    ],
    [
     "YT_CHANNEL",
@@ -937,13 +952,13 @@
     "title": "Stop Loss Hit, Phir Share Upar? Yeh Hai Wyckoff Spring Trap #Trading #Shorts",
     "id": "17996651147859783",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 1,
     "media_product_type": "REELS",
     "timestamp": "2026-12-19T13:30:40+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
-     "saved": 0,
+     "reach": 117,
+     "views": 132,
+     "saved": 3,
      "shares": 0
     }
    }
@@ -1165,6 +1180,12 @@
    {
     "dir": "2026-12-21-1900-darvas-box",
     "title": "Ek Dancer Ne Market Se $2 Million Banaye: Darvas Box #Trading #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-22-1900-brooks-second-entry",
+    "title": "Breakout Pe Trade Liya, Price Wapas Gira? Second Entry Rule #PriceAction #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -1725,9 +1746,9 @@
    "format": "short",
    "title": "Breakout Pe Trade Liya, Price Wapas Gira? Second Entry Rule #PriceAction #Shorts",
    "publish_at": "2026-12-22T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "0Ucymc8QPt4",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "2544533059373628",
    "playlist": "trading-lessons"
   },
   {
@@ -1755,6 +1776,76 @@
    "format": "short",
    "title": "2 Baar Trading Champion Yeh 1 Pattern Dhoondhta Hai: VCP #Trading #Shorts",
    "publish_at": "2026-12-25T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-26-1900-turtle-20-10",
+   "format": "short",
+   "title": "Turtle Traders Ka 20 Din Waala Breakout Rule #Trading #Shorts",
+   "publish_at": "2026-12-26T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-27-1900-hammer-confirm",
+   "format": "short",
+   "title": "Hammer Candle Dekh Ke Turant Mat Kharido #Trading #Shorts",
+   "publish_at": "2026-12-27T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-28-1900-opening-range",
+   "format": "short",
+   "title": "Intraday Mein Pehle 15 Minute Ka Asli Use #Trading #Shorts",
+   "publish_at": "2026-12-28T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-29-1900-rsi-range-shift",
+   "format": "short",
+   "title": "RSI 70 Pe Bechna Galti Kyun Hai #Trading #Shorts",
+   "publish_at": "2026-12-29T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-30-1900-holy-grail",
+   "format": "short",
+   "title": "Linda Raschke Ka Holy Grail Setup #Trading #Shorts",
+   "publish_at": "2026-12-30T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-31-1900-douglas-20-trades",
+   "format": "short",
+   "title": "Ek Loss Ke Baad Darr? 20 Trades Ka Sabak #Trading #Shorts",
+   "publish_at": "2026-12-31T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-01-1900-bollinger-tags",
+   "format": "short",
+   "title": "Bollinger Band Chhua To Bech Do? Galat #Trading #Shorts",
+   "publish_at": "2027-01-01T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
