@@ -71,26 +71,33 @@ def decoder(gi, n_expected):
     from PIL import Image
     from diffusers import AutoencoderKLWan
     from diffusers.video_processor import VideoProcessor
-    LOG = open(f"{O}/log_dec.txt", "a")
+    LOG = open(f"{O}/log_dec{gi}.txt", "a")
     def log(*a):
-        s = time.strftime("%H:%M:%S ") + "[dec] " + " ".join(map(str, a)); print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+        s = time.strftime("%H:%M:%S ") + f"[dec{gi}] " + " ".join(map(str, a)); print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
     dev = f"cuda:{gi}"
-    v16 = AutoencoderKLWan.from_pretrained(BASE, subfolder="vae", torch_dtype=torch.float16).to(dev); v16.enable_tiling()
+    v16 = AutoencoderKLWan.from_pretrained(BASE, subfolder="vae", torch_dtype=torch.float16).to(dev); tiled = [False]
     v32 = AutoencoderKLWan.from_pretrained(BASE, subfolder="vae", torch_dtype=torch.float32); v32.enable_tiling()
     mean = torch.tensor(v32.config.latents_mean).view(1, v32.config.z_dim, 1, 1, 1); std = torch.tensor(v32.config.latents_std).view(1, v32.config.z_dim, 1, 1, 1)
     vp = VideoProcessor(vae_scale_factor=16); done = 0; idle = 0
-    while done < n_expected and idle < 3600:
+    while idle < 3600:
         fs = sorted(glob.glob("/tmp/lat/*.pt"))
         if not fs:
-            if os.path.exists("/tmp/lat/GEN_DONE") and not glob.glob("/tmp/lat/*.pt"): break
-            time.sleep(5); idle += 5; continue
-        idle = 0; f = fs[0]; name = os.path.basename(f)[:-3]; T0 = time.time()
-        lat = torch.load(f); z = lat * std + mean; vid = None
-        try:
-            with torch.no_grad(): vid = v16.decode(z.to(dev, torch.float16), return_dict=False)[0].float().cpu()
-            if not torch.isfinite(vid).all() or vid.abs().max() > 5: log(name, "fp16 bad", float(vid.abs().max())); vid = None
-        except Exception as e:
-            log(name, "fp16 failed", repr(e)[:200]); vid = None
+            if os.path.exists("/tmp/lat/GEN_DONE"): break
+            time.sleep(3); idle += 3; continue
+        f = fs[0]; cl = f + f".claim{gi}"
+        try: os.rename(f, cl)
+        except OSError: continue
+        idle = 0; name = os.path.basename(f)[:-3]; T0 = time.time()
+        lat = torch.load(cl); z = lat * std + mean; vid = None
+        for attempt in range(2):
+            try:
+                with torch.no_grad(): vid = v16.decode(z.to(dev, torch.float16), return_dict=False)[0].float().cpu()
+                if not torch.isfinite(vid).all() or vid.abs().max() > 5: log(name, "fp16 bad", float(vid.abs().max())); vid = None
+                break
+            except Exception as e:
+                log(name, "fp16 failed", "tiled" if tiled[0] else "untiled", repr(e)[:160]); vid = None; torch.cuda.empty_cache()
+                if tiled[0]: break
+                v16.enable_tiling(); tiled[0] = True
         torch.cuda.empty_cache()
         if vid is None:
             v16.to("cpu"); v32.to(dev)
@@ -101,7 +108,9 @@ def decoder(gi, n_expected):
         w = imageio.get_writer(f"{O}/{name}.mp4", fps=24, codec="libx264", quality=9, macro_block_size=16, ffmpeg_params=["-pix_fmt", "yuv420p"])
         for x in fr: w.append_data(x)
         w.close(); Image.fromarray(fr[-1]).save(f"{O}/{name}_last.jpg", quality=92); Image.fromarray(fr[len(fr) // 2]).save(f"{O}/{name}_mid.jpg", quality=85)
-        os.remove(f); done += 1; log(name, "saved", round(time.time() - T0), "s", float(fr.std()))
+        os.remove(cl); done += 1; log(name, "saved", round(time.time() - T0), "s", "tiled" if tiled[0] else "untiled", float(fr.std()))
+    log("decoder done", done)
+
 
 if len(sys.argv) > 1 and sys.argv[1] == "decoder":
     decoder(int(sys.argv[2]), int(sys.argv[3])); sys.exit(0)
@@ -135,12 +144,13 @@ if S.get("whisper", True):
 # ---- B. prompt embeddings (UMT5, bf16 on CPU)
 from transformers import AutoTokenizer, UMT5EncoderModel
 tok = AutoTokenizer.from_pretrained(BASE, subfolder="tokenizer")
-te = UMT5EncoderModel.from_pretrained(BASE, subfolder="text_encoder", torch_dtype=torch.bfloat16, low_cpu_mem_usage=True).eval()
+te = UMT5EncoderModel.from_pretrained(BASE, subfolder="text_encoder", torch_dtype=torch.float32, device_map="auto", max_memory={0: "14GiB", 1: "14GiB", "cpu": "28GiB"}).eval()
+TD = next(te.parameters()).device; print("umt5 on", TD, getattr(te, "hf_device_map", None) and set(te.hf_device_map.values()), flush=True)
 STY = S.get("style", "")
 def enc(text):
     x = tok([text], padding="max_length", max_length=512, truncation=True, add_special_tokens=True, return_tensors="pt")
     m = x.attention_mask; L = int(m.sum())
-    with torch.no_grad(): e = te(x.input_ids, m).last_hidden_state.float()
+    with torch.no_grad(): e = te(x.input_ids.to(TD), m.to(TD)).last_hidden_state.float().cpu()
     e = e[:, :L]; return torch.cat([e, e.new_zeros(1, 512 - L, e.shape[-1])], 1)
 _ec = {}
 def encc(t):
@@ -148,7 +158,7 @@ def encc(t):
     return _ec[t]
 emb = {s["name"]: encc(STY + s["prompt"]) for c in S["chains"] for s in c["shots"]}
 torch.save(emb, "/tmp/emb.pt"); print("emb", {k: round(float(v.abs().max()), 2) for k, v in emb.items()}, flush=True)
-del te; import gc; gc.collect()
+del te; import gc; gc.collect(); torch.cuda.empty_cache()
 from huggingface_hub import snapshot_download
 snapshot_download(FAST, allow_patterns=["transformer/*"]); snapshot_download(BASE, allow_patterns=["vae/*", "scheduler/*", "model_index.json", "image_processor/*", "tokenizer/*"])
 
@@ -163,8 +173,10 @@ nexp = sum(len(c["shots"]) * len(c["seeds"]) for c in S["chains"])
 dg = 1 if torch.cuda.device_count() > 1 else 0
 pd = subprocess.Popen([sys.executable, G + ME, "decoder", str(dg), str(nexp)])
 pg = subprocess.Popen([sys.executable, G + ME, "worker", "0", json.dumps(jobs)])
-pg.wait(); open("/tmp/lat/GEN_DONE", "w").write("1")
-ps = [pd]
+pg.wait()
+pd0 = subprocess.Popen([sys.executable, G + ME, "decoder", "0", str(nexp)]) if dg == 1 else None
+open("/tmp/lat/GEN_DONE", "w").write("1")
+ps = [pd] + ([pd0] if pd0 else [])
 for p in ps: p.wait()
 if S.get("whisper", True): PW.wait()
-sh(f"ls -la {O}; cat {O}/log_gpu*.txt {O}/log_dec.txt")
+sh(f"ls -la {O}; cat {O}/log_gpu*.txt {O}/log_dec*.txt")

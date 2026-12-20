@@ -130,10 +130,10 @@ for st in STORIES:
         tot = sum(len(l) for l in lines)
         for l in lines:
             d = D * len(l) / tot + 0.4; key = keys[li]; li += 1; nm = f"{st[-2:]}_{key}"
-            shots = [dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=g["A"][key], nf=81)]; have = 81 / 24 * 1.3; n = 0
-            while have < d and n < 2:
-                n += 1; shots.append(dict(name=f"{nm}_x{n}", img="@prev", prompt=g["A"][key] + " the motion continues smoothly.", nf=57)); have += 57 / 24 * 1.3
-            chains.append(dict(seeds=[1], shots=shots, W=1024 if wide else 576, H=576 if wide else 1024))
+            shots = [dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=g["A"][key], nf=81)]; n = 0
+            if d > 6.2:
+                n += 1; shots.append(dict(name=f"{nm}_x{n}", img="@prev", prompt=g["A"][key], nf=57))
+            chains.append(dict(seeds=[1], shots=shots, W=832 if wide else 480, H=480 if wide else 832))
 cfg = {"W": 576, "H": 1024, "NF": 81, "whisper": False, "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ", "chains": chains}
 json.dump(cfg, open(K + "rhyme-01/gpu/st2b.json", "w"), ensure_ascii=False, indent=1); json.dump(cfg, open(O + "/st2b.json", "w"), ensure_ascii=False, indent=1)
 print("animating", len(chains), "lines", sum(len(c["shots"]) for c in chains), "clips", flush=True)
