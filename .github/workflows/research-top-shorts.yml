@@ -18,7 +18,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python research/yt_top_shorts.py
+        run: python research/$(head -1 research/go.txt).py
       - name: Save
         run: |
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
