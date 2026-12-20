@@ -41,7 +41,7 @@ jobs:
           mkdir -p /tmp/o && kaggle kernels output "$KID" -p /tmp/o --force || true; ls -la /tmp/o
           for d in $DAYS; do mkdir -p remakes/$d/out; cp /tmp/o/*.log remakes/$d/out/kaggle.log 2>/dev/null || true
             for f in /tmp/o/${d}_maya_*.wav; do [ -e "$f" ] && cp "$f" "remakes/$d/out/$(basename "$f" | sed "s/^${d}_//")"; done; ls remakes/$d/out; done
-      - run: for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 25; done; which ffmpeg
+      - run: sudo rm -f /etc/apt/sources.list.d/microsoft* /etc/apt/sources.list.d/*azure*; for i in 1 2 3 4; do sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg && break; sleep 25; done; which ffmpeg
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing numpy pillow && pip install -q --no-deps resemblyzer
