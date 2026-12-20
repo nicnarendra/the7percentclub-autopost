@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-20T15:45:27.184012+05:30",
- "checked_at_ist": "20 Dec 15:45 IST",
+ "checked_at": "2026-12-20T17:48:39.714999+05:30",
+ "checked_at_ist": "20 Dec 17:48 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-18-1900-short-starbucks-bank",
-   "slot_ist": "19 Dec 05:30 IST",
-   "slot": "2026-12-18T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=TlbHKWS2pLQ",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=TlbHKWS2pLQ&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-18-1900-short-somerton-part2",
-   "slot_ist": "19 Dec 05:30 IST",
-   "slot": "2026-12-18T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The Fileroom",
    "item": "2026-12-19-1500-somerton-man",
@@ -211,6 +187,19 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-22-1900-brooks-second-entry",
+   "slot_ist": "22 Dec 19:00 IST",
+   "slot": "2026-12-22T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
    }
   }
  ]
