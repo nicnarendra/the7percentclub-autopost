@@ -1,7 +1,7 @@
-mode=post channel=fr at 2026-12-19T22:52:28Z
+mode=post channel=fr at 2026-12-20T02:21:45Z
 Channel: The Fileroom (fr)
-== 2026-12-19-1500-somerton-man: live on time (YouTube scheduled publish worked)
+== 2026-12-19-1900-short-somerton-part3: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-19-1500-somerton-man: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 18, views 4956
+2026-12-19-1900-short-somerton-part3: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 19, views 4956
 Analytics saved to status/analytics-fr.json: 16 videos with data
