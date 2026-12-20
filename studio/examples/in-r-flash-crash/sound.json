@@ -1,0 +1,203 @@
+{
+ "kind": "short",
+ "duration": 66.53,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 11.77,
+   "story": "hook: an ordinary boy shook Wall Street from his room",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 11.77,
+   "end": 29.07,
+   "story": "the trick: fake sell orders, cancelled before they fill; traders panic",
+   "mood": "tense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 29.07,
+   "end": 35.0,
+   "story": "6 May 2010: the market crashes in minutes",
+   "mood": "urgent",
+   "music": "Intended Force"
+  },
+  {
+   "start": 35.0,
+   "end": 42.22,
+   "story": "the US investigation points to his orders",
+   "mood": "curious",
+   "music": "Investigations"
+  },
+  {
+   "start": 42.22,
+   "end": 52.66,
+   "story": "arrest, guilty plea, home confinement",
+   "mood": "dark",
+   "music": "Dark Walk"
+  },
+  {
+   "start": 52.66,
+   "end": 59.96,
+   "story": "the lesson: don't panic-sell at a big wall in the order book",
+   "mood": "reflective",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 59.96,
+   "end": 66.53,
+   "story": "question to viewers: comment",
+   "mood": "curious",
+   "music": "Comfortable Mystery"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.91,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 11.97,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 20.12,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 26.6,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 29.27,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 35.2,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 42.42,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 49.62,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 52.86,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 60.16,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 6.36,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 12.42,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 20.57,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 27.05,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 29.72,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 35.65,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 42.87,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 50.07,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 53.31,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 60.61,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 12.07,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.37,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 35.3,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 42.52,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 52.96,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 60.26,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  12.12,
+  29.42,
+  35.35,
+  42.57,
+  53.01,
+  60.31
+ ],
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -42.8
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.2
+ }
+}
