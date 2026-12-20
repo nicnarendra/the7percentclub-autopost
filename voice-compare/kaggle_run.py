@@ -7,15 +7,15 @@ def sh(c):
 sh("git clone --depth 1 -b claude/project-thread-yz3h8i https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo")
 L = json.load(open("/tmp/repo/voice-compare/lines.json", encoding="utf-8"))["voice"]
 json.dump({"lines": L, "text": " ".join(L)}, open(f"{W}/script.json", "w"), ensure_ascii=False)
-CU = "--extra-index-url https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match"
+CU = "--extra-index-url https://download.pytorch.org/whl/cu121 --index-strategy unsafe-best-match"
 sh("pip install -q uv")
 def venv(name, pkgs):
-    return sh(f"uv venv -q /tmp/{name} && uv pip install -q --python /tmp/{name}/bin/python {pkgs} {CU}") == 0
+    return sh(f"uv venv -q --python 3.11 /tmp/{name} && uv pip install -q --python /tmp/{name}/bin/python {pkgs} {CU}") == 0
 def run(name, code):
     open(f"{W}/{name}.py", "w").write(textwrap.dedent(code)); sh(f"/tmp/{name}/bin/python {W}/{name}.py"); os.remove(f"{W}/{name}.py")
 
 # 1) Bodhan Indic-Speak (Indic Open Model License, commercial OK under thresholds): Hindi male "Amit"
-if venv("ispk", '"transformers>=5" torch snac soundfile numpy huggingface_hub accelerate'):
+if False and venv("ispk", '"transformers>=5" torch snac soundfile numpy huggingface_hub accelerate'):
     run("ispk", '''
     import json, sys, time, glob, os, torch, numpy as np, soundfile as sf
     from huggingface_hub import snapshot_download
@@ -37,7 +37,7 @@ if venv("ispk", '"transformers>=5" torch snac soundfile numpy huggingface_hub ac
     ''')
 
 # 2) Maya Research Veena (Apache-2.0): male "agastya"
-if venv("veena", "transformers==4.51.3 torch snac soundfile numpy accelerate"):
+if venv("veena", "transformers==4.51.3 torch==2.5.1 snac soundfile numpy accelerate"):
     run("veena", '''
     import json, time, torch, numpy as np, soundfile as sf
     from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -74,7 +74,7 @@ if venv("veena", "transformers==4.51.3 torch snac soundfile numpy accelerate"):
     ''')
 
 # 3) AI4Bharat Indic Parler-TTS (Apache-2.0): Hindi male "Rohit", described voice
-if venv("parler", "torch==2.5.1 git+https://github.com/huggingface/parler-tts.git soundfile numpy"):
+if venv("parler", "torch==2.5.1 torchaudio==2.5.1 git+https://github.com/huggingface/parler-tts.git soundfile numpy"):
     run("parler", '''
     import json, time, torch, numpy as np, soundfile as sf
     from parler_tts import ParlerTTSForConditionalGeneration
