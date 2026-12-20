@@ -1,223 +1,242 @@
 {
- "kind": "episode",
+ "kind": "short",
  "duration": 82.6,
  "sections": [
   {
    "start": 0.0,
    "end": 7.52,
-   "story": "hook: learn 10 candles and you can read a chart; save this",
+   "story": "hook: 10 candles on one sheet, save this",
    "mood": "curious",
-   "music": "Sneaky Snitch"
+   "music": "Chillin Hard"
   },
   {
    "start": 7.52,
-   "end": 25.48,
-   "story": "patterns 1-3: hammer, shooting star, doji, quick cheat-sheet rhythm",
-   "mood": "playful",
-   "music": "Monkeys Spinning Monkeys"
-  },
-  {
-   "start": 25.48,
-   "end": 43.17,
-   "story": "patterns 4-6: marubozu, spinning top, bullish engulfing, the rhythm keeps moving",
-   "mood": "playful",
-   "music": "Bushwick Tarantella"
-  },
-  {
-   "start": 43.17,
-   "end": 63.55,
-   "story": "patterns 7-9: bearish engulfing, morning and evening star, reversals",
+   "end": 37.41,
+   "story": "patterns 1 to 5: single candles drawn one by one",
    "mood": "curious",
-   "music": "Movement Proposition"
+   "music": "Chillin Hard"
   },
   {
-   "start": 63.55,
+   "start": 37.41,
    "end": 69.61,
-   "story": "three white soldiers: buyers fully in control",
-   "mood": "triumphant",
-   "music": "Inspired"
+   "story": "patterns 6 to 10: two- and three-candle patterns",
+   "mood": "curious",
+   "music": "Chillin Hard"
   },
   {
    "start": 69.61,
    "end": 76.12,
-   "story": "the rule: a candle alone means nothing, only at support or resistance",
-   "mood": "reflective",
-   "music": "Deliberate Thought"
+   "story": "the rule: a candle alone means nothing (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Chillin Hard"
   },
   {
    "start": 76.12,
    "end": 82.6,
-   "story": "question to viewers: comment your favourite",
-   "mood": "playful",
-   "music": "Funky Chunk"
+   "story": "comment ask: your favourite pattern",
+   "mood": "curious",
+   "music": "Chillin Hard"
   }
  ],
  "cues": [
   {
-   "t": 7.72,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 0.47,
+   "sfx": "drop",
+   "why": "hit"
   },
   {
-   "t": 14.17,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 0.68,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 20.81,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 0.9,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 25.68,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 1.12,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 31.77,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 1.34,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 37.61,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 1.56,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 43.37,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 1.78,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 49.49,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 2,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 56.95,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 2.22,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 63.75,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 2.44,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 69.81,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 2.66,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 76.32,
-   "sfx": "swish",
-   "why": "transition"
+   "t": 5.148,
+   "sfx": "page",
+   "why": "hit"
   },
   {
-   "t": 8.17,
+   "t": 7.91,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 14.62,
+   "t": 12.554,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 14.36,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 21.26,
+   "t": 19.141,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 21,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 26.13,
+   "t": 24.506,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 25.87,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 32.22,
+   "t": 30.255,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 31.96,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 38.06,
+   "t": 36.165,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 37.8,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 43.82,
+   "t": 41.947,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 43.56,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 49.94,
+   "t": 47.966,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 49.68,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 57.4,
+   "t": 55.051,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 57.14,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 64.2,
+   "t": 62.036,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 63.94,
    "sfx": "pop",
-   "why": "transition"
+   "why": "turn"
   },
   {
-   "t": 70.26,
-   "sfx": "pop",
-   "why": "transition"
+   "t": 68.303,
+   "sfx": "click",
+   "why": "hit"
   },
   {
-   "t": 76.77,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 7.82,
+   "t": 69.98,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 25.78,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 43.47,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 63.85,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 69.91,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 76.42,
-   "sfx": "drop",
-   "why": "turn"
+   "t": 79.801,
+   "sfx": "pop",
+   "why": "hit"
   }
  ],
  "turns": [
-  7.87,
-  25.83,
-  43.52,
-  63.9,
-  69.96,
-  76.47
+  7.91,
+  14.36,
+  21,
+  25.87,
+  31.96,
+  37.8,
+  43.56,
+  49.68,
+  57.14,
+  63.94,
+  69.98
  ],
+ "bed": {
+  "track": "Chillin Hard",
+  "start": 119.86,
+  "beat_fit": 0.62,
+  "why": "A steady laid-back hip-hop groove: a cheat-sheet you learn and save, same feel start to end, the pops land on its beat",
+  "loudness_5s_spread_db": 1.0,
+  "credit": "\"Chillin Hard\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
  "speech": {
   "voice_db": -27.7,
-  "music_db": -42.1
+  "music_db": -51.6
  },
  "loudness": {
-  "I": -14.3,
-  "TP": -1.1
+  "I": -14.2,
+  "TP": -1.2
  }
 }

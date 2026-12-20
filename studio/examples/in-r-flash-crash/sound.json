@@ -5,199 +5,110 @@
   {
    "start": 0.0,
    "end": 11.77,
-   "story": "hook: an ordinary boy shook Wall Street from his room",
+   "story": "hook: a London boy shook Wall Street from his bedroom",
    "mood": "suspense",
-   "music": "Covert Affair"
+   "music": "Secrets of the Schoolyard"
   },
   {
    "start": 11.77,
    "end": 29.07,
-   "story": "the trick: fake sell orders, cancelled before they fill; traders panic",
-   "mood": "tense",
-   "music": "Hidden Agenda"
+   "story": "the trick: fake sell walls, cancelled before they fill",
+   "mood": "suspense",
+   "music": "Secrets of the Schoolyard"
   },
   {
    "start": 29.07,
-   "end": 35.0,
-   "story": "6 May 2010: the market crashes in minutes",
-   "mood": "urgent",
-   "music": "Intended Force"
-  },
-  {
-   "start": 35.0,
    "end": 41.05,
-   "story": "the US investigation points to his orders",
-   "mood": "curious",
-   "music": "Investigations"
+   "story": "6 May 2010: the flash crash",
+   "mood": "suspense",
+   "music": "Secrets of the Schoolyard"
   },
   {
    "start": 41.05,
    "end": 51.2,
-   "story": "arrest, guilty plea, home confinement",
-   "mood": "dark",
-   "music": "Dark Walk"
+   "story": "arrest, guilty plea, house arrest",
+   "mood": "suspense",
+   "music": "Secrets of the Schoolyard"
   },
   {
    "start": 51.2,
-   "end": 59.96,
-   "story": "the lesson: don't panic-sell at a big wall in the order book",
-   "mood": "reflective",
-   "music": "Deliberate Thought"
-  },
-  {
-   "start": 59.96,
    "end": 66.53,
-   "story": "question to viewers: comment",
-   "mood": "curious",
-   "music": "Comfortable Mystery"
+   "story": "lesson and comment ask",
+   "mood": "suspense",
+   "music": "Secrets of the Schoolyard"
   }
  ],
  "cues": [
   {
-   "t": 5.91,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 11.97,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 20.12,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 26.6,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 29.27,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 35.2,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 41.25,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 46.9,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 51.4,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 60.16,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 6.36,
+   "t": 0.69,
    "sfx": "pop",
-   "why": "transition"
+   "why": "hit"
   },
   {
-   "t": 12.42,
+   "t": 4.434,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 6.11,
    "sfx": "pop",
-   "why": "transition"
+   "why": "hit"
   },
   {
-   "t": 20.57,
-   "sfx": "pop",
-   "why": "transition"
+   "t": 19.1,
+   "sfx": "error",
+   "why": "hit"
   },
   {
-   "t": 27.05,
-   "sfx": "pop",
-   "why": "transition"
+   "t": 25.891,
+   "sfx": "coin",
+   "why": "hit"
   },
   {
-   "t": 29.72,
-   "sfx": "pop",
-   "why": "transition"
+   "t": 28.659,
+   "sfx": "bell",
+   "why": "turn"
   },
   {
-   "t": 35.65,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 41.7,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 47.35,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 51.85,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 60.61,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 12.07,
+   "t": 34.062,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 29.37,
+   "t": 46.148,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 35.3,
+   "t": 50.399,
    "sfx": "drop",
-   "why": "turn"
+   "why": "hit"
   },
   {
-   "t": 41.35,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 51.5,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 60.26,
-   "sfx": "drop",
-   "why": "turn"
+   "t": 63.856,
+   "sfx": "pop",
+   "why": "hit"
   }
  ],
  "turns": [
-  12.12,
-  29.42,
-  35.35,
-  41.4,
-  51.55,
-  60.31
+  28.659,
+  34.062,
+  46.148
  ],
+ "bed": {
+  "track": "Secrets of the Schoolyard",
+  "start": 11.54,
+  "beat_fit": 0.64,
+  "why": "The channel's dark trading beat, one steady suspense pulse for a true crime story (the con, the crash, the arrest); it cuts out just before SPOOFING",
+  "loudness_5s_spread_db": 1.2,
+  "credit": "\"Secrets of the Schoolyard\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
  "speech": {
   "voice_db": -27.7,
-  "music_db": -42.7
+  "music_db": -52.3
  },
  "loudness": {
-  "I": -14.2,
-  "TP": -1.2
+  "I": -14.3,
+  "TP": -1.3
  }
 }

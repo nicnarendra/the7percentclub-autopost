@@ -1,0 +1,207 @@
+[
+ {
+  "t": 0.47,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "hit"
+ },
+ {
+  "t": 0.68,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 0.9,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 1.12,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 1.34,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 1.56,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 1.78,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 2,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 2.22,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 2.44,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 2.66,
+  "sfx": "click",
+  "gain": 0.16,
+  "why": "hit"
+ },
+ {
+  "t": 5.148,
+  "sfx": "page",
+  "gain": 0.4,
+  "why": "hit"
+ },
+ {
+  "t": 7.91,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 12.554,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 14.36,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 19.141,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 21,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 24.506,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 25.87,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 30.255,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 31.96,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 36.165,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 37.8,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 41.947,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 43.56,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 47.966,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 49.68,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 55.051,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 57.14,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 62.036,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 63.94,
+  "sfx": "pop",
+  "gain": 0.32,
+  "why": "turn"
+ },
+ {
+  "t": 68.303,
+  "sfx": "click",
+  "gain": 0.2,
+  "why": "hit"
+ },
+ {
+  "t": 69.98,
+  "sfx": "drop",
+  "gain": 0.55,
+  "why": "turn",
+  "cut": 0.7
+ },
+ {
+  "t": 79.801,
+  "sfx": "pop",
+  "gain": 0.35,
+  "why": "hit"
+ }
+]
