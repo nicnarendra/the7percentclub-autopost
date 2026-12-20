@@ -1,0 +1,29 @@
+{
+  "format": "long",
+  "publish_at": "2026-12-21T19:00:00+05:30",
+  "platforms": ["youtube"],
+  "approved": true,
+  "approved_note": "Narendra, 21 Dec 1:07 AM IST: picked the 5-minute Johny Johny for today's 7 PM slot.",
+  "language": "en",
+  "youtube": {
+    "title": "Johny Johny Yes Papa | 5 Minute Nursery Rhyme for Kids | जॉनी जॉनी यस पापा",
+    "description": "Johny Johny Yes Papa, the favourite nursery rhyme, in a new 5-minute animated version with a little boy and his papa. Sing along, laugh and dance with Johny!\n\nजॉनी जॉनी यस पापा, बच्चों की सबसे प्यारी अंग्रेज़ी कविता, नए एनिमेशन के साथ। पापा और नन्हे जॉनी के साथ गाइए और नाचिए!\n\nNursery rhymes, baby songs and kids songs for toddlers and preschoolers.\n\nनई कहानियाँ और कविताएँ हर दिन शाम 7 बजे।\n\n#johnyjohnyyespapa #nurseryrhymes #kidssongs",
+    "tags": [
+      "johny johny yes papa",
+      "johny johny",
+      "nursery rhymes",
+      "nursery rhymes for kids",
+      "baby songs",
+      "kids songs",
+      "rhymes for kids",
+      "english rhymes",
+      "poem for kids",
+      "toddler songs",
+      "bachchon ki kavita",
+      "kahani wala"
+    ],
+    "categoryId": "24",
+    "privacy": "public",
+    "synthetic": true
+  }
+}
