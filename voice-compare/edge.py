@@ -8,4 +8,5 @@ async def main():
     for v in vs:
         out = f"{H}/out/azure_{v.split('-')[2].replace('Neural','')}.mp3"
         await edge_tts.Communicate(" ".join(L), v).save(out); print("made", out, flush=True)
+        await edge_tts.Communicate(" ".join(L), v, rate="+22%").save(out.replace(".mp3", "_fast.mp3")); print("made fast", flush=True)
 asyncio.run(main())
