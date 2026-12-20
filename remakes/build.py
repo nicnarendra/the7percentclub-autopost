@@ -11,6 +11,14 @@ best = os.environ.get("TAKE") or max(ok, key=lambda k: score(ok[k])); m = ok[bes
 print("picked", best, {k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct")})
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/{best}", "-ar", "48000", "-ac", "1", f"{ex}/voice.wav"], check=True)
 fx = f"remakes/{day}/fix.json"  # hand-checked line starts (from the line-by-line voice check)
+if not os.path.exists(fx) and os.environ.get("ALIGN", "1") == "1":  # text-aligned line starts (see align.py)
+    sys.path.insert(0, "remakes"); import align
+    V = json.load(open(f"remakes/{day}/lines.json", encoding="utf-8"))["voice"]
+    st = align.starts(V, m["words"], f"{D}/{best}"); m = json.loads(json.dumps(m))
+    print("aligned starts", [(k, m["lines"][k]["start"], v) for k, v in enumerate(st) if abs(m["lines"][k]["start"] - v) > 0.3])
+    for k, v in enumerate(st):
+        m["lines"][k]["start"] = v
+        if k: m["lines"][k - 1]["end"] = v
 if os.path.exists(fx):
     m = json.loads(json.dumps(m))
     for k, v in json.load(open(fx))["starts"].items():

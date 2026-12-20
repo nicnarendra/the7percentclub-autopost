@@ -9,3 +9,4 @@ w30
 w31
 w01
 # voice the week 20:46:27
+# 21:58 UTC rebuild all 12 from the saved takes
