@@ -1,6 +1,2 @@
-sound check: short, 35 s, 5 sections, moods curious, driving, playful, steady, tense, tracks Basic Implosion, Chillin Hard, Enter the Maze, Lewis and Dekalb, Vicious
-FAIL: section at 8.7 s has mood 'steady', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
-FAIL: section at 18.2 s has mood 'driving', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
-FAIL: 9 s 'the casino loses single bets and wins over many; y' is steady, but 'Enter the Maze' is suspense/tense/curious
-FAIL: 18 s 'write the plan first and keep the rules for 20 tra' is driving, but 'Lewis and Dekalb' is tense/urgent/action
-FAIL: 12 transition sounds in 35 s: that's a whoosh on every line; keep them for real scene turns
+sound check: short, 35 s, 5 sections, moods action, curious, playful, tense, tracks Basic Implosion, Chillin Hard, Enter the Maze, Lewis and Dekalb, Vicious
+OK

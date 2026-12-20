@@ -13,7 +13,7 @@
    "start": 5.25,
    "end": 11.47,
    "story": "ADX above 30 means the trend is strong",
-   "mood": "driving",
+   "mood": "urgent",
    "music": "Level Up"
   },
   {
@@ -27,7 +27,7 @@
    "start": 19.59,
    "end": 27.0,
    "story": "enter when the touch candle high breaks; stop below the pullback low",
-   "mood": "steady",
+   "mood": "reflective",
    "music": "Electro Sketch"
   },
   {
@@ -50,17 +50,7 @@
    "why": "transition"
   },
   {
-   "t": 16.59,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
    "t": 19.79,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 24.22,
    "sfx": "swish",
    "why": "transition"
   },
@@ -80,17 +70,7 @@
    "why": "transition"
   },
   {
-   "t": 17.04,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
    "t": 20.24,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 24.67,
    "sfx": "pop",
    "why": "transition"
   },
@@ -132,6 +112,6 @@
  },
  "loudness": {
   "I": -14.2,
-  "TP": -1.2
+  "TP": -1.1
  }
 }

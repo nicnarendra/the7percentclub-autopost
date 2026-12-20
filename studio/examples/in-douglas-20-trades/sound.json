@@ -20,14 +20,14 @@
    "start": 8.73,
    "end": 18.25,
    "story": "the casino loses single bets and wins over many; your edge is the same",
-   "mood": "steady",
+   "mood": "curious",
    "music": "Enter the Maze"
   },
   {
    "start": 18.25,
    "end": 28.45,
    "story": "write the plan first and keep the rules for 20 trades; judge after 20",
-   "mood": "driving",
+   "mood": "action",
    "music": "Lewis and Dekalb"
   },
   {
@@ -50,17 +50,7 @@
    "why": "transition"
   },
   {
-   "t": 15.31,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
    "t": 18.45,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 25.19,
    "sfx": "swish",
    "why": "transition"
   },
@@ -80,17 +70,7 @@
    "why": "transition"
   },
   {
-   "t": 15.76,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
    "t": 18.9,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 25.64,
    "sfx": "pop",
    "why": "transition"
   },

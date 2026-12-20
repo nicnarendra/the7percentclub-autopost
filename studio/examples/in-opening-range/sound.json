@@ -20,14 +20,14 @@
    "start": 16.74,
    "end": 29.09,
    "story": "trade only the break of the range, with the stop on the other side",
-   "mood": "driving",
+   "mood": "action",
    "music": "Lewis and Dekalb"
   },
   {
    "start": 29.09,
    "end": 35.48,
    "story": "the breakdown works the same way down",
-   "mood": "steady",
+   "mood": "reflective",
    "music": "Electro Sketch"
   },
   {
@@ -45,17 +45,7 @@
    "why": "transition"
   },
   {
-   "t": 12.19,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
    "t": 16.94,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 23.28,
    "sfx": "swish",
    "why": "transition"
   },
@@ -75,17 +65,7 @@
    "why": "transition"
   },
   {
-   "t": 12.64,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
    "t": 17.39,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 23.73,
    "sfx": "pop",
    "why": "transition"
   },
@@ -132,6 +112,6 @@
  },
  "loudness": {
   "I": -14.2,
-  "TP": -1.1
+  "TP": -1.2
  }
 }

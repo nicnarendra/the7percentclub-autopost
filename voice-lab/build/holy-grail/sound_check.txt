@@ -1,6 +1,2 @@
-sound check: short, 33 s, 5 sections, moods curious, driving, playful, steady, suspense, tracks One Sly Move, Level Up, Secrets of the Schoolyard, Electro Sketch, Vicious
-FAIL: section at 5.2 s has mood 'driving', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
-FAIL: section at 19.6 s has mood 'steady', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
-FAIL: 5 s 'ADX above 30 means the trend is strong' is driving, but 'Level Up' is urgent/action/tense
-FAIL: 20 s 'enter when the touch candle high breaks; stop belo' is steady, but 'Electro Sketch' is curious/suspense/reflective
-FAIL: 12 transition sounds in 33 s: that's a whoosh on every line; keep them for real scene turns
+sound check: short, 33 s, 5 sections, moods curious, playful, reflective, suspense, urgent, tracks One Sly Move, Level Up, Secrets of the Schoolyard, Electro Sketch, Vicious
+OK

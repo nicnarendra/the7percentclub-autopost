@@ -20,14 +20,14 @@
    "start": 13.05,
    "end": 22.91,
    "story": "buy when price breaks the 20-day high",
-   "mood": "driving",
+   "mood": "urgent",
    "music": "Level Up"
   },
   {
    "start": 22.91,
    "end": 30.82,
    "story": "exit when price breaks the 10-day low; small losses, rare big trends",
-   "mood": "steady",
+   "mood": "reflective",
    "music": "Electro Sketch"
   },
   {
@@ -50,17 +50,7 @@
    "why": "transition"
   },
   {
-   "t": 18.21,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
    "t": 23.11,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 26.86,
    "sfx": "swish",
    "why": "transition"
   },
@@ -80,17 +70,7 @@
    "why": "transition"
   },
   {
-   "t": 18.66,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
    "t": 23.56,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 27.31,
    "sfx": "pop",
    "why": "transition"
   },

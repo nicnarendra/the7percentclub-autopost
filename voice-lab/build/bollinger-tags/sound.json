@@ -20,7 +20,7 @@
    "start": 11.0,
    "end": 20.38,
    "story": "in strong trends price walks the band; selling there fights the trend",
-   "mood": "driving",
+   "mood": "hopeful",
    "music": "Digital Lemonade"
   },
   {
@@ -50,17 +50,7 @@
    "why": "transition"
   },
   {
-   "t": 17.63,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
    "t": 20.58,
-   "sfx": "swish",
-   "why": "transition"
-  },
-  {
-   "t": 26.29,
    "sfx": "swish",
    "why": "transition"
   },
@@ -80,17 +70,7 @@
    "why": "transition"
   },
   {
-   "t": 18.08,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
    "t": 21.03,
-   "sfx": "pop",
-   "why": "transition"
-  },
-  {
-   "t": 26.74,
    "sfx": "pop",
    "why": "transition"
   },
