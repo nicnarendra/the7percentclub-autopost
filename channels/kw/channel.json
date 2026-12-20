@@ -1,0 +1,16 @@
+{
+  "name": "Kahani Wala",
+  "handle": "@kahaniwala-nps",
+  "manage_channel": false,
+  "description": "Set by hand in YouTube Studio (manage_channel is false), so the robot leaves the channel profile alone.",
+  "keywords": [],
+  "country": "IN",
+  "defaultLanguage": "hi",
+  "videoLanguage": "hi",
+  "playlists": {},
+  "made_for_kids": true,
+  "made_for_kids_note": "Kids channel: every upload is marked made for kids (YouTube COPPA rules). YouTube turns comments off on these, so the robot posts no first comment.",
+  "require_approval": true,
+  "schedule_ahead": true,
+  "schedule_ahead_hours": 72
+}

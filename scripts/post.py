@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Auto-poster for The 7% Club (CHANNEL=in), The Boring Rich Club (CHANNEL=us) and The Fileroom (CHANNEL=fr).
+"""Auto-poster for The 7% Club (CHANNEL=in), The Boring Rich Club (CHANNEL=us) and The Fileroom (CHANNEL=fr) and Kahani Wala (CHANNEL=kw).
 
 Posts every queue item whose publish_at has passed to YouTube (Shorts),
 Facebook (Reel) and Instagram (Reel). Each platform's result is written back
@@ -28,12 +28,17 @@ CHANNELS = {
     "fr": {"name": "The Fileroom", "queue": "channels/fr/queue", "config": "channels/fr/channel.json",
            "playlists": "channels/fr/playlists.json", "token_env": "YT_REFRESH_TOKEN_FR",
            "handle": "@fileroomdocs", "channel_id": "UCw0qaVuxQqs5WBroO-HN1Aw"},
+    "kw": {"name": "Kahani Wala", "queue": "channels/kw/queue", "config": "channels/kw/channel.json",
+           "playlists": "channels/kw/playlists.json", "token_env": "YT_REFRESH_TOKEN_KW",
+           "handle": "@kahaniwala-nps", "channel_id": "UCvq7anRqO7gcZML4ZJzx88A"},
 }
 CH_KEY = os.environ.get("CHANNEL", "in").strip().lower() or "in"
 CH = CHANNELS[CH_KEY]
 QUEUE = ROOT / CH["queue"]
 _CFG = json.loads((ROOT / CH["config"]).read_text())
 CFG_APPROVAL = _CFG.get("require_approval", False)
+# Kids channels (Kahani Wala) upload every video marked "made for kids", as YouTube's COPPA rules require.
+MADE_FOR_KIDS = bool(_CFG.get("made_for_kids", False))
 # Schedule-ahead channels upload as soon as a video is approved and let YouTube itself publish it
 # at publish_at (status.publishAt), so GitHub delays can never make a post late. The video is also
 # fully processed in HD by the time it goes live.
@@ -120,7 +125,7 @@ def post_youtube(item, video):
         "snippet": {"title": yt["title"].replace("<", "‹").replace(">", "›")[:100],
                     "description": yt["description"].replace("<", "‹").replace(">", "›"),
                     "tags": yt.get("tags", []), "categoryId": yt.get("categoryId", "27")},
-        "status": {"privacyStatus": yt.get("privacy", "public"), "selfDeclaredMadeForKids": False,
+        "status": {"privacyStatus": yt.get("privacy", "public"), "selfDeclaredMadeForKids": MADE_FOR_KIDS,
                    "containsSyntheticMedia": bool(yt.get("synthetic", False))},
     }
     sched = item.get("_schedule_at")
@@ -353,7 +358,7 @@ def reschedule(now, dry):
         if dry: log(f"== {d.name}: would move publish time {old.isoformat()} -> {new.isoformat()}"); continue
         try:
             tok = tok or yt_token()
-            body = {"id": yt["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+            body = {"id": yt["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": MADE_FOR_KIDS,
                     "publishAt": new.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}}
             r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},
                              headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=30)
@@ -379,7 +384,7 @@ def unschedule(dry):
         if dry: log(f"== {d.name}: would unschedule {yt['id']}"); continue
         try:
             tok = tok or yt_token()
-            body = {"id": yt["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
+            body = {"id": yt["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": MADE_FOR_KIDS}}
             r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},
                              headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=30)
             if r.status_code >= 300: raise RuntimeError(f"{r.status_code} {r.text[:300]}")
@@ -433,7 +438,7 @@ def verify_live(now, dry):
                 yt["live_confirmed"] = dt.datetime.now(IST).isoformat(); yt["privacy"] = "public"
                 log(f"== {d.name}: live on time (YouTube scheduled publish worked)")
             else:
-                body = {"id": yt["id"], "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                body = {"id": yt["id"], "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": MADE_FOR_KIDS,
                                                    "embeddable": st.get("embeddable", True),
                                                    "publicStatsViewable": st.get("publicStatsViewable", True)}}
                 r2 = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},

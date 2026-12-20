@@ -33,6 +33,7 @@ if (ROOT / "channels" / "fr").exists():
         {"key": "in", "name": "The 7% Club", "queue": "queue", "config": "config/channel.json"},
         {"key": "us", "name": "The Boring Rich Club", "queue": "channels/us/queue", "config": "channels/us/channel.json"},
         {"key": "fr", "name": "The Fileroom", "queue": "channels/fr/queue", "config": "channels/fr/channel.json"},
+        {"key": "kw", "name": "Kahani Wala", "queue": "channels/kw/queue", "config": "channels/kw/channel.json"},
     ]
     FIX = "GitHub → the7percentclub-autopost → Actions → Post due videos → Run workflow (mode post, channel {key})."
 else:
@@ -118,7 +119,7 @@ def scan(now):
             head = f"**{ch['name']}** `{name}` (due {ist(due)})"
             fix = FIX.format(key=ch["key"])
             # Fileroom approval nudge
-            if ch["key"] == "fr" and not approved and 0 < -late <= 6 * 60:
+            if ch["key"] in ("fr", "kw") and not approved and 0 < -late <= 6 * 60:
                 problems.append({"key": f"{ch['key']}/{name}/approval",
                                  "text": f"{head}: waiting for your approval, goes live in {ago(-late)}. Reply approve to Claude, or it will be skipped."})
                 continue

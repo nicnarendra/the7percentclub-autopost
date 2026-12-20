@@ -36,7 +36,7 @@ on:
       channel:
         description: "Which channel"
         type: choice
-        options: [all, in, us, fr]
+        options: [all, in, us, fr, kw]
         default: all
 
 permissions:
@@ -129,11 +129,52 @@ jobs:
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; sleep $((i*5)); done
           exit 1
 
+  post-kw:
+    if: ${{ github.event_name == 'schedule' || contains(fromJSON('["all","both","kw"]'), github.event.inputs.channel) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency:
+      group: autopost-kw
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Post - Kahani Wala (kids, made for kids)
+        env:
+          CHANNEL: kw
+          WAIT_FOR_SLOT_MIN: ${{ github.event_name == 'schedule' && '70' || '0' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_KW: ${{ secrets.YT_REFRESH_TOKEN_KW }}
+        run: bash scripts/run.sh "${{ github.event.inputs.mode || 'post' }}"
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "7club-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          # Delete the side branches of long videos that are already on YouTube
+          python3 - <<'PY' | while read b; do git push -q origin --delete "$b" || true; done
+          import json, glob
+          for f in glob.glob("channels/kw/queue/*/post.json"):
+              it = json.load(open(f))
+              if it.get("video_branch") and it.get("results", {}).get("youtube", {}).get("id"):
+                  print(it["video_branch"])
+          PY
+          git ls-remote --heads origin 'media/test*' | awk '{print $2}' | sed 's#refs/heads/##' | while read b; do git push -q origin --delete "$b" || true; done
+          git add channels/kw status
+          git diff --cached --quiet && exit 0
+          git commit -m "Record posting results (Kahani Wala)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; sleep $((i*5)); done
+          exit 1
+
   # Posting watchdog: after every run, tell the owner about any post that failed, is more than
   # 20 minutes late, is still private on YouTube, or is waiting for approval close to its time.
   # Sends nothing itself: it prints a WATCH_JSON line that his Claude check routines read. Read-only.
   watch:
-    needs: [post, post-fr]
+    needs: [post, post-fr, post-kw]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
