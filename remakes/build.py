@@ -10,6 +10,11 @@ if not ok: sys.exit("no take with all lines")
 best = os.environ.get("TAKE") or max(ok, key=lambda k: score(ok[k])); m = ok[best]
 print("picked", best, {k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct")})
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/{best}", "-ar", "48000", "-ac", "1", f"{ex}/voice.wav"], check=True)
+fx = f"remakes/{day}/fix.json"  # hand-checked line starts (from the line-by-line voice check)
+if os.path.exists(fx):
+    m = json.loads(json.dumps(m))
+    for k, v in json.load(open(fx))["starts"].items():
+        k = int(k); m["lines"][k]["start"] = v; m["lines"][k - 1]["end"] = v
 seg, words = [], []
 for k, (ln, c) in enumerate(zip(m["lines"], cap)):
     s, e = ln["start"], ln["end"]; seg.append({"text": c, "start": round(s, 3), "end": round(e, 3)})

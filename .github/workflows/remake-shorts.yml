@@ -46,7 +46,7 @@ jobs:
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing numpy pillow && pip install -q --no-deps resemblyzer
       - name: Measure takes
-        run: for d in $DAYS; do python remakes/$d/measure.py || true; done
+        run: for d in $DAYS; do if [ -n "$REUSE" ] && [ -f remakes/$d/out/measure.json ]; then echo "keep measure $d"; continue; fi; python remakes/$d/measure.py || true; done
       - run: cd studio && (npm ci --silent || npm install --silent)
       - name: Real map for the story
         run: python remakes/fetch_map.py studio/examples/in-r-flash-crash || echo "map fetch failed, drawn map used"
