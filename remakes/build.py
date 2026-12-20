@@ -37,11 +37,11 @@ def meas(p):
     ln = subprocess.run(["ffmpeg", "-nostats", "-i", p, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", ln)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", ln)[-1])
 I, TP = meas(f"{ex}/final.mp4")
-for _ in range(3):
+for lim in (0.85, 0.78, 0.72, 0.66):
     if abs(I + 14) <= 0.4 and TP <= -1.0: break
     g = -14 - I
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{ex}/final.mp4", "-map", "0:v", "-map", "0:a", "-c:v", "copy", "-af",
-                    f"volume={g:.2f}dB,alimiter=limit=0.85:level=disabled", "-c:a", "aac", "-b:a", "192k", "-map_metadata", "-1",
+                    f"volume={g:.2f}dB,alimiter=limit={lim}:level=disabled", "-c:a", "aac", "-b:a", "192k", "-map_metadata", "-1",
                     "-movflags", "+faststart", f"{ex}/final2.mp4"], check=True)
     os.replace(f"{ex}/final2.mp4", f"{ex}/final.mp4"); I, TP = meas(f"{ex}/final.mp4")
 s = json.load(open(f"{ex}/sound.json")); s["loudness"] = {"I": I, "TP": TP}; json.dump(s, open(f"{ex}/sound.json", "w"), indent=1)
