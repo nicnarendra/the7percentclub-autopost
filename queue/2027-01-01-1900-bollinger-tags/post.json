@@ -38,7 +38,7 @@
   "trend_led": "Trading skill lesson: Bollinger Band Chhua To Bech Do? Galat (owner's 18 Dec brief)",
   "no_teaser_ending": true
  },
- "approved": false,
- "hold": true,
- "hold_note": "Waiting for the owner's yes in the app before posting."
+ "approved": true,
+ "hold": false,
+ "approved_note": "Owner said \"Yes to both\" in the app at 2026-12-20 12:04 IST (06:34 UTC), answering: schedule the 7 trading lessons for 7 PM IST, 26 Dec to 1 Jan."
 }
