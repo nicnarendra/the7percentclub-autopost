@@ -24,7 +24,8 @@ jobs:
       - name: Push voice job to Kaggle (private, GPU T4)
         run: |
           U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-remakes" >> $GITHUB_ENV
-          mkdir -p /tmp/k && cp remakes/maya.py /tmp/k/run.py; echo "DAYS=$(cat remakes/go.txt | tr '\n' ' ')" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp remakes/maya.py /tmp/k/run.py; echo "DAYS=$(grep -v "^#" remakes/go.txt | tr '\n' ' ')" >> $GITHUB_ENV
+          if [ -f remakes/reuse ]; then echo "REUSE=1" >> $GITHUB_ENV; echo "reusing last Kaggle output"; exit 0; fi
           cat > /tmp/k/kernel-metadata.json <<JSON
           {"id": "$U/seven-club-remakes", "title": "seven-club-remakes", "code_file": "run.py", "language": "python",
            "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
@@ -33,7 +34,7 @@ jobs:
           kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
       - name: Wait
         run: |
-          sleep 60; for i in $(seq 1 340); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+          [ -n "$REUSE" ] && exit 0; sleep 60; for i in $(seq 1 340); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
             case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
       - name: Download
         run: |
@@ -56,6 +57,7 @@ jobs:
         if: always()
         run: |
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
-          git add -f remakes studio/examples/in-r-*/sound.json studio/examples/in-r-*/map.* 2>/dev/null; git reset -q -- "remakes/*/out/*.wav"; git diff --cached --quiet && exit 0
+          git add -f remakes || true; for f in studio/examples/in-r-*/sound.json studio/examples/in-r-*/map.*; do [ -e "$f" ] && git add -f "$f" || true; done
+          git rm -q --cached -r --ignore-unmatch "remakes/*/out/*.wav" || true; git diff --cached --quiet && exit 0
           git commit -m "7% Club remake tests: Abhay takes, builds and scored mixes (lab only)"
           for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-qvxdrz && git push origin HEAD:claude/project-thread-qvxdrz && break; sleep 7; done

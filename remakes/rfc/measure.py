@@ -5,6 +5,9 @@ H = os.path.dirname(os.path.abspath(__file__)); O = f"{H}/out"
 L = json.load(open(f"{H}/lines.json", encoding="utf-8"))["voice"]
 try: w = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
 except Exception: w = WhisperModel("large-v3", device="cpu", compute_type="int8")
+import torch
+_tl = torch.load
+torch.load = lambda *a, **k: _tl(*a, **{**k, 'weights_only': False})  # resemblyzer's own bundled weights (old format)
 from resemblyzer import VoiceEncoder
 enc = VoiceEncoder("cpu")
 res = {}
