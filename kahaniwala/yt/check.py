@@ -11,13 +11,16 @@ try:
     else:
         j = r.json(); tok = j["access_token"]; out["scopes"] = j.get("scope", "").split()
         c = requests.get("https://www.googleapis.com/youtube/v3/channels",
-                         params={"part": "snippet,status,statistics", "mine": "true"},
+                         params={"part": "snippet,status,statistics,brandingSettings", "mine": "true"},
                          headers={"Authorization": f"Bearer {tok}"}, timeout=30)
         out["channels_status"] = c.status_code
         items = c.json().get("items", []) if c.status_code == 200 else []
         out["channels"] = [{"id": i["id"], "title": i["snippet"].get("title"), "handle": i["snippet"].get("customUrl"),
                             "madeForKids": i.get("status", {}).get("madeForKids"),
-                            "videos": i.get("statistics", {}).get("videoCount")} for i in items]
+                            "videos": i.get("statistics", {}).get("videoCount"),
+                            "keywords": i.get("brandingSettings", {}).get("channel", {}).get("keywords"),
+                            "lang": i.get("brandingSettings", {}).get("channel", {}).get("defaultLanguage"),
+                            "desc_start": i["snippet"].get("description", "")[:80]} for i in items]
         if c.status_code != 200: out["channels_error"] = c.text[:300]
 except Exception as e:
     out["error"] = str(e)[:300]
