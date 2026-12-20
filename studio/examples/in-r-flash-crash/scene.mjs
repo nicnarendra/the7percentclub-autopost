@@ -41,16 +41,18 @@ function book(ctx, x, y, t, wall, gone, seed = 400) {
   strokePath(ctx, [[x - 280, y + 66], [x + 280, y + 66]], { w: 4, c: DIM, seed: seed + 1 });
 }
 
+let PIN = [540, 900];
 function s0(ctx, t) { // London ke ek aam ladke ne, apne ghar ke kamre se, Wall Street ko hila diya.
   const tw = at(0, 'wall');
   if (t < tw - 0.1) {
     if (MAP) { ctx.save(); ctx.beginPath(); ctx.rect(60, 420, 960, 960); ctx.clip(); const z = lerp(1.0, 1.35, ss(clamp((t - S(0)) / 2.5)));
-      const [px, py] = MJ.pin; ctx.translate(540, 900); ctx.scale(z * 960 / 1024, z * 960 / 1024); ctx.drawImage(MAP, -px, -py); ctx.restore();
+      const [px, py] = MJ.pin, sc = z * 960 / 1024, ox = clamp(540 - px * sc, 1020 - 1024 * sc, 60), oy = clamp(900 - py * sc, 1380 - 1024 * sc, 420); PIN = [ox + px * sc, oy + py * sc];
+      ctx.translate(ox, oy); ctx.scale(sc, sc); ctx.drawImage(MAP, 0, 0); ctx.restore();
       box(ctx, 60, 420, 960, 960, { c: SLATE, lw: 6, seed: 201 }); text(ctx, MJ.credit, 1000, 1360, { size: 22, c: SLATE, align: 'right', weight: 'normal' }); }
     else { box(ctx, 60, 420, 960, 960, { fill: '#e8efe2', c: SLATE, lw: 6, seed: 201 }); strokePath(ctx, [[60, 980], [300, 930], [540, 960], [760, 900], [1020, 940]], { w: 26, c: '#9cc3e6', seed: 202 }); }
     // pin on Hounslow (map centre)
-    H.hit('pop', S(0) + 0.34, 0.3); const k = pop(t, S(0) + 0.3, 0.4); scaleIn(ctx, k, 540, 900, () => { fillPoly(ctx, [[0, 0], [-36, -70], [0, -100], [36, -70]], RED, 203, 0.2); ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(0, -66, 14, 0, 7); ctx.fill(); });
-    label(ctx, 'HOUNSLOW, LONDON', 540, 1000, NAVY, { size: 50, alpha: ramp(t, S(0) + 0.5, 0.3) });
+    H.hit('pop', S(0) + 0.34, 0.3); const k = pop(t, S(0) + 0.3, 0.4); scaleIn(ctx, k, PIN[0], PIN[1], () => { fillPoly(ctx, [[0, 0], [-36, -70], [0, -100], [36, -70]], RED, 203, 0.2); ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(0, -66, 14, 0, 7); ctx.fill(); });
+    label(ctx, 'HOUNSLOW, LONDON', clamp(PIN[0], 280, 800), PIN[1] + 100, NAVY, { size: 50, alpha: ramp(t, S(0) + 0.5, 0.3) });
     w(ctx, 'EK AAM LADKA', 540, 320, S(0), t, { size: 90, c: NAVY, dur: 0.45 });
     if (t > at(0, 'kamre')) { scaleIn(ctx, pop(t, at(0, 'kamre'), 0.35), 820, 640, () => { box(ctx, -110, -60, 220, 160, { fill: '#fbf3e4', c: SLATE, lw: 5, seed: 204 });
       fillPoly(ctx, [[-130, -60], [0, -150], [130, -60]], '#b5543c', 205, 0.3); box(ctx, -30, 30, 60, 70, { fill: '#7a5230', c: SLATE, lw: 4, seed: 206 }); }); }
