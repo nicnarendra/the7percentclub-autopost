@@ -233,10 +233,10 @@
  },
  "speech": {
   "voice_db": -27.7,
-  "music_db": -51.6
+  "music_db": -45.6
  },
  "loudness": {
   "I": -14.2,
-  "TP": -1.2
+  "TP": -1.1
  }
 }
