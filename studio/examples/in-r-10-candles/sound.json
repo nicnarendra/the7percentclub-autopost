@@ -1,0 +1,197 @@
+{
+ "kind": "episode",
+ "duration": 82.6,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.52,
+   "story": "hook: learn 10 candles and you can read a chart; save this",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 7.52,
+   "end": 37.41,
+   "story": "patterns 1-5: single candles, quick cheat-sheet rhythm",
+   "mood": "playful",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 37.41,
+   "end": 69.61,
+   "story": "patterns 6-10: two and three candle reversals",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 69.61,
+   "end": 76.12,
+   "story": "the rule: a candle alone means nothing, only at support or resistance",
+   "mood": "reflective",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 76.12,
+   "end": 82.6,
+   "story": "question to viewers: comment your favourite",
+   "mood": "playful",
+   "music": "Funky Chunk"
+  }
+ ],
+ "cues": [
+  {
+   "t": 7.72,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 14.17,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 20.81,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 25.68,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 31.77,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 37.61,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 43.37,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 49.49,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 56.95,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 62.03,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 69.81,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 76.32,
+   "sfx": "swish",
+   "why": "transition"
+  },
+  {
+   "t": 8.17,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 14.62,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 21.26,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 26.13,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 32.22,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 38.06,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 43.82,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 49.94,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 57.4,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 62.48,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 70.26,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 76.77,
+   "sfx": "pop",
+   "why": "transition"
+  },
+  {
+   "t": 7.82,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 37.71,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 69.91,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 76.42,
+   "sfx": "drop",
+   "why": "turn"
+  }
+ ],
+ "turns": [
+  7.87,
+  37.76,
+  69.96,
+  76.47
+ ],
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -42.4
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.1
+ }
+}
