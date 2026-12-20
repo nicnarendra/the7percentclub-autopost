@@ -1,0 +1,254 @@
+[{"stream_name":"stdout","time":0.814795359,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc\n"}
+,{"stream_name":"stdout","time":0.95457518,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":0.954610978,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":0.954617702,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":0.954622701,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":0.954628262,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":0.954633536,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":0.954638854,"data":"4\n"}
+,{"stream_name":"stdout","time":0.954732623,"data":"\n"}
+,{"stream_name":"stdout","time":0.955194873,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":166.567047347,"data":"\n"}
+,{"stream_name":"stdout","time":166.567087891,"data":"Updating files:  29% (663/2283)\n"}
+,{"stream_name":"stdout","time":166.567092223,"data":"Updating files:  30% (685/2283)\n"}
+,{"stream_name":"stdout","time":166.567095149,"data":"Updating files:  31% (708/2283)\n"}
+,{"stream_name":"stdout","time":166.567098136,"data":"Updating files:  32% (731/2283)\n"}
+,{"stream_name":"stdout","time":166.567101312,"data":"Updating files:  33% (754/2283)\n"}
+,{"stream_name":"stdout","time":166.567104155,"data":"Updating files:  34% (777/2283)\n"}
+,{"stream_name":"stdout","time":166.567106889,"data":"Updating files:  35% (800/2283)\n"}
+,{"stream_name":"stdout","time":166.567109725,"data":"Updating files:  36% (822/2283)\n"}
+,{"stream_name":"stdout","time":166.567112398,"data":"Updating files:  37% (845/2283)\n"}
+,{"stream_name":"stdout","time":166.567115093,"data":"Updating files:  38% (868/2283)\n"}
+,{"stream_name":"stdout","time":166.567117761,"data":"Updating files:  39% (891/2283)\n"}
+,{"stream_name":"stdout","time":166.567120505,"data":"Updating files:  40% (914/2283)\n"}
+,{"stream_name":"stdout","time":166.567123184,"data":"Updating files:  41% (937/2283)\n"}
+,{"stream_name":"stdout","time":166.567126209,"data":"Updating files:  42% (959/2283)\n"}
+,{"stream_name":"stdout","time":166.567144256,"data":"Updating files:  42% (977/2283)\n"}
+,{"stream_name":"stdout","time":166.567149724,"data":"Updating files:  43% (982/2283)\n"}
+,{"stream_name":"stdout","time":166.567154707,"data":"Updating files:  44% (1005/2283)\n"}
+,{"stream_name":"stdout","time":166.567159644,"data":"Updating files:  45% (1028/2283)\n"}
+,{"stream_name":"stdout","time":166.567164262,"data":"Updating files:  45% (1050/2283)\n"}
+,{"stream_name":"stdout","time":166.567168329,"data":"Updating files:  46% (1051/2283)\n"}
+,{"stream_name":"stdout","time":166.567172381,"data":"Updating files:  47% (1074/2283)\n"}
+,{"stream_name":"stdout","time":166.567176419,"data":"Updating files:  48% (1096/2283)\n"}
+,{"stream_name":"stdout","time":166.567180464,"data":"Updating files:  49% (1119/2283)\n"}
+,{"stream_name":"stdout","time":166.567184598,"data":"Updating files:  50% (1142/2283)\n"}
+,{"stream_name":"stdout","time":166.567193428,"data":"Updating files:  51% (1165/2283)\n"}
+,{"stream_name":"stdout","time":166.567196828,"data":"Updating files:  52% (1188/2283)\n"}
+,{"stream_name":"stdout","time":166.567199529,"data":"Updating files:  53% (1210/2283)\n"}
+,{"stream_name":"stdout","time":166.567202373,"data":"Updating files:  54% (1233/2283)\n"}
+,{"stream_name":"stdout","time":166.56721447,"data":"Updating files:  55% (1256/2283)\n"}
+,{"stream_name":"stdout","time":166.567216952,"data":"Updating files:  56% (1279/2283)\n"}
+,{"stream_name":"stdout","time":166.567219145,"data":"Updating files:  57% (1302/2283)\n"}
+,{"stream_name":"stdout","time":166.567221359,"data":"Updating files:  58% (1325/2283)\n"}
+,{"stream_name":"stdout","time":166.567223512,"data":"Updating files:  59% (1347/2283)\n"}
+,{"stream_name":"stdout","time":166.567225672,"data":"Updating files:  60% (1370/2283)\n"}
+,{"stream_name":"stdout","time":166.567228586,"data":"Updating files:  61% (1393/2283)\n"}
+,{"stream_name":"stdout","time":166.567244171,"data":"Updating files:  62% (1416/2283)\n"}
+,{"stream_name":"stdout","time":166.567249947,"data":"Updating files:  63% (1439/2283)\n"}
+,{"stream_name":"stdout","time":166.567254048,"data":"Updating files:  64% (1462/2283)\n"}
+,{"stream_name":"stdout","time":166.567257654,"data":"Updating files:  65% (1484/2283)\n"}
+,{"stream_name":"stdout","time":166.567261474,"data":"Updating files:  66% (1507/2283)\n"}
+,{"stream_name":"stdout","time":166.567264733,"data":"Updating files:  67% (1530/2283)\n"}
+,{"stream_name":"stdout","time":166.567267969,"data":"Updating files:  68% (1553/2283)\n"}
+,{"stream_name":"stdout","time":166.567271191,"data":"Updating files:  69% (1576/2283)\n"}
+,{"stream_name":"stdout","time":166.567274406,"data":"Updating files:  70% (1599/2283)\n"}
+,{"stream_name":"stdout","time":166.567277611,"data":"Updating files:  71% (1621/2283)\n"}
+,{"stream_name":"stdout","time":166.567280786,"data":"Updating files:  72% (1644/2283)\n"}
+,{"stream_name":"stdout","time":166.567283947,"data":"Updating files:  73% (1667/2283)\n"}
+,{"stream_name":"stdout","time":166.56728707,"data":"Updating files:  74% (1690/2283)\n"}
+,{"stream_name":"stdout","time":166.567290239,"data":"Updating files:  75% (1713/2283)\n"}
+,{"stream_name":"stdout","time":166.567293428,"data":"Updating files:  76% (1736/2283)\n"}
+,{"stream_name":"stdout","time":166.567296615,"data":"Updating files:  77% (1758/2283)\n"}
+,{"stream_name":"stdout","time":166.56729981,"data":"Updating files:  78% (1781/2283)\n"}
+,{"stream_name":"stdout","time":166.567303198,"data":"Updating files:  79% (1804/2283)\n"}
+,{"stream_name":"stdout","time":166.567313179,"data":"Updating files:  80% (1827/2283)\n"}
+,{"stream_name":"stdout","time":166.56731576,"data":"Updating files:  81% (1850/2283)\n"}
+,{"stream_name":"stdout","time":166.567317892,"data":"Updating files:  82% (1873/2283)\n"}
+,{"stream_name":"stdout","time":166.567320034,"data":"Updating files:  82% (1894/2283)\n"}
+,{"stream_name":"stdout","time":166.567322185,"data":"Updating files:  83% (1895/2283)\n"}
+,{"stream_name":"stdout","time":166.567324655,"data":"Updating files:  84% (1918/2283)\n"}
+,{"stream_name":"stdout","time":166.567341021,"data":"Updating files:  85% (1941/2283)\n"}
+,{"stream_name":"stdout","time":166.567344691,"data":"Updating files:  86% (1964/2283)\n"}
+,{"stream_name":"stdout","time":166.567348384,"data":"Updating files:  87% (1987/2283)\n"}
+,{"stream_name":"stdout","time":166.567354097,"data":"Updating files:  88% (2010/2283)\n"}
+,{"stream_name":"stdout","time":166.567357464,"data":"Updating files:  89% (2032/2283)\n"}
+,{"stream_name":"stdout","time":166.567360688,"data":"Updating files:  90% (2055/2283)\n"}
+,{"stream_name":"stdout","time":166.567381376,"data":"Updating files:  91% (2078/2283)\n"}
+,{"stream_name":"stdout","time":166.567385525,"data":"Updating files:  92% (2101/2283)\n"}
+,{"stream_name":"stdout","time":166.567389313,"data":"Updating files:  93% (2124/2283)\n"}
+,{"stream_name":"stdout","time":166.567411285,"data":"Updating files:  94% (2147/2283)\n"}
+,{"stream_name":"stdout","time":166.567415482,"data":"Updating files:  95% (2169/2283)\n"}
+,{"stream_name":"stdout","time":166.567419467,"data":"Updating files:  96% (2192/2283)\n"}
+,{"stream_name":"stdout","time":166.567422919,"data":"Updating files:  97% (2215/2283)\n"}
+,{"stream_name":"stdout","time":166.567426248,"data":"Updating files:  98% (2238/2283)\n"}
+,{"stream_name":"stdout","time":166.567429638,"data":"Updating files:  99% (2261/2283)\n"}
+,{"stream_name":"stdout","time":166.56743292,"data":"Updating files: 100% (2283/2283)\n"}
+,{"stream_name":"stdout","time":166.567436504,"data":"Updating files: 100% (2283/2283), done.\n"}
+,{"stream_name":"stdout","time":166.567440335,"data":"\n"}
+,{"stream_name":"stdout","time":166.567447985,"data":"$ pip install -q uv \u0026\u0026 uv venv -q /tmp/maya \u0026\u0026 uv pip install -q --python /tmp/maya/bin/python soundfile numpy \"maya3 @ git+https://github.com/MayaResearch/maya2-native\" --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match\n"}
+,{"stream_name":"stdout","time":230.532916827,"data":"\n"}
+,{"stream_name":"stdout","time":230.532946296,"data":"$ /tmp/maya/bin/python /kaggle/working/job.py\n"}
+,{"stream_name":"stdout","time":484.230169256,"data":"take 1 43.4 s in 24 s\n"}
+,{"stream_name":"stdout","time":484.230228119,"data":"take 2 45.0 s in 25 s\n"}
+,{"stream_name":"stdout","time":484.230234464,"data":"take 3 43.4 s in 25 s\n"}
+,{"stream_name":"stdout","time":484.230238762,"data":"take 4 44.1 s in 25 s\n"}
+,{"stream_name":"stdout","time":484.230243052,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":484.230247381,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":484.230251519,"data":"\n"}
+,{"stream_name":"stdout","time":484.230255588,"data":"Fetching 11 files:   0%|          | 0/11 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":484.23026213,"data":"\n"}
+,{"stream_name":"stdout","time":484.230267512,"data":"Fetching 11 files:  36%|███▋      | 4/11 [00:00\u003c00:00, 38.00it/s]\n"}
+,{"stream_name":"stdout","time":484.230277734,"data":"Fetching 11 files:  82%|████████▏ | 9/11 [00:00\u003c00:00, 15.22it/s]\n"}
+,{"stream_name":"stdout","time":484.230280906,"data":"Fetching 11 files:  91%|█████████ | 10/11 [00:20\u003c00:00, 15.22it/s]\n"}
+,{"stream_name":"stdout","time":484.230284009,"data":"Fetching 11 files: 100%|██████████| 11/11 [00:33\u003c00:00,  4.52s/it]\n"}
+,{"stream_name":"stdout","time":484.230286914,"data":"Fetching 11 files: 100%|██████████| 11/11 [00:33\u003c00:00,  3.08s/it]\n"}
+,{"stream_name":"stdout","time":484.230290529,"data":"\n"}
+,{"stream_name":"stdout","time":484.230308245,"data":"Fetching 3 files:   0%|          | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":484.230313822,"data":"Fetching 3 files: 100%|██████████| 3/3 [00:02\u003c00:00,  1.12it/s]\n"}
+,{"stream_name":"stdout","time":484.230319098,"data":"Fetching 3 files: 100%|██████████| 3/3 [00:02\u003c00:00,  1.12it/s]\n"}
+,{"stream_name":"stdout","time":484.230323925,"data":"\n"}
+,{"stream_name":"stdout","time":484.23032797,"data":"Fetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":484.230332822,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:01\u003c00:00,  1.88it/s]\n"}
+,{"stream_name":"stdout","time":484.230349784,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:01\u003c00:00,  1.88it/s]\n"}
+,{"stream_name":"stdout","time":484.230354083,"data":"\n"}
+,{"stream_name":"stdout","time":484.230357442,"data":"Loading weights:   0%|          | 0/350 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":484.230361386,"data":"Loading weights: 100%|██████████| 350/350 [00:00\u003c00:00, 4301.56it/s]\n"}
+,{"stream_name":"stdout","time":484.230365381,"data":"\n"}
+,{"stream_name":"stdout","time":484.230372801,"data":"$ pip install -q faster-whisper\n"}
+,{"stream_name":"stdout","time":490.640608783,"data":"\n"}
+,{"stream_name":"stdout","time":490.640644733,"data":"$ /usr/bin/python3 /tmp/w.py\n"}
+,{"stream_name":"stdout","time":516.444974993,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":516.445032578,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":516.445039055,"data":"  File \"/tmp/w.py\", line 9, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":516.44504402,"data":"    ws = [dict(w=x.word, s=round(x.start, 2), e=round(x.end, 2), p=round(x.probability, 2)) for sg in segs for x in sg.words]\n"}
+,{"stream_name":"stdout","time":516.445048992,"data":"                                                                                                      ^^^^\n"}
+,{"stream_name":"stdout","time":516.445053099,"data":"  File \"/usr/local/lib/python3.13/dist-packages/faster_whisper/transcribe.py\", line 1190, in generate_segments\n"}
+,{"stream_name":"stdout","time":516.445057284,"data":"    encoder_output = self.encode(segment)\n"}
+,{"stream_name":"stdout","time":516.445061035,"data":"  File \"/usr/local/lib/python3.13/dist-packages/faster_whisper/transcribe.py\", line 1400, in encode\n"}
+,{"stream_name":"stdout","time":516.445065349,"data":"    return self.model.encode(features, to_cpu=to_cpu)\n"}
+,{"stream_name":"stdout","time":516.445069509,"data":"           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":516.445073502,"data":"RuntimeError: Library libcublas.so.12 is not found or cannot be loaded\n"}
+,{"stream_name":"stdout","time":516.445077747,"data":"\n"}
+,{"stream_name":"stdout","time":516.445081568,"data":"$ pip install -q -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf\n"}
+,{"stream_name":"stdout","time":540.065559612,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":540.065599226,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":540.065605732,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":540.065611234,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.37.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":540.065617076,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":540.065622389,"data":"\n"}
+,{"stream_name":"stderr","time":552.296204221,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":566.829564772,"data":"\rFetching 23 files:   0%|          | 0/23 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":719.104908041,"data":"\rFetching 23 files:  22%|██▏       | 5/23 [00:00\u003c00:00, 47.56it/s]\rFetching 23 files:  52%|█████▏    | 12/23 [00:00\u003c00:00, 20.61it/s]\rFetching 23 files:  65%|██████▌   | 15/23 [00:00\u003c00:00, 20.22it/s]\rFetching 23 files:  74%|███████▍  | 17/23 [00:20\u003c00:00, 20.22it/s]\rFetching 23 files:  78%|███████▊  | 18/23 [01:07\u003c00:32,  6.56s/it]\rFetching 23 files:  83%|████████▎ | 19/23 [01:47\u003c00:42, 10.66s/it]\rFetching 23 files:  87%|████████▋ | 20/23 [01:49\u003c00:28,  9.37s/it]\rFetching 23 files:  91%|█████████▏| 21/23 [02:00\u003c00:18,  9.37s/it]\rFetching 23 files:  96%|█████████▌| 22/23 [02:32\u003c00:12, 12.94s/it]\rFetching 23 files: 100%|██████████| 23/23 [02:32\u003c00:00,  6.62s/it]\n"}
+,{"stream_name":"stdout","time":719.105284389,"data":"downloaded /root/.cache/huggingface/hub/models--unsloth--FLUX.1-schnell/snapshots/9df3faa7ae3b6ddf0b2b69bb78616372897cc65c\n"}
+,{"stream_name":"stderr","time":719.107705198,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":719.107724135,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":719.525324228,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  20%|██        | 1/5 [00:00\u003c00:00,  7.87it/s]\n"}
+,{"stream_name":"stderr","time":719.629561537,"data":"\rLoading weights:   0%|          | 0/219 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":719.730541755,"data":"\rLoading weights:  11%|█         | 24/219 [00:00\u003c00:00, 230.85it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":719.838238339,"data":"\rLoading weights:  32%|███▏      | 69/219 [00:00\u003c00:00, 355.73it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":719.941370231,"data":"\rLoading weights:  49%|████▉     | 107/219 [00:00\u003c00:00, 354.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":720.052614381,"data":"\rLoading weights:  66%|██████▌   | 144/219 [00:00\u003c00:00, 356.07it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":720.083033726,"data":"\rLoading weights:  84%|████████▍ | 185/219 [00:00\u003c00:00, 360.82it/s]\u001b[A\rLoading weights: 100%|██████████| 219/219 [00:00\u003c00:00, 392.93it/s]\n"}
+,{"stream_name":"stderr","time":722.011288039,"data":"\rLoading pipeline components...:  40%|████      | 2/5 [00:00\u003c00:01,  1.79it/s]\rLoading pipeline components...:  60%|██████    | 3/5 [00:02\u003c00:02,  1.06s/it]\rLoading pipeline components...:  80%|████████  | 4/5 [00:02\u003c00:00,  1.41it/s]\n"}
+,{"stream_name":"stderr","time":722.113659812,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":722.216712322,"data":"\rLoading weights:  23%|██▎       | 45/196 [00:00\u003c00:00, 442.33it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":722.31708823,"data":"\rLoading weights:  52%|█████▏    | 101/196 [00:00\u003c00:00, 502.20it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":722.353785902,"data":"\rLoading weights:  84%|████████▍ | 165/196 [00:00\u003c00:00, 563.31it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 573.44it/s]\n"}
+,{"stream_name":"stderr","time":722.360505123,"data":"\rLoading pipeline components...: 100%|██████████| 5/5 [00:03\u003c00:00,  1.64it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:03\u003c00:00,  1.54it/s]\n"}
+,{"stream_name":"stderr","time":722.365167501,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (94 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":722.373454003,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stderr","time":722.373526475,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['flowers , a puff of dust where it lands , little animals peeking from behind bushes in surprise .']\n"}
+,{"stream_name":"stdout","time":796.487812753,"data":"encoded s01_drop torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":796.491068799,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['stands proudly in a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers , adjusting his red postman cap with one hand and holding a small brown cardboard parcel tied with white string , with a blank label under his arm , chest puffed out .']\n"}
+,{"stream_name":"stdout","time":848.51185914,"data":"encoded s02_cap torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":848.514760129,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['swings happily on a jungle vine between tall trees , holding a small brown cardboard parcel tied with white string , with a blank label tight , his tail curled , sunlight through the leaves .']\n"}
+,{"stream_name":"stdout","time":900.144156221,"data":"encoded s03_swing torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":900.147582941,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['bag holds up a small brown cardboard parcel tied with white string , with a blank label toward a big friendly cartoon lion king with a fluffy golden mane and a small gold crown who lies on a big flat rock , the lion leans in and sniffs the parcel with his eyes closed . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":951.477333518,"data":"encoded s04_lion torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":951.480547408,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['a small cute brown cartoon monkey with a cream face , big round amber eyes , a curly tail , wearing a little red postman cap and a blue cloth shoulder bag looks up at him holding the parcel . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1002.748924962,"data":"encoded s05_lionno torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1002.752276016,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['shoulder bag stands on tiptoe holding up the tiny parcel toward a huge gentle grey cartoon grandpa elephant with round spectacles and big floppy ears who towers over him , the elephant peers down through his spectacles . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1054.613916144,"data":"encoded s06_ele torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1054.616988015,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['brown cartoon monkey with a cream face , big round amber eyes , a curly tail , wearing a little red postman cap and a blue cloth shoulder bag who holds the small parcel . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1105.861430004,"data":"encoded s07_elelaugh torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1105.864431833,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['with a cream face , big round amber eyes , a curly tail , wearing a little red postman cap and a blue cloth shoulder bag sits on the same branch holding the parcel , looking hopeful . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1157.093956847,"data":"encoded s08_parrot torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1157.097128892,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['sits tired under a big tree with his chin in his hands , a small brown cardboard parcel tied with white string , with a blank label on the grass beside him , evening golden light . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1208.211726209,"data":"encoded s09_sad torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1208.214466312,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1259.466727812,"data":"encoded s10_open torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1259.470656238,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', a bright green cartoon parrot with a red beak and yellow cheeks , a rabbit and a deer , jump out from behind bushes wearing colourful party hats and cheering , confetti in the air , chintu , a small cute brown cartoon monkey with a cream face , big round amber eyes , a curly tail , wearing a little red postman cap and a blue cloth shoulder bag in the middle surprised . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1310.699481593,"data":"encoded s11_surprise torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1310.702497607,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['bag laughs with joy , a blob of white cream on his nose , holding a slice of banana cake , party confetti around him . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1361.777615267,"data":"encoded s12_cream torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1361.7815037,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [\"and a blue cloth shoulder bag in the middle hugged by a huge gentle grey cartoon grandpa elephant with round spectacles and big floppy ears 's trunk , a big friendly cartoon lion king with a fluffy golden mane and a small gold crown and a bright green cartoon parrot with a red beak and yellow cheeks dancing , balloons and bunting on the trees , golden evening light . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .\"]\n"}
+,{"stream_name":"stdout","time":1413.407556679,"data":"encoded s13_party torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1413.410529896,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['with cream on his nose turns around in surprise as a second small brown cardboard parcel tied with white string lands on the grass behind him with a puff of dust . a lush green cartoon jungle clearing with tall trees , hanging vines , ferns and colourful flowers .']\n"}
+,{"stream_name":"stdout","time":1464.827839089,"data":"encoded s14_second torch.Size([1, 256, 4096])\n"}
+,{"stream_name":"stderr","time":1560.4268965,"data":"\rLoading checkpoint shards:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  33%|███▎      | 1/3 [00:39\u003c01:18, 39.31s/it]\rLoading checkpoint shards:  67%|██████▋   | 2/3 [01:19\u003c00:39, 39.57s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [01:34\u003c00:00, 28.55s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [01:34\u003c00:00, 31.50s/it]\n"}
+,{"stream_name":"stderr","time":1560.512298029,"data":"\rLoading pipeline components...:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading pipeline components...: 100%|██████████| 2/2 [00:00\u003c00:00, 372.50it/s]\n"}
+,{"stream_name":"stderr","time":1578.068778264,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:10,  3.57s/it]\r 50%|█████     | 2/4 [00:07\u003c00:07,  3.98s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.12s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.21s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.12s/it]\n"}
+,{"stream_name":"stdout","time":1584.148818272,"data":"s01_drop 1 ok 22.6 s\n"}
+,{"stream_name":"stderr","time":1600.262725235,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.70s/it]\r 50%|█████     | 2/4 [00:07\u003c00:07,  3.73s/it]\r 75%|███████▌  | 3/4 [00:11\u003c00:04,  4.07s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.23s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.02s/it]\n"}
+,{"stream_name":"stdout","time":1605.69561792,"data":"s01_drop 2 ok 21.5 s\n"}
+,{"stream_name":"stderr","time":1622.121320556,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.70s/it]\r 50%|█████     | 2/4 [00:07\u003c00:07,  3.77s/it]\r 75%|███████▌  | 3/4 [00:11\u003c00:04,  4.14s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.32s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.10s/it]\n"}
+,{"stream_name":"stdout","time":1627.605355373,"data":"s02_cap 1 ok 21.9 s\n"}
+,{"stream_name":"stderr","time":1644.458486579,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.83s/it]\r 50%|█████     | 2/4 [00:07\u003c00:07,  3.90s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.24s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.42s/it]\r100%|██████████| 4/4 [00:16\u003c00:00,  4.21s/it]\n"}
+,{"stream_name":"stdout","time":1650.06405675,"data":"s02_cap 2 ok 22.5 s\n"}
+,{"stream_name":"stderr","time":1667.619374032,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.88s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.02s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.41s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.63s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.38s/it]\n"}
+,{"stream_name":"stdout","time":1673.353917912,"data":"s03_swing 1 ok 23.3 s\n"}
+,{"stream_name":"stderr","time":1691.709024332,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:03\u003c00:09,  3.01s/it]\r 50%|█████     | 2/4 [00:08\u003c00:08,  4.22s/it]\r 75%|███████▌  | 3/4 [00:13\u003c00:04,  4.63s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.83s/it]\r100%|██████████| 4/4 [00:18\u003c00:00,  4.58s/it]\n"}
+,{"stream_name":"stdout","time":1697.480805709,"data":"s03_swing 2 ok 24.1 s\n"}
+,{"stream_name":"stderr","time":1715.208308999,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.99s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.14s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.49s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.64s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.43s/it]\n"}
+,{"stream_name":"stdout","time":1720.830464097,"data":"s04_lion 1 ok 23.3 s\n"}
+,{"stream_name":"stderr","time":1738.213739574,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.87s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.00s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.38s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.57s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.34s/it]\n"}
+,{"stream_name":"stdout","time":1743.861365973,"data":"s04_lion 2 ok 23.0 s\n"}
+,{"stream_name":"stderr","time":1761.794655832,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.13s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.53s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.72s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.48s/it]\n"}
+,{"stream_name":"stdout","time":1767.521840933,"data":"s05_lionno 1 ok 23.7 s\n"}
+,{"stream_name":"stderr","time":1785.404522708,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.95s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.12s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.50s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.70s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.46s/it]\n"}
+,{"stream_name":"stdout","time":1791.09747652,"data":"s05_lionno 2 ok 23.6 s\n"}
+,{"stream_name":"stderr","time":1808.755829784,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.94s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.08s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.46s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.64s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.41s/it]\n"}
+,{"stream_name":"stdout","time":1814.464070041,"data":"s06_ele 1 ok 23.4 s\n"}
+,{"stream_name":"stderr","time":1832.257714679,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.68s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":1837.985722979,"data":"s06_ele 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":1855.890675063,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.97s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.15s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.53s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.70s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.47s/it]\n"}
+,{"stream_name":"stdout","time":1861.567051944,"data":"s07_elelaugh 1 ok 23.6 s\n"}
+,{"stream_name":"stderr","time":1879.26913211,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.08s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.46s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.65s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.42s/it]\n"}
+,{"stream_name":"stdout","time":1884.975182171,"data":"s07_elelaugh 2 ok 23.4 s\n"}
+,{"stream_name":"stderr","time":1902.832827328,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.98s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.13s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.50s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.69s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.46s/it]\n"}
+,{"stream_name":"stdout","time":1908.508044834,"data":"s08_parrot 1 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":1926.31693265,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.95s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.68s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.45s/it]\n"}
+,{"stream_name":"stdout","time":1932.0030226,"data":"s08_parrot 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":1949.884190692,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.95s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.12s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.51s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.70s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.46s/it]\n"}
+,{"stream_name":"stdout","time":1955.6122778,"data":"s09_sad 1 ok 23.6 s\n"}
+,{"stream_name":"stderr","time":1973.378362645,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.95s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.11s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.67s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":1979.088209384,"data":"s09_sad 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":1996.8610675,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.94s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.67s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":2002.579899864,"data":"s10_open 1 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2020.403576328,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.94s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.50s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.69s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.45s/it]\n"}
+,{"stream_name":"stdout","time":2026.098950068,"data":"s10_open 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2043.852739842,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.67s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.43s/it]\n"}
+,{"stream_name":"stdout","time":2049.556021461,"data":"s11_surprise 1 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2067.314921354,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.09s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.67s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.43s/it]\n"}
+,{"stream_name":"stdout","time":2073.045101292,"data":"s11_surprise 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2090.810066888,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.67s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":2096.541738238,"data":"s12_cream 1 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2114.337417084,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.94s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.11s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.49s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.68s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":2120.03627464,"data":"s12_cream 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2137.836134838,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.11s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.49s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.68s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":2143.523350828,"data":"s13_party 1 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2161.325342613,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.95s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.11s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.49s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.68s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.45s/it]\n"}
+,{"stream_name":"stdout","time":2167.010681286,"data":"s13_party 2 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2184.758736149,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.93s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.10s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.48s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.66s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.43s/it]\n"}
+,{"stream_name":"stdout","time":2190.487173529,"data":"s14_second 1 ok 23.5 s\n"}
+,{"stream_name":"stderr","time":2208.286478716,"data":"\r  0%|          | 0/4 [00:00\u003c?, ?it/s]\r 25%|██▌       | 1/4 [00:02\u003c00:08,  2.96s/it]\r 50%|█████     | 2/4 [00:07\u003c00:08,  4.11s/it]\r 75%|███████▌  | 3/4 [00:12\u003c00:04,  4.49s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.68s/it]\r100%|██████████| 4/4 [00:17\u003c00:00,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":2213.990427502,"data":"s14_second 2 ok 23.5 s\n"}
+,{"stream_name":"stdout","time":2213.990460356,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":2221.3871988,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2221.387226103,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2221.593453665,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2221.593477472,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2222.372525402,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2223.261688855,"data":"[NbConvertApp] Writing 297184 bytes to __results__.html\n"}
+]
