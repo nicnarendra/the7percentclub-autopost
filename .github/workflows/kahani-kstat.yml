@@ -1,0 +1,18 @@
+name: Kahani Wala Kaggle status
+on:
+  push:
+    branches: [claude/project-thread-onyy0c]
+    paths: ["kahaniwala/rhyme-01/gpu/kstat.txt"]
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q kaggle six
+      - run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]')
+          for j in $(cat kahaniwala/rhyme-01/gpu/kstat.txt); do echo "== $j"; kaggle kernels status "$U/kw-rhyme-$j" 2>&1 | tail -2; done
+          kaggle kernels list --mine --page-size 8 2>&1 | head -12
