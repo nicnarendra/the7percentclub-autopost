@@ -19,5 +19,11 @@ for i in cfg.get("hold", []):
             "publicStatsViewable": s.get("publicStatsViewable", True), "publishAt": None}}
     p = requests.put(V, params={"part": "status"}, headers=H, json=body, timeout=30)
     print("put", p.status_code, p.text[:200] if p.status_code >= 300 else "")
-    show("after", i)
+    import time; time.sleep(5)
+    if show("after", i)["status"].get("publishAt"):
+        for ps in ("unlisted", "private"):
+            b = {"id": i, "status": {**body["status"], "privacyStatus": ps}}; b["status"].pop("publishAt")
+            q = requests.put(V, params={"part": "status"}, headers=H, json=b, timeout=30)
+            print("put", ps, q.status_code, q.text[:200] if q.status_code >= 300 else ""); time.sleep(5)
+        show("final", i)
 for i in cfg.get("check", []): show("check", i)
