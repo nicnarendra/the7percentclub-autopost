@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-19T22:52:35Z
+mode=post channel=us at 2026-12-20T02:21:21Z
 Channel: The Boring Rich Club (us)
-== 2026-12-21-1900-short-arizona-99-cents: scheduling now on youtube; they publish it themselves at 2026-12-21T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/-d4xU_VVg2M
+== 2026-12-19-1900-short-costco-chicken: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-21-1900-short-arizona-99-cents: title/description/tags updated
-2026-12-21-1900-short-arizona-99-cents: English captions uploaded
-2026-12-21-1900-short-arizona-99-cents: added to playlist 'Money Mistakes That Keep You Broke'
-Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 30, views 5083
+2026-12-19-1900-short-costco-chicken: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 7, videos 31, views 5083
 Analytics saved to status/analytics-us.json: 29 videos with data
