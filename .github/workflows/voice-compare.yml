@@ -1,0 +1,60 @@
+name: Hindi voice comparison (same 7% Club script, test only)
+# Test only: never touches main, the posting queue or Sarvam. Runs when voice-compare/go.txt changes on this branch.
+on:
+  push:
+    branches: [claude/project-thread-yz3h8i]
+    paths: ["voice-compare/go.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q kaggle six edge-tts
+      - name: Push Kaggle job (private, GPU T4)
+        if: ${{ !contains(github.event.head_commit.message, '[no-kaggle]') }}
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-voice-compare" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp voice-compare/kaggle_run.py /tmp/k/run.py
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/seven-club-voice-compare", "title": "seven-club-voice-compare", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Microsoft neural voices (sample only)
+        run: python voice-compare/edge.py || true
+      - name: Wait for Kaggle
+        if: ${{ !contains(github.event.head_commit.message, '[no-kaggle]') }}
+        run: |
+          sleep 60; for i in $(seq 1 300); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
+      - name: Download
+        if: ${{ !contains(github.event.head_commit.message, '[no-kaggle]') }}
+        run: |
+          mkdir -p /tmp/o && kaggle kernels output "$KID" -p /tmp/o --force || true
+          ls -la /tmp/o; cp /tmp/o/*.log voice-compare/out/kaggle.log 2>/dev/null || true; cp /tmp/o/*.wav voice-compare/out/ 2>/dev/null || true
+      - name: MP3 to WAV
+        run: for f in voice-compare/out/*.mp3; do [ -e "$f" ] && ffmpeg -y -loglevel error -i "$f" -ar 24000 -ac 1 "${f%.mp3}.wav"; done; ls -la voice-compare/out
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing && pip install -q --no-deps resemblyzer
+      - run: python voice-compare/measure.py || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f voice-compare/out; git diff --cached --quiet && exit 0
+          git commit -m "Voice comparison takes and measurements"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-yz3h8i && git push origin HEAD:claude/project-thread-yz3h8i && break; sleep 7; done
