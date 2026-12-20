@@ -1,0 +1,7 @@
+{"sections": [
+ {"line": 0, "story": "hook: learn 10 candles and you can read a chart; save this", "mood": "curious", "music": "Sneaky Snitch"},
+ {"line": 1, "story": "patterns 1-5: single candles, quick cheat-sheet rhythm", "mood": "playful", "music": "Hyperfun"},
+ {"line": 6, "story": "patterns 6-10: two and three candle reversals", "mood": "curious", "music": "Movement Proposition"},
+ {"line": 11, "story": "the rule: a candle alone means nothing, only at support or resistance", "mood": "reflective", "music": "Deliberate Thought"},
+ {"line": 12, "story": "question to viewers: comment your favourite", "mood": "playful", "music": "Funky Chunk"}],
+ "turns": [1, 6, 11, 12], "transitions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}

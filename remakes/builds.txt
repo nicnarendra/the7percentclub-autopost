@@ -1,0 +1,2 @@
+r10 studio/examples/in-r-10-candles 10-candles
+rfc studio/examples/in-r-flash-crash flash-crash

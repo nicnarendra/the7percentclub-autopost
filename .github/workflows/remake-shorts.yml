@@ -1,0 +1,61 @@
+name: 7% Club remake tests (voice on Kaggle T4, build, scored mix; lab only, never posted)
+on:
+  push:
+    branches: [claude/project-thread-qvxdrz]
+    paths: ["remakes/go.txt"]
+permissions:
+  contents: write
+jobs:
+  remake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: pip install -q kaggle six
+      - name: Push voice job to Kaggle (private, GPU T4)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); echo "KID=$U/seven-club-remakes" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp remakes/maya.py /tmp/k/run.py; echo "DAYS=$(cat remakes/go.txt | tr '\n' ' ')" >> $GITHUB_ENV
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/seven-club-remakes", "title": "seven-club-remakes", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Wait
+        run: |
+          sleep 60; for i in $(seq 1 340); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
+      - name: Download
+        run: |
+          mkdir -p /tmp/o && kaggle kernels output "$KID" -p /tmp/o --force || true; ls -la /tmp/o
+          for d in $DAYS; do mkdir -p remakes/$d/out; cp /tmp/o/*.log remakes/$d/out/kaggle.log 2>/dev/null || true
+            for f in /tmp/o/${d}_maya_*.wav; do [ -e "$f" ] && cp "$f" "remakes/$d/out/$(basename "$f" | sed "s/^${d}_//")"; done; ls remakes/$d/out; done
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing numpy pillow && pip install -q --no-deps resemblyzer
+      - name: Measure takes
+        run: for d in $DAYS; do python remakes/$d/measure.py || true; done
+      - run: cd studio && (npm ci --silent || npm install --silent)
+      - name: Real map for the story
+        run: python remakes/fetch_map.py studio/examples/in-r-flash-crash || echo "map fetch failed, drawn map used"
+      - name: Build and mix
+        run: |
+          while read day ex slug; do echo "== $day $slug"; python remakes/build.py "$day" "$ex" "$slug" || echo "FAILED $slug"; done < remakes/builds.txt
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f remakes studio/examples/in-r-*/sound.json studio/examples/in-r-*/map.* 2>/dev/null; git reset -q -- "remakes/*/out/*.wav"; git diff --cached --quiet && exit 0
+          git commit -m "7% Club remake tests: Abhay takes, builds and scored mixes (lab only)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-qvxdrz && git push origin HEAD:claude/project-thread-qvxdrz && break; sleep 7; done
