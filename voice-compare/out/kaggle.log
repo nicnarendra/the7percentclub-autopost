@@ -1,0 +1,180 @@
+[{"stream_name":"stdout","time":1.229515555,"data":"$ git clone --depth 1 -b claude/project-thread-yz3h8i https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":55.253935485,"data":"Cloning into '/tmp/repo'...\n"}
+,{"stream_name":"stdout","time":55.253974255,"data":"Updating files:  17% (203/1170)\n"}
+,{"stream_name":"stdout","time":55.253980502,"data":"Updating files:  18% (211/1170)\n"}
+,{"stream_name":"stdout","time":55.253985044,"data":"Updating files:  19% (223/1170)\n"}
+,{"stream_name":"stdout","time":55.253989221,"data":"Updating files:  20% (234/1170)\n"}
+,{"stream_name":"stdout","time":55.253993389,"data":"Updating files:  21% (246/1170)\n"}
+,{"stream_name":"stdout","time":55.254001105,"data":"Updating files:  22% (258/1170)\n"}
+,{"stream_name":"stdout","time":55.254004036,"data":"Updating files:  23% (270/1170)\n"}
+,{"stream_name":"stdout","time":55.254006657,"data":"Updating files:  24% (281/1170)\n"}
+,{"stream_name":"stdout","time":55.254009281,"data":"Updating files:  25% (293/1170)\n"}
+,{"stream_name":"stdout","time":55.254012158,"data":"Updating files:  26% (305/1170)\n"}
+,{"stream_name":"stdout","time":55.254014811,"data":"Updating files:  27% (316/1170)\n"}
+,{"stream_name":"stdout","time":55.254020272,"data":"Updating files:  28% (328/1170)\n"}
+,{"stream_name":"stdout","time":55.254022915,"data":"Updating files:  29% (340/1170)\n"}
+,{"stream_name":"stdout","time":55.25402579,"data":"Updating files:  30% (351/1170)\n"}
+,{"stream_name":"stdout","time":55.254028401,"data":"Updating files:  31% (363/1170)\n"}
+,{"stream_name":"stdout","time":55.254030999,"data":"Updating files:  32% (375/1170)\n"}
+,{"stream_name":"stdout","time":55.254033601,"data":"Updating files:  33% (387/1170)\n"}
+,{"stream_name":"stdout","time":55.254036273,"data":"Updating files:  34% (398/1170)\n"}
+,{"stream_name":"stdout","time":55.254038885,"data":"Updating files:  35% (410/1170)\n"}
+,{"stream_name":"stdout","time":55.254041477,"data":"Updating files:  36% (422/1170)\n"}
+,{"stream_name":"stdout","time":55.254044141,"data":"Updating files:  37% (433/1170)\n"}
+,{"stream_name":"stdout","time":55.254046865,"data":"Updating files:  38% (445/1170)\n"}
+,{"stream_name":"stdout","time":55.254049627,"data":"Updating files:  39% (457/1170)\n"}
+,{"stream_name":"stdout","time":55.254052416,"data":"Updating files:  40% (468/1170)\n"}
+,{"stream_name":"stdout","time":55.254055085,"data":"Updating files:  41% (480/1170)\n"}
+,{"stream_name":"stdout","time":55.254057855,"data":"Updating files:  42% (492/1170)\n"}
+,{"stream_name":"stdout","time":55.254060508,"data":"Updating files:  43% (504/1170)\n"}
+,{"stream_name":"stdout","time":55.254063178,"data":"Updating files:  44% (515/1170)\n"}
+,{"stream_name":"stdout","time":55.254065782,"data":"Updating files:  45% (527/1170)\n"}
+,{"stream_name":"stdout","time":55.25406843,"data":"Updating files:  46% (539/1170)\n"}
+,{"stream_name":"stdout","time":55.254071033,"data":"Updating files:  47% (550/1170)\n"}
+,{"stream_name":"stdout","time":55.254073635,"data":"Updating files:  48% (562/1170)\n"}
+,{"stream_name":"stdout","time":55.254076233,"data":"Updating files:  49% (574/1170)\n"}
+,{"stream_name":"stdout","time":55.254078853,"data":"Updating files:  50% (585/1170)\n"}
+,{"stream_name":"stdout","time":55.254081459,"data":"Updating files:  51% (597/1170)\n"}
+,{"stream_name":"stdout","time":55.254084081,"data":"Updating files:  52% (609/1170)\n"}
+,{"stream_name":"stdout","time":55.254086674,"data":"Updating files:  53% (621/1170)\n"}
+,{"stream_name":"stdout","time":55.25408927,"data":"Updating files:  54% (632/1170)\n"}
+,{"stream_name":"stdout","time":55.25409857,"data":"Updating files:  55% (644/1170)\n"}
+,{"stream_name":"stdout","time":55.25410097,"data":"Updating files:  56% (656/1170)\n"}
+,{"stream_name":"stdout","time":55.254103091,"data":"Updating files:  57% (667/1170)\n"}
+,{"stream_name":"stdout","time":55.254105216,"data":"Updating files:  58% (679/1170)\n"}
+,{"stream_name":"stdout","time":55.254107331,"data":"Updating files:  59% (691/1170)\n"}
+,{"stream_name":"stdout","time":55.254109551,"data":"Updating files:  60% (702/1170)\n"}
+,{"stream_name":"stdout","time":55.254111675,"data":"Updating files:  61% (714/1170)\n"}
+,{"stream_name":"stdout","time":55.254113792,"data":"Updating files:  62% (726/1170)\n"}
+,{"stream_name":"stdout","time":55.254115925,"data":"Updating files:  63% (738/1170)\n"}
+,{"stream_name":"stdout","time":55.254118053,"data":"Updating files:  64% (749/1170)\n"}
+,{"stream_name":"stdout","time":55.254120171,"data":"Updating files:  65% (761/1170)\n"}
+,{"stream_name":"stdout","time":55.254122274,"data":"Updating files:  66% (773/1170)\n"}
+,{"stream_name":"stdout","time":55.254124412,"data":"Updating files:  67% (784/1170)\n"}
+,{"stream_name":"stdout","time":55.254126563,"data":"Updating files:  68% (796/1170)\n"}
+,{"stream_name":"stdout","time":55.254129224,"data":"Updating files:  69% (808/1170)\n"}
+,{"stream_name":"stdout","time":55.254132393,"data":"Updating files:  70% (819/1170)\n"}
+,{"stream_name":"stdout","time":55.254135887,"data":"Updating files:  71% (831/1170)\n"}
+,{"stream_name":"stdout","time":55.254138041,"data":"Updating files:  72% (843/1170)\n"}
+,{"stream_name":"stdout","time":55.254140155,"data":"Updating files:  73% (855/1170)\n"}
+,{"stream_name":"stdout","time":55.254142257,"data":"Updating files:  74% (866/1170)\n"}
+,{"stream_name":"stdout","time":55.254144377,"data":"Updating files:  75% (878/1170)\n"}
+,{"stream_name":"stdout","time":55.25414649,"data":"Updating files:  76% (890/1170)\n"}
+,{"stream_name":"stdout","time":55.254148593,"data":"Updating files:  77% (901/1170)\n"}
+,{"stream_name":"stdout","time":55.254150785,"data":"Updating files:  78% (913/1170)\n"}
+,{"stream_name":"stdout","time":55.254152897,"data":"Updating files:  79% (925/1170)\n"}
+,{"stream_name":"stdout","time":55.254156106,"data":"Updating files:  80% (936/1170)\n"}
+,{"stream_name":"stdout","time":55.254158243,"data":"Updating files:  81% (948/1170)\n"}
+,{"stream_name":"stdout","time":55.25416043,"data":"Updating files:  82% (960/1170)\n"}
+,{"stream_name":"stdout","time":55.254162535,"data":"Updating files:  83% (972/1170)\n"}
+,{"stream_name":"stdout","time":55.254164642,"data":"Updating files:  84% (983/1170)\n"}
+,{"stream_name":"stdout","time":55.254166786,"data":"Updating files:  85% (995/1170)\n"}
+,{"stream_name":"stdout","time":55.254168998,"data":"Updating files:  86% (1007/1170)\n"}
+,{"stream_name":"stdout","time":55.254171174,"data":"Updating files:  86% (1016/1170)\n"}
+,{"stream_name":"stdout","time":55.254173303,"data":"Updating files:  87% (1018/1170)\n"}
+,{"stream_name":"stdout","time":55.254175428,"data":"Updating files:  88% (1030/1170)\n"}
+,{"stream_name":"stdout","time":55.254177632,"data":"Updating files:  89% (1042/1170)\n"}
+,{"stream_name":"stdout","time":55.254179855,"data":"Updating files:  90% (1053/1170)\n"}
+,{"stream_name":"stdout","time":55.254181988,"data":"Updating files:  91% (1065/1170)\n"}
+,{"stream_name":"stdout","time":55.254184128,"data":"Updating files:  92% (1077/1170)\n"}
+,{"stream_name":"stdout","time":55.254186306,"data":"Updating files:  93% (1089/1170)\n"}
+,{"stream_name":"stdout","time":55.254190883,"data":"Updating files:  94% (1100/1170)\n"}
+,{"stream_name":"stdout","time":55.254193055,"data":"Updating files:  95% (1112/1170)\n"}
+,{"stream_name":"stdout","time":55.254195183,"data":"Updating files:  96% (1124/1170)\n"}
+,{"stream_name":"stdout","time":55.254197304,"data":"Updating files:  97% (1135/1170)\n"}
+,{"stream_name":"stdout","time":55.254199423,"data":"Updating files:  98% (1147/1170)\n"}
+,{"stream_name":"stdout","time":55.25420155,"data":"Updating files:  99% (1159/1170)\n"}
+,{"stream_name":"stdout","time":55.254203803,"data":"Updating files: 100% (1170/1170)\n"}
+,{"stream_name":"stdout","time":55.254205952,"data":"Updating files: 100% (1170/1170), done.\n"}
+,{"stream_name":"stdout","time":55.254208228,"data":"\n"}
+,{"stream_name":"stdout","time":55.254416297,"data":"$ pip install -q uv\n"}
+,{"stream_name":"stdout","time":60.85932908,"data":"\n"}
+,{"stream_name":"stdout","time":60.859367417,"data":"$ uv venv -q /tmp/ispk \u0026\u0026 uv pip install -q --python /tmp/ispk/bin/python \"transformers\u003e=5\" torch snac soundfile numpy huggingface_hub accelerate --extra-index-url https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match\n"}
+,{"stream_name":"stdout","time":106.989008471,"data":"\n"}
+,{"stream_name":"stdout","time":106.989393969,"data":"$ /tmp/ispk/bin/python /kaggle/working/ispk.py\n"}
+,{"stream_name":"stdout","time":114.22500058,"data":"dl fail bodhan-ai/indic-speak GatedRepoError('401 Client Error. (Request ID: Root=1-6b2821d7-554e8cb72a0d337f6c4b3194;d01f2ac1-abd5-49c9-8fba-4cc41433e7c7)\\n\\nCannot access gated repo for url https://huggingface.co/bodhan-ai/indic-speak/resolve/76e0814f189321efe550011850cd288dae366aad/.gitattributes.\\nAccess to model bodhan-ai/i\n"}
+,{"stream_name":"stdout","time":114.225031718,"data":"dl fail bodhan-ai/indic-speak-preview-v2 GatedRepoError('401 Client Error. (Request ID: Root=1-6b2821d8-6f6e805959fa15530f9a07f7;28ef85ec-7479-40b9-a28a-27157b7c4f38)\\n\\nCannot access gated repo for url https://huggingface.co/bodhan-ai/indic-speak-preview-v2/resolve/76e0814f189321efe550011850cd288dae366aad/Bodhan_AI_Open_Model_License.md.\\\n"}
+,{"stream_name":"stdout","time":114.22503916,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":114.225043687,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":114.225048409,"data":"\n"}
+,{"stream_name":"stdout","time":114.225052817,"data":"Fetching 21 files:   0%|          | 0/21 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":114.225058342,"data":"\n"}
+,{"stream_name":"stdout","time":114.225062869,"data":"Fetching 21 files:   0%|          | 0/21 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":114.225067161,"data":"\n"}
+,{"stream_name":"stdout","time":114.225072132,"data":"Fetching 21 files:   0%|          | 0/21 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":114.225078111,"data":"Fetching 21 files:   0%|          | 0/21 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":114.225083017,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":114.225087519,"data":"  File \"/kaggle/working/ispk.py\", line 9, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":114.22509226,"data":"    sys.path.insert(0, d); from inference import TTS\n"}
+,{"stream_name":"stdout","time":114.225096981,"data":"                           ^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":114.225101413,"data":"ModuleNotFoundError: No module named 'inference'\n"}
+,{"stream_name":"stdout","time":114.225116169,"data":"\n"}
+,{"stream_name":"stdout","time":114.225119815,"data":"$ uv venv -q /tmp/veena \u0026\u0026 uv pip install -q --python /tmp/veena/bin/python transformers==4.51.3 torch snac soundfile numpy accelerate --extra-index-url https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match\n"}
+,{"stream_name":"stdout","time":115.769545845,"data":"\n"}
+,{"stream_name":"stdout","time":115.769823765,"data":"$ /tmp/veena/bin/python /kaggle/working/veena.py\n"}
+,{"stream_name":"stdout","time":121.50487121,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":121.504900784,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":121.504905154,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":121.504908561,"data":"  File \"/kaggle/working/veena.py\", line 4, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":121.504912579,"data":"    from snac import SNAC\n"}
+,{"stream_name":"stdout","time":121.504915914,"data":"  File \"/tmp/veena/lib/python3.13/site-packages/snac/__init__.py\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":121.504919442,"data":"    from .snac import SNAC\n"}
+,{"stream_name":"stdout","time":121.504922818,"data":"  File \"/tmp/veena/lib/python3.13/site-packages/snac/snac.py\", line 10, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":121.504927168,"data":"    from .layers import Encoder, Decoder\n"}
+,{"stream_name":"stdout","time":121.504930803,"data":"  File \"/tmp/veena/lib/python3.13/site-packages/snac/layers.py\", line 169, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":121.504934722,"data":"    @torch.jit.script\n"}
+,{"stream_name":"stdout","time":121.504937981,"data":"     ^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":121.504940938,"data":"AttributeError: module 'torch.jit' has no attribute 'script'\n"}
+,{"stream_name":"stdout","time":121.504944053,"data":"\n"}
+,{"stream_name":"stdout","time":121.504947259,"data":"$ uv venv -q /tmp/parler \u0026\u0026 uv pip install -q --python /tmp/parler/bin/python torch==2.5.1 git+https://github.com/huggingface/parler-tts.git soundfile numpy --extra-index-url https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match\n"}
+,{"stream_name":"stdout","time":165.720200161,"data":"\n"}
+,{"stream_name":"stdout","time":165.720442079,"data":"$ /tmp/parler/bin/python /kaggle/working/parler.py\n"}
+,{"stream_name":"stdout","time":170.862785508,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":170.8628123,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":170.862818538,"data":"The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.\n"}
+,{"stream_name":"stdout","time":170.862824969,"data":"\n"}
+,{"stream_name":"stdout","time":170.86282898,"data":"0it [00:00, ?it/s]\n"}
+,{"stream_name":"stdout","time":170.862833307,"data":"0it [00:00, ?it/s]\n"}
+,{"stream_name":"stdout","time":170.862911497,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":170.862932663,"data":"  File \"/kaggle/working/parler.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.86293845,"data":"    from parler_tts import ParlerTTSForConditionalGeneration\n"}
+,{"stream_name":"stdout","time":170.862943739,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/parler_tts/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.862958752,"data":"    from .dac_wrapper import DACConfig, DACModel\n"}
+,{"stream_name":"stdout","time":170.862963638,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/parler_tts/dac_wrapper/__init__.py\", line 2, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.862967589,"data":"    from .modeling_dac import DACModel\n"}
+,{"stream_name":"stdout","time":170.862971222,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/parler_tts/dac_wrapper/modeling_dac.py\", line 2, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.862975078,"data":"    from dac.model import DAC\n"}
+,{"stream_name":"stdout","time":170.862978827,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/dac/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.862983278,"data":"    import audiotools\n"}
+,{"stream_name":"stdout","time":170.862987204,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/audiotools/__init__.py\", line 2, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.862991657,"data":"    from .core import AudioSignal\n"}
+,{"stream_name":"stdout","time":170.862995735,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/audiotools/core/__init__.py\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.862999849,"data":"    from . import util\n"}
+,{"stream_name":"stdout","time":170.863003768,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/audiotools/core/util.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.863007719,"data":"    import torchaudio\n"}
+,{"stream_name":"stdout","time":170.8630115,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/torchaudio/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.863015594,"data":"    from . import _extension  # noqa  # usort: skip\n"}
+,{"stream_name":"stdout","time":170.863019662,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":170.863023965,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/torchaudio/_extension/__init__.py\", line 30, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":170.86302779,"data":"    _IS_TORCHAUDIO_EXT_AVAILABLE = _load_lib(\"_torchaudio\")\n"}
+,{"stream_name":"stdout","time":170.863058348,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/torchaudio/_extension/utils.py\", line 56, in _load_lib\n"}
+,{"stream_name":"stdout","time":170.863063608,"data":"    torch.ops.load_library(paths[0])\n"}
+,{"stream_name":"stdout","time":170.86306687,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":170.863070458,"data":"  File \"/tmp/parler/lib/python3.13/site-packages/torch/_ops.py\", line 1350, in load_library\n"}
+,{"stream_name":"stdout","time":170.863078,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stdout","time":170.863081187,"data":"    ~~~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stdout","time":170.863084205,"data":"  File \"/usr/lib/python3.13/ctypes/__init__.py\", line 361, in __init__\n"}
+,{"stream_name":"stdout","time":170.863087528,"data":"    self._handle = self._load_library(name, mode, handle, winmode)\n"}
+,{"stream_name":"stdout","time":170.863090705,"data":"                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":170.863094158,"data":"  File \"/usr/lib/python3.13/ctypes/__init__.py\", line 403, in _load_library\n"}
+,{"stream_name":"stdout","time":170.863097873,"data":"    return _dlopen(name, mode)\n"}
+,{"stream_name":"stdout","time":170.863101788,"data":"OSError: /tmp/parler/lib/python3.13/site-packages/torchaudio/lib/_torchaudio.abi3.so: undefined symbol: aoti_torch_abi_version\n"}
+,{"stream_name":"stdout","time":170.863111608,"data":"\n"}
+,{"stream_name":"stdout","time":170.86325048,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":173.130420614,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":173.130449318,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":173.412152776,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":173.412178269,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":174.372448952,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":175.438292703,"data":"[NbConvertApp] Writing 287573 bytes to __results__.html\n"}
+]
