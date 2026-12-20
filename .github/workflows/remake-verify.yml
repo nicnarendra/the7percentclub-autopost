@@ -1,0 +1,32 @@
+name: 7% Club remake tests - line-by-line voice check (lab only, never posted)
+on:
+  push:
+    branches: [claude/project-thread-qvxdrz]
+    paths: ["remakes/verify.txt"]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six faster-whisper soundfile
+      - name: Download takes
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); mkdir -p /tmp/o && kaggle kernels output "$U/seven-club-remakes" -p /tmp/o --force || true
+          grep -v '^#' remakes/verify.txt | while read day take; do cp "/tmp/o/${day}_${take}" "remakes/$day/out/$take"; done
+      - name: Check each line
+        run: grep -v '^#' remakes/verify.txt | while read day take; do python remakes/verify.py "$day" "$take" < /dev/null || echo "FAILED $day"; done
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          for f in remakes/*/out/verify.json; do [ -e "$f" ] && git add -f "$f" || true; done; git diff --cached --quiet && exit 0
+          git commit -m "7% Club remake tests: line-by-line voice check (lab only)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-qvxdrz && git push origin HEAD:claude/project-thread-qvxdrz && break; sleep 7; done
