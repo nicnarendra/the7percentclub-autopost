@@ -1,4 +1,2 @@
-sound check: episode, 83 s, 5 sections, moods curious, playful, reflective, tracks Sneaky Snitch, Hyperfun, Movement Proposition, Deliberate Thought, Funky Chunk
-FAIL: 8 s 'patterns 1-5: single candles, quick cheat-sheet rh' is playful, but 'Hyperfun' is curious
-FAIL: 'Hyperfun' plays for 36% of the episode; keep every track under 30%
-FAIL: 'Movement Proposition' plays for 39% of the episode; keep every track under 30%
+sound check: episode, 83 s, 7 sections, moods curious, playful, reflective, triumphant, tracks Sneaky Snitch, Monkeys Spinning Monkeys, Bushwick Tarantella, Movement Proposition, Inspired, Deliberate Thought, Funky Chunk
+OK
