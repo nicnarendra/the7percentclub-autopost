@@ -17,14 +17,14 @@
   {
    "line": 2,
    "story": "the casino loses single bets and wins over many; your edge is the same",
-   "mood": "steady",
+   "mood": "curious",
    "music": "Enter the Maze",
    "offset": 9.26
   },
   {
    "line": 4,
    "story": "write the plan first and keep the rules for 20 trades; judge after 20",
-   "mood": "driving",
+   "mood": "action",
    "music": "Lewis and Dekalb",
    "offset": 1.72
   },
@@ -45,9 +45,7 @@
  "transitions": [
   1,
   2,
-  3,
   4,
-  5,
   6
  ]
 }

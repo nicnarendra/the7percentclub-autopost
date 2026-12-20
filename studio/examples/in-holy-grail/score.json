@@ -10,7 +10,7 @@
   {
    "line": 1,
    "story": "ADX above 30 means the trend is strong",
-   "mood": "driving",
+   "mood": "urgent",
    "music": "Level Up",
    "offset": 12.17
   },
@@ -24,7 +24,7 @@
   {
    "line": 4,
    "story": "enter when the touch candle high breaks; stop below the pullback low",
-   "mood": "steady",
+   "mood": "reflective",
    "music": "Electro Sketch",
    "offset": 2.21
   },
@@ -45,9 +45,7 @@
  "transitions": [
   1,
   2,
-  3,
   4,
-  5,
   6
  ]
 }

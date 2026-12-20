@@ -17,7 +17,7 @@
   {
    "line": 3,
    "story": "uptrend RSI lives between 40 and 80; buy dips near 40",
-   "mood": "driving",
+   "mood": "hopeful",
    "music": "Digital Lemonade",
    "offset": 16.04
   },
@@ -44,9 +44,7 @@
  ],
  "transitions": [
   1,
-  2,
   3,
-  4,
   5,
   6
  ]

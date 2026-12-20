@@ -24,7 +24,7 @@
   {
    "line": 5,
    "story": "enter on confirmation, stop below the hammer low",
-   "mood": "steady",
+   "mood": "curious",
    "music": "One Sly Move",
    "offset": 0.67
   },
@@ -44,9 +44,7 @@
  ],
  "transitions": [
   1,
-  2,
   3,
-  4,
   5,
   6
  ]

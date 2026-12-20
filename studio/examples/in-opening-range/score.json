@@ -17,14 +17,14 @@
   {
    "line": 3,
    "story": "trade only the break of the range, with the stop on the other side",
-   "mood": "driving",
+   "mood": "action",
    "music": "Lewis and Dekalb",
    "offset": 1.72
   },
   {
    "line": 5,
    "story": "the breakdown works the same way down",
-   "mood": "steady",
+   "mood": "reflective",
    "music": "Electro Sketch",
    "offset": 2.21
   },
@@ -44,9 +44,7 @@
  ],
  "transitions": [
   1,
-  2,
   3,
-  4,
   5,
   6
  ]

@@ -17,14 +17,14 @@
   {
    "line": 2,
    "story": "buy when price breaks the 20-day high",
-   "mood": "driving",
+   "mood": "urgent",
    "music": "Level Up",
    "offset": 12.17
   },
   {
    "line": 4,
    "story": "exit when price breaks the 10-day low; small losses, rare big trends",
-   "mood": "steady",
+   "mood": "reflective",
    "music": "Electro Sketch",
    "offset": 2.21
   },
@@ -45,9 +45,7 @@
  "transitions": [
   1,
   2,
-  3,
   4,
-  5,
   6
  ]
 }

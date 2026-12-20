@@ -17,7 +17,7 @@
   {
    "line": 2,
    "story": "in strong trends price walks the band; selling there fights the trend",
-   "mood": "driving",
+   "mood": "hopeful",
    "music": "Digital Lemonade",
    "offset": 16.04
   },
@@ -45,9 +45,7 @@
  "transitions": [
   1,
   2,
-  3,
   4,
-  5,
   6
  ]
 }
