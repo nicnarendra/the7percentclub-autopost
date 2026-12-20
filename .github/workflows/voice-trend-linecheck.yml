@@ -1,0 +1,25 @@
+name: 7% Club trend Shorts, per-line speech check (days in voice-lab/tomorrow/trend/linecheck.txt; lab only)
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["voice-lab/tomorrow/trend/linecheck.txt"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q faster-whisper soundfile
+      - name: Check
+        run: python voice-lab/tomorrow/trend/line_check.py $(cat voice-lab/tomorrow/trend/linecheck.txt)
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          for d in $(cat voice-lab/tomorrow/trend/linecheck.txt); do git add -f voice-lab/tomorrow/$d/out/lines_heard.json; done; git diff --cached --quiet && exit 0
+          git commit -m "7% Club trend Shorts: per-line speech check"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin voice-lab && git push origin HEAD:voice-lab && break; sleep 7; done
