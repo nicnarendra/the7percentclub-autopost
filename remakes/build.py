@@ -24,7 +24,7 @@ for k, (ln, c) in enumerate(zip(m["lines"], cap)):
 json.dump(seg, open(f"{ex}/segments.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(words, open(f"{ex}/words.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 subprocess.run(["node", f"{ex}/scene.mjs"], check=True)
-subprocess.run(["python", "main/studio/mix.py", ex, "--lead", "0.3", "--score", f"{ex}/score.json"], check=True)
+subprocess.run(["python", "remakes/mix_short.py", ex, "--lead", "0.3", "--score", f"{ex}/score.json", "--root", "main"], check=True)  # one steady bed per Short
 def meas(p):
     ln = subprocess.run(["ffmpeg", "-nostats", "-i", p, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", ln)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", ln)[-1])
@@ -39,7 +39,7 @@ for _ in range(3):
 s = json.load(open(f"{ex}/sound.json")); s["loudness"] = {"I": I, "TP": TP}; json.dump(s, open(f"{ex}/sound.json", "w"), indent=1)
 r = subprocess.run(["python", "main/tools/sound_check.py", f"{ex}/sound.json"], capture_output=True, text=True); print(r.stdout, r.stderr)
 O = f"remakes/build/{slug}"; os.makedirs(O, exist_ok=True)
-shutil.copy(f"{ex}/final.mp4", f"{O}/video.mp4"); shutil.copy(f"{ex}/sound.json", f"{O}/sound.json")
+shutil.copy(f"{ex}/final.mp4", f"{O}/video.mp4"); shutil.copy(f"{ex}/sound.json", f"{O}/sound.json"); shutil.copy(f"{ex}/cues.json", f"{O}/cues.json")
 # small copy for an in-app preview
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{ex}/final.mp4", "-vf", "scale=540:-2", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast",
                 "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", f"{O}/preview.mp4"], check=True)

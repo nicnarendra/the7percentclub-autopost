@@ -39,11 +39,11 @@ function icon(ctx, x, y, cs, s = 9, cw = 26, k = 1) {
 
 function s0(ctx, t) { // Sirf 10 candle pehchaan lo ... Video save kar lo
   stamp(ctx, '10 CANDLES', 540, 300, S(0), t, { size: 120, c: NAVY });
-  P.forEach((p, i) => { const k = pop(t, S(0) + 0.25 + i * 0.22, 0.3); if (k <= 0) return;
+  P.forEach((p, i) => { H.hit('click', S(0) + 0.27 + i * 0.22, 0.16); const k = pop(t, S(0) + 0.25 + i * 0.22, 0.3); if (k <= 0) return;
     const cx = i === 9 ? 540 : 200 + (i % 3) * 340, cy = 470 + Math.floor(i / 3) * 225; scaleIn(ctx, k, cx, cy, () => {
       box(ctx, -150, -95, 300, 190, { fill: '#ffffff', c: '#c9d2dc', lw: 4, seed: 30 + i }); icon(ctx, 0, -20, p.pat, 7, 22);
       text(ctx, p.name, 0, 72, { size: p.name.length > 12 ? 22 : 28, c: SLATE }); }); });
-  const tv = at(0, 'save'); if (t > tv - 0.1) scaleIn(ctx, pop(t, tv, 0.35), 880, 1190, () => { // bookmark
+  const tv = at(0, 'save'); H.hit('page', tv + 0.05, 0.4); if (t > tv - 0.1) scaleIn(ctx, pop(t, tv, 0.35), 880, 1190, () => { // bookmark
     fillPoly(ctx, [[-60, -90], [60, -90], [60, 90], [0, 50], [-60, 90]], YEL, 3, 0.4); text(ctx, 'SAVE', 0, 10, { size: 40, c: '#ffffff' }); });
   if (t > at(0, 'chart')) man(ctx, t, 220, 1440, 'grin', [[-60, -150], [60, -40]], 4, 0.55);
 }
@@ -52,7 +52,8 @@ function pat(i) {
   const p = P[i], cs = CAND[i], B = box_(cs), N = cs.length + 1, L = i + 1, n0 = NPRE[i];
   return (ctx, t) => {
     const tn = at(L, p.name.split(' ')[0].toLowerCase().replace('3', 'three')), tm = S(L) + (E(L) - S(L)) * 0.72;
-    // number badge + name
+    // number badge + name; a pop as each new pattern lands, a soft click when its meaning appears
+    H.hit('pop', S(L) + 0.04, 0.32, 'turn'); H.hit('click', tm + 0.04, 0.2);
     scaleIn(ctx, pop(t, S(L), 0.3), 130, 280, () => { ctx.fillStyle = YEL; ctx.beginPath(); ctx.arc(0, 0, 78, 0, Math.PI * 2); ctx.fill(); text(ctx, String(i + 1), 0, 28, { size: 90, c: '#ffffff' }); });
     w(ctx, p.name, 600, 300, Math.max(S(L), tn - 0.1), t, { size: p.name.length > 13 ? 64 : 80, c: NAVY, dur: 0.45 });
     // trend first, then the pattern grows candle by candle
@@ -73,7 +74,7 @@ function pat(i) {
   };
 }
 function s11(ctx, t) { // Par yaad rakho, candle akeli kuch nahi. Support ya resistance par bane, tabhi dhyaan do.
-  w(ctx, 'AKELI CANDLE = KUCH NAHI', 540, 300, S(11), t, { size: 62, c: RED, dur: 0.5 });
+  H.hit('drop', S(11) + 0.02, 0.55, 'turn', { cut: 0.7 }); w(ctx, 'AKELI CANDLE = KUCH NAHI', 540, 300, S(11), t, { size: 62, c: RED, dur: 0.5 });
   const B = { x0: 80, x1: 1000, top: 520, bot: 1300, min: 96, max: 124 }, N = 14;
   const cs = [...C.mk([121, 118, 119.5, 115, 112, 113, 108.6, 105.2], 7, { wick: 0.3 }), { o: 104.6, c: 105.4, h: 105.8, l: 100.2 }];
   const ts = at(11, 'support'); C.draw(ctx, cs, B, { n: 4 + clamp((t - S(11)) / 1.5) * 5, N, bodyW: 0.55 });

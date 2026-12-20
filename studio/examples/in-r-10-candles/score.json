@@ -1,9 +1,8 @@
-{"sections": [
- {"line": 0, "story": "hook: learn 10 candles and you can read a chart; save this", "mood": "curious", "music": "Sneaky Snitch"},
- {"line": 1, "story": "patterns 1-3: hammer, shooting star, doji, quick cheat-sheet rhythm", "mood": "playful", "music": "Monkeys Spinning Monkeys"},
- {"line": 4, "story": "patterns 4-6: marubozu, spinning top, bullish engulfing, the rhythm keeps moving", "mood": "playful", "music": "Bushwick Tarantella"},
- {"line": 7, "story": "patterns 7-9: bearish engulfing, morning and evening star, reversals", "mood": "curious", "music": "Movement Proposition"},
- {"line": 10, "story": "three white soldiers: buyers fully in control", "mood": "triumphant", "music": "Inspired"},
- {"line": 11, "story": "the rule: a candle alone means nothing, only at support or resistance", "mood": "reflective", "music": "Deliberate Thought"},
- {"line": 12, "story": "question to viewers: comment your favourite", "mood": "playful", "music": "Funky Chunk"}],
- "turns": [1, 4, 7, 10, 11, 12], "transitions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+{"bed": "Chillin Hard", "mood": "curious",
+ "why": "A steady laid-back hip-hop groove: a cheat-sheet you learn and save, same feel start to end, the pops land on its beat",
+ "sections": [
+  {"line": 0, "story": "hook: 10 candles on one sheet, save this"},
+  {"line": 1, "story": "patterns 1 to 5: single candles drawn one by one"},
+  {"line": 6, "story": "patterns 6 to 10: two- and three-candle patterns"},
+  {"line": 11, "story": "the rule: a candle alone means nothing (music drops out for a beat)"},
+  {"line": 12, "story": "comment ask: your favourite pattern"}]}
