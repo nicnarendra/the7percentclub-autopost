@@ -25,20 +25,20 @@
   },
   {
    "start": 35.0,
-   "end": 42.22,
+   "end": 41.05,
    "story": "the US investigation points to his orders",
    "mood": "curious",
    "music": "Investigations"
   },
   {
-   "start": 42.22,
-   "end": 52.66,
+   "start": 41.05,
+   "end": 51.2,
    "story": "arrest, guilty plea, home confinement",
    "mood": "dark",
    "music": "Dark Walk"
   },
   {
-   "start": 52.66,
+   "start": 51.2,
    "end": 59.96,
    "story": "the lesson: don't panic-sell at a big wall in the order book",
    "mood": "reflective",
@@ -84,17 +84,17 @@
    "why": "transition"
   },
   {
-   "t": 42.42,
+   "t": 41.25,
    "sfx": "swish",
    "why": "transition"
   },
   {
-   "t": 49.62,
+   "t": 46.9,
    "sfx": "swish",
    "why": "transition"
   },
   {
-   "t": 52.86,
+   "t": 51.4,
    "sfx": "swish",
    "why": "transition"
   },
@@ -134,17 +134,17 @@
    "why": "transition"
   },
   {
-   "t": 42.87,
+   "t": 41.7,
    "sfx": "pop",
    "why": "transition"
   },
   {
-   "t": 50.07,
+   "t": 47.35,
    "sfx": "pop",
    "why": "transition"
   },
   {
-   "t": 53.31,
+   "t": 51.85,
    "sfx": "pop",
    "why": "transition"
   },
@@ -169,12 +169,12 @@
    "why": "turn"
   },
   {
-   "t": 42.52,
+   "t": 41.35,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 52.96,
+   "t": 51.5,
    "sfx": "drop",
    "why": "turn"
   },
@@ -188,13 +188,13 @@
   12.12,
   29.42,
   35.35,
-  42.57,
-  53.01,
+  41.4,
+  51.55,
   60.31
  ],
  "speech": {
   "voice_db": -27.7,
-  "music_db": -42.8
+  "music_db": -42.7
  },
  "loudness": {
   "I": -14.2,

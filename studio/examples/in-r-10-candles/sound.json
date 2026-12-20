@@ -25,13 +25,13 @@
   },
   {
    "start": 43.17,
-   "end": 61.83,
+   "end": 63.55,
    "story": "patterns 7-9: bearish engulfing, morning and evening star, reversals",
    "mood": "curious",
    "music": "Movement Proposition"
   },
   {
-   "start": 61.83,
+   "start": 63.55,
    "end": 69.61,
    "story": "three white soldiers: buyers fully in control",
    "mood": "triumphant",
@@ -99,7 +99,7 @@
    "why": "transition"
   },
   {
-   "t": 62.03,
+   "t": 63.75,
    "sfx": "swish",
    "why": "transition"
   },
@@ -159,7 +159,7 @@
    "why": "transition"
   },
   {
-   "t": 62.48,
+   "t": 64.2,
    "sfx": "pop",
    "why": "transition"
   },
@@ -189,7 +189,7 @@
    "why": "turn"
   },
   {
-   "t": 62.13,
+   "t": 63.85,
    "sfx": "drop",
    "why": "turn"
   },
@@ -208,7 +208,7 @@
   7.87,
   25.83,
   43.52,
-  62.18,
+  63.9,
   69.96,
   76.47
  ],
