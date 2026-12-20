@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-20T04:26:40.001097+05:30",
- "checked_at_ist": "20 Dec 04:26 IST",
+ "checked_at": "2026-12-20T05:31:38.330354+05:30",
+ "checked_at_ist": "20 Dec 05:31 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -113,18 +113,20 @@
    "item": "2026-12-19-1900-short-costco-chicken",
    "slot_ist": "20 Dec 05:30 IST",
    "slot": "2026-12-19T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=GUB47pMtM7M",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=GUB47pMtM7M&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-19-1900-short-somerton-part3",
    "slot_ist": "20 Dec 05:30 IST",
    "slot": "2026-12-19T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
