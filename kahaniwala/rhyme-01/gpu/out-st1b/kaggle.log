@@ -1,0 +1,456 @@
+[{"stream_name":"stdout","time":1.5729914040000001,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc; df -h /root /kaggle/working | tail -2\n"}
+,{"stream_name":"stdout","time":1.695531535,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.6955579969999999,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.695562313,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.695565762,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.695569302,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.6955727390000002,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.6955776070000002,"data":"4\n"}
+,{"stream_name":"stdout","time":1.6955850909999999,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.695587657,"data":"/dev/loop2       20G  124K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.6955900289999999,"data":"\n"}
+,{"stream_name":"stdout","time":1.695592221,"data":"$ git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo\n"}
+,{"stream_name":"stdout","time":215.23245181,"data":"es:  18% (418/2318)\n"}
+,{"stream_name":"stdout","time":215.232486395,"data":"Updating files:  19% (441/2318)\n"}
+,{"stream_name":"stdout","time":215.232493813,"data":"Updating files:  20% (464/2318)\n"}
+,{"stream_name":"stdout","time":215.232498027,"data":"Updating files:  20% (466/2318)\n"}
+,{"stream_name":"stdout","time":215.232502836,"data":"Updating files:  21% (487/2318)\n"}
+,{"stream_name":"stdout","time":215.232507116,"data":"Updating files:  22% (510/2318)\n"}
+,{"stream_name":"stdout","time":215.232511828,"data":"Updating files:  23% (534/2318)\n"}
+,{"stream_name":"stdout","time":215.232516366,"data":"Updating files:  24% (557/2318)\n"}
+,{"stream_name":"stdout","time":215.232520526,"data":"Updating files:  24% (564/2318)\n"}
+,{"stream_name":"stdout","time":215.232525369,"data":"Updating files:  24% (573/2318)\n"}
+,{"stream_name":"stdout","time":215.232529714,"data":"Updating files:  24% (576/2318)\n"}
+,{"stream_name":"stdout","time":215.232534235,"data":"Updating files:  25% (580/2318)\n"}
+,{"stream_name":"stdout","time":215.232538553,"data":"Updating files:  26% (603/2318)\n"}
+,{"stream_name":"stdout","time":215.232542941,"data":"Updating files:  27% (626/2318)\n"}
+,{"stream_name":"stdout","time":215.232548188,"data":"Updating files:  28% (650/2318)\n"}
+,{"stream_name":"stdout","time":215.232552755,"data":"Updating files:  29% (673/2318)\n"}
+,{"stream_name":"stdout","time":215.232557123,"data":"Updating files:  30% (696/2318)\n"}
+,{"stream_name":"stdout","time":215.232561565,"data":"Updating files:  31% (719/2318)\n"}
+,{"stream_name":"stdout","time":215.232566146,"data":"Updating files:  32% (742/2318)\n"}
+,{"stream_name":"stdout","time":215.232571028,"data":"Updating files:  33% (765/2318)\n"}
+,{"stream_name":"stdout","time":215.232575667,"data":"Updating files:  34% (789/2318)\n"}
+,{"stream_name":"stdout","time":215.232587153,"data":"Updating files:  35% (812/2318)\n"}
+,{"stream_name":"stdout","time":215.232591245,"data":"Updating files:  36% (835/2318)\n"}
+,{"stream_name":"stdout","time":215.23259725,"data":"Updating files:  37% (858/2318)\n"}
+,{"stream_name":"stdout","time":215.232601256,"data":"Updating files:  38% (881/2318)\n"}
+,{"stream_name":"stdout","time":215.232606998,"data":"Updating files:  39% (905/2318)\n"}
+,{"stream_name":"stdout","time":215.232611293,"data":"Updating files:  40% (928/2318)\n"}
+,{"stream_name":"stdout","time":215.232625661,"data":"Updating files:  41% (951/2318)\n"}
+,{"stream_name":"stdout","time":215.232629276,"data":"Updating files:  42% (974/2318)\n"}
+,{"stream_name":"stdout","time":215.232632838,"data":"Updating files:  42% (978/2318)\n"}
+,{"stream_name":"stdout","time":215.232636581,"data":"Updating files:  43% (997/2318)\n"}
+,{"stream_name":"stdout","time":215.232639836,"data":"Updating files:  44% (1020/2318)\n"}
+,{"stream_name":"stdout","time":215.232643053,"data":"Updating files:  45% (1044/2318)\n"}
+,{"stream_name":"stdout","time":215.232646298,"data":"Updating files:  46% (1067/2318)\n"}
+,{"stream_name":"stdout","time":215.232649508,"data":"Updating files:  47% (1090/2318)\n"}
+,{"stream_name":"stdout","time":215.232654258,"data":"Updating files:  47% (1097/2318)\n"}
+,{"stream_name":"stdout","time":215.232661796,"data":"Updating files:  48% (1113/2318)\n"}
+,{"stream_name":"stdout","time":215.232664798,"data":"Updating files:  49% (1136/2318)\n"}
+,{"stream_name":"stdout","time":215.232667957,"data":"Updating files:  50% (1159/2318)\n"}
+,{"stream_name":"stdout","time":215.232670889,"data":"Updating files:  51% (1183/2318)\n"}
+,{"stream_name":"stdout","time":215.232673006,"data":"Updating files:  52% (1206/2318)\n"}
+,{"stream_name":"stdout","time":215.232675171,"data":"Updating files:  53% (1229/2318)\n"}
+,{"stream_name":"stdout","time":215.232677365,"data":"Updating files:  54% (1252/2318)\n"}
+,{"stream_name":"stdout","time":215.232679563,"data":"Updating files:  55% (1275/2318)\n"}
+,{"stream_name":"stdout","time":215.232681756,"data":"Updating files:  56% (1299/2318)\n"}
+,{"stream_name":"stdout","time":215.232683895,"data":"Updating files:  57% (1322/2318)\n"}
+,{"stream_name":"stdout","time":215.232686001,"data":"Updating files:  58% (1345/2318)\n"}
+,{"stream_name":"stdout","time":215.232688302,"data":"Updating files:  59% (1368/2318)\n"}
+,{"stream_name":"stdout","time":215.232690576,"data":"Updating files:  60% (1391/2318)\n"}
+,{"stream_name":"stdout","time":215.2326927,"data":"Updating files:  61% (1414/2318)\n"}
+,{"stream_name":"stdout","time":215.232694878,"data":"Updating files:  62% (1438/2318)\n"}
+,{"stream_name":"stdout","time":215.23269698,"data":"Updating files:  62% (1445/2318)\n"}
+,{"stream_name":"stdout","time":215.232699091,"data":"Updating files:  63% (1461/2318)\n"}
+,{"stream_name":"stdout","time":215.232702185,"data":"Updating files:  64% (1484/2318)\n"}
+,{"stream_name":"stdout","time":215.23271982,"data":"Updating files:  65% (1507/2318)\n"}
+,{"stream_name":"stdout","time":215.232723712,"data":"Updating files:  66% (1530/2318)\n"}
+,{"stream_name":"stdout","time":215.232727516,"data":"Updating files:  67% (1554/2318)\n"}
+,{"stream_name":"stdout","time":215.23273087,"data":"Updating files:  68% (1577/2318)\n"}
+,{"stream_name":"stdout","time":215.232734689,"data":"Updating files:  69% (1600/2318)\n"}
+,{"stream_name":"stdout","time":215.232738356,"data":"Updating files:  70% (1623/2318)\n"}
+,{"stream_name":"stdout","time":215.232741584,"data":"Updating files:  71% (1646/2318)\n"}
+,{"stream_name":"stdout","time":215.232744772,"data":"Updating files:  72% (1669/2318)\n"}
+,{"stream_name":"stdout","time":215.232747973,"data":"Updating files:  73% (1693/2318)\n"}
+,{"stream_name":"stdout","time":215.232753538,"data":"Updating files:  74% (1716/2318)\n"}
+,{"stream_name":"stdout","time":215.23275678,"data":"Updating files:  75% (1739/2318)\n"}
+,{"stream_name":"stdout","time":215.23276015,"data":"Updating files:  76% (1762/2318)\n"}
+,{"stream_name":"stdout","time":215.232764903,"data":"Updating files:  77% (1785/2318)\n"}
+,{"stream_name":"stdout","time":215.232775246,"data":"Updating files:  78% (1809/2318)\n"}
+,{"stream_name":"stdout","time":215.23277901,"data":"Updating files:  79% (1832/2318)\n"}
+,{"stream_name":"stdout","time":215.232782623,"data":"Updating files:  80% (1855/2318)\n"}
+,{"stream_name":"stdout","time":215.232785725,"data":"Updating files:  81% (1878/2318)\n"}
+,{"stream_name":"stdout","time":215.232789363,"data":"Updating files:  82% (1901/2318)\n"}
+,{"stream_name":"stdout","time":215.232792667,"data":"Updating files:  83% (1924/2318)\n"}
+,{"stream_name":"stdout","time":215.23279608,"data":"Updating files:  84% (1948/2318)\n"}
+,{"stream_name":"stdout","time":215.232806829,"data":"Updating files:  85% (1971/2318)\n"}
+,{"stream_name":"stdout","time":215.232810728,"data":"Updating files:  86% (1994/2318)\n"}
+,{"stream_name":"stdout","time":215.232814456,"data":"Updating files:  87% (2017/2318)\n"}
+,{"stream_name":"stdout","time":215.232818197,"data":"Updating files:  88% (2040/2318)\n"}
+,{"stream_name":"stdout","time":215.232821646,"data":"Updating files:  89% (2064/2318)\n"}
+,{"stream_name":"stdout","time":215.232824471,"data":"Updating files:  90% (2087/2318)\n"}
+,{"stream_name":"stdout","time":215.232827295,"data":"Updating files:  91% (2110/2318)\n"}
+,{"stream_name":"stdout","time":215.232830121,"data":"Updating files:  92% (2133/2318)\n"}
+,{"stream_name":"stdout","time":215.232834023,"data":"Updating files:  92% (2143/2318)\n"}
+,{"stream_name":"stdout","time":215.232837086,"data":"Updating files:  93% (2156/2318)\n"}
+,{"stream_name":"stdout","time":215.232840106,"data":"Updating files:  94% (2179/2318)\n"}
+,{"stream_name":"stdout","time":215.232843502,"data":"Updating files:  95% (2203/2318)\n"}
+,{"stream_name":"stdout","time":215.232846785,"data":"Updating files:  96% (2226/2318)\n"}
+,{"stream_name":"stdout","time":215.232849672,"data":"Updating files:  97% (2249/2318)\n"}
+,{"stream_name":"stdout","time":215.232852917,"data":"Updating files:  98% (2272/2318)\n"}
+,{"stream_name":"stdout","time":215.232856373,"data":"Updating files:  99% (2295/2318)\n"}
+,{"stream_name":"stdout","time":215.23285954,"data":"Updating files: 100% (2318/2318)\n"}
+,{"stream_name":"stdout","time":215.232862585,"data":"Updating files: 100% (2318/2318), done.\n"}
+,{"stream_name":"stdout","time":215.232865712,"data":"\n"}
+,{"stream_name":"stdout","time":215.232868742,"data":"$ pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg faster-whisper\n"}
+,{"stream_name":"stdout","time":267.234667258,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":267.234707445,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":267.234713604,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":267.23471869,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":267.234723345,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":267.234727996,"data":"\n"}
+,{"stream_name":"stdout","time":279.288714732,"data":"GPUs 2 using 1 worker\n"}
+,{"stream_name":"stderr","time":309.501609018,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":373.016221447,"data":"\rFetching 3 files:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rFetching 3 files:  33%|███▎      | 1/3 [00:57\u003c01:55, 57.92s/it]\rFetching 3 files: 100%|██████████| 3/3 [00:57\u003c00:00, 19.31s/it]\n"}
+,{"stream_name":"stderr","time":373.553165502,"data":"\rLoading weights:   0%|          | 0/242 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 242/242 [00:00\u003c00:00, 2515.52it/s]\n"}
+,{"stream_name":"stdout","time":2484.501969049,"data":"emb {'s01_drop': 1.35, 's02_cap': 1.64, 's03_swing': 1.48, 's04_lion': 1.53, 's04_lionb': 1.12, 's05_lionno': 1.91, 's06_ele': 1.45, 's07_elelaugh': 1.36, 's08_parrot': 1.37, 's09_sad': 1.73, 's10_open': 1.21, 's11_surprise': 1.67, 's11_surpriseb': 0.97, 's12_cream': 1.59, 's13_party': 1.44, 's13_partyb': 1.56, 's14_second': 1.56}\n"}
+,{"stream_name":"stderr","time":2533.975108499,"data":"\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rFetching 2 files:  50%|█████     | 1/2 [00:00\u003c00:00,  8.63it/s]\rFetching 2 files: 100%|██████████| 2/2 [00:48\u003c00:00, 28.79s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:48\u003c00:00, 24.49s/it]\n"}
+,{"stream_name":"stderr","time":2551.738565991,"data":"\rFetching 8 files:   0%|          | 0/8 [00:00\u003c?, ?it/s]\rFetching 8 files:  62%|██████▎   | 5/8 [00:00\u003c00:00, 45.72it/s]\rFetching 8 files:  88%|████████▊ | 7/8 [00:15\u003c00:00, 45.72it/s]\rFetching 8 files: 100%|██████████| 8/8 [00:17\u003c00:00,  2.71s/it]\rFetching 8 files: 100%|██████████| 8/8 [00:17\u003c00:00,  2.20s/it]\n"}
+,{"stream_name":"stderr","time":2577.005291725,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":2577.005480854,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":2583.561208824,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":2583.561235365,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2583.662299279,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2583.663940567,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":2583.674037662,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":2583.674056224,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2583.778590979,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2585.534738693,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":2623.190062795,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stderr","time":2623.223803338,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":2623.223824804,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":2625.961514819,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  33%|███▎      | 1/3 [00:02\u003c00:05,  2.51s/it]\rLoading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.20it/s]\n"}
+,{"stream_name":"stdout","time":2625.992433039,"data":"21:26:32 [gpu0] loaded 576 1024 81 [1000, 757, 522] 0 MB\n"}
+,{"stream_name":"stderr","time":2677.14232346,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:14\u003c00:29, 14.93s/it]\r 67%|██████▋   | 2/3 [00:27\u003c00:13, 13.26s/it]\r100%|██████████| 3/3 [00:39\u003c00:00, 12.81s/it]\r100%|██████████| 3/3 [00:39\u003c00:00, 13.10s/it]\n"}
+,{"stream_name":"stdout","time":2686.03973243,"data":"21:27:32 [gpu0] s04_lion_s1 latents 60 ok\n"}
+,{"stream_name":"stdout","time":2686.06446872,"data":"21:27:32 [gpu0] s04_lion_s1 queued\n"}
+,{"stream_name":"stdout","time":2686.067221511,"data":"21:27:32 [gpu0] s04_lionb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":2686.067793466,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2686.069972678,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":2686.069984849,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":2686.069990005,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":2686.069994586,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":2686.07000108,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2686.070009258,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":2728.622448184,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:32, 16.13s/it]\r 67%|██████▋   | 2/3 [00:28\u003c00:14, 14.09s/it]\r100%|██████████| 3/3 [00:41\u003c00:00, 13.54s/it]\r100%|██████████| 3/3 [00:41\u003c00:00, 13.89s/it]\n"}
+,{"stream_name":"stdout","time":2739.209251489,"data":"21:28:26 [gpu0] s04_lion_s2 latents 53 ok\n"}
+,{"stream_name":"stdout","time":2739.232114867,"data":"21:28:26 [gpu0] s04_lion_s2 queued\n"}
+,{"stream_name":"stdout","time":2739.234774785,"data":"21:28:26 [gpu0] s04_lionb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":2739.235298182,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2739.235839085,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":2739.235854212,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":2739.235859506,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":2739.23587647,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":2739.235880268,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2739.23588353,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":2784.307403147,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:17\u003c00:34, 17.14s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.98s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.33s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.72s/it]\n"}
+,{"stream_name":"stdout","time":2792.418618016,"data":"21:29:19 [gpu0] s11_surprise_s1 latents 53 ok\n"}
+,{"stream_name":"stdout","time":2792.427899583,"data":"21:29:19 [gpu0] s11_surprise_s1 queued\n"}
+,{"stream_name":"stdout","time":2792.430551165,"data":"21:29:19 [gpu0] s11_surpriseb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":2792.430944127,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2792.431554966,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":2792.431569215,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":2792.431575734,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":2792.431583455,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":2792.431586598,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2792.431589474,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":2792.639362518,"data":"[vost#0:0/libx264 @ 0x589446b98580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2797.557012088,"data":"21:29:24 [dec] s04_lion_s1 saved 106 s 80.68494960469606\n"}
+,{"stream_name":"stderr","time":2837.807821258,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:17\u003c00:34, 17.28s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:15, 15.03s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.34s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.75s/it]\n"}
+,{"stream_name":"stdout","time":2845.114466203,"data":"21:30:11 [gpu0] s11_surprise_s2 latents 53 ok\n"}
+,{"stream_name":"stdout","time":2845.122910078,"data":"21:30:11 [gpu0] s11_surprise_s2 queued\n"}
+,{"stream_name":"stdout","time":2845.125440627,"data":"21:30:11 [gpu0] s11_surpriseb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":2845.125829118,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2845.126375477,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":2845.126390745,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":2845.126397638,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":2845.126403645,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":2845.126409511,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2845.126427415,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":2889.099346479,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.80s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.66s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 13.97s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.37s/it]\n"}
+,{"stream_name":"stdout","time":2896.213257833,"data":"21:31:03 [gpu0] s13_party_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":2896.221710804,"data":"21:31:03 [gpu0] s13_party_s1 queued\n"}
+,{"stream_name":"stdout","time":2896.224291314,"data":"21:31:03 [gpu0] s13_partyb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":2896.224635435,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2896.225151086,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":2896.225168444,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":2896.225174129,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":2896.22517865,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":2896.225183518,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2896.225187706,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":2901.410378452,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x579e2e5aa580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":2906.176688509,"data":"21:31:12 [dec] s04_lion_s2 saved 108 s 80.88682446455476\n"}
+,{"stream_name":"stderr","time":2941.235491443,"data":"\r 33%|███▎      | 1/3 [00:17\u003c00:34, 17.22s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.99s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.31s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.71s/it]\n"}
+,{"stream_name":"stdout","time":2948.397740706,"data":"21:31:55 [gpu0] s13_party_s2 latents 52 ok\n"}
+,{"stream_name":"stdout","time":2948.406117765,"data":"21:31:55 [gpu0] s13_party_s2 queued\n"}
+,{"stream_name":"stdout","time":2948.408646847,"data":"21:31:55 [gpu0] s13_partyb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":2948.409010155,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2948.409529256,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":2948.409544884,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":2948.409550255,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":2948.409554891,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":2948.40955929,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2948.409563368,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":2991.942968538,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.68s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.51s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.82s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.22s/it]\n"}
+,{"stream_name":"stdout","time":2999.069389509,"data":"21:32:45 [gpu0] s01_drop_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":2999.077924366,"data":"21:32:45 [gpu0] s01_drop_s1 queued\n"}
+,{"stream_name":"stderr","time":3010.782666857,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x58d932ced580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3016.221693574,"data":"21:33:03 [dec] s11_surprise_s1 saved 109 s 78.97574689222392\n"}
+,{"stream_name":"stderr","time":3043.504687059,"data":"\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.91s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.73s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.15s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.52s/it]\n"}
+,{"stream_name":"stdout","time":3050.741729113,"data":"21:33:37 [gpu0] s01_drop_s2 latents 52 ok\n"}
+,{"stream_name":"stdout","time":3050.750121685,"data":"21:33:37 [gpu0] s01_drop_s2 queued\n"}
+,{"stream_name":"stderr","time":3094.271995668,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.72s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.54s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.80s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.22s/it]\n"}
+,{"stream_name":"stdout","time":3101.315432894,"data":"21:34:28 [gpu0] s02_cap_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3101.324129458,"data":"21:34:28 [gpu0] s02_cap_s1 queued\n"}
+,{"stream_name":"stderr","time":3120.88818256,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.62s/it][vost#0:0/libx264 @ 0x582b631b8580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3125.755277385,"data":"21:34:52 [dec] s01_drop_s1 saved 109 s 84.62970791384193\n"}
+,{"stream_name":"stderr","time":3145.412031048,"data":"\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.63s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.04s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.40s/it]\n"}
+,{"stream_name":"stdout","time":3152.57668202,"data":"21:35:19 [gpu0] s02_cap_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3152.58511864,"data":"21:35:19 [gpu0] s02_cap_s2 queued\n"}
+,{"stream_name":"stderr","time":3196.176375878,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.78s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.58s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.82s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.24s/it]\n"}
+,{"stream_name":"stdout","time":3203.238441624,"data":"21:36:10 [gpu0] s03_swing_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3203.246844174,"data":"21:36:10 [gpu0] s03_swing_s1 queued\n"}
+,{"stream_name":"stderr","time":3230.407285101,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.60s/it][vost#0:0/libx264 @ 0x55a648617580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3235.2375404,"data":"21:36:42 [dec] s01_drop_s2 saved 109 s 84.59489419742151\n"}
+,{"stream_name":"stderr","time":3246.951998747,"data":"\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.56s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.91s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.29s/it]\n"}
+,{"stream_name":"stdout","time":3254.027956712,"data":"21:37:00 [gpu0] s03_swing_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3254.0362899,"data":"21:37:00 [gpu0] s03_swing_s2 queued\n"}
+,{"stream_name":"stderr","time":3297.914841711,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.97s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.70s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 13.90s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.34s/it]\n"}
+,{"stream_name":"stdout","time":3305.001151694,"data":"21:37:51 [gpu0] s05_lionno_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3305.009815157,"data":"21:37:51 [gpu0] s05_lionno_s1 queued\n"}
+,{"stream_name":"stderr","time":3340.287677395,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.58s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.48s/it][vost#0:0/libx264 @ 0x56f46e79c580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3345.05841788,"data":"21:38:31 [dec] s02_cap_s1 saved 109 s 79.93374471845556\n"}
+,{"stream_name":"stderr","time":3348.62165365,"data":"\r100%|██████████| 3/3 [00:42\u003c00:00, 13.88s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.25s/it]\n"}
+,{"stream_name":"stdout","time":3355.7113345,"data":"21:38:42 [gpu0] s05_lionno_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3355.720376594,"data":"21:38:42 [gpu0] s05_lionno_s2 queued\n"}
+,{"stream_name":"stderr","time":3399.740015991,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.86s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.74s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 13.97s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.39s/it]\n"}
+,{"stream_name":"stdout","time":3406.819899375,"data":"21:39:33 [gpu0] s06_ele_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3406.828178437,"data":"21:39:33 [gpu0] s06_ele_s1 queued\n"}
+,{"stream_name":"stderr","time":3449.474838774,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.62s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.46s/it][vost#0:0/libx264 @ 0x56877cb32580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stderr","time":3450.314613809,"data":"\r100%|██████████| 3/3 [00:42\u003c00:00, 13.82s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.21s/it]\n"}
+,{"stream_name":"stdout","time":3454.547565056,"data":"21:40:21 [dec] s02_cap_s2 saved 109 s 78.99296820865146\n"}
+,{"stream_name":"stdout","time":3458.565825967,"data":"21:40:25 [gpu0] s06_ele_s2 latents 52 ok\n"}
+,{"stream_name":"stdout","time":3458.574477104,"data":"21:40:25 [gpu0] s06_ele_s2 queued\n"}
+,{"stream_name":"stderr","time":3502.823771792,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.83s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.85s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.05s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.46s/it]\n"}
+,{"stream_name":"stdout","time":3509.944296976,"data":"21:41:16 [gpu0] s07_elelaugh_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3509.952845041,"data":"21:41:16 [gpu0] s07_elelaugh_s1 queued\n"}
+,{"stream_name":"stderr","time":3553.258213826,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.55s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.42s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.76s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.15s/it]\n"}
+,{"stream_name":"stderr","time":3559.673673173,"data":"[vost#0:0/libx264 @ 0x567e16f58580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3560.815414695,"data":"21:42:07 [gpu0] s07_elelaugh_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3560.828089502,"data":"21:42:07 [gpu0] s07_elelaugh_s2 queued\n"}
+,{"stream_name":"stdout","time":3564.836876682,"data":"21:42:11 [dec] s03_swing_s1 saved 110 s 83.49568563392623\n"}
+,{"stream_name":"stderr","time":3606.014115954,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.95s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.90s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.17s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.57s/it]\n"}
+,{"stream_name":"stdout","time":3613.188138662,"data":"21:42:59 [gpu0] s08_parrot_s1 latents 52 ok\n"}
+,{"stream_name":"stdout","time":3613.196631744,"data":"21:42:59 [gpu0] s08_parrot_s1 queued\n"}
+,{"stream_name":"stderr","time":3656.541374373,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.62s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.44s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.76s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.16s/it]\n"}
+,{"stream_name":"stdout","time":3663.707742454,"data":"21:43:50 [gpu0] s08_parrot_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3663.716533538,"data":"21:43:50 [gpu0] s08_parrot_s2 queued\n"}
+,{"stream_name":"stderr","time":3669.581644544,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x58007c2a9580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3674.710701665,"data":"21:44:01 [dec] s03_swing_s2 saved 109 s 84.0708540650165\n"}
+,{"stream_name":"stderr","time":3708.233432756,"data":"\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.87s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.80s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.17s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.55s/it]\n"}
+,{"stream_name":"stdout","time":3715.334585472,"data":"21:44:42 [gpu0] s09_sad_s1 latents 52 ok\n"}
+,{"stream_name":"stdout","time":3715.342844257,"data":"21:44:42 [gpu0] s09_sad_s1 queued\n"}
+,{"stream_name":"stderr","time":3758.647114135,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.61s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.45s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.74s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.15s/it]\n"}
+,{"stream_name":"stdout","time":3765.74768018,"data":"21:45:32 [gpu0] s09_sad_s2 latents 50 ok\n"}
+,{"stream_name":"stdout","time":3765.756166811,"data":"21:45:32 [gpu0] s09_sad_s2 queued\n"}
+,{"stream_name":"stderr","time":3779.319414406,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x562b31e8b580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3784.24876936,"data":"21:45:51 [dec] s05_lionno_s1 saved 109 s 84.02036019325888\n"}
+,{"stream_name":"stderr","time":3809.935881062,"data":"\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.75s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.63s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.08s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.44s/it]\n"}
+,{"stream_name":"stdout","time":3817.019716678,"data":"21:46:23 [gpu0] s10_open_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3817.029044258,"data":"21:46:23 [gpu0] s10_open_s1 queued\n"}
+,{"stream_name":"stderr","time":3860.36820473,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.66s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.46s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.75s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.16s/it]\n"}
+,{"stream_name":"stdout","time":3867.478053309,"data":"21:47:14 [gpu0] s10_open_s2 latents 50 ok\n"}
+,{"stream_name":"stdout","time":3867.486765121,"data":"21:47:14 [gpu0] s10_open_s2 queued\n"}
+,{"stream_name":"stderr","time":3888.931464251,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.65s/it][vost#0:0/libx264 @ 0x5cc6f5230580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":3893.817127746,"data":"21:47:40 [dec] s05_lionno_s2 saved 109 s 82.34485638644648\n"}
+,{"stream_name":"stderr","time":3911.365336888,"data":"\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.58s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 13.97s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.34s/it]\n"}
+,{"stream_name":"stdout","time":3918.457424944,"data":"21:48:05 [gpu0] s12_cream_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3918.46641242,"data":"21:48:05 [gpu0] s12_cream_s1 queued\n"}
+,{"stream_name":"stderr","time":3962.117752274,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.86s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.60s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.83s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.27s/it]\n"}
+,{"stream_name":"stdout","time":3969.262146527,"data":"21:48:56 [gpu0] s12_cream_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":3969.270857074,"data":"21:48:56 [gpu0] s12_cream_s2 queued\n"}
+,{"stream_name":"stderr","time":3998.491731175,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.58s/it][vost#0:0/libx264 @ 0x5b556a61e580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4003.366734364,"data":"21:49:30 [dec] s06_ele_s1 saved 109 s 76.25872224383623\n"}
+,{"stream_name":"stderr","time":4013.013801932,"data":"\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.53s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.92s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.29s/it]\n"}
+,{"stream_name":"stdout","time":4020.119751713,"data":"21:49:46 [gpu0] s14_second_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":4020.128348847,"data":"21:49:46 [gpu0] s14_second_s1 queued\n"}
+,{"stream_name":"stderr","time":4064.022568567,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.90s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.69s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 13.91s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.34s/it]\n"}
+,{"stream_name":"stdout","time":4071.100326625,"data":"21:50:37 [gpu0] s14_second_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":4071.108862286,"data":"21:50:37 [gpu0] s14_second_s2 queued\n"}
+,{"stream_name":"stderr","time":4107.925335033,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.61s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.44s/it][vost#0:0/libx264 @ 0x5893622dc580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4112.863850366,"data":"21:51:19 [dec] s06_ele_s2 saved 109 s 76.94710836266115\n"}
+,{"stream_name":"stderr","time":4114.665010905,"data":"\r100%|██████████| 3/3 [00:42\u003c00:00, 13.86s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.23s/it]\n"}
+,{"stream_name":"stdout","time":4121.810882772,"data":"21:51:28 [gpu0] s04_lion_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":4121.821041382,"data":"21:51:28 [gpu0] s04_lion_s1 queued\n"}
+,{"stream_name":"stdout","time":4121.82783011,"data":"21:51:28 [gpu0] s04_lionb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":4121.828301867,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4121.8289505,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":4121.828982681,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":4121.828989394,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":4121.828995307,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":4121.82900091,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4121.829006249,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":4165.914759023,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.88s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.78s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 13.97s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.40s/it]\n"}
+,{"stream_name":"stdout","time":4173.021407391,"data":"21:52:19 [gpu0] s04_lion_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":4173.029728508,"data":"21:52:19 [gpu0] s04_lion_s2 queued\n"}
+,{"stream_name":"stdout","time":4173.032253236,"data":"21:52:19 [gpu0] s04_lionb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":4173.032507444,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4173.032842112,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":4173.032854339,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":4173.032860813,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":4173.032866381,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":4173.032871907,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4173.0328772,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":4216.331221174,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:32, 16.49s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.41s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.76s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.15s/it]\n"}
+,{"stream_name":"stderr","time":4217.461868269,"data":"[vost#0:0/libx264 @ 0x564f4c343580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4222.476344502,"data":"21:53:09 [dec] s07_elelaugh_s1 saved 109 s 79.61762821581311\n"}
+,{"stream_name":"stdout","time":4224.923971988,"data":"21:53:11 [gpu0] s11_surprise_s1 latents 52 ok\n"}
+,{"stream_name":"stdout","time":4224.932358448,"data":"21:53:11 [gpu0] s11_surprise_s1 queued\n"}
+,{"stream_name":"stdout","time":4224.934972423,"data":"21:53:11 [gpu0] s11_surpriseb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":4224.935387054,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4224.935934335,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":4224.935945566,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":4224.93594962,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":4224.935953259,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":4224.93595706,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4224.93596043,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":4269.07507574,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.70s/it]\r 67%|██████▋   | 2/3 [00:30\u003c00:14, 14.78s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.03s/it]\r100%|██████████| 3/3 [00:43\u003c00:00, 14.43s/it]\n"}
+,{"stream_name":"stdout","time":4276.121662379,"data":"21:54:02 [gpu0] s11_surprise_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":4276.13238206,"data":"21:54:02 [gpu0] s11_surprise_s2 queued\n"}
+,{"stream_name":"stdout","time":4276.135217325,"data":"21:54:02 [gpu0] s11_surpriseb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":4276.135648326,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4276.136322873,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":4276.136337841,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":4276.136343024,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":4276.136347407,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":4276.136351894,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4276.13635647,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":4319.452461609,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s]\r 33%|███▎      | 1/3 [00:16\u003c00:33, 16.55s/it]\r 67%|██████▋   | 2/3 [00:29\u003c00:14, 14.43s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 13.75s/it]\r100%|██████████| 3/3 [00:42\u003c00:00, 14.14s/it]\n"}
+,{"stream_name":"stdout","time":4326.694566392,"data":"21:54:53 [gpu0] s13_party_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":4326.713433565,"data":"21:54:53 [gpu0] s13_party_s1 queued\n"}
+,{"stream_name":"stdout","time":4326.716206799,"data":"21:54:53 [gpu0] s13_partyb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":4326.716595278,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4326.71757116,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":4326.717595603,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":4326.717600288,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":4326.717604343,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":4326.717608178,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4326.717611563,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":4327.777739862,"data":"\r  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x57cf8bc0d580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4332.699045304,"data":"21:54:59 [dec] s04_lion_s1 saved 110 s 80.68494960469606\n"}
+,{"stream_name":"stderr","time":4372.083313338,"data":"\r 33%|███▎      | 1/3 [00:17\u003c00:35, 17.64s/it]\r 67%|██████▋   | 2/3 [00:31\u003c00:15, 15.19s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.34s/it]\r100%|██████████| 3/3 [00:44\u003c00:00, 14.82s/it]\n"}
+,{"stream_name":"stdout","time":4379.233714094,"data":"21:55:46 [gpu0] s13_party_s2 latents 53 ok\n"}
+,{"stream_name":"stdout","time":4379.244102462,"data":"21:55:46 [gpu0] s13_party_s2 queued\n"}
+,{"stream_name":"stdout","time":4379.246758641,"data":"21:55:46 [gpu0] s13_partyb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stderr","time":4379.247312156,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4379.247759803,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 49, in worker\n"}
+,{"stream_name":"stderr","time":4379.24777252,"data":"    im = prep(im, None if sh_[\"img\"] == \"@prev\" else sh_.get(\"crop\"))\n"}
+,{"stream_name":"stderr","time":4379.247779142,"data":"  File \"/tmp/repo/kahaniwala/rhyme-01/gpu/st1b.py\", line 40, in prep\n"}
+,{"stream_name":"stderr","time":4379.247785257,"data":"    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)\n"}
+,{"stream_name":"stderr","time":4379.247790979,"data":"                ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4379.247796473,"data":"AttributeError: 'NoneType' object has no attribute 'width'\n"}
+,{"stream_name":"stderr","time":4436.787767984,"data":"[vost#0:0/libx264 @ 0x5ad5a065e580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4440.69819079,"data":"21:56:47 [dec] s04_lion_s2 saved 107 s 80.88682446455476\n"}
+,{"stream_name":"stderr","time":4544.789424353,"data":"[vost#0:0/libx264 @ 0x588a4b2df580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4548.687973426,"data":"21:58:35 [dec] s07_elelaugh_s2 saved 107 s 79.0595241466975\n"}
+,{"stream_name":"stderr","time":4652.673259123,"data":"[vost#0:0/libx264 @ 0x571213e59580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4656.710280524,"data":"22:00:23 [dec] s08_parrot_s1 saved 107 s 83.9006539191137\n"}
+,{"stream_name":"stderr","time":4760.683224811,"data":"[vost#0:0/libx264 @ 0x5abbb2ed7580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4764.76330322,"data":"22:02:11 [dec] s08_parrot_s2 saved 107 s 83.47421211425537\n"}
+,{"stream_name":"stderr","time":4868.704512946,"data":"[vost#0:0/libx264 @ 0x56276ae18580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4873.002360059,"data":"22:03:59 [dec] s09_sad_s1 saved 108 s 82.58354208831172\n"}
+,{"stream_name":"stderr","time":4976.92523296,"data":"[vost#0:0/libx264 @ 0x5cb765f03580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":4980.946049582,"data":"22:05:47 [dec] s09_sad_s2 saved 107 s 83.69882221268541\n"}
+,{"stream_name":"stderr","time":5084.895826234,"data":"[vost#0:0/libx264 @ 0x593eb5c2c580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5088.852552066,"data":"22:07:35 [dec] s10_open_s1 saved 107 s 80.66575905748172\n"}
+,{"stream_name":"stderr","time":5192.789566803,"data":"[vost#0:0/libx264 @ 0x571b22b6c580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5196.783386891,"data":"22:09:23 [dec] s10_open_s2 saved 107 s 80.23450525028768\n"}
+,{"stream_name":"stderr","time":5300.729981805,"data":"[vost#0:0/libx264 @ 0x5d1e799c3580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5305.423007025,"data":"22:11:12 [dec] s11_surprise_s1 saved 108 s 78.97574689222392\n"}
+,{"stream_name":"stderr","time":5409.375050289,"data":"[vost#0:0/libx264 @ 0x582adc4db580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5413.950678153,"data":"22:13:00 [dec] s11_surprise_s2 saved 108 s 78.74944935467235\n"}
+,{"stream_name":"stderr","time":5518.031126182,"data":"[vost#0:0/libx264 @ 0x5634d1358580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5522.482151663,"data":"22:14:49 [dec] s12_cream_s1 saved 108 s 83.8194980240293\n"}
+,{"stream_name":"stderr","time":5626.44852152,"data":"[vost#0:0/libx264 @ 0x5ab183843580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5630.26365773,"data":"22:16:37 [dec] s12_cream_s2 saved 107 s 84.39402088799082\n"}
+,{"stream_name":"stderr","time":5734.203020893,"data":"[vost#0:0/libx264 @ 0x584039df5580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5738.413804748,"data":"22:18:25 [dec] s13_party_s1 saved 108 s 80.8847483545012\n"}
+,{"stream_name":"stderr","time":5842.513200403,"data":"[vost#0:0/libx264 @ 0x5bdd3ced9580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5846.775398468,"data":"22:20:13 [dec] s13_party_s2 saved 108 s 81.10944423794302\n"}
+,{"stream_name":"stderr","time":5950.673256762,"data":"[vost#0:0/libx264 @ 0x5bd33473a580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":5954.946427434,"data":"22:22:01 [dec] s14_second_s1 saved 108 s 80.87646794770197\n"}
+,{"stream_name":"stderr","time":6058.934394294,"data":"[vost#0:0/libx264 @ 0x57fe889b2580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":6063.153185764,"data":"22:23:49 [dec] s14_second_s2 saved 108 s 80.62194457033911\n"}
+,{"stream_name":"stdout","time":6064.706222738,"data":"$ ls -la /kaggle/working/out; cat /kaggle/working/out/log_gpu*.txt /kaggle/working/out/log_dec.txt\n"}
+,{"stream_name":"stdout","time":6065.231133482,"data":"latents 51 ok\n"}
+,{"stream_name":"stdout","time":6065.231165901,"data":"21:49:46 [gpu0] s14_second_s1 queued\n"}
+,{"stream_name":"stdout","time":6065.231171724,"data":"21:50:37 [gpu0] s14_second_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":6065.231176417,"data":"21:50:37 [gpu0] s14_second_s2 queued\n"}
+,{"stream_name":"stdout","time":6065.231181004,"data":"21:51:28 [gpu0] s04_lion_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":6065.231185673,"data":"21:51:28 [gpu0] s04_lion_s1 queued\n"}
+,{"stream_name":"stdout","time":6065.231190044,"data":"21:51:28 [gpu0] s04_lionb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stdout","time":6065.231194523,"data":"21:52:19 [gpu0] s04_lion_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":6065.231199174,"data":"21:52:19 [gpu0] s04_lion_s2 queued\n"}
+,{"stream_name":"stdout","time":6065.23120357,"data":"21:52:19 [gpu0] s04_lionb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stdout","time":6065.231208209,"data":"21:53:11 [gpu0] s11_surprise_s1 latents 52 ok\n"}
+,{"stream_name":"stdout","time":6065.23121757,"data":"21:53:11 [gpu0] s11_surprise_s1 queued\n"}
+,{"stream_name":"stdout","time":6065.231222019,"data":"21:53:11 [gpu0] s11_surpriseb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stdout","time":6065.231226751,"data":"21:54:02 [gpu0] s11_surprise_s2 latents 51 ok\n"}
+,{"stream_name":"stdout","time":6065.231231207,"data":"21:54:02 [gpu0] s11_surprise_s2 queued\n"}
+,{"stream_name":"stdout","time":6065.231235802,"data":"21:54:02 [gpu0] s11_surpriseb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stdout","time":6065.23124084,"data":"21:54:53 [gpu0] s13_party_s1 latents 51 ok\n"}
+,{"stream_name":"stdout","time":6065.231245062,"data":"21:54:53 [gpu0] s13_party_s1 queued\n"}
+,{"stream_name":"stdout","time":6065.231249707,"data":"21:54:53 [gpu0] s13_partyb_s1 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stdout","time":6065.231254098,"data":"21:55:46 [gpu0] s13_party_s2 latents 53 ok\n"}
+,{"stream_name":"stdout","time":6065.231258721,"data":"21:55:46 [gpu0] s13_party_s2 queued\n"}
+,{"stream_name":"stdout","time":6065.231262987,"data":"21:55:46 [gpu0] s13_partyb_s2 FAILED AttributeError(\"'NoneType' object has no attribute 'width'\")\n"}
+,{"stream_name":"stdout","time":6065.231268227,"data":"21:29:24 [dec] s04_lion_s1 saved 106 s 80.68494960469606\n"}
+,{"stream_name":"stdout","time":6065.231272732,"data":"21:31:12 [dec] s04_lion_s2 saved 108 s 80.88682446455476\n"}
+,{"stream_name":"stdout","time":6065.231276999,"data":"21:33:03 [dec] s11_surprise_s1 saved 109 s 78.97574689222392\n"}
+,{"stream_name":"stdout","time":6065.231281595,"data":"21:34:52 [dec] s01_drop_s1 saved 109 s 84.62970791384193\n"}
+,{"stream_name":"stdout","time":6065.231286175,"data":"21:36:42 [dec] s01_drop_s2 saved 109 s 84.59489419742151\n"}
+,{"stream_name":"stdout","time":6065.23129106,"data":"21:38:31 [dec] s02_cap_s1 saved 109 s 79.93374471845556\n"}
+,{"stream_name":"stdout","time":6065.231307322,"data":"21:40:21 [dec] s02_cap_s2 saved 109 s 78.99296820865146\n"}
+,{"stream_name":"stdout","time":6065.231310934,"data":"21:42:11 [dec] s03_swing_s1 saved 110 s 83.49568563392623\n"}
+,{"stream_name":"stdout","time":6065.23131464,"data":"21:44:01 [dec] s03_swing_s2 saved 109 s 84.0708540650165\n"}
+,{"stream_name":"stdout","time":6065.231318285,"data":"21:45:51 [dec] s05_lionno_s1 saved 109 s 84.02036019325888\n"}
+,{"stream_name":"stdout","time":6065.231321497,"data":"21:47:40 [dec] s05_lionno_s2 saved 109 s 82.34485638644648\n"}
+,{"stream_name":"stdout","time":6065.231324601,"data":"21:49:30 [dec] s06_ele_s1 saved 109 s 76.25872224383623\n"}
+,{"stream_name":"stdout","time":6065.231327782,"data":"21:51:19 [dec] s06_ele_s2 saved 109 s 76.94710836266115\n"}
+,{"stream_name":"stdout","time":6065.231331286,"data":"21:53:09 [dec] s07_elelaugh_s1 saved 109 s 79.61762821581311\n"}
+,{"stream_name":"stdout","time":6065.231336063,"data":"21:54:59 [dec] s04_lion_s1 saved 110 s 80.68494960469606\n"}
+,{"stream_name":"stdout","time":6065.231340098,"data":"21:56:47 [dec] s04_lion_s2 saved 107 s 80.88682446455476\n"}
+,{"stream_name":"stdout","time":6065.231343903,"data":"21:58:35 [dec] s07_elelaugh_s2 saved 107 s 79.0595241466975\n"}
+,{"stream_name":"stdout","time":6065.231347123,"data":"22:00:23 [dec] s08_parrot_s1 saved 107 s 83.9006539191137\n"}
+,{"stream_name":"stdout","time":6065.231351235,"data":"22:02:11 [dec] s08_parrot_s2 saved 107 s 83.47421211425537\n"}
+,{"stream_name":"stdout","time":6065.23135445,"data":"22:03:59 [dec] s09_sad_s1 saved 108 s 82.58354208831172\n"}
+,{"stream_name":"stdout","time":6065.231357776,"data":"22:05:47 [dec] s09_sad_s2 saved 107 s 83.69882221268541\n"}
+,{"stream_name":"stdout","time":6065.231360802,"data":"22:07:35 [dec] s10_open_s1 saved 107 s 80.66575905748172\n"}
+,{"stream_name":"stdout","time":6065.23136395,"data":"22:09:23 [dec] s10_open_s2 saved 107 s 80.23450525028768\n"}
+,{"stream_name":"stdout","time":6065.231367838,"data":"22:11:12 [dec] s11_surprise_s1 saved 108 s 78.97574689222392\n"}
+,{"stream_name":"stdout","time":6065.231371066,"data":"22:13:00 [dec] s11_surprise_s2 saved 108 s 78.74944935467235\n"}
+,{"stream_name":"stdout","time":6065.231374659,"data":"22:14:49 [dec] s12_cream_s1 saved 108 s 83.8194980240293\n"}
+,{"stream_name":"stdout","time":6065.231377693,"data":"22:16:37 [dec] s12_cream_s2 saved 107 s 84.39402088799082\n"}
+,{"stream_name":"stdout","time":6065.231381276,"data":"22:18:25 [dec] s13_party_s1 saved 108 s 80.8847483545012\n"}
+,{"stream_name":"stdout","time":6065.231384787,"data":"22:20:13 [dec] s13_party_s2 saved 108 s 81.10944423794302\n"}
+,{"stream_name":"stdout","time":6065.231388318,"data":"22:22:01 [dec] s14_second_s1 saved 108 s 80.87646794770197\n"}
+,{"stream_name":"stdout","time":6065.231391723,"data":"22:23:49 [dec] s14_second_s2 saved 108 s 80.62194457033911\n"}
+,{"stream_name":"stdout","time":6065.231395576,"data":"\n"}
+,{"stream_name":"stderr","time":6070.124521026,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6070.124565922,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6070.618512354,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6070.618553491,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6073.902762498,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6075.302057286,"data":"[NbConvertApp] Writing 344754 bytes to __results__.html\n"}
+]

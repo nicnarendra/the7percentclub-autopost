@@ -1,0 +1,81 @@
+21:26:32 [gpu0] loaded 576 1024 81 [1000, 757, 522] 0 MB
+21:27:32 [gpu0] s04_lion_s1 latents 60 ok
+21:27:32 [gpu0] s04_lion_s1 queued
+21:27:32 [gpu0] s04_lionb_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:28:26 [gpu0] s04_lion_s2 latents 53 ok
+21:28:26 [gpu0] s04_lion_s2 queued
+21:28:26 [gpu0] s04_lionb_s2 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:29:19 [gpu0] s11_surprise_s1 latents 53 ok
+21:29:19 [gpu0] s11_surprise_s1 queued
+21:29:19 [gpu0] s11_surpriseb_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:30:11 [gpu0] s11_surprise_s2 latents 53 ok
+21:30:11 [gpu0] s11_surprise_s2 queued
+21:30:11 [gpu0] s11_surpriseb_s2 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:31:03 [gpu0] s13_party_s1 latents 51 ok
+21:31:03 [gpu0] s13_party_s1 queued
+21:31:03 [gpu0] s13_partyb_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:31:55 [gpu0] s13_party_s2 latents 52 ok
+21:31:55 [gpu0] s13_party_s2 queued
+21:31:55 [gpu0] s13_partyb_s2 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:32:45 [gpu0] s01_drop_s1 latents 51 ok
+21:32:45 [gpu0] s01_drop_s1 queued
+21:33:37 [gpu0] s01_drop_s2 latents 52 ok
+21:33:37 [gpu0] s01_drop_s2 queued
+21:34:28 [gpu0] s02_cap_s1 latents 51 ok
+21:34:28 [gpu0] s02_cap_s1 queued
+21:35:19 [gpu0] s02_cap_s2 latents 51 ok
+21:35:19 [gpu0] s02_cap_s2 queued
+21:36:10 [gpu0] s03_swing_s1 latents 51 ok
+21:36:10 [gpu0] s03_swing_s1 queued
+21:37:00 [gpu0] s03_swing_s2 latents 51 ok
+21:37:00 [gpu0] s03_swing_s2 queued
+21:37:51 [gpu0] s05_lionno_s1 latents 51 ok
+21:37:51 [gpu0] s05_lionno_s1 queued
+21:38:42 [gpu0] s05_lionno_s2 latents 51 ok
+21:38:42 [gpu0] s05_lionno_s2 queued
+21:39:33 [gpu0] s06_ele_s1 latents 51 ok
+21:39:33 [gpu0] s06_ele_s1 queued
+21:40:25 [gpu0] s06_ele_s2 latents 52 ok
+21:40:25 [gpu0] s06_ele_s2 queued
+21:41:16 [gpu0] s07_elelaugh_s1 latents 51 ok
+21:41:16 [gpu0] s07_elelaugh_s1 queued
+21:42:07 [gpu0] s07_elelaugh_s2 latents 51 ok
+21:42:07 [gpu0] s07_elelaugh_s2 queued
+21:42:59 [gpu0] s08_parrot_s1 latents 52 ok
+21:42:59 [gpu0] s08_parrot_s1 queued
+21:43:50 [gpu0] s08_parrot_s2 latents 51 ok
+21:43:50 [gpu0] s08_parrot_s2 queued
+21:44:42 [gpu0] s09_sad_s1 latents 52 ok
+21:44:42 [gpu0] s09_sad_s1 queued
+21:45:32 [gpu0] s09_sad_s2 latents 50 ok
+21:45:32 [gpu0] s09_sad_s2 queued
+21:46:23 [gpu0] s10_open_s1 latents 51 ok
+21:46:23 [gpu0] s10_open_s1 queued
+21:47:14 [gpu0] s10_open_s2 latents 50 ok
+21:47:14 [gpu0] s10_open_s2 queued
+21:48:05 [gpu0] s12_cream_s1 latents 51 ok
+21:48:05 [gpu0] s12_cream_s1 queued
+21:48:56 [gpu0] s12_cream_s2 latents 51 ok
+21:48:56 [gpu0] s12_cream_s2 queued
+21:49:46 [gpu0] s14_second_s1 latents 51 ok
+21:49:46 [gpu0] s14_second_s1 queued
+21:50:37 [gpu0] s14_second_s2 latents 51 ok
+21:50:37 [gpu0] s14_second_s2 queued
+21:51:28 [gpu0] s04_lion_s1 latents 51 ok
+21:51:28 [gpu0] s04_lion_s1 queued
+21:51:28 [gpu0] s04_lionb_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:52:19 [gpu0] s04_lion_s2 latents 51 ok
+21:52:19 [gpu0] s04_lion_s2 queued
+21:52:19 [gpu0] s04_lionb_s2 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:53:11 [gpu0] s11_surprise_s1 latents 52 ok
+21:53:11 [gpu0] s11_surprise_s1 queued
+21:53:11 [gpu0] s11_surpriseb_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:54:02 [gpu0] s11_surprise_s2 latents 51 ok
+21:54:02 [gpu0] s11_surprise_s2 queued
+21:54:02 [gpu0] s11_surpriseb_s2 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:54:53 [gpu0] s13_party_s1 latents 51 ok
+21:54:53 [gpu0] s13_party_s1 queued
+21:54:53 [gpu0] s13_partyb_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+21:55:46 [gpu0] s13_party_s2 latents 53 ok
+21:55:46 [gpu0] s13_party_s2 queued
+21:55:46 [gpu0] s13_partyb_s2 FAILED AttributeError("'NoneType' object has no attribute 'width'")
