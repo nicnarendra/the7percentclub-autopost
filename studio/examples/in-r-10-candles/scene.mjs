@@ -11,8 +11,8 @@ const { w, stamp, scaleIn, man, label, cta } = H;
 
 // patterns: ctx = closes before the pattern (trend), pat = the pattern candles
 const P = [
-  { name: 'HAMMER', ctx: [121, 119, 120, 116, 113, 114, 110], pat: [{ o: 109.6, c: 110.6, h: 111, l: 103 }], side: 'buy', mean: 'KHAREEDAAR LAUT AAYE' },
-  { name: 'SHOOTING STAR', ctx: [100, 102.5, 101.8, 105, 107.5, 106.8, 110.5], pat: [{ o: 110.8, c: 110, h: 117.5, l: 109.6 }], side: 'sell', mean: 'BECHNE WAALE HAAVI' },
+  { name: 'HAMMER', ctx: [121, 119, 120, 116, 113, 114, 110], pat: [{ o: 108.6, c: 110.8, h: 111.2, l: 102.8 }], side: 'buy', mean: 'KHAREEDAAR LAUT AAYE' },
+  { name: 'SHOOTING STAR', ctx: [100, 102.5, 101.8, 105, 107.5, 106.8, 110.5], pat: [{ o: 111, c: 108.9, h: 117.6, l: 108.6 }], side: 'sell', mean: 'BECHNE WAALE HAAVI' },
   { name: 'DOJI', ctx: [100, 103, 102, 104.5, 103.6, 105.2], pat: [{ o: 105.2, c: 105.3, h: 109, l: 101.6 }], side: 'both', mean: 'BAZAAR ULJHAN MEIN' },
   { name: 'MARUBOZU', ctx: [100, 101.2, 99.6, 100.8, 99.9, 100.4], pat: [{ o: 100.4, c: 109.6, h: 109.6, l: 100.4 }], side: 'buy', mean: 'POORI TAAQAT' },
   { name: 'SPINNING TOP', ctx: [100, 102, 101, 103, 102.2, 103.4], pat: [{ o: 103.2, c: 104, h: 107.4, l: 99.6 }], side: 'both', mean: 'KOI NAHI JEET RAHA' },
@@ -30,6 +30,7 @@ const NUMW = ['EK', 'DO', 'TEEN', 'CHAAR', 'PAANCH', 'CHHAH', 'SAAT', 'AATH', 'N
 // mini candle icon for the cheat-sheet grid; d = OHLC centred around 0, s = px per unit
 function icon(ctx, x, y, cs, s = 9, cw = 26, k = 1) {
   const all = cs.flatMap(d => [d.h, d.l]), mid = (Math.max(...all) + Math.min(...all)) / 2, gap = cw * 1.5;
+  s = Math.min(16, 118 / (Math.max(...all) - Math.min(...all)));
   cs.forEach((d, j) => { const xx = x + (j - (cs.length - 1) / 2) * gap, Y = p => y - (p - mid) * s * k, col = d.c >= d.o ? GRN : RED;
     ctx.save(); ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 4; ctx.lineCap = 'round';
     ctx.beginPath(); ctx.moveTo(xx, Y(d.h)); ctx.lineTo(xx, Y(d.l)); ctx.stroke();
@@ -62,12 +63,12 @@ function pat(i) {
       box(ctx, xa, ya, xb - xa, yb - ya, { c: YEL, lw: 6, seed: 50 + i, prog: ramp(t, S(L) + 0.7, 0.5) }); }
     // what it means
     const mk = ramp(t, tm, 0.35); if (mk > 0) { const col = p.side === 'buy' ? GRN : p.side === 'sell' ? RED : BLUE;
-      scaleIn(ctx, pop(t, tm, 0.35), 540, 1370, () => { box(ctx, -420, -62, 840, 124, { fill: col, c: col, lw: 4, seed: 70 + i }); text(ctx, p.mean, 0, 22, { size: p.mean.length > 18 ? 54 : 64, c: '#ffffff' }); }); }
+      scaleIn(ctx, pop(t, tm, 0.35), 540, 1370, () => { box(ctx, -330, -62, 660, 124, { fill: col, c: col, lw: 4, seed: 70 + i }); text(ctx, p.mean, 0, 20, { size: p.mean.length > 18 ? 44 : p.mean.length > 14 ? 52 : 60, c: '#ffffff' }); }); }
     // buyers / sellers react
-    const x = i % 2 ? 880 : 200;
-    if (p.side === 'buy') man(ctx, t, x, 1470, t > tm ? 'grin' : 'neutral', t > tm ? [[-140, -170], [140, -170]] : [[-20, -10], [20, 10]], 81 + i, 0.5, { c: GRN });
-    else if (p.side === 'sell') man(ctx, t, x, 1470, t > tm ? 'angry' : 'neutral', t > tm ? [[-60, 120], [60, 120]] : [[-20, -10], [20, 10]], 81 + i, 0.5, { c: RED, lean: t > tm ? 14 : 0 });
-    else { man(ctx, t, 200, 1470, 'worried', [[-120, -60], [40, 10]], 81 + i, 0.45, { c: GRN }); man(ctx, t, 880, 1470, 'worried', [[-40, 10], [120, -60]], 91 + i, 0.45, { c: RED });
+    const x = i % 2 ? 965 : 115;
+    if (p.side === 'buy') man(ctx, t, x, 1470, t > tm ? 'grin' : 'neutral', t > tm ? [[-140, -170], [140, -170]] : [[-20, -10], [20, 10]], 81 + i, 0.62, { c: GRN });
+    else if (p.side === 'sell') man(ctx, t, x, 1470, t > tm ? 'angry' : 'neutral', t > tm ? [[-60, 120], [60, 120]] : [[-20, -10], [20, 10]], 81 + i, 0.62, { c: RED, lean: t > tm ? 14 : 0 });
+    else { man(ctx, t, 115, 1470, 'worried', [[-120, -60], [40, 10]], 81 + i, 0.58, { c: GRN }); man(ctx, t, 965, 1470, 'worried', [[-40, 10], [120, -60]], 91 + i, 0.58, { c: RED });
       if (t > tm) text(ctx, '?', 540, 1500 - 20 * Math.sin(t * 4), { size: 120, c: BLUE }); }
   };
 }

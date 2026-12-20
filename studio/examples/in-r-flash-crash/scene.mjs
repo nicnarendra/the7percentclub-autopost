@@ -34,8 +34,9 @@ function book(ctx, x, y, t, wall, gone, seed = 400) {
   text(ctx, 'ORDER BOOK', x, y - 300, { size: 46, c: NAVY });
   text(ctx, 'SELL', x - 150, y - 240, { size: 36, c: RED }); text(ctx, 'BHAAV', x + 120, y - 240, { size: 36, c: DIM });
   for (let k = 0; k < 8; k++) { const yy = y - 190 + k * 66, sell = k < 4; const base = [60, 90, 50, 70, 80, 55, 95, 65][k];
-    let wd = base; if (k === 1) wd = base + wall * (1 - gone) * 260;
+    let wd = base; if (k === 1) wd = base + wall * (1 - gone) * 168;
     ctx.save(); ctx.fillStyle = sell ? (k === 1 && wall > 0.05 ? '#d93b2b' : '#f2b8b1') : '#a9dcc0'; ctx.fillRect(x - 40 - wd, yy - 22, wd, 44); ctx.restore();
+    if (k === 1 && wall > 0.7 && gone < 0.2) text(ctx, 'BADI DEEWAAR', x - 40 - wd / 2, yy + 11, { size: 30, c: '#ffffff' });
     text(ctx, (100.5 - k * 0.25).toFixed(2), x + 120, yy + 14, { size: 32, c: SLATE, weight: 'normal' }); }
   strokePath(ctx, [[x - 280, y + 66], [x + 280, y + 66]], { w: 4, c: DIM, seed: seed + 1 });
 }
@@ -76,7 +77,6 @@ function s2(ctx, t) { // Uska tareeka tha, nakli order. Bechne ke bahut bade ord
   const tb = at(2, 'bechne'), tc = at(2, 'cancel');
   w(ctx, 'NAKLI ORDER', 540, 320, at(2, 'nakli'), t, { size: 96, c: RED, dur: 0.4 });
   book(ctx, 400, 900, t, ss(clamp((t - tb) / 0.8)), ss(clamp((t - tc - 0.2) / 0.4)));
-  if (t > tb && t < tc + 0.2) label(ctx, 'BADI DEEWAAR', 160, 760, RED, { size: 40, align: 'left', alpha: ramp(t, tb + 0.4, 0.3) });
   man(ctx, t, 860, 1350, t > tc ? 'smug' : 'neutral', t > tc ? [[-150, -60], [40, 10]] : [[-130, -120], [40, 10]], 341, 0.7);
   if (t > tc) { crossMark(ctx, 250, 760, clamp((t - tc) / 0.3), 1.4, 342); stamp(ctx, 'CANCEL', 400, 1420, tc, t, { size: 100, c: SLATE, rot: -0.06 }); }
 }

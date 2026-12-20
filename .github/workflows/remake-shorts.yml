@@ -52,7 +52,7 @@ jobs:
         run: python remakes/fetch_map.py studio/examples/in-r-flash-crash || echo "map fetch failed, drawn map used"
       - name: Build and mix
         run: |
-          while read day ex slug; do echo "== $day $slug"; python remakes/build.py "$day" "$ex" "$slug" || echo "FAILED $slug"; done < remakes/builds.txt
+          while read day ex slug; do echo "== $day $slug"; python remakes/build.py "$day" "$ex" "$slug" < /dev/null || echo "FAILED $slug"; done < remakes/builds.txt
       - name: Save
         if: always()
         run: |

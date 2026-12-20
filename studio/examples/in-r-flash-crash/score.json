@@ -2,7 +2,8 @@
  {"line": 0, "story": "hook: an ordinary boy shook Wall Street from his room", "mood": "suspense", "music": "Covert Affair"},
  {"line": 2, "story": "the trick: fake sell orders, cancelled before they fill; traders panic", "mood": "tense", "music": "Hidden Agenda"},
  {"line": 5, "story": "6 May 2010: the market crashes in minutes", "mood": "urgent", "music": "Intended Force"},
- {"line": 6, "story": "investigation, arrest, guilty plea, home confinement", "mood": "dark", "music": "Dark Walk"},
+ {"line": 6, "story": "the US investigation points to his orders", "mood": "curious", "music": "Investigations"},
+ {"line": 7, "story": "arrest, guilty plea, home confinement", "mood": "dark", "music": "Dark Walk"},
  {"line": 9, "story": "the lesson: don't panic-sell at a big wall in the order book", "mood": "reflective", "music": "Deliberate Thought"},
  {"line": 10, "story": "question to viewers: comment", "mood": "curious", "music": "Comfortable Mystery"}],
- "turns": [2, 5, 6, 9], "transitions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+ "turns": [2, 5, 6, 7, 9, 10], "transitions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
