@@ -6,50 +6,50 @@
    "start": 0.0,
    "end": 7.1,
    "story": "hook: \u20b9200 to \u20b99,000 in 3 months",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 7.1,
    "end": 20.5,
    "story": "the Big Bull and the crowd that followed",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 20.5,
    "end": 41.32,
    "story": "where the money came from: bank receipts with nothing behind",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 41.32,
    "end": 55.9,
    "story": "the expos\u00e9 and the crash",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 55.9,
    "end": 63.1,
    "story": "arrest and the end",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 63.1,
    "end": 71.08,
    "story": "the lesson (music drops out for a beat)",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   },
   {
    "start": 71.08,
    "end": 78.4,
    "story": "comment ask",
-   "mood": "suspense",
-   "music": "Enter the Maze"
+   "mood": "tense",
+   "music": "Lewis and Dekalb"
   }
  ],
  "cues": [
@@ -130,19 +130,19 @@
   63.47
  ],
  "bed": {
-  "track": "Enter the Maze",
-  "start": 22.5,
-  "beat_fit": 0.62,
-  "why": "A dark, mysterious beat at 92 BPM: a true story of a rise that hides something, building to the fall; steady enough for one bed",
-  "loudness_5s_spread_db": 8.3,
-  "credit": "\"Enter the Maze\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  "track": "Lewis and Dekalb",
+  "start": 1.26,
+  "beat_fit": 0.61,
+  "why": "A driving, tense 144 BPM beat with an even level: the rush of a market that keeps rising, then the fall, without the swelling that Enter the Maze had",
+  "loudness_5s_spread_db": 1.4,
+  "credit": "\"Lewis and Dekalb\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
  },
  "speech": {
   "voice_db": -27.6,
-  "music_db": -47.1
+  "music_db": -46.4
  },
  "loudness": {
   "I": -14.2,
-  "TP": -1.1
+  "TP": -1.2
  }
 }
