@@ -26,5 +26,7 @@
  "question": "Which snack do you think shrank the most?",
  "script": "plans/scripts/scripts-us-2026-12-21.md",
  "script_approved": "Owner approved script 21 Dec 2026 (\"Approved\")",
- "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Hershey Community Archives; History.com; TIME Nov 1969; BLS Beyond the Numbers Feb 2023"
+ "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Hershey Community Archives; History.com; TIME Nov 1969; BLS Beyond the Numbers Feb 2023",
+ "approved": true,
+ "approved_note": "Owner approved the video (\"Approved\", 21 Dec 2026)"
 }
