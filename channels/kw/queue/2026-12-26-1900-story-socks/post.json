@@ -24,5 +24,18 @@
     "categoryId": "24",
     "privacy": "public",
     "synthetic": true
+  },
+  "results": {
+    "youtube": {
+      "id": "emAhWzQWgSA",
+      "url": "https://youtube.com/watch?v=emAhWzQWgSA",
+      "privacy": "private",
+      "scheduled_for": "2026-12-26T19:00:00+05:30",
+      "thumbnail": "set",
+      "posted_at": "2026-12-21T09:32:38.003406+05:30",
+      "seo": {
+        "metadata": true
+      }
+    }
   }
 }
