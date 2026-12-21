@@ -12,5 +12,5 @@
   "made_for_kids_note": "Kids channel: every upload is marked made for kids (YouTube COPPA rules). YouTube turns comments off on these, so the robot posts no first comment.",
   "require_approval": true,
   "schedule_ahead": true,
-  "schedule_ahead_hours": 72
+  "schedule_ahead_hours": 168
 }
