@@ -31,14 +31,16 @@
     "youtube": {
       "id": "VnYUBcb6HgU",
       "url": "https://youtube.com/shorts/VnYUBcb6HgU",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-20T19:00:00-05:00",
       "posted_at": "2026-12-19T04:57:02.039762+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "start-here"
-      }
+        "playlist": "start-here",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-21T05:33:51.196957+05:30"
     }
   }
 }
