@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-22T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "London Ke Ek Ladke Ne Ghar Se Wall Street Hila Diya #FlashCrash #Shorts",
+    "description": "London ke ek aam ladke ne, apne ghar ke kamre se, Wall Street ko hila diya.\n\n• Navinder Singh Sarao, Hounslow (west London) ke ghar se US futures trading\n• Spoofing: bechne ke bade nakli order, bharne se pehle cancel\n• US authorities ne kaha, 6 May 2010 ke flash crash mein in orders ka bhi haath tha\n• 2015 mein London mein giraftaari, 2016 mein gunaah maana, 2020 mein ek saal ghar mein nazarbandi\n• Sabak: order book mein badi deewar dikhe, to darkar mat becho\n\nSources: US Department of Justice and CFTC (2015-2016), ITV News (29 Jan 2020). Map: OpenStreetMap contributors. Story told with our own drawings.\n\nKya aapne kabhi order book mein aisi deewar dekhi hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Secrets of the Schoolyard\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#FlashCrash #Trading #OrderBook #MarketKiKahani #the7percentclub",
+    "tags": [
+      "flash crash 2010",
+      "navinder singh sarao",
+      "spoofing trading",
+      "order book hindi",
+      "trading story hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "London ke ek aam ladke ne, apne ghar ke kamre se, Wall Street ko hila diya.\n\n• Navinder Singh Sarao, Hounslow (west London) ke ghar se US futures trading\n• Spoofing: bechne ke bade nakli order, bharne se pehle cancel\n• US authorities ne kaha, 6 May 2010 ke flash crash mein in orders ka bhi haath tha\n• 2015 mein London mein giraftaari, 2016 mein gunaah maana, 2020 mein ek saal ghar mein nazarbandi\n• Sabak: order book mein badi deewar dikhe, to darkar mat becho\n\nKya aapne kabhi order book mein aisi deewar dekhi hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nSources: US Department of Justice and CFTC (2015-2016), ITV News (29 Jan 2020). Map: OpenStreetMap contributors. Story told with our own drawings.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Secrets of the Schoolyard\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#FlashCrash #Trading #OrderBook #MarketKiKahani #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; speaker similarity 0.925)",
+  "question": "Kya aapne kabhi order book mein aisi deewar dekhi hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Secrets of the Schoolyard), -14.3 LUFS, true peak -1.2",
+    "length": "65.0 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/flash-crash"
+}

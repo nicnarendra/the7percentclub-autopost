@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-29T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Breakout Pe Khareeda, Agle Din Bhaav Neeche? Volume Dekha Tha? #Breakout #Shorts",
+    "description": "Breakout hua, aapne khareeda, aur agle hi din bhaav wapas neeche? Aapne ek cheez nahi dekhi. Volume.\n\n• Bhaav batata hai kya hua; volume batata hai kitne logon ne us par bharosa kiya\n• Kam volume ka breakout aksar fail hota hai\n• Niyam: breakout wale din ka volume pichhle 20 din ke ausat se saaf zyaada ho\n• Girte bhaav mein volume ghate to bas aaraam; bhaari volume ke saath badi laal candle chetaavni hai\n\nConcept: volume confirms price, a classic rule of technical analysis. No win rates claimed. Charts are illustrations.\n\nAap breakout se pehle volume dekhte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Level Up\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Breakout #Volume #StockMarket #TradingRules #the7percentclub",
+    "tags": [
+      "volume breakout",
+      "breakout trading hindi",
+      "fake breakout",
+      "volume analysis hindi",
+      "price action hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Breakout hua, aapne khareeda, aur agle hi din bhaav wapas neeche? Aapne ek cheez nahi dekhi. Volume.\n\n• Bhaav batata hai kya hua; volume batata hai kitne logon ne us par bharosa kiya\n• Kam volume ka breakout aksar fail hota hai\n• Niyam: breakout wale din ka volume pichhle 20 din ke ausat se saaf zyaada ho\n• Girte bhaav mein volume ghate to bas aaraam; bhaari volume ke saath badi laal candle chetaavni hai\n\nAap breakout se pehle volume dekhte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: volume confirms price, a classic rule of technical analysis. No win rates claimed. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Level Up\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Breakout #Volume #StockMarket #TradingRules #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; speaker similarity 0.948)",
+  "question": "Aap breakout se pehle volume dekhte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Level Up), -14.3 LUFS, true peak -1.2",
+    "length": "65.3 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/volume-breakout"
+}

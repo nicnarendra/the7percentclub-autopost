@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-27T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Ye 7 Chart Pattern Pehchaan Lo, Badi Chaal Se Pehle Taiyaar #ChartPatterns #Shorts",
+    "description": "Ye saat chart pattern pehchaan lo, aur badi chaal se pehle hi taiyaar rahoge. Video save kar lo.\n\n• Head & Shoulders, Inverse Head & Shoulders\n• Double Top, Double Bottom\n• Bull Flag, Ascending Triangle, Cup & Handle\n• Pattern tabhi poora jab candle line ke paar band ho; aadha bana pattern andaaza hai, signal nahi\n\nStandard chart patterns (Edwards and Magee, Technical Analysis of Stock Trends). Charts are illustrations.\n\nAapko inmein se kaun sa sabse zyaada dikhta hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#ChartPatterns #PriceAction #StockMarket #ChartSeekho #the7percentclub",
+    "tags": [
+      "chart patterns hindi",
+      "head and shoulders pattern",
+      "double bottom",
+      "cup and handle",
+      "chart padhna seekho",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Ye saat chart pattern pehchaan lo, aur badi chaal se pehle hi taiyaar rahoge. Video save kar lo.\n\n• Head & Shoulders, Inverse Head & Shoulders\n• Double Top, Double Bottom\n• Bull Flag, Ascending Triangle, Cup & Handle\n• Pattern tabhi poora jab candle line ke paar band ho; aadha bana pattern andaaza hai, signal nahi\n\nAapko inmein se kaun sa sabse zyaada dikhta hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nStandard chart patterns (Edwards and Magee, Technical Analysis of Stock Trends). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#ChartPatterns #PriceAction #StockMarket #ChartSeekho #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_4.wav; speaker similarity 0.964)",
+  "question": "Aapko inmein se kaun sa sabse zyaada dikhta hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Vicious), -14.3 LUFS, true peak -1.0",
+    "length": "69.2 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/7-patterns"
+}

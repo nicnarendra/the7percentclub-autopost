@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-25T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "1992: 3 Mahine Mein ₹200 Se ₹9,000. Paisa Kahan Se Aaya? #HarshadMehta #Shorts",
+    "description": "1992. Ek share, sirf teen mahine mein, lagbhag ₹200 se ₹9,000 pahunch gaya.\n\n• Share tha ACC, aur peechhe the Bombay ke Big Bull, Harshad Mehta\n• Bankon ke bond ke len-den ke raaste, bankon ka paisa share bazaar mein\n• Kai saudon mein bas bank receipt, aur kuchh receipts ke peechhe koi bond tha hi nahi\n• April 1992 mein Sucheta Dalal ne khel khola; bazaar dhadaam, November mein CBI ne giraftaar kiya\n• Sabak: bina kamaai ke share kuchh hi mahinon mein kai guna ho, to poochho paisa kahan se aa raha hai\n\nSources: Wikipedia, '1992 Indian stock market scam' and 'Harshad Mehta'. Story told with our own drawings.\n\nKya aapne kabhi kisi share ko aise bina wajah bhaagte dekha hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Lewis and Dekalb\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#HarshadMehta #Scam1992 #StockMarket #MarketKiKahani #the7percentclub",
+    "tags": [
+      "harshad mehta",
+      "1992 scam",
+      "harshad mehta scam hindi",
+      "big bull",
+      "stock market story hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "1992. Ek share, sirf teen mahine mein, lagbhag ₹200 se ₹9,000 pahunch gaya.\n\n• Share tha ACC, aur peechhe the Bombay ke Big Bull, Harshad Mehta\n• Bankon ke bond ke len-den ke raaste, bankon ka paisa share bazaar mein\n• Kai saudon mein bas bank receipt, aur kuchh receipts ke peechhe koi bond tha hi nahi\n• April 1992 mein Sucheta Dalal ne khel khola; bazaar dhadaam, November mein CBI ne giraftaar kiya\n• Sabak: bina kamaai ke share kuchh hi mahinon mein kai guna ho, to poochho paisa kahan se aa raha hai\n\nKya aapne kabhi kisi share ko aise bina wajah bhaagte dekha hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nSources: Wikipedia, '1992 Indian stock market scam' and 'Harshad Mehta'. Story told with our own drawings.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Lewis and Dekalb\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#HarshadMehta #Scam1992 #StockMarket #MarketKiKahani #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; speaker similarity 0.947)",
+  "question": "Kya aapne kabhi kisi share ko aise bina wajah bhaagte dekha hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Lewis and Dekalb), -14.2 LUFS, true peak -1.2",
+    "length": "76.3 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/harshad-1992"
+}

@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-31T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Trade Se Pehle Ye Ek Hisaab Zaroor Karo: 1% Rule #RiskManagement #Shorts",
+    "description": "Agar aap scalper ho, ya koi bhi trader, to trade se pehle ye ek hisaab zaroor karo.\n\n• Ek trade mein poori poonji ka 1% se zyaada nuksaan nahi\n• ₹1,00,000 poonji = ek trade mein max ₹1,000 nuksaan\n• Share ₹500, stop loss ₹490: ₹10 risk per share, to 1,000 ÷ 10 = 100 share\n• Lagaataar 10 galat trade ke baad bhi lagbhag 90% poonji bachi; 10% risk wale ki lagbhag do tihaai gaayab\n\nConcept: fixed-fractional position sizing, a classic risk rule from trading books. Numbers are a worked example.\n\nAap ek trade mein kitna risk lete ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Half Mystery\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#RiskManagement #PositionSizing #StockMarket #TradingRules #the7percentclub",
+    "tags": [
+      "1 percent rule trading",
+      "position sizing hindi",
+      "risk management trading",
+      "stop loss kaise lagaye",
+      "scalping hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Agar aap scalper ho, ya koi bhi trader, to trade se pehle ye ek hisaab zaroor karo.\n\n• Ek trade mein poori poonji ka 1% se zyaada nuksaan nahi\n• ₹1,00,000 poonji = ek trade mein max ₹1,000 nuksaan\n• Share ₹500, stop loss ₹490: ₹10 risk per share, to 1,000 ÷ 10 = 100 share\n• Lagaataar 10 galat trade ke baad bhi lagbhag 90% poonji bachi; 10% risk wale ki lagbhag do tihaai gaayab\n\nAap ek trade mein kitna risk lete ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: fixed-fractional position sizing, a classic risk rule from trading books. Numbers are a worked example.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Half Mystery\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#RiskManagement #PositionSizing #StockMarket #TradingRules #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_1.wav; speaker similarity 0.951)",
+  "question": "Aap ek trade mein kitna risk lete ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Half Mystery), -13.9 LUFS, true peak -1.5",
+    "length": "67.9 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/one-percent"
+}

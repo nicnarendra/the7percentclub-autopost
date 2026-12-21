@@ -37,6 +37,8 @@ if fb.get("id"):
     after = info(); print("facebook after:", after)
     if r.status_code < 300 and not after.get("scheduled_publish_time") and not after.get("published"):
         fb["unscheduled"] = now; fb.pop("scheduled_for", None)
+    elif item.get("no_delete"):
+        fb["unschedule_error"] = f"{now}: still scheduled after unpublish; kept (no_delete set)"; ok = False
     else:
         r = requests.delete(f"{G}/{vid}", params={"access_token": tok}, timeout=30); print("facebook delete scheduled upload:", r.status_code, r.text[:300])
         if r.status_code < 300: res.pop("facebook", None); item.setdefault("notes", []).append(f"{now}: scheduled Facebook upload {vid} removed (unscheduled); re-upload on approval")

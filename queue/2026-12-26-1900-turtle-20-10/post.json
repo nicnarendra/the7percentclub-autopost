@@ -1,44 +1,46 @@
 {
- "day": 32,
- "slot": "short",
- "format": "short",
- "publish_at": "2026-12-26T19:00:00+05:30",
- "platforms": [
-  "youtube",
-  "facebook",
-  "instagram"
- ],
- "youtube": {
-  "title": "Turtle Traders Ka 20 Din Waala Breakout Rule #Trading #Shorts",
-  "description": "Richard Dennis ne 1983 mein naye logon ko ek seedha rule sikhaya, aur woh Turtle Traders kehlaye.\n\n• Entry: keemat pichhle 20 din ka high tode, tab kharido\n• Exit: keemat pichhle 10 din ka low tode, tab niklo\n• Chhote loss kayi baar, par badi trend kabhi kabhi; wahi poora saal bana deti hai\n\nConcept: Turtle rules taught by Richard Dennis (1983), described by Curtis Faith in Way of the Turtle (2007). Charts are illustrations.\n\nAap breakout ke liye koi fixed rule follow karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\", \"Chillin Hard\", \"Level Up\", \"Electro Sketch\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #TrendFollowing #Breakout #StockMarket #TradingBooks #the7percentclub",
-  "tags": [
-   "turtle trading",
-   "turtle traders",
-   "richard dennis",
-   "donchian breakout",
-   "breakout trading hindi",
-   "the 7% club"
+  "day": 32,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-26T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
   ],
-  "categoryId": "27",
-  "privacy": "public",
-  "playlist": "trading-lessons"
- },
- "caption": "Richard Dennis ne 1983 mein naye logon ko ek seedha rule sikhaya, aur woh Turtle Traders kehlaye.\n\n• Entry: keemat pichhle 20 din ka high tode, tab kharido\n• Exit: keemat pichhle 10 din ka low tode, tab niklo\n• Chhote loss kayi baar, par badi trend kabhi kabhi; wahi poora saal bana deti hai\n\nAap breakout ke liye koi fixed rule follow karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Turtle rules taught by Richard Dennis (1983), described by Curtis Faith in Way of the Turtle (2007). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\", \"Chillin Hard\", \"Level Up\", \"Electro Sketch\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #TrendFollowing #Breakout #StockMarket #TradingBooks #the7percentclub",
- "language": "hi",
- "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; every line re-heard on its own)",
- "question": "Aap breakout ke liye koi fixed rule follow karte ho? Comment karo 👇",
- "checks": {
-  "original_script": true,
-  "own_animation_every_line": true,
-  "facts_sourced_in_description": true,
-  "no_tips_or_calls": true,
-  "disclaimer": true,
-  "no_reused_clips": true,
-  "synthetic_realistic_people": false,
-  "trend_led": "Trading skill lesson: Turtle Traders Ka 20 Din Waala Breakout Rule (owner's 18 Dec brief)",
-  "no_teaser_ending": true
- },
- "approved": true,
- "hold": false,
- "approved_note": "Owner said \"Yes to both\" in the app at 2026-12-20 12:04 IST (06:34 UTC), answering: schedule the 7 trading lessons for 7 PM IST, 26 Dec to 1 Jan."
+  "youtube": {
+    "title": "Turtle Traders Ka 20 Din Waala Breakout Rule #Trading #Shorts",
+    "description": "Richard Dennis ne 1983 mein naye logon ko ek seedha rule sikhaya, aur woh Turtle Traders kehlaye.\n\n• Entry: keemat pichhle 20 din ka high tode, tab kharido\n• Exit: keemat pichhle 10 din ka low tode, tab niklo\n• Chhote loss kayi baar, par badi trend kabhi kabhi; wahi poora saal bana deti hai\n\nConcept: Turtle rules taught by Richard Dennis (1983), described by Curtis Faith in Way of the Turtle (2007). Charts are illustrations.\n\nAap breakout ke liye koi fixed rule follow karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\", \"Chillin Hard\", \"Level Up\", \"Electro Sketch\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #TrendFollowing #Breakout #StockMarket #TradingBooks #the7percentclub",
+    "tags": [
+      "turtle trading",
+      "turtle traders",
+      "richard dennis",
+      "donchian breakout",
+      "breakout trading hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Richard Dennis ne 1983 mein naye logon ko ek seedha rule sikhaya, aur woh Turtle Traders kehlaye.\n\n• Entry: keemat pichhle 20 din ka high tode, tab kharido\n• Exit: keemat pichhle 10 din ka low tode, tab niklo\n• Chhote loss kayi baar, par badi trend kabhi kabhi; wahi poora saal bana deti hai\n\nAap breakout ke liye koi fixed rule follow karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, mashhoor kitaabon se.\n\nConcept: Turtle rules taught by Richard Dennis (1983), described by Curtis Faith in Way of the Turtle (2007). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\", \"Chillin Hard\", \"Level Up\", \"Electro Sketch\" and \"Vicious\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Trading #TrendFollowing #Breakout #StockMarket #TradingBooks #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; every line re-heard on its own)",
+  "question": "Aap breakout ke liye koi fixed rule follow karte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Trading skill lesson: Turtle Traders Ka 20 Din Waala Breakout Rule (owner's 18 Dec brief)",
+    "no_teaser_ending": true
+  },
+  "approved": true,
+  "hold": true,
+  "approved_note": "Owner said \"Yes to both\" in the app at 2026-12-20 12:04 IST (06:34 UTC), answering: schedule the 7 trading lessons for 7 PM IST, 26 Dec to 1 Jan.",
+  "hold_note": "21 Dec 2026, 9:23 AM IST: owner approved the 12 new matched-music Shorts for 21 Dec-1 Jan (\"All videos are fine post them for schedule\"); this one is replaced by the new Short for its date and kept, not posted.",
+  "no_delete": true
 }

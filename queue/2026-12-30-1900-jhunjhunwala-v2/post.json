@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-30T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "₹5,000 Se Big Bull Tak: Rakesh Jhunjhunwala Ka Asli Raaz #BigBull #Shorts",
+    "description": "1985. Mumbai ka ek ladka, ₹5,000 lekar share bazaar mein aaya.\n\n• 1986: Tata Tea ₹43 mein khareeda, teen mahine mein ₹143 par becha\n• Par asli daulat jaldi ke saudon se nahi bani: Titan jaisi badhti company, saalon tak nahi bechi\n• 2021 tak akele Titan mein hissedaari ₹7,000 crore se zyaada\n• 14 August 2022 ko nidhan; sampatti lagbhag $5.8 billion\n• Sabak: achha share dhoondhna aadha kaam hai, baaki aadha use giraavat mein pakde rehna\n\nSources: Wikipedia, 'Rakesh Jhunjhunwala'; Business Today, 14 Aug 2022. Story told with our own drawings. Not a recommendation of any share.\n\nAap apna sabse achha share kitne saal rakhte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Digital Lemonade\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#RakeshJhunjhunwala #BigBull #StockMarket #MarketKiKahani #the7percentclub",
+    "tags": [
+      "rakesh jhunjhunwala",
+      "big bull india",
+      "jhunjhunwala titan",
+      "long term investing hindi",
+      "stock market story hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "1985. Mumbai ka ek ladka, ₹5,000 lekar share bazaar mein aaya.\n\n• 1986: Tata Tea ₹43 mein khareeda, teen mahine mein ₹143 par becha\n• Par asli daulat jaldi ke saudon se nahi bani: Titan jaisi badhti company, saalon tak nahi bechi\n• 2021 tak akele Titan mein hissedaari ₹7,000 crore se zyaada\n• 14 August 2022 ko nidhan; sampatti lagbhag $5.8 billion\n• Sabak: achha share dhoondhna aadha kaam hai, baaki aadha use giraavat mein pakde rehna\n\nAap apna sabse achha share kitne saal rakhte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nSources: Wikipedia, 'Rakesh Jhunjhunwala'; Business Today, 14 Aug 2022. Story told with our own drawings. Not a recommendation of any share.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Digital Lemonade\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#RakeshJhunjhunwala #BigBull #StockMarket #MarketKiKahani #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; speaker similarity 0.952)",
+  "question": "Aap apna sabse achha share kitne saal rakhte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Digital Lemonade), -14.0 LUFS, true peak -1.3",
+    "length": "69.9 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/jhunjhunwala"
+}

@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-24T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
+    "description": "Aapka stop loss hit hua, aur theek uske baad bhaav aapki disha mein bhaag gaya? Ye ittefaq nahi hai.\n\n• Zyaadatar trader stop loss ek hi jagah lagaate hain: pichhle low ke theek neeche\n• Wahan jama bechne ke order liquidity hain; bade khilaadi ko unhi ki zaroorat hai\n• Pehchaan: low ke neeche lambi poonchh, aur candle wapas low ke upar band\n• Sweep ke baad pehli mazboot hari candle ka intezaar karo; stop ko jagah do, position chhoti rakho\n\nConcept: liquidity sweeps and stop runs, a classic market-structure idea. Charts are illustrations.\n\nAapka stop loss kitni baar aise kata hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#StopLoss #PriceAction #StockMarket #TradingRules #the7percentclub",
+    "tags": [
+      "stop loss hunting",
+      "liquidity sweep hindi",
+      "stop hunt",
+      "smart money concept hindi",
+      "price action trading",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Aapka stop loss hit hua, aur theek uske baad bhaav aapki disha mein bhaag gaya? Ye ittefaq nahi hai.\n\n• Zyaadatar trader stop loss ek hi jagah lagaate hain: pichhle low ke theek neeche\n• Wahan jama bechne ke order liquidity hain; bade khilaadi ko unhi ki zaroorat hai\n• Pehchaan: low ke neeche lambi poonchh, aur candle wapas low ke upar band\n• Sweep ke baad pehli mazboot hari candle ka intezaar karo; stop ko jagah do, position chhoti rakho\n\nAapka stop loss kitni baar aise kata hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: liquidity sweeps and stop runs, a classic market-structure idea. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Dream Catcher\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#StopLoss #PriceAction #StockMarket #TradingRules #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; speaker similarity 0.936)",
+  "question": "Aapka stop loss kitni baar aise kata hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Dream Catcher), -14.2 LUFS, true peak -1.1",
+    "length": "71.3 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/stop-hunt"
+}

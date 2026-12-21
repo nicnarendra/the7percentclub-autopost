@@ -39,7 +39,7 @@
     "no_teaser_ending": true
   },
   "approved": true,
-  "hold": false,
+  "hold": true,
   "approved_note": "Owner said \"Post all 7\" in the app on 19 Dec 2026, 10:58 AM IST, after the preview with the new trading-style music.",
   "results": {
     "youtube": {
@@ -60,5 +60,8 @@
       "scheduled_for": "2026-12-21T19:00:00+05:30",
       "posted_at": "2026-12-19T19:01:03.210715+05:30"
     }
-  }
+  },
+  "hold_note": "21 Dec 2026, 9:23 AM IST: owner approved the 12 new matched-music Shorts for 21 Dec-1 Jan (\"All videos are fine post them for schedule\"); this one is replaced by the new Short for its date and kept, not posted.",
+  "no_delete": true,
+  "replaced_by": "see -v2 item for the same date"
 }

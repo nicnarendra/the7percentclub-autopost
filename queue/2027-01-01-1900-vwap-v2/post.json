@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-01T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Intraday Mein Bade Khilaadi Ye Ek Line Dekhte Hain: VWAP #VWAP #Shorts",
+    "description": "Intraday mein bade khilaadi ek line zaroor dekhte hain. Naam hai, VWAP.\n\n• VWAP: aaj ke din ka ausat bhaav, jismein har saude ka volume bhi gina jaata hai; har subah naye sire se\n• Bhaav VWAP ke upar to kharidaar mazboot, neeche to bechne wale\n• Best entry: upar ke din mein bhaav VWAP tak wapas aaye, chhue, aur phir upar; stop loss thoda neeche\n• Jis din bhaav VWAP ko baar baar kaate, us din kam trade, ya koi trade nahi\n\nConcept: volume-weighted average price, a standard intraday benchmark. Charts are illustrations.\n\nAap intraday mein VWAP istemaal karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"One Sly Move\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#VWAP #Intraday #StockMarket #TradingRules #the7percentclub",
+    "tags": [
+      "vwap strategy hindi",
+      "vwap kya hai",
+      "intraday trading hindi",
+      "vwap indicator",
+      "intraday strategy",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Intraday mein bade khilaadi ek line zaroor dekhte hain. Naam hai, VWAP.\n\n• VWAP: aaj ke din ka ausat bhaav, jismein har saude ka volume bhi gina jaata hai; har subah naye sire se\n• Bhaav VWAP ke upar to kharidaar mazboot, neeche to bechne wale\n• Best entry: upar ke din mein bhaav VWAP tak wapas aaye, chhue, aur phir upar; stop loss thoda neeche\n• Jis din bhaav VWAP ko baar baar kaate, us din kam trade, ya koi trade nahi\n\nAap intraday mein VWAP istemaal karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: volume-weighted average price, a standard intraday benchmark. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"One Sly Move\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#VWAP #Intraday #StockMarket #TradingRules #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; speaker similarity 0.937)",
+  "question": "Aap intraday mein VWAP istemaal karte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (One Sly Move), -14.3 LUFS, true peak -1.3",
+    "length": "57.4 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/vwap"
+}

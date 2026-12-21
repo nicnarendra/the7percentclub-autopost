@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-26T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
+    "description": "Sirf do line, aur chart par trend saaf dikhne lagega. 9 aur 21 EMA.\n\n• 9 EMA tez hai, har chhoti halchal pakadti hai; 21 EMA dheemi, bada rukh dikhaati hai\n• 9 upar, 21 neeche, dono upar jhuki: trend upar, kharid ke mauke dhoondho\n• Entry: upar ke trend mein bhaav lines tak wapas aaye aur hari candle bane\n• Kamzori: range mein dono lines baar baar katati hain; lines sapaat aur uljhi hon to koi trade nahi\n\nConcept: exponential moving averages, a standard trend tool. No win rates claimed. Charts are illustrations.\n\nAap kaun si EMA istemaal karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Electro Sketch\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#EMA #Indicator #StockMarket #ChartSeekho #the7percentclub",
+    "tags": [
+      "9 21 ema strategy",
+      "ema crossover hindi",
+      "moving average hindi",
+      "trend trading hindi",
+      "intraday indicator",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Sirf do line, aur chart par trend saaf dikhne lagega. 9 aur 21 EMA.\n\n• 9 EMA tez hai, har chhoti halchal pakadti hai; 21 EMA dheemi, bada rukh dikhaati hai\n• 9 upar, 21 neeche, dono upar jhuki: trend upar, kharid ke mauke dhoondho\n• Entry: upar ke trend mein bhaav lines tak wapas aaye aur hari candle bane\n• Kamzori: range mein dono lines baar baar katati hain; lines sapaat aur uljhi hon to koi trade nahi\n\nAap kaun si EMA istemaal karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: exponential moving averages, a standard trend tool. No win rates claimed. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Electro Sketch\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#EMA #Indicator #StockMarket #ChartSeekho #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_2.wav; speaker similarity 0.936)",
+  "question": "Aap kaun si EMA istemaal karte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Electro Sketch), -14.2 LUFS, true peak -1.1",
+    "length": "66.5 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/ema-9-21"
+}

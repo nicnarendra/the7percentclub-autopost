@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-23T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
+    "description": "Subah 9:15, pehli candle badi hari bani, aur aapne turant khareed liya? Yahin zyaadatar log phaste hain.\n\n• Market khulte hi raat bhar ke order ek saath aate hain, pehli 5 minute ki candle aksar jhoothi tezi dikhati hai\n• Pehle 15 minute bas dekho, high aur low mark karo: ye hai opening range\n• Candle range ke bahar band ho, tabhi dhyaan do; retest aur behtar\n• Stop loss range ke andar; bhaav wapas range mein ghusa to breakout jhootha\n\nConcept: the opening range breakout (Toby Crabel, Day Trading with Short Term Price Patterns and Opening Range Breakout). Charts are illustrations.\n\nAap subah pehli candle pe trade karte ho, ya rukte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Basic Implosion\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Intraday #PriceAction #StockMarket #TradingRules #the7percentclub",
+    "tags": [
+      "opening range breakout",
+      "first candle trap",
+      "intraday trading hindi",
+      "9 15 candle",
+      "orb strategy hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Subah 9:15, pehli candle badi hari bani, aur aapne turant khareed liya? Yahin zyaadatar log phaste hain.\n\n• Market khulte hi raat bhar ke order ek saath aate hain, pehli 5 minute ki candle aksar jhoothi tezi dikhati hai\n• Pehle 15 minute bas dekho, high aur low mark karo: ye hai opening range\n• Candle range ke bahar band ho, tabhi dhyaan do; retest aur behtar\n• Stop loss range ke andar; bhaav wapas range mein ghusa to breakout jhootha\n\nAap subah pehli candle pe trade karte ho, ya rukte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: the opening range breakout (Toby Crabel, Day Trading with Short Term Price Patterns and Opening Range Breakout). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Basic Implosion\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Intraday #PriceAction #StockMarket #TradingRules #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; speaker similarity 0.919)",
+  "question": "Aap subah pehli candle pe trade karte ho, ya rukte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Modelled on viral Hindi trading Shorts' hooks and topics (searched 20 Dec), own script and drawings",
+    "sound_check": "OK, one bed (Basic Implosion), -14.2 LUFS, true peak -1.0",
+    "length": "70.9 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/opening-range"
+}

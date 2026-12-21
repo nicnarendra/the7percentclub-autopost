@@ -39,6 +39,8 @@
     "no_teaser_ending": true
   },
   "approved": true,
-  "hold": false,
-  "approved_note": "Owner said \"Post all 7\" in the app on 19 Dec 2026, 10:58 AM IST, after the preview with the new trading-style music."
+  "hold": true,
+  "approved_note": "Owner said \"Post all 7\" in the app on 19 Dec 2026, 10:58 AM IST, after the preview with the new trading-style music.",
+  "hold_note": "21 Dec 2026, 9:23 AM IST: owner approved the 12 new matched-music Shorts for 21 Dec-1 Jan (\"All videos are fine post them for schedule\"); this one is replaced by the new Short for its date and kept, not posted.",
+  "no_delete": true
 }
