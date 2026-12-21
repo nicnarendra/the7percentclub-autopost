@@ -1,1 +1,1 @@
-st2c voice, stills, animation for stories 02-06 (faster: GPU text encode, two decoders, 832x480)
+st2e finish the three Shorts (missing stills and clips)

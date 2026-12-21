@@ -1,12 +1,12 @@
 # st2b: Kahani Wala stories 02-06 image-to-video shots (vertical and wide chains). FastWan2.2-TI2V-5B (Apache-2.0).
 # Also: Whisper word check of the 6 voice takes. Shots come from kahaniwala/rhyme-01/gpu/shots.json:
 # {"W":1280,"H":704,"NF":81,"chains":[{"seeds":[1,2],"shots":[{"name":..,"img":path|"@prev","crop":[x0,y0,x1,y1] rel,"prompt":..}]}]}
-import os, sys, subprocess, json, time
+import os, sys, subprocess, json, time, glob
 os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 def sh(c):
     print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True); print((r.stdout + r.stderr)[-3000:], flush=True); return r.returncode
 O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); R = "/tmp/repo"; G = R + "/kahaniwala/rhyme-01/gpu/"
-CFG = "st2b.json"; ME = "st2b.py"
+CFG = os.environ.get("ST2B_CFG", "st2b.json"); ME = "st2b.py"
 BASE = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"; FAST = "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
 
 def worker(gi, jobs):
@@ -174,6 +174,12 @@ dg = 1 if torch.cuda.device_count() > 1 else 0
 pd = subprocess.Popen([sys.executable, G + ME, "decoder", str(dg), str(nexp)])
 pg = subprocess.Popen([sys.executable, G + ME, "worker", "0", json.dumps(jobs)])
 pg.wait()
+for rnd in range(3):  # a worker that died early: start again for the shots that have no latents or clip yet
+    def done_(n): return os.path.exists(f"{O}/{n}.mp4") or glob.glob(f"/tmp/lat/{n}.pt*")
+    left = [(ci, s) for ci, s in jobs if not done_(f"{S['chains'][ci]['shots'][0]['name']}_s{s}")]
+    print("round", rnd, "worker exit", pg.returncode, "left", len(left), flush=True)
+    if not left: break
+    pg = subprocess.Popen([sys.executable, G + ME, "worker", "0", json.dumps(left)]); pg.wait()
 pd0 = subprocess.Popen([sys.executable, G + ME, "decoder", "0", str(nexp)]) if dg == 1 else None
 open("/tmp/lat/GEN_DONE", "w").write("1")
 ps = [pd] + ([pd0] if pd0 else [])
