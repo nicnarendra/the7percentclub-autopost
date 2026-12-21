@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-21T13:30:51Z
+mode=post channel=in at 2026-12-21T13:35:58Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -18,10 +18,13 @@ Channel: The 7% Club (in)
 == 2026-12-20-1900-employer-nps-tax: waiting for owner approval, skipped
 == 2026-12-20-1900-silver-crash-64: waiting for owner approval, skipped
 == 2026-12-21-1900-10-candles-v2: due 2026-12-21T19:00:00+05:30, posting to instagram
-   instagram: OK https://www.instagram.com/reel/DhNlxuZNpTk/
+   instagram: OK https://www.instagram.com/reel/DhNmdkshX0X/
 == 2026-12-21-1900-ctc-20-lakh-in-hand: waiting for owner approval, skipped
 == 2026-12-21-1900-darvas-box: waiting for owner approval, skipped
 == 2026-12-23-1900-weinstein-stages: waiting for owner approval, skipped
+== 2026-12-21-1900-10-candles-v2: live on time (YouTube scheduled publish worked)
+== 2026-12-21-1900-10-candles-v2: live on Facebook on time (scheduled publish worked)
 Channel description, keywords, country and language updated
+2026-12-21-1900-10-candles-v2: link comment posted (pin it in Studio for best results)
 Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 31, views 1748
 Analytics saved to status/analytics-in.json: 28 videos with data
