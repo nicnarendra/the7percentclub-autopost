@@ -51,6 +51,31 @@ if len(sys.argv) > 1 and sys.argv[1] == "encoder": encoder(json.load(open(sys.ar
 
 sh("nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc")
 sh(f"git clone --depth 1 -b claude/project-thread-onyy0c https://github.com/nicnarendra/the7percentclub-autopost {R}")
+
+PV = None
+if JOBN == "st2f":  # story 02 part 5 came out cut short: voice it again as two shorter parts (lines 24-26 and 27-28)
+    v = json.load(open(K + "story-02/voice.json", encoding="utf-8")); p5 = v["parts"][4]
+    units = [("02_p5a", " ".join(p5[:3])), ("02_p5b", " ".join(p5[3:]))]
+    json.dump(units, open("/kaggle/working/units.json", "w"), ensure_ascii=False)
+    open("/kaggle/working/job.py", "w").write('''
+import json, time, numpy as np, soundfile as sf
+from maya3 import Maya3TTS
+units = json.load(open("/kaggle/working/units.json"))
+tts = Maya3TTS.from_pretrained("maya-research/maya2-native", max_seats=1)
+for name, text in units:
+    for s in [1, 2, 3]:
+        t0 = time.time()
+        try:
+            a = np.asarray(tts.generate(text, lang="hi", voice="Vaidehi", normalize=True, seed=s), dtype=np.float32)
+            sf.write(f"/kaggle/working/out/nar_{name}_{s}.wav", a, 24000); print("take", name, s, round(len(a)/24000, 1), "s in", round(time.time()-t0), "s", flush=True)
+        except Exception as e:
+            print("take", name, s, "failed", repr(e)[:400], flush=True)
+tts.close()
+''')
+    VOICE = ("pip install -q uv && uv venv -q /tmp/maya && uv pip install -q --python /tmp/maya/bin/python soundfile numpy "
+             "\"maya3 @ git+https://github.com/MayaResearch/maya2-native\" --extra-index-url https://download.pytorch.org/whl/cu128 "
+             "--index-strategy unsafe-best-match && CUDA_VISIBLE_DEVICES=1 /tmp/maya/bin/python /kaggle/working/job.py")
+    PV = subprocess.Popen(f"({VOICE}) > {O}/voice_log.txt 2>&1", shell=True)
 sh("pip install -q -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf ftfy imageio imageio-ffmpeg")
 L = lines(); ME = G + JOBN + ".py"
 need_clip = [x for x in L if not os.path.exists(f"{P}{x[0]}_s1.mp4")]
@@ -60,8 +85,10 @@ if need_still:
     json.dump(need_still, open("/tmp/ns.json", "w"))
     sh(f"CUDA_VISIBLE_DEVICES=0 {sys.executable} {ME} encoder /tmp/ns.json")
     json.dump(need_still[0::2], open("/tmp/k0.json", "w")); json.dump(need_still[1::2], open("/tmp/k1.json", "w"))
-    ps = [subprocess.Popen([sys.executable, ME, "worker", str(g), f"/tmp/k{g}.json"], env={**os.environ, "CUDA_VISIBLE_DEVICES": str(g)}) for g in (0, 1)]
-    for p in ps: p.wait()
+    p0 = subprocess.Popen([sys.executable, ME, "worker", "0", "/tmp/k0.json"], env={**os.environ, "CUDA_VISIBLE_DEVICES": "0"})
+    if PV: PV.wait(); print(open(f"{O}/voice_log.txt").read()[-1500:], flush=True)
+    p1 = subprocess.Popen([sys.executable, ME, "worker", "1", "/tmp/k1.json"], env={**os.environ, "CUDA_VISIBLE_DEVICES": "1"})
+    p0.wait(); p1.wait()
 chains = []
 for nm, _, a, wide in need_clip:
     img = f"{P}{nm}_1.jpg" if os.path.exists(f"{P}{nm}_1.jpg") else f"{O}/{nm}_1.jpg"
@@ -70,6 +97,7 @@ for nm, _, a, wide in need_clip:
 cfg = {"W": 480, "H": 832, "NF": 81, "whisper": False, "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ", "chains": chains}
 json.dump(cfg, open(G + JOBN + ".json", "w"), ensure_ascii=False, indent=1); json.dump(cfg, open(f"{O}/{JOBN}.json", "w"), ensure_ascii=False, indent=1)
 print("animating", len(chains), flush=True)
+if PV: PV.wait()
 os.environ["ST2B_CFG"] = JOBN + ".json"
 sh(f"{sys.executable} {G}st2b.py")
 sh(f"ls {O} | wc -l")
