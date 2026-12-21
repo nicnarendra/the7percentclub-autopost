@@ -22,6 +22,14 @@ try:
                             "lang": i.get("brandingSettings", {}).get("channel", {}).get("defaultLanguage"),
                             "desc_start": i["snippet"].get("description", "")[:80]} for i in items]
         if c.status_code != 200: out["channels_error"] = c.text[:300]
+        ids = open("kahaniwala/yt/go.txt").read().split()[2:]  # optional video ids after "check <stamp>"
+        if ids:
+            v = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet,status,contentDetails", "id": ",".join(ids)},
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+            out["videos"] = [{"id": i["id"], "title": i["snippet"]["title"], "lang": i["snippet"].get("defaultAudioLanguage"),
+                              "duration": i.get("contentDetails", {}).get("duration"), **{k: i["status"].get(k) for k in
+                              ("uploadStatus", "privacyStatus", "publishAt", "madeForKids", "selfDeclaredMadeForKids", "containsSyntheticMedia", "rejectionReason", "failureReason")}}
+                             for i in v.json().get("items", [])] if v.status_code == 200 else v.text[:300]
 except Exception as e:
     out["error"] = str(e)[:300]
 print(json.dumps(out, indent=1))
