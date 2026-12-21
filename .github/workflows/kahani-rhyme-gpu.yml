@@ -27,7 +27,7 @@ jobs:
            "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON
-          for i in $(seq 1 90); do
+          for i in $(seq 1 300); do
             kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4 2>&1 | tail -3; sleep 25
             st=$(kaggle kernels status "$U/kw-rhyme-$JOB" 2>&1 | tail -1); echo "$(date -u +%T) $st"
             case "$st" in *RUNNING*|*QUEUED*|*COMPLETE*) break;; esac
