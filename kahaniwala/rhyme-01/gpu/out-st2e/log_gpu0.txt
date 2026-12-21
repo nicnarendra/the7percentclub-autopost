@@ -1,0 +1,59 @@
+01:55:45 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+01:56:24 [gpu0] 03_b01_float_s1 latents 38 ok
+01:56:24 [gpu0] 03_b01_float_s1 queued
+01:57:01 [gpu0] 03_b02_dream_s1 latents 37 ok
+01:57:01 [gpu0] 03_b02_dream_s1 queued
+01:57:35 [gpu0] 03_b03_tie_s1 latents 33 ok
+01:57:35 [gpu0] 03_b03_tie_s1 queued
+01:58:08 [gpu0] 03_b04_lift_s1 latents 33 ok
+01:58:08 [gpu0] 03_b04_lift_s1 queued
+01:58:42 [gpu0] 03_b05_villagers_s1 latents 34 ok
+01:58:42 [gpu0] 03_b05_villagers_s1 queued
+01:59:15 [gpu0] 03_b06_panic_s1 latents 33 ok
+01:59:15 [gpu0] 03_b06_panic_s1 queued
+01:59:47 [gpu0] 03_b07_kite_s1 latents 32 ok
+01:59:47 [gpu0] 03_b07_kite_s1 queued
+02:00:21 [gpu0] 03_b08_view_s1 latents 34 ok
+02:00:21 [gpu0] 03_b08_view_s1 queued
+02:00:54 [gpu0] 03_b09_land_s1 latents 33 ok
+02:00:54 [gpu0] 03_b09_land_s1 queued
+02:01:26 [gpu0] 03_b10_turn_s1 latents 32 ok
+02:01:26 [gpu0] 03_b10_turn_s1 queued
+02:01:58 [gpu0] 04_x01_crash_s1 latents 32 ok
+02:01:58 [gpu0] 04_x01_crash_s1 queued
+02:02:31 [gpu0] 04_x02_pull_s1 latents 32 ok
+02:02:31 [gpu0] 04_x02_pull_s1 queued
+02:03:04 [gpu0] 04_x03_worry_s1 latents 34 ok
+02:03:04 [gpu0] 04_x03_worry_s1 queued
+02:03:36 [gpu0] 04_x04_gajju_s1 latents 32 ok
+02:03:36 [gpu0] 04_x04_gajju_s1 queued
+02:04:10 [gpu0] 04_x05_tug_s1 latents 34 ok
+02:04:10 [gpu0] 04_x05_tug_s1 queued
+02:04:42 [gpu0] 04_x06_bell_s1 latents 32 ok
+02:04:42 [gpu0] 04_x06_bell_s1 queued
+02:05:14 [gpu0] 04_x07_roli_s1 latents 32 ok
+02:05:14 [gpu0] 04_x07_roli_s1 queued
+02:05:47 [gpu0] 04_x09_box_s1 latents 33 ok
+02:05:47 [gpu0] 04_x09_box_s1 queued
+02:06:19 [gpu0] 04_x10_swing_s1 latents 32 ok
+02:06:19 [gpu0] 04_x10_swing_s1 queued
+02:06:51 [gpu0] 06_p01_stone_s1 latents 32 ok
+02:06:51 [gpu0] 06_p01_stone_s1 queued
+02:07:24 [gpu0] 06_p02_climb_s1 latents 32 ok
+02:07:24 [gpu0] 06_p02_climb_s1 queued
+02:07:56 [gpu0] 06_p03_look_s1 latents 32 ok
+02:07:56 [gpu0] 06_p03_look_s1 queued
+02:08:28 [gpu0] 06_p04_decide_s1 latents 32 ok
+02:08:28 [gpu0] 06_p04_decide_s1 queued
+02:09:00 [gpu0] 06_p05_straws_s1 latents 32 ok
+02:09:00 [gpu0] 06_p05_straws_s1 queued
+02:09:33 [gpu0] 06_p06_bridge_s1 latents 33 ok
+02:09:33 [gpu0] 06_p06_bridge_s1 queued
+02:10:06 [gpu0] 06_p07_alone_s1 latents 33 ok
+02:10:06 [gpu0] 06_p07_alone_s1 queued
+02:10:38 [gpu0] 06_p08_morning_s1 latents 32 ok
+02:10:38 [gpu0] 06_p08_morning_s1 queued
+02:11:12 [gpu0] 06_p09_newnest_s1 latents 34 ok
+02:11:12 [gpu0] 06_p09_newnest_s1 queued
+02:11:44 [gpu0] 06_p10_dance_s1 latents 32 ok
+02:11:44 [gpu0] 06_p10_dance_s1 queued

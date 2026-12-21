@@ -1,0 +1,444 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b01_float",
+     "img": "/kaggle/working/out/03_b01_float_1.jpg",
+     "prompt": "the grey buffalo floats in the sky under the swaying colourful balloons, her legs dangling and kicking slowly, clouds drifting past.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b02_dream",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/03_b02_dream_1.jpg",
+     "prompt": "the grey buffalo gazes up at the floating balloons, blinks her long eyelashes and sighs dreamily, the balloons sway.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b03_tie",
+     "img": "/kaggle/working/out/03_b03_tie_1.jpg",
+     "prompt": "the little calf on the stool ties the balloon strings onto the buffalo's horns, the balloons bob, the buffalo smiles.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b04_lift",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/03_b04_lift_1.jpg",
+     "prompt": "the grey buffalo slowly rises off the ground under the balloons, her eyes go wide and her legs wobble in the air.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b05_villagers",
+     "img": "/kaggle/working/out/03_b05_villagers_1.jpg",
+     "prompt": "the villagers point up and shout, jumping in surprise, the white goat falls over flat in a faint.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b06_panic",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/03_b06_panic_1.jpg",
+     "prompt": "the grey buffalo hanging under the balloons kicks her legs in panic and shouts, the balloons sway in the wind.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b07_kite",
+     "img": "/kaggle/working/out/03_b07_kite_1.jpg",
+     "prompt": "the little calf runs happily across the field holding the long rope like a kite string, pulling and laughing.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b08_view",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/03_b08_view_1.jpg",
+     "prompt": "the grey buffalo slowly calms down, looks down and smiles in wonder, her eyes sparkling, balloons swaying.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b09_land",
+     "img": "/kaggle/working/out/03_b09_land_1.jpg",
+     "prompt": "the buffalo slowly floats down and lands softly on the haystack, the calf pulls the rope, the villagers clap and cheer.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "03_b10_turn",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/03_b10_turn_1.jpg",
+     "prompt": "the little calf grins and holds the rope out toward the camera, the buffalo behind him laughs.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x01_crash",
+     "img": "/kaggle/working/out/04_x01_crash_1.jpg",
+     "prompt": "the red sleigh drops down and splashes into the mud puddle, mud flying up, Santa bounces and holds on with wide eyes.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x02_pull",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/04_x02_pull_1.jpg",
+     "prompt": "the two reindeer pull and strain hard, hooves slipping in the mud, the sleigh does not move.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x03_worry",
+     "img": "/kaggle/working/out/04_x03_worry_1.jpg",
+     "prompt": "Santa looks at his pocket watch, shakes his head worriedly and rubs his beard, snowflakes falling.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x04_gajju",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/04_x04_gajju_1.jpg",
+     "prompt": "the young grey elephant walks forward with heavy steps, the ground shakes, leaves tremble, he tilts his head curiously.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x05_tug",
+     "img": "/kaggle/working/out/04_x05_tug_1.jpg",
+     "prompt": "the young elephant wraps his trunk around the sleigh and pulls it out of the mud with one big tug, mud flying, the reindeer jump with joy.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x06_bell",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/04_x06_bell_1.jpg",
+     "prompt": "Santa hugs the elephant's trunk laughing and holds out the small golden bell, which jingles and sparkles.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x07_roli",
+     "img": "/kaggle/working/out/04_x07_roli_1.jpg",
+     "prompt": "the tiny white bunny wipes her tears and sniffles behind the bush, the young elephant peeks over and looks sad for her.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x09_box",
+     "img": "/kaggle/working/out/04_x09_box_1.jpg",
+     "prompt": "Santa smiles and pulls a huge gift box with a red bow out of his sack, the elephant and the bunny gasp happily.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "04_x10_swing",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/04_x10_swing_1.jpg",
+     "prompt": "the young elephant and the tiny bunny swing together on the big swing, laughing, snowflakes falling and stars twinkling.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p01_stone",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/06_p01_stone_1.jpg",
+     "prompt": "the tiny ants huddle on the stone as rain pours and the muddy water rushes past on both sides.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p02_climb",
+     "img": "/kaggle/working/out/06_p02_climb_1.jpg",
+     "prompt": "the scared tiny ants climb on top of each other and wave their arms, raindrops splashing around them.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p03_look",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/06_p03_look_1.jpg",
+     "prompt": "the little sparrow peeks down from her nest, blinks and tilts her head with a worried face, rain falling.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p04_decide",
+     "img": "/kaggle/working/out/06_p04_decide_1.jpg",
+     "prompt": "the little sparrow looks at her nest, then turns her head down toward the ants, then nods bravely.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p05_straws",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/06_p05_straws_1.jpg",
+     "prompt": "the little sparrow pulls straws from her nest with her beak and flies down, laying them across the water one by one.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p06_bridge",
+     "img": "/kaggle/working/out/06_p06_bridge_1.jpg",
+     "prompt": "the tiny ants march across the straw bridge in a neat line over the rushing water, reaching the other side.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p07_alone",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/06_p07_alone_1.jpg",
+     "prompt": "the little sparrow sits alone on the bare branch, fluffs up her wet feathers and shivers, drops falling from the leaves.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p08_morning",
+     "img": "/kaggle/working/out/06_p08_morning_1.jpg",
+     "prompt": "the little sparrow opens her eyes, looks down and her eyes grow wide as the line of ants carries straws up the tree.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p09_newnest",
+     "img": "/tmp/repo/kahaniwala/rhyme-01/gpu/out-st2c/06_p09_newnest_1.jpg",
+     "prompt": "the little sparrow hops toward the new flower nest with shining eyes, the ants wave proudly.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "W": 480,
+   "H": 832,
+   "shots": [
+    {
+     "name": "06_p10_dance",
+     "img": "/kaggle/working/out/06_p10_dance_1.jpg",
+     "prompt": "the little sparrow sings happily in her new nest, the tiny ants dance on the branch, butterflies flutter.",
+     "nf": 81
+    }
+   ]
+  }
+ ]
+}

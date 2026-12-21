@@ -1,0 +1,5 @@
+02:12:55 [dec0] 06_p03_look_s1 saved 44 s untiled 87.20158056107033
+02:13:39 [dec0] 06_p05_straws_s1 saved 44 s untiled 73.68717438813532
+02:14:24 [dec0] 06_p07_alone_s1 saved 45 s untiled 90.52874273291042
+02:15:09 [dec0] 06_p09_newnest_s1 saved 44 s untiled 84.41904656942995
+02:15:09 [dec0] decoder done 4

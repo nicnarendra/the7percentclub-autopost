@@ -1,0 +1,26 @@
+01:57:11 [dec1] 03_b01_float_s1 saved 45 s untiled 84.45717546782302
+01:57:57 [dec1] 03_b02_dream_s1 saved 45 s untiled 85.26366518502866
+01:58:43 [dec1] 03_b03_tie_s1 saved 45 s untiled 87.10673417239119
+01:59:30 [dec1] 03_b04_lift_s1 saved 47 s untiled 83.34992874767525
+02:00:16 [dec1] 03_b05_villagers_s1 saved 46 s untiled 85.04269663391568
+02:01:03 [dec1] 03_b06_panic_s1 saved 46 s untiled 85.42106792973347
+02:01:50 [dec1] 03_b07_kite_s1 saved 46 s untiled 83.40379738654913
+02:02:37 [dec1] 03_b08_view_s1 saved 46 s untiled 83.10398500611947
+02:03:23 [dec1] 03_b09_land_s1 saved 46 s untiled 89.2398567876723
+02:04:10 [dec1] 03_b10_turn_s1 saved 47 s untiled 88.27103446747473
+02:04:57 [dec1] 04_x01_crash_s1 saved 46 s untiled 69.03036524674067
+02:05:43 [dec1] 04_x02_pull_s1 saved 46 s untiled 66.83894310381501
+02:06:30 [dec1] 04_x03_worry_s1 saved 47 s untiled 84.36345559199493
+02:07:17 [dec1] 04_x04_gajju_s1 saved 46 s untiled 71.92021373411349
+02:08:03 [dec1] 04_x05_tug_s1 saved 46 s untiled 74.6632077909687
+02:08:50 [dec1] 04_x06_bell_s1 saved 46 s untiled 79.1581838037841
+02:09:36 [dec1] 04_x07_roli_s1 saved 46 s untiled 68.97200026889418
+02:10:22 [dec1] 04_x09_box_s1 saved 46 s untiled 81.25730596038679
+02:11:09 [dec1] 04_x10_swing_s1 saved 46 s untiled 75.12653035691264
+02:11:55 [dec1] 06_p01_stone_s1 saved 46 s untiled 78.85211590625943
+02:12:42 [dec1] 06_p02_climb_s1 saved 46 s untiled 77.82232538548806
+02:13:28 [dec1] 06_p04_decide_s1 saved 46 s untiled 82.6665252869907
+02:14:15 [dec1] 06_p06_bridge_s1 saved 46 s untiled 74.95936302089237
+02:15:00 [dec1] 06_p08_morning_s1 saved 45 s untiled 87.3780237988727
+02:15:45 [dec1] 06_p10_dance_s1 saved 44 s untiled 84.13159656041255
+02:15:45 [dec1] decoder done 25
