@@ -1,0 +1,13 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 11 files:  18%|█▊        | 2/11 [00:00<00:00, 12.42it/s]Fetching 11 files:  64%|██████▎   | 7/11 [00:00<00:00, 29.49it/s]Fetching 11 files:  91%|█████████ | 10/11 [00:20<00:00, 29.49it/s]Fetching 11 files: 100%|██████████| 11/11 [00:28<00:00,  3.32s/it]Fetching 11 files: 100%|██████████| 11/11 [00:28<00:00,  2.57s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:00<00:00, 15.78it/s]Fetching 3 files: 100%|██████████| 3/3 [00:03<00:00,  1.02s/it]
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.71it/s]Fetching 2 files: 100%|██████████| 2/2 [00:01<00:00,  1.71it/s]
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights: 100%|██████████| 350/350 [00:00<00:00, 4329.29it/s]
+take 02_p5a 1 16.6 s in 9 s
+take 02_p5a 2 15.7 s in 9 s
+take 02_p5a 3 14.9 s in 8 s
+take 02_p5b 1 9.0 s in 5 s
+take 02_p5b 2 9.0 s in 5 s
+take 02_p5b 3 8.2 s in 5 s

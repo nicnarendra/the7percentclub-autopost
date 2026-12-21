@@ -1,0 +1,7 @@
+01:33:20 [dec0] 05_g15_plan_s1 saved 45 s untiled 76.94999306459496
+01:34:07 [dec0] 05_g17_bring_s1 saved 46 s untiled 74.7827133374771
+01:34:55 [dec0] 05_g19_done_s1 saved 47 s untiled 80.55173731162166
+01:35:42 [dec0] 05_g21_fair_s1 saved 47 s untiled 69.31837521782647
+01:36:30 [dec0] 05_g23_gift_s1 saved 48 s untiled 79.81242265137001
+01:37:19 [dec0] 05_g25_wink_s1 saved 48 s untiled 81.13673581583579
+01:37:19 [dec0] decoder done 6
