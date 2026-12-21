@@ -1,0 +1,15 @@
+{
+ "id": "fz_bank",
+ "zoom": 16,
+ "center": [
+  -3.7275,
+  -38.5235
+ ],
+ "pins_px": {
+  "bank": [
+   936.7,
+   526.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

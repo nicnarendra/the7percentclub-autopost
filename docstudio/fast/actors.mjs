@@ -92,6 +92,12 @@ export const LOOKS = {
     ink: '#24211c', tint: (c) => mix(c, '#f1ece0', 0.55), hatch: true},
   painted: {prop: {head: 1.12, w: 1.15, torso: 1.15}, about: 'Soft gouache figures with blurred edges and warm light, canvas texture. Human stories, loss, old cases.',
     soft: 7, tint: (c) => mix(c, '#d9a46a', 0.12), canvas: true},
+  blueprint: {prop: {head: 1.0, w: 0.95}, about: 'Engineer\'s blueprint: white line figures over cyan-blue fills, faint grid. Tunnels, plans, heists built like projects.',
+    ink: '#eaf3ff', tint: (c) => mix(c, '#24557f', 0.62), grid: true},
+  poster: {prop: {head: 1.2, w: 1.25, torso: 1.2}, about: 'Screen-print poster: thick black outline, bold flat colour, halftone dots. Big daylight capers, the 2000s.',
+    edge: '#111111', grow: 4, tint: (c) => mix(c, '#f0b23c', 0.12), dots: true},
+  chalk: {prop: {head: 1.05, w: 0.85, leg: 1.05}, about: 'Chalk on a slate board: dusty white outlines over dark muted fills, smudges. Insider jobs, plans worked out on a board.',
+    ink: '#ebe8de', tint: (c) => mix(c, '#33403b', 0.58), dust: true},
   woodcut: {prop: {head: 1.15, w: 1.55, torso: 1.45, leg: 0.95, body: 1.05}, about: 'Two-colour print: deep red and black on cream, chunky figures, rough ink. Historic cases before 1950.',
     edge: '#16100c', tint: (c) => { const n = /^#[0-9a-f]{6}$/i.test(c) ? parseInt(c.slice(1), 16) : 0x808080; const l = ((n >> 16) & 255) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11; return l > 150 ? '#efe4cf' : l > 70 ? '#9b2c22' : '#16100c'; }, grow: 4, paper: true},
 };
@@ -122,6 +128,9 @@ export function lookOverlay(c, W, H, t = 0) {
   if (L.paper) { c.globalCompositeOperation = 'multiply'; c.fillStyle = 'rgba(214,190,150,0.16)'; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'source-over';
     c.strokeStyle = 'rgba(120,90,50,0.08)'; c.lineWidth = 1; for (let i = 0; i < 160; i++) { const x = (i * 7919) % W, y = (i * 104729) % H; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 30 + (i % 40), y + ((i % 7) - 3)); c.stroke(); } }
   if (L.hatch) { c.strokeStyle = 'rgba(36,33,28,0.10)'; c.lineWidth = 2; for (let i = -H; i < W; i += 14) { c.beginPath(); c.moveTo(i, 0); c.lineTo(i + 120, 120); c.stroke(); c.beginPath(); c.moveTo(i + H - 120, H - 120); c.lineTo(i + H, H); c.stroke(); } }
+  if (L.grid) { c.strokeStyle = 'rgba(220,235,255,0.10)'; c.lineWidth = 1; for (let x = 0; x < W; x += 48) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); } for (let y = 0; y < H; y += 48) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); } }
+  if (L.dots) { c.fillStyle = 'rgba(20,14,8,0.07)'; for (let y = 4; y < H; y += 12) for (let x = (y / 12) % 2 ? 10 : 4; x < W; x += 12) { c.beginPath(); c.arc(x, y, 1.8, 0, 7); c.fill(); } }
+  if (L.dust) { c.fillStyle = 'rgba(235,232,222,0.10)'; for (let i = 0; i < 900; i++) c.fillRect(rnd(i) * W, rnd(i + 4e3) * H, 2 + (i % 3), 1); c.fillStyle = 'rgba(235,232,222,0.035)'; for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(((i * 7919) % 97) / 97 * W, ((i * 104729) % 89) / 89 * H, 260, 70, 0.3, 0, 7); c.fill(); } }
   if (L.canvas) { c.globalCompositeOperation = 'overlay'; c.fillStyle = 'rgba(255,240,215,0.10)'; for (let y = 0; y < H; y += 6) c.fillRect(0, y, W, 2); c.globalCompositeOperation = 'source-over'; }
   c.restore();
 }
@@ -142,4 +151,8 @@ Object.assign(POSES, {
   slump: () => ({lean: 0.25, drop: 0.05, lArm: [0.05, 0.05], rArm: [0.05, 0.05]}),
   wave: (ph = 0) => ({rArm: [2.6, 0.3 + Math.sin(ph * 6) * 0.4], lArm: [0.12, 0.2]}),
   lie: () => ({}),
+  crawl: (ph = 0) => ({lean: 1.25, drop: 0.42, lArm: [1.45 + Math.sin(ph) * 0.35, -0.2], rArm: [1.45 - Math.sin(ph) * 0.35, -0.2], lLeg: [1.6 + Math.sin(ph) * 0.2, -1.6], rLeg: [1.6 - Math.sin(ph) * 0.2, -1.7]}),
+  push: (ph = 0) => ({lean: 0.4, lArm: [1.45, 0.1 + Math.sin(ph) * 0.1], rArm: [1.4, 0.15 + Math.sin(ph) * 0.1], lLeg: [0.45, -0.2], rLeg: [-0.35, -0.1]}),
+  hammer: (ph = 0) => ({lean: 0.15, rArm: [2.4 - Math.abs(Math.sin(ph * 2)) * 1.3, 0.3], lArm: [1.2, 0.4]}),
+  sitChair: () => ({drop: 0.3, lLeg: [1.55, -1.5], rLeg: [1.5, -1.5], lArm: [0.6, 0.9], rArm: [0.5, 1.0]}),
 });

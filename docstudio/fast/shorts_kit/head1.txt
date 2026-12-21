@@ -1,0 +1,19 @@
+// Jimmy Hoffa disappearance (July 1975): beat renderer for the Shorts. Case scenes use the h_ prefix.
+// node fast/hoffa.mjs <timings.json> <out.mp4> [--short] [--t0 s --t1 s] [--stills a b c]
+import fs from 'fs';
+import {createCanvas} from '@napi-rs/canvas';
+import {spawn} from 'child_process';
+import {actor, POSES, setLook, lookOverlay} from './actors.mjs';
+import {realmap} from './realmap.mjs';
+setLook('sketch'); // an investigation told in pencil (rule 7; recent long episodes: classic, painted, cutout)
+import {W, H, FPS, img, kenBurns, text, rise, stamp, counter, fmt, makeFinish, clamp01, lerp, easeOut, easeIn, easeInOut} from './kit.mjs';
+const R = new URL('..', import.meta.url).pathname;
+const args = process.argv.slice(2);
+const TM = JSON.parse(fs.readFileSync(args[0])); const OUT = args[1];
+const opt = (k) => { const i = args.indexOf(k); return i < 0 ? null : args[i + 1]; };
+const stillsAt = args.includes('--stills') ? args.slice(args.indexOf('--stills') + 1).map(Number) : null;
+const SHORT = args.includes('--short'); const TOTAL = TM.total + (SHORT ? 1.5 : 3);
+const RED = '#d23a2e', TXT = '#ece7df', MUT = '#8a857c', GOLD = '#d9c27a', PAPER = '#efe9dc', INK = '#2b2722', BLUE = '#5f8fb0';
+const IM = {}; { const dir = R + 'fast/assets/hoffa/'; for (const f of fs.readdirSync(dir)) if (f.endsWith('.jpg')) IM[f.slice(0, -4)] = await img(dir + f); }
+const finish = await makeFinish(R + 'public/sfx', {grain: 0.07, vignette: 0.42});
+

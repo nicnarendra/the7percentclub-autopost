@@ -1,0 +1,19 @@
+{
+ "id": "bs_street",
+ "zoom": 16,
+ "center": [
+  51.5222,
+  -0.1562
+ ],
+ "pins_px": {
+  "bank": [
+   904.1,
+   510.0
+  ],
+  "radio": [
+   1342.1,
+   734.7
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

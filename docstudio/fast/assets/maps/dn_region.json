@@ -1,0 +1,23 @@
+{
+ "id": "dn_region",
+ "zoom": 9,
+ "center": [
+  44.85,
+  -74.05
+ ],
+ "pins_px": {
+  "prison": [
+   1079.5,
+   606.4
+  ],
+  "malone": [
+   870.8,
+   540.7
+  ],
+  "border": [
+   875.2,
+   484.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
