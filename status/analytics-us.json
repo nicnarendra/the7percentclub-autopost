@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:03:53.628448+00:00",
+ "generated_at": "2026-12-21T22:33:33.790291+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,8 +7,8 @@
    "2026-12-21"
   ],
   "channel": {
-   "viewCount": "5544",
-   "subscriberCount": "8",
+   "viewCount": "5880",
+   "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "32"
   },
@@ -42,6 +42,21 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-12-11T19:00:00-05:00"
+   },
+   {
+    "video": "GUB47pMtM7M",
+    "views": 449,
+    "estimatedMinutesWatched": 143,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 69.74,
+    "subscribersGained": 1,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "title": "Costco Gives Up Millions on Its $4.99 Chicken. On Purpose #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-19T19:00:00-05:00"
    },
    {
     "video": "_KSIlstwdG4",
@@ -164,6 +179,21 @@
     "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
+    "video": "TlbHKWS2pLQ",
+    "views": 83,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 51.07000000000001,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Starbucks Is Holding $1.75 Billion of Customers' Money #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-18T19:00:00-05:00"
+   },
+   {
     "video": "tsLnFrBlq_Y",
     "views": 74,
     "estimatedMinutesWatched": 23,
@@ -177,21 +207,6 @@
     "format": "short",
     "playlist": "retirement",
     "publish_at": "2026-12-03T19:00:00-05:00"
-   },
-   {
-    "video": "TlbHKWS2pLQ",
-    "views": 73,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 51.83,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "Starbucks Is Holding $1.75 Billion of Customers' Money #Shorts",
-    "format": "short",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-12-18T19:00:00-05:00"
    },
    {
     "video": "Q5nNQ5tdafo",
@@ -240,13 +255,13 @@
    },
    {
     "video": "w03o5qSMD2c",
-    "views": 50,
+    "views": 51,
     "estimatedMinutesWatched": 13,
     "averageViewDuration": 38,
     "averageViewPercentage": 83.44,
     "subscribersGained": 0,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Netflix Asked Blockbuster for $50 Million. Blockbuster Said No #Shorts",
     "format": "short",
@@ -300,7 +315,7 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 18,
+    "views": 20,
     "estimatedMinutesWatched": 53,
     "averageViewDuration": 268,
     "averageViewPercentage": 72.18,
@@ -467,19 +482,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4721
+    5166
    ],
    [
     "YT_SEARCH",
-    136
+    143
    ],
    [
     "YT_OTHER_PAGE",
-    125
+    134
    ],
    [
     "SUBSCRIBER",
-    43
+    44
    ],
    [
     "RELATED_VIDEO",
@@ -854,7 +869,7 @@
    "format": "short",
    "title": "Got a Gift Card? 43% of Americans Are Sitting on Unspent Ones #Shorts",
    "publish_at": "2026-12-23T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "gP0BP9v-EOE",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
@@ -888,6 +903,26 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
+  },
+  {
+   "dir": "2026-12-27-1900-short-card-minimum",
+   "format": "short",
+   "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
+   "publish_at": "2026-12-27T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "debt"
+  },
+  {
+   "dir": "2026-12-28-1900-short-hershey-nickel",
+   "format": "short",
+   "title": "Hershey's Bar Cost 5 Cents for 69 Years. The Bar Kept Shrinking #Shorts",
+   "publish_at": "2026-12-28T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
   }
  ]
 }
