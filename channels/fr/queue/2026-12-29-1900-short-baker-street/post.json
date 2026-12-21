@@ -1,0 +1,26 @@
+{
+  "format": "short",
+  "publish_at": "2026-12-29T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "approved": true,
+  "youtube": {
+    "title": "A radio ham heard a bank robbery as it happened #shorts",
+    "description": "A radio ham heard a bank robbery as it happened.\n\nIn September 1971 a gang tunnelled from a leather shop under a restaurant into the vault of Lloyds Bank on Baker Street, London. A radio ham on Wimpole Street picked up their walkie-talkie talk and called the police, who checked about 750 banks but missed this one. 268 boxes were emptied and most of the haul was never recovered.\n\nSOURCES: Wikipedia, \"Baker Street robbery\"; BBC News (2008); The Guardian archive; Metropolitan Police history.\n\nSome scenes are illustrations.\n\nMUSIC: \"Ether Vox\", \"Dark Walk\", \"Night Vigil\", \"Oppressive Gloom\", \"Darkling\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\nIMAGES (Wikimedia Commons): Wimpole Street, London: Philafrenzy, CC BY-SA 4.0 (File:Wimpole Street looking south.jpg)\n\nMaps: © OpenStreetMap contributors\n\n#shorts #BakerStreet #Heist #TrueCrime #TheFileroom",
+    "tags": [
+      "baker street robbery",
+      "1971",
+      "lloyds bank",
+      "tunnel heist",
+      "london",
+      "true crime",
+      "the fileroom"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "shorts",
+    "synthetic": false
+  },
+  "comment": "Case file question: what was really in those 268 boxes? Tell us below."
+}

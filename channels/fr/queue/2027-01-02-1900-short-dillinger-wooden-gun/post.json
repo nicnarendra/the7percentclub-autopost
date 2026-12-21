@@ -1,0 +1,26 @@
+{
+  "format": "short",
+  "publish_at": "2027-01-02T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "approved": true,
+  "youtube": {
+    "title": "He broke out of jail with a wooden gun #shorts",
+    "description": "He broke out of jail with a wooden gun.\n\nOn 3 March 1934 John Dillinger escaped from the Lake County jail in Crown Point, Indiana, waving a pistol he had carved from wood. He locked guards and prisoners in, took two machine guns and the sheriff's own Ford, and crossed into Illinois. That stolen car over a state line was a federal crime, and four months later federal agents shot him dead outside a Chicago cinema.\n\nSOURCES: FBI history, \"John Dillinger\"; Division of Investigation wanted notice (12 Mar 1934); Wikipedia, \"John Dillinger\".\n\nSome scenes are illustrations.\n\nMUSIC: \"Unseen Horrors\", \"Investigations\", \"Intended Force\", \"Night Vigil\", \"Dark Times\", \"Ether Vox\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\nIMAGES (Wikimedia Commons): Lake County Jail, Crown Point, 1935 postcard: Steve Shook, CC BY 2.0 (File:Lake County Jail, 1935 - Crown Point, Indiana (4906840857).jpg); John Dillinger mug shot: FBI, Public domain (File:John Dillinger mug shot.jpg); FBI wanted notice for John Dillinger, 1934: Public domain (File:John Dillinger FBI wanted poster.jpg); Lake County Sheriff's House and Jail marker: Chris Light, CC BY-SA 4.0 (File:Lake County Sheriff's House and Jail 2015-04-24 019.jpg)\n\nMaps: © OpenStreetMap contributors\n\n#shorts #JohnDillinger #JailEscape #TrueCrime #TheFileroom",
+    "tags": [
+      "john dillinger",
+      "wooden gun",
+      "crown point",
+      "jail escape",
+      "1934",
+      "true crime",
+      "the fileroom"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "shorts",
+    "synthetic": false
+  },
+  "comment": "Case file question: was the gun really wood? Tell us below."
+}

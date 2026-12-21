@@ -65,6 +65,11 @@ Do more: heists and escapes, one per Short. Each Short is a whole story with its
   27 Dec plan rows on. Cases already approved (Antwerp 20-22 Dec, Hoffa 23-25 Dec) stay as they are.
 Do less: long episodes. 26 Dec Antwerp is the last one planned; the next long episode only when a case's Short passes
   ~1,000 views, and then on that case.
+Standing rule (owner, 21 Dec 6:10 PM IST, his words: "whichever video gets views more than 1k plan long video as well
+  for same"): every Fileroom Short that passes 1,000 YouTube views gets a long episode planned on that same story. Check
+  every day: when a Short crosses 1,000, add a long row (3 PM ET slot, status Planned, note "long version of <short slug>,
+  passed 1k on <date>") to plans/fileroom.csv. Build it, then show the owner an in-app preview; it is queued only after his
+  yes for that episode. 27 Dec-2 Jan Shorts queued 21 Dec (owner approved all 7).
 
 ## Topic ideas that follow the winners
 India: Franklin Templeton debt funds 2020 | PMC Bank withdrawal cap 2019 | "Guaranteed 2% a month" Ponzi pattern (SEBI warnings) |
