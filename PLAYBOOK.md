@@ -5,7 +5,7 @@ This repo makes and posts faceless, hand-drawn stickman finance videos for two Y
 | Channel key | Channel | Audience | Daily output | Queue folder | Plan |
 |---|---|---|---|---|---|
 | `in` | The 7% Club (@the.7percentclub) | India, Hinglish | 1 Short daily at 19:00 IST sharp (PM rows only; AM rows are backups) | `queue/` | `plans/india.csv` |
-| `fr` | The Fileroom (@fileroomdocs) | Global, English true crime | 1 Short daily 21:30 IST (each case = 3 Shorts titled "(Part 1/2/3)"); long episode Saturdays 20:30 IST from 19 Dec | `channels/fr/queue/` | Setup pack doc |
+| `fr` | The Fileroom (@fileroomdocs) | Global, English true crime | 1 Short daily 7 PM ET; from 27 Dec each Short is one whole case (no Part 1/2/3); long episode only when a case's Short passes ~1,000 views (owner OK 21 Dec) | `channels/fr/queue/` | Setup pack doc |
 | `us` | The Boring Rich Club (@boringrichclub) | USA | 1 Short daily at 7 PM ET (long-form stopped, owner 9 Dec) | `channels/us/queue/` | `plans/us.csv` |
 
 The posting robot (`.github/workflows/post.yml`) runs on GitHub's servers four times a day and uploads every queue item
@@ -229,6 +229,9 @@ Publishing still needs the owner's yes (`require_approval`); these checks are wh
   Keep `thumbnail.png` and `captions.srt` in the queue folder.
 - post.json youtube block: `categoryId` "27", `playlist` one of unsolved/heists/cons/cracked/escapes/shorts,
   `"synthetic": false` (illustrations, not realistic AI people). Put the first comment in post.json `"comment"`.
+- **Standalone Shorts (from 27 Dec 2026, owner OK 21 Dec):** each Short tells one whole heist or escape with its own payoff,
+  no "(Part N)" title, and `"comment"` is just the question. The parts rules below apply only to cases already split
+  (Antwerp, Hoffa). See plans/notes.md, The Fileroom.
 - **Linking the parts (from 17 Dec 2026):** the Shorts "Related video" field and end screens have no API, so link with
   what the API allows, written by the producer:
   - Part 2 and Part 3 descriptions start with "Part 1: https://youtu.be/<id>" (and Part 2's link), taken from the earlier

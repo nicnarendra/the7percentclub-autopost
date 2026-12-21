@@ -12,6 +12,13 @@ Still EARLY SIGNALS: only 3 videos (all US) have passed 400 views. YouTube analy
   comment question). Long-form STOPPED. Every third Short is a life moment with a $ number; "MONEY MISTAKES #N" badge on
   mistake-type Shorts. No "median by age" videos. Queue ends 26 Dec: rows for 27 Dec-2 Jan need the owner's yes.
 
+- 21 Dec owner OK on the channel performance review ("Suggestions are good, implement that"):
+  - US: every story Short opens on a famous brand or person + a $ amount in line 1 (as below). Long-form comes back only as
+    a longer version of a Short that has passed ~1,000 views.
+  - India: word every trading-lesson / chart title as the question a trader types into YouTube search
+    ("Candlestick Kaise Padhein?", "Support Resistance Kaise Pehchanein?"); search is 22% of views. Facebook stays on, but
+    expect ~0 there until the Page has followers: never judge a video by its Facebook plays.
+  - Fileroom: see the Fileroom section below (heists and escapes first; standalone Shorts; long episodes only on proof).
 ## The 7% Club (India)
 Working:
 - "Safe product, hidden risk, real ₹ loss": Yes Bank AT1 "'Super FD' bola, ₹8,415 crore zero" = 1,275 IG views, 7 saves,
@@ -49,11 +56,23 @@ Hooks/titles (US):
 - Title = brand or "Got a X?" + a $ figure + a twist ("On Purpose", "It Makes Its Money From Rent").
 - Hold the payoff for the last 10 s; one lesson; a comment question people argue about. Keep 38-45 s.
 
+## The Fileroom (added 21 Dec from the channel performance review; owner OK 21 Dec)
+Working (YouTube, 28 days to 18 Dec): Alcatraz fake heads 1,179 views (68%, 3 subs); real heist behind Goodfellas 1,170 (96%);
+  Lufthansa $5M in 64 minutes 1,169 (61%, 5 subs). Heists and prison escapes are the top three. Subs 3 -> 9 in a week.
+Weaker: long episodes 6-17 views each (Lufthansa long 6, art heist long 8, Zodiac long 14); Part 2 of a split case keeps about
+  1 in 5 viewers (Somerton Part 1 463, Part 2 100); Zodiac amateurs Short 6.
+Do more: heists and escapes, one per Short. Each Short is a whole story with its own payoff, no "(Part N)" label, from the
+  27 Dec plan rows on. Cases already approved (Antwerp 20-22 Dec, Hoffa 23-25 Dec) stay as they are.
+Do less: long episodes. 26 Dec Antwerp is the last one planned; the next long episode only when a case's Short passes
+  ~1,000 views, and then on that case.
+
 ## Topic ideas that follow the winners
 India: Franklin Templeton debt funds 2020 | PMC Bank withdrawal cap 2019 | "Guaranteed 2% a month" Ponzi pattern (SEBI warnings) |
   RSI Kaise | Trendline Kaise | Gap up/gap down Kaise Padhein | Budget 1 Feb 2027 trend Shorts (when announced) |
   F&O loss data if SEBI publishes a new study.
 US: Southwest bag fees 2025 | IKEA's food business | Dollar Tree going over $1 | Got a tax refund? (Feb) | Got a 401(k) match? (Jan) |
   Netflix password sharing | Trader Joe's no-sales model | Apple paying Google to be Safari's search engine.
+Fileroom: Great Train Robbery 1963 | Pascal Payet helicopter escapes | Baker Street tunnel 1971 | Dannemora 2015 |
+  Fortaleza central bank tunnel 2005 | Dunbar Armored 1997 | Dillinger's wooden gun 1934.
 
 All PLAYBOOK.md rules still apply: verify every number on the day, state assumptions on screen, no tips, no guarantees.
