@@ -1,0 +1,722 @@
+[
+{
+"text": "You",
+"start": 0.0,
+"end": 0.289
+},
+{
+"text": "put",
+"start": 0.314,
+"end": 0.603
+},
+{
+"text": "$1,240",
+"start": 0.628,
+"end": 0.975
+},
+{
+"text": "of",
+"start": 1.005,
+"end": 1.236
+},
+{
+"text": "Christmas",
+"start": 1.256,
+"end": 1.892
+},
+{
+"text": "on",
+"start": 1.947,
+"end": 2.178
+},
+{
+"text": "a",
+"start": 2.198,
+"end": 2.371
+},
+{
+"text": "credit",
+"start": 2.387,
+"end": 2.849
+},
+{
+"text": "card.",
+"start": 2.889,
+"end": 3.236
+},
+{
+"text": "Pay",
+"start": 3.266,
+"end": 3.555
+},
+{
+"text": "only",
+"start": 3.58,
+"end": 3.926
+},
+{
+"text": "the",
+"start": 3.957,
+"end": 4.246
+},
+{
+"text": "minimum,",
+"start": 4.271,
+"end": 4.791
+},
+{
+"text": "and",
+"start": 4.836,
+"end": 5.125
+},
+{
+"text": "you're",
+"start": 5.15,
+"end": 5.554
+},
+{
+"text": "still",
+"start": 5.59,
+"end": 5.994
+},
+{
+"text": "paying",
+"start": 6.029,
+"end": 6.491
+},
+{
+"text": "in",
+"start": 6.532,
+"end": 6.763
+},
+{
+"text": "2034.",
+"start": 6.783,
+"end": 7.129
+},
+{
+"text": "That's",
+"start": 7.36,
+"end": 7.661
+},
+{
+"text": "the",
+"start": 7.688,
+"end": 7.903
+},
+{
+"text": "average",
+"start": 7.922,
+"end": 8.31
+},
+{
+"text": "holiday",
+"start": 8.343,
+"end": 8.731
+},
+{
+"text": "debt",
+"start": 8.765,
+"end": 9.023
+},
+{
+"text": "this",
+"start": 9.046,
+"end": 9.304
+},
+{
+"text": "year,",
+"start": 9.327,
+"end": 9.586
+},
+{
+"text": "from",
+"start": 9.608,
+"end": 9.867
+},
+{
+"text": "a",
+"start": 9.889,
+"end": 10.018
+},
+{
+"text": "LendingTree",
+"start": 10.03,
+"end": 10.59
+},
+{
+"text": "survey.",
+"start": 10.639,
+"end": 10.983
+},
+{
+"text": "And",
+"start": 11.213,
+"end": 11.404
+},
+{
+"text": "a",
+"start": 11.421,
+"end": 11.536
+},
+{
+"text": "third",
+"start": 11.546,
+"end": 11.813
+},
+{
+"text": "of",
+"start": 11.836,
+"end": 11.989
+},
+{
+"text": "people",
+"start": 12.003,
+"end": 12.308
+},
+{
+"text": "are",
+"start": 12.335,
+"end": 12.526
+},
+{
+"text": "still",
+"start": 12.543,
+"end": 12.81
+},
+{
+"text": "paying",
+"start": 12.833,
+"end": 13.139
+},
+{
+"text": "off",
+"start": 13.166,
+"end": 13.357
+},
+{
+"text": "last",
+"start": 13.373,
+"end": 13.603
+},
+{
+"text": "Christmas.",
+"start": 13.623,
+"end": 14.043
+},
+{
+"text": "Cards",
+"start": 14.28,
+"end": 14.661
+},
+{
+"text": "that",
+"start": 14.694,
+"end": 15.022
+},
+{
+"text": "charge",
+"start": 15.05,
+"end": 15.486
+},
+{
+"text": "interest",
+"start": 15.524,
+"end": 16.069
+},
+{
+"text": "average",
+"start": 16.117,
+"end": 16.607
+},
+{
+"text": "about",
+"start": 16.65,
+"end": 17.032
+},
+{
+"text": "22%",
+"start": 17.065,
+"end": 17.283
+},
+{
+"text": "right",
+"start": 17.302,
+"end": 17.684
+},
+{
+"text": "now.",
+"start": 17.717,
+"end": 17.99
+},
+{
+"text": "Say",
+"start": 18.213,
+"end": 18.5
+},
+{
+"text": "your",
+"start": 18.525,
+"end": 18.87
+},
+{
+"text": "minimum",
+"start": 18.9,
+"end": 19.417
+},
+{
+"text": "is",
+"start": 19.461,
+"end": 19.691
+},
+{
+"text": "1%",
+"start": 19.711,
+"end": 19.883
+},
+{
+"text": "plus",
+"start": 19.898,
+"end": 20.243
+},
+{
+"text": "the",
+"start": 20.273,
+"end": 20.56
+},
+{
+"text": "interest.",
+"start": 20.585,
+"end": 21.159
+},
+{
+"text": "That's",
+"start": 21.209,
+"end": 21.611
+},
+{
+"text": "about",
+"start": 21.646,
+"end": 22.048
+},
+{
+"text": "$36",
+"start": 22.083,
+"end": 22.312
+},
+{
+"text": "this",
+"start": 22.332,
+"end": 22.677
+},
+{
+"text": "month.",
+"start": 22.707,
+"end": 23.109
+},
+{
+"text": "Feels",
+"start": 23.344,
+"end": 23.648
+},
+{
+"text": "easy.",
+"start": 23.674,
+"end": 23.935
+},
+{
+"text": "That's",
+"start": 23.958,
+"end": 24.262
+},
+{
+"text": "the",
+"start": 24.289,
+"end": 24.506
+},
+{
+"text": "point.",
+"start": 24.525,
+"end": 24.829
+},
+{
+"text": "As",
+"start": 25.056,
+"end": 25.211
+},
+{
+"text": "the",
+"start": 25.224,
+"end": 25.419
+},
+{
+"text": "balance",
+"start": 25.436,
+"end": 25.785
+},
+{
+"text": "shrinks,",
+"start": 25.816,
+"end": 26.165
+},
+{
+"text": "the",
+"start": 26.196,
+"end": 26.39
+},
+{
+"text": "minimum",
+"start": 26.407,
+"end": 26.756
+},
+{
+"text": "shrinks",
+"start": 26.787,
+"end": 27.136
+},
+{
+"text": "too.",
+"start": 27.167,
+"end": 27.361
+},
+{
+"text": "So",
+"start": 27.378,
+"end": 27.533
+},
+{
+"text": "it",
+"start": 27.547,
+"end": 27.702
+},
+{
+"text": "crawls.",
+"start": 27.716,
+"end": 28.026
+},
+{
+"text": "Minimum",
+"start": 28.253,
+"end": 28.681
+},
+{
+"text": "only,",
+"start": 28.719,
+"end": 29.004
+},
+{
+"text": "it",
+"start": 29.029,
+"end": 29.219
+},
+{
+"text": "takes",
+"start": 29.236,
+"end": 29.568
+},
+{
+"text": "about",
+"start": 29.597,
+"end": 29.93
+},
+{
+"text": "7",
+"start": 29.959,
+"end": 30.102
+},
+{
+"text": "years",
+"start": 30.114,
+"end": 30.447
+},
+{
+"text": "and",
+"start": 30.476,
+"end": 30.714
+},
+{
+"text": "8",
+"start": 30.735,
+"end": 30.877
+},
+{
+"text": "months.",
+"start": 30.89,
+"end": 31.27
+},
+{
+"text": "And",
+"start": 31.503,
+"end": 31.833
+},
+{
+"text": "you",
+"start": 31.862,
+"end": 32.192
+},
+{
+"text": "pay",
+"start": 32.221,
+"end": 32.551
+},
+{
+"text": "about",
+"start": 32.579,
+"end": 33.041
+},
+{
+"text": "$1,235",
+"start": 33.081,
+"end": 33.477
+},
+{
+"text": "in",
+"start": 33.512,
+"end": 33.776
+},
+{
+"text": "interest.",
+"start": 33.799,
+"end": 34.459
+},
+{
+"text": "Christmas,",
+"start": 34.516,
+"end": 35.242
+},
+{
+"text": "twice.",
+"start": 35.305,
+"end": 35.767
+},
+{
+"text": "Now",
+"start": 36.007,
+"end": 36.245
+},
+{
+"text": "pay",
+"start": 36.266,
+"end": 36.504
+},
+{
+"text": "a",
+"start": 36.525,
+"end": 36.668
+},
+{
+"text": "flat",
+"start": 36.68,
+"end": 36.966
+},
+{
+"text": "$100",
+"start": 36.99,
+"end": 37.229
+},
+{
+"text": "a",
+"start": 37.249,
+"end": 37.392
+},
+{
+"text": "month",
+"start": 37.405,
+"end": 37.738
+},
+{
+"text": "instead.",
+"start": 37.767,
+"end": 38.195
+},
+{
+"text": "It's",
+"start": 38.433,
+"end": 38.787
+},
+{
+"text": "gone",
+"start": 38.817,
+"end": 39.242
+},
+{
+"text": "in",
+"start": 39.279,
+"end": 39.562
+},
+{
+"text": "15",
+"start": 39.587,
+"end": 39.87
+},
+{
+"text": "months.",
+"start": 39.895,
+"end": 40.461
+},
+{
+"text": "About",
+"start": 40.511,
+"end": 41.006
+},
+{
+"text": "$183",
+"start": 41.049,
+"end": 41.403
+},
+{
+"text": "in",
+"start": 41.434,
+"end": 41.717
+},
+{
+"text": "interest.",
+"start": 41.742,
+"end": 42.45
+},
+{
+"text": "Over",
+"start": 42.512,
+"end": 42.937
+},
+{
+"text": "$1,000",
+"start": 42.973,
+"end": 43.398
+},
+{
+"text": "stays",
+"start": 43.435,
+"end": 43.931
+},
+{
+"text": "with",
+"start": 43.974,
+"end": 44.399
+},
+{
+"text": "you.",
+"start": 44.436,
+"end": 44.79
+},
+{
+"text": "The",
+"start": 45.021,
+"end": 45.224
+},
+{
+"text": "minimum",
+"start": 45.242,
+"end": 45.608
+},
+{
+"text": "payment",
+"start": 45.64,
+"end": 46.006
+},
+{
+"text": "is",
+"start": 46.038,
+"end": 46.201
+},
+{
+"text": "set",
+"start": 46.215,
+"end": 46.418
+},
+{
+"text": "for",
+"start": 46.436,
+"end": 46.64
+},
+{
+"text": "the",
+"start": 46.657,
+"end": 46.861
+},
+{
+"text": "bank.",
+"start": 46.879,
+"end": 47.123
+},
+{
+"text": "Not",
+"start": 47.144,
+"end": 47.347
+},
+{
+"text": "for",
+"start": 47.365,
+"end": 47.569
+},
+{
+"text": "you.",
+"start": 47.586,
+"end": 47.79
+},
+{
+"text": "Is",
+"start": 48.007,
+"end": 48.178
+},
+{
+"text": "the",
+"start": 48.192,
+"end": 48.405
+},
+{
+"text": "minimum",
+"start": 48.424,
+"end": 48.806
+},
+{
+"text": "payment",
+"start": 48.84,
+"end": 49.222
+},
+{
+"text": "a",
+"start": 49.256,
+"end": 49.383
+},
+{
+"text": "trap,",
+"start": 49.394,
+"end": 49.65
+},
+{
+"text": "or",
+"start": 49.672,
+"end": 49.842
+},
+{
+"text": "just",
+"start": 49.857,
+"end": 50.112
+},
+{
+"text": "a",
+"start": 50.134,
+"end": 50.262
+},
+{
+"text": "choice?",
+"start": 50.273,
+"end": 50.613
+},
+{
+"text": "Tell",
+"start": 50.643,
+"end": 50.898
+},
+{
+"text": "me",
+"start": 50.92,
+"end": 51.09
+},
+{
+"text": "below.",
+"start": 51.105,
+"end": 51.403
+}
+]

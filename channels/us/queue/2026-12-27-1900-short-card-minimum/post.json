@@ -1,0 +1,29 @@
+{
+ "day": 33,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-27T19:00:00-05:00",
+ "platforms": [
+  "youtube"
+ ],
+ "youtube": {
+  "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
+  "description": "Put Christmas on a credit card? If you only pay the minimum on the average $1,240 holiday balance, it can take almost 8 years and cost about $1,235 in interest. Paying a flat $100 a month clears it in 15 months for about $183. Here's the credit card minimum payment math.\n\nNumbers in this video:\n• $1,240 average holiday debt among people who took it on; 33% still paying off last year's: LendingTree holiday debt survey (published Dec 17, 2026)\n• 22.36% average interest rate on credit card accounts assessed interest, Q3 2026: Federal Reserve G.19 (released Dec 7, 2026)\n• Payoff math is an illustration: 22.36% APR, minimum = 1% of balance + interest ($25 floor), no new spending. Minimum only: 92 months, about $1,235 interest. $100 a month: 15 months, about $183 interest. Your card's formula may differ; check the minimum-payment box on your statement.\n\nIs the minimum payment a trap, or just a choice? 👇\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Hidden Agenda\", \"Sneaky Snitch\", \"The Descent\", \"Heartwarming\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #creditcard #creditcarddebt #personalfinance #moneymistakes",
+  "tags": [
+   "credit card minimum payment",
+   "credit card debt",
+   "holiday debt",
+   "pay off credit card",
+   "money mistakes",
+   "the boring rich club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "debt",
+  "synthetic": false
+ },
+ "question": "Is the minimum payment a trap, or just a choice?",
+ "script": "plans/scripts/scripts-us-2026-12-21.md",
+ "script_approved": "Owner approved script 21 Dec 2026 (\"Approved\")",
+ "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: LendingTree holiday debt survey Dec 2026; Federal Reserve G.19 Dec 2026; payoff math worked out 21 Dec"
+}

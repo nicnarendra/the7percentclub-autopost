@@ -1,0 +1,30 @@
+{
+ "day": 34,
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2026-12-28T19:00:00-05:00",
+ "platforms": [
+  "youtube"
+ ],
+ "youtube": {
+  "title": "Hershey's Bar Cost 5 Cents for 69 Years. The Bar Kept Shrinking #Shorts",
+  "description": "A Hershey's bar cost a nickel from 1900 to 1969. Hershey kept the price and changed the bar: lighter when cocoa was expensive, a little bigger when it was cheap. Here's how shrinkflation started, and the one number on the shelf tag that shows it today.\n\nNumbers in this video:\n• Nickel bar from 1900; five-cent bar discontinued Nov 24, 1969 and the ten-cent bar became the standard; 1950s bar weight cut when cocoa prices soared: Hershey Community Archives\n• First bar sold for 5 cents in November 1900: History.com\n• Bar shrank \"from 1 oz. to ¾ oz.\" and the price went to a dime over the rising cost of cocoa beans: TIME magazine, Nov 21, 1969\n• A $5.99 tub cut from 64 to 60 ounces is a 6.7% price rise per ounce, and the CPI counts it: U.S. Bureau of Labor Statistics, Beyond the Numbers (Feb 2023). \"+40 cents\" = $5.99 × 64/60 − $5.99.\n\nWhich snack do you think shrank the most? 👇\n\nDrawn illustration; no brand artwork used.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Sneaky Snitch\", \"Carefree\", \"The Descent\", \"Investigations\", \"Heartwarming\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #hershey #shrinkflation #inflation #personalfinance",
+  "tags": [
+   "hershey",
+   "shrinkflation",
+   "hershey bar nickel",
+   "inflation",
+   "unit price",
+   "money lessons",
+   "the boring rich club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "money-mistakes",
+  "synthetic": false
+ },
+ "question": "Which snack do you think shrank the most?",
+ "script": "plans/scripts/scripts-us-2026-12-21.md",
+ "script_approved": "Owner approved script 21 Dec 2026 (\"Approved\")",
+ "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Hershey Community Archives; History.com; TIME Nov 1969; BLS Beyond the Numbers Feb 2023"
+}
