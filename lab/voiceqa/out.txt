@@ -1,0 +1,28 @@
+== trainrobbery
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+(4, 0.78, 'They moved the train to Bridego Bridge, near Ledburn.', 'They moved the train to Brigo Bridge near Leadburn.')
+(5, 0.77, 'Then a human chain passed a hundred and twenty mailbags into a lorry, in about thirty minutes.', 'Then a human chain passed 120 mailbags into a lorry in about 30 minutes.')
+(6, 0.67, 'Inside, two point six million pounds. About fifty million today.', 'Inside 2.6 million pounds, about 50 million today.')
+flagged 3
+== payet
+(1, 0.83, 'His name was Pascal Payet. He was serving thirty years for murder.', 'His name was Pascal Payett. He was serving 30 years for MURDER.')
+flagged 1
+== bakerstreet
+(4, 0.82, 'A lookout on a rooftop talked to them by walkie-talkie.', 'A lookout on a rooftop talked to them by Waki Taki.')
+(7, 0.79, 'On Monday morning, staff opened the vault. Two hundred and sixty-eight boxes had been emptied.', 'On Monday morning, staff opened the vault. 268 boxes had been emptied.')
+flagged 2
+== dannemora
+(6, 0.76, 'More than eight hundred officers searched the woods for three weeks.', 'More than 800 officers search the woods for three weeks.')
+flagged 1
+== fortaleza
+(3, 0.61, 'Their tunnel ran seventy-eight metres, four metres down, under the streets.', 'Their tunnel ran 78 meters, 4 meters down under the streets.')
+(6, 0.51, 'Almost a hundred and sixty-five million reais, all in fifty-real notes. About three and a half tonnes of money.', 'Almost 165 million rees, all in 50 real notes, about 3.5 tons of money.')
+(8, 0.8, 'Police tracked many of them down. Courts handed out a hundred and nineteen convictions.', 'Police tracked many of them down.  Courts handed out 119 convictions.')
+flagged 3
+== insider
+(0, 0.83, 'Nobody fired a shot. Nobody forced a lock. And eighteen point nine million dollars vanished from a cash depot in Los Angeles.', 'Nobody fired a shot, nobody forced a lock, an $18.9 million vanished from a cash depot in Los Angeles.')
+(1, 0.85, 'The man behind it was Allen Pace, a safety inspector for Dunbar Armored.', 'The man behind it was Alan Pace, a safety inspector for Dunbar Armoured.')
+(9, 0.82, 'Pace got twenty four years. But more than thirteen million dollars was never found. So where is it?', 'Pace got 24 years, but more than $13 million was never found.  So where is it?')
+flagged 3
+== woodengun
+flagged 0
