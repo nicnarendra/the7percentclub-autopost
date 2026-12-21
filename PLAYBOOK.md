@@ -61,6 +61,8 @@ with what is winning and what to avoid. Follow it when you choose hooks, titles,
   - **Examples:** `studio/examples/in-hi-sip/` (lines, display, scene, carousel.json) and `studio/examples/in-hi-revenge/`.
     The second one uses `studio/lib/kit.mjs`, which handles timing, captions, transitions and rendering, so a new Short only needs its scene functions. Prefer it.
   - **YouTube title, description and IG/FB caption:** Hinglish in Roman script (e.g. "₹500 SIP se Crorepati? Sach jaano #Shorts"). Disclaimer: "📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi."
+  - **The 7% Club trading-lesson titles (owner, 21 Dec 2026):** word the title the way traders search, as a question or a "kaise" phrase with the concept named up front (e.g. "Candlestick Kaise Padhein? 10 Candle Jo Har Chart Pe Dikhti Hain #Shorts", "VWAP Kya Hai? Intraday Ki Sabse Zaroori Line #Shorts"). Keep the hook in the first line of the video, not only in the title. Applies to Shorts made from 21 Dec 2026 on; the 22 Dec-1 Jan queue stays as approved.
+  - **Judging a 7% Club video:** go by YouTube views, watch time and saves, not Facebook views (the Facebook Page has almost no followers, so its numbers say nothing about the video).
   - **Brand name, spoken:** always "द सेवन परसेंट क्लब" (The Seven Percent Club), never "7%" read as a symbol.
   - **Trend-led Shorts (owner's decision, 16 Dec 2026: "Yes, switch to trends").** This replaces the evergreen plan rows
     and the 14 Dec teaser ending. Every 7% Club Short now follows these rules:
