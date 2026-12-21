@@ -22,12 +22,23 @@ try:
                             "lang": i.get("brandingSettings", {}).get("channel", {}).get("defaultLanguage"),
                             "desc_start": i["snippet"].get("description", "")[:80]} for i in items]
         if c.status_code != 200: out["channels_error"] = c.text[:300]
-        ids = open("kahaniwala/yt/go.txt").read().split()[2:]  # optional video ids after "check <stamp>"
+        go = open("kahaniwala/yt/go.txt").read().split()
+        ids = go[2:]  # optional video ids after "check <stamp>"
+        if go and go[0] == "thumbs":  # "thumbs <stamp> <id> <file> <id> <file> ...": set custom thumbnails
+            pairs = list(zip(go[2::2], go[3::2])); ids = [a for a, _ in pairs]; out["thumbs"] = []
+            for vid, f in pairs:
+                data = open(f, "rb").read()
+                t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                                  headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"}, data=data, timeout=60)
+                it = t.json().get("items", [{}])[0] if t.status_code == 200 else {}
+                out["thumbs"].append({"id": vid, "file": f, "bytes": len(data), "status": t.status_code,
+                                      "urls": {k: v.get("url") for k, v in it.items()} if it else t.text[:300]})
         if ids:
             v = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet,status,contentDetails", "id": ",".join(ids)},
                              headers={"Authorization": f"Bearer {tok}"}, timeout=30)
             out["videos"] = [{"id": i["id"], "title": i["snippet"]["title"], "lang": i["snippet"].get("defaultAudioLanguage"),
-                              "duration": i.get("contentDetails", {}).get("duration"), **{k: i["status"].get(k) for k in
+                              "duration": i.get("contentDetails", {}).get("duration"),
+                              "thumb_maxres": i["snippet"].get("thumbnails", {}).get("maxres", i["snippet"].get("thumbnails", {}).get("high", {})).get("url"), **{k: i["status"].get(k) for k in
                               ("uploadStatus", "privacyStatus", "publishAt", "madeForKids", "selfDeclaredMadeForKids", "containsSyntheticMedia", "rejectionReason", "failureReason")}}
                              for i in v.json().get("items", [])] if v.status_code == 200 else v.text[:300]
 except Exception as e:
