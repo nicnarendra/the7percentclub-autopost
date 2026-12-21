@@ -1,0 +1,2 @@
+23:17:31 [dec0] 02_c07_gavel_s1 saved 53 s untiled 80.4538797586672
+23:17:31 [dec0] decoder done 1

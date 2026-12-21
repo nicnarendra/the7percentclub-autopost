@@ -1,0 +1,1503 @@
+{
+ "W": 576,
+ "H": 1024,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c01_pond",
+     "img": "/kaggle/working/out/02_c01_pond_1.jpg",
+     "prompt": "the night pond is still, fireflies drift, two green frogs on a lotus leaf blink and slowly lean over to look into the empty dark water.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c02_frogs",
+     "img": "/kaggle/working/out/02_c02_frogs_1.jpg",
+     "prompt": "the green frogs jump up and down in panic on the lotus leaves, waving their arms and shouting, water splashing.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c03_lanterns",
+     "img": "/kaggle/working/out/02_c03_lanterns_1.jpg",
+     "prompt": "the jungle animals run to the edge of the pond holding swinging lanterns and lean down to look into the water.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c04_sky",
+     "img": "/kaggle/working/out/02_c04_sky_1.jpg",
+     "prompt": "the animals at the pond look up at the bright moon, then look down at the dark water, scratching their heads.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c05_owl",
+     "img": "/kaggle/working/out/02_c05_owl_1.jpg",
+     "prompt": "the brown owl flaps down and lands on the branch, folds his wings and pushes his spectacles up, nodding seriously.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c06_court",
+     "img": "/kaggle/working/out/02_c06_court_1.jpg",
+     "prompt": "the jungle animals settle onto the log benches and whisper to each other, the owl judge looks around the court.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c07_gavel",
+     "img": "/kaggle/working/out/02_c07_gavel_1.jpg",
+     "prompt": "the owl judge lifts the big acorn and bangs it twice on the tree-stump table, beak opening as he calls out.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c08_frogwit",
+     "img": "/kaggle/working/out/02_c08_frogwit_1.jpg",
+     "prompt": "the green frog on the witness stump puts a hand on his chest, sways and sings with dreamy eyes, then shrugs sadly.",
+     "nf": 81
+    },
+    {
+     "name": "02_c08_frogwit_x1",
+     "img": "@prev",
+     "prompt": "the green frog on the witness stump puts a hand on his chest, sways and sings with dreamy eyes, then shrugs sadly.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c09_giggle",
+     "img": "/kaggle/working/out/02_c09_giggle_1.jpg",
+     "prompt": "the animals on the benches laugh and hold their bellies, the owl judge adjusts his spectacles with one wing.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c10_fox",
+     "img": "/kaggle/working/out/02_c10_fox_1.jpg",
+     "prompt": "the orange fox in the spotlight smirks nervously and looks left and right, her bushy tail swishing.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c11_bone",
+     "img": "/kaggle/working/out/02_c11_bone_1.jpg",
+     "prompt": "the orange fox holds up a small fish bone with an embarrassed grin and giggles, the animals behind laugh.",
+     "nf": 81
+    },
+    {
+     "name": "02_c11_bone_x1",
+     "img": "@prev",
+     "prompt": "the orange fox holds up a small fish bone with an embarrassed grin and giggles, the animals behind laugh.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c12_paws",
+     "img": "/kaggle/working/out/02_c12_paws_1.jpg",
+     "prompt": "the orange fox lifts her clean dry paws and turns them over proudly, raising her chin.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c13_buf",
+     "img": "/kaggle/working/out/02_c13_buf_1.jpg",
+     "prompt": "the grey buffalo lady chews grass slowly and blinks her long eyelashes in surprise.",
+     "nf": 81
+    },
+    {
+     "name": "02_c13_buf_x1",
+     "img": "@prev",
+     "prompt": "the grey buffalo lady chews grass slowly and blinks her long eyelashes in surprise.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c14_splash",
+     "img": "/kaggle/working/out/02_c14_splash_1.jpg",
+     "prompt": "the grey buffalo shakes her head hard, water splashes from her horns onto the owl judge who blinks, soaked and grumpy.",
+     "nf": 81
+    },
+    {
+     "name": "02_c14_splash_x1",
+     "img": "@prev",
+     "prompt": "the grey buffalo shakes her head hard, water splashes from her horns onto the owl judge who blinks, soaked and grumpy.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c15_ele",
+     "img": "/kaggle/working/out/02_c15_ele_1.jpg",
+     "prompt": "the grey elephant nods, laughs and covers his ears with his trunk and big ears, shaking his head.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c16_monkey",
+     "img": "/kaggle/working/out/02_c16_monkey_1.jpg",
+     "prompt": "the little brown monkey swings on the vine back and forth, grinning, then lands on a log.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c17_bag",
+     "img": "/kaggle/working/out/02_c17_bag_1.jpg",
+     "prompt": "the little brown monkey opens his blue bag and pulls out shiny buttons, a spoon and a glass marble, showing them one by one.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c18_scratch",
+     "img": "/kaggle/working/out/02_c18_scratch_1.jpg",
+     "prompt": "the brown owl scratches his head with one wing and frowns, puzzled, turning his head to one side.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c19_leaf",
+     "img": "/kaggle/working/out/02_c19_leaf_1.jpg",
+     "prompt": "a wet lotus leaf on the wooden table drips water slowly, drop by drop.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c20_glass",
+     "img": "/kaggle/working/out/02_c20_glass_1.jpg",
+     "prompt": "the owl leans in and moves the magnifying glass slowly over the wet leaf, his eyes growing big.",
+     "nf": 81
+    },
+    {
+     "name": "02_c20_glass_x1",
+     "img": "@prev",
+     "prompt": "the owl leans in and moves the magnifying glass slowly over the wet leaf, his eyes growing big.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c21_rock",
+     "img": "/kaggle/working/out/02_c21_rock_1.jpg",
+     "prompt": "the tiny baby turtle peeks out from behind the rock, then quickly hides again, shy.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c22_tinku",
+     "img": "/kaggle/working/out/02_c22_tinku_1.jpg",
+     "prompt": "the tiny baby turtle walks slowly forward with his head down, then looks up shyly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c23_gasp",
+     "img": "/kaggle/working/out/02_c23_gasp_1.jpg",
+     "prompt": "all the animals on the benches gasp, put their hands on their cheeks and lean forward in surprise.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c24_shiver",
+     "img": "/kaggle/working/out/02_c24_shiver_1.jpg",
+     "prompt": "cold wind ripples the pond water and the moon's reflection wobbles and shivers, the baby turtle watches worried.",
+     "nf": 81
+    },
+    {
+     "name": "02_c24_shiver_x1",
+     "img": "@prev",
+     "prompt": "cold wind ripples the pond water and the moon's reflection wobbles and shivers, the baby turtle watches worried.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c25_blanket",
+     "img": "/kaggle/working/out/02_c25_blanket_1.jpg",
+     "prompt": "the tiny baby turtle pushes big round lotus leaves across the water one after another, covering the moon's reflection.",
+     "nf": 81
+    },
+    {
+     "name": "02_c25_blanket_x1",
+     "img": "@prev",
+     "prompt": "the tiny baby turtle pushes big round lotus leaves across the water one after another, covering the moon's reflection.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c26_covered",
+     "img": "/kaggle/working/out/02_c26_covered_1.jpg",
+     "prompt": "the tiny baby turtle pats the lotus leaves gently and smiles, the leaves bob softly on the water.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c27_smile",
+     "img": "/kaggle/working/out/02_c27_smile_1.jpg",
+     "prompt": "the owl judge's stern face slowly softens into a warm smile, his eyes shining.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c28_verdict",
+     "img": "/kaggle/working/out/02_c28_verdict_1.jpg",
+     "prompt": "the owl judge gently taps the acorn on the table and smiles, the animals clap softly with hearts in their eyes.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c29_lift",
+     "img": "/kaggle/working/out/02_c29_lift_1.jpg",
+     "prompt": "the jungle animals lift the lotus leaves off the water together and the moon reflection shines brightly again, everyone cheers.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c30_wink",
+     "img": "/kaggle/working/out/02_c30_wink_1.jpg",
+     "prompt": "the smiling moon in the sky winks one eye, the tiny turtle on the shore smiles and waves.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c31_sing",
+     "img": "/kaggle/working/out/02_c31_sing_1.jpg",
+     "prompt": "the green frog sings with his mouth open and sways happily, the animals behind sway along.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c32_moral",
+     "img": "/kaggle/working/out/02_c32_moral_1.jpg",
+     "prompt": "the wise owl nods kindly, raises one wing like a teacher and smiles at the camera.",
+     "nf": 81
+    },
+    {
+     "name": "02_c32_moral_x1",
+     "img": "@prev",
+     "prompt": "the wise owl nods kindly, raises one wing like a teacher and smiles at the camera.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "02_c33_rooster",
+     "img": "/kaggle/working/out/02_c33_rooster_1.jpg",
+     "prompt": "the rooster runs in flapping his wings and crowing loudly, the owl judge raises his eyebrows in surprise.",
+     "nf": 81
+    },
+    {
+     "name": "02_c33_rooster_x1",
+     "img": "@prev",
+     "prompt": "the rooster runs in flapping his wings and crowing loudly, the owl judge raises his eyebrows in surprise.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b01_float",
+     "img": "/kaggle/working/out/03_b01_float_1.jpg",
+     "prompt": "the grey buffalo floats in the sky under the swaying colourful balloons, her legs dangling and kicking slowly, clouds drifting past.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b02_dream",
+     "img": "/kaggle/working/out/03_b02_dream_1.jpg",
+     "prompt": "the grey buffalo gazes up at the floating balloons, blinks her long eyelashes and sighs dreamily, the balloons sway.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b03_tie",
+     "img": "/kaggle/working/out/03_b03_tie_1.jpg",
+     "prompt": "the little calf on the stool ties the balloon strings onto the buffalo's horns, the balloons bob, the buffalo smiles.",
+     "nf": 81
+    },
+    {
+     "name": "03_b03_tie_x1",
+     "img": "@prev",
+     "prompt": "the little calf on the stool ties the balloon strings onto the buffalo's horns, the balloons bob, the buffalo smiles.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b04_lift",
+     "img": "/kaggle/working/out/03_b04_lift_1.jpg",
+     "prompt": "the grey buffalo slowly rises off the ground under the balloons, her eyes go wide and her legs wobble in the air.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b05_villagers",
+     "img": "/kaggle/working/out/03_b05_villagers_1.jpg",
+     "prompt": "the villagers point up and shout, jumping in surprise, the white goat falls over flat in a faint.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b06_panic",
+     "img": "/kaggle/working/out/03_b06_panic_1.jpg",
+     "prompt": "the grey buffalo hanging under the balloons kicks her legs in panic and shouts, the balloons sway in the wind.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b07_kite",
+     "img": "/kaggle/working/out/03_b07_kite_1.jpg",
+     "prompt": "the little calf runs happily across the field holding the long rope like a kite string, pulling and laughing.",
+     "nf": 81
+    },
+    {
+     "name": "03_b07_kite_x1",
+     "img": "@prev",
+     "prompt": "the little calf runs happily across the field holding the long rope like a kite string, pulling and laughing.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b08_view",
+     "img": "/kaggle/working/out/03_b08_view_1.jpg",
+     "prompt": "the grey buffalo slowly calms down, looks down and smiles in wonder, her eyes sparkling, balloons swaying.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b09_land",
+     "img": "/kaggle/working/out/03_b09_land_1.jpg",
+     "prompt": "the buffalo slowly floats down and lands softly on the haystack, the calf pulls the rope, the villagers clap and cheer.",
+     "nf": 81
+    },
+    {
+     "name": "03_b09_land_x1",
+     "img": "@prev",
+     "prompt": "the buffalo slowly floats down and lands softly on the haystack, the calf pulls the rope, the villagers clap and cheer.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "03_b10_turn",
+     "img": "/kaggle/working/out/03_b10_turn_1.jpg",
+     "prompt": "the little calf grins and holds the rope out toward the camera, the buffalo behind him laughs.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x01_crash",
+     "img": "/kaggle/working/out/04_x01_crash_1.jpg",
+     "prompt": "the red sleigh drops down and splashes into the mud puddle, mud flying up, Santa bounces and holds on with wide eyes.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x02_pull",
+     "img": "/kaggle/working/out/04_x02_pull_1.jpg",
+     "prompt": "the two reindeer pull and strain hard, hooves slipping in the mud, the sleigh does not move.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x03_worry",
+     "img": "/kaggle/working/out/04_x03_worry_1.jpg",
+     "prompt": "Santa looks at his pocket watch, shakes his head worriedly and rubs his beard, snowflakes falling.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x04_gajju",
+     "img": "/kaggle/working/out/04_x04_gajju_1.jpg",
+     "prompt": "the young grey elephant walks forward with heavy steps, the ground shakes, leaves tremble, he tilts his head curiously.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x05_tug",
+     "img": "/kaggle/working/out/04_x05_tug_1.jpg",
+     "prompt": "the young elephant wraps his trunk around the sleigh and pulls it out of the mud with one big tug, mud flying, the reindeer jump with joy.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x06_bell",
+     "img": "/kaggle/working/out/04_x06_bell_1.jpg",
+     "prompt": "Santa hugs the elephant's trunk laughing and holds out the small golden bell, which jingles and sparkles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x07_roli",
+     "img": "/kaggle/working/out/04_x07_roli_1.jpg",
+     "prompt": "the tiny white bunny wipes her tears and sniffles behind the bush, the young elephant peeks over and looks sad for her.",
+     "nf": 81
+    },
+    {
+     "name": "04_x07_roli_x1",
+     "img": "@prev",
+     "prompt": "the tiny white bunny wipes her tears and sniffles behind the bush, the young elephant peeks over and looks sad for her.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x08_jingle",
+     "img": "/kaggle/working/out/04_x08_jingle_1.jpg",
+     "prompt": "the young elephant gently ties the golden bell to the bunny's ear, the bell jingles and the bunny hops with joy.",
+     "nf": 81
+    },
+    {
+     "name": "04_x08_jingle_x1",
+     "img": "@prev",
+     "prompt": "the young elephant gently ties the golden bell to the bunny's ear, the bell jingles and the bunny hops with joy.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x09_box",
+     "img": "/kaggle/working/out/04_x09_box_1.jpg",
+     "prompt": "Santa smiles and pulls a huge gift box with a red bow out of his sack, the elephant and the bunny gasp happily.",
+     "nf": 81
+    },
+    {
+     "name": "04_x09_box_x1",
+     "img": "@prev",
+     "prompt": "Santa smiles and pulls a huge gift box with a red bow out of his sack, the elephant and the bunny gasp happily.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "04_x10_swing",
+     "img": "/kaggle/working/out/04_x10_swing_1.jpg",
+     "prompt": "the young elephant and the tiny bunny swing together on the big swing, laughing, snowflakes falling and stars twinkling.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g01_sock",
+     "img": "/kaggle/working/out/05_g01_sock_1.jpg",
+     "prompt": "the boy holds up the single red sock, frowns, and bends down to look under the bed, scratching his head.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g02_mum",
+     "img": "/kaggle/working/out/05_g02_mum_1.jpg",
+     "prompt": "the mother laughs and shakes her head, stirring with the spoon, looking toward the bedroom.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g03_count",
+     "img": "/kaggle/working/out/05_g03_count_1.jpg",
+     "prompt": "the boy points at each single sock one by one, counting, and shrugs with a confused face.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g04_detective",
+     "img": "/kaggle/working/out/05_g04_detective_1.jpg",
+     "prompt": "the boy adjusts his detective cap and moves the magnifying glass around, squinting with one big eye.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g05_trap",
+     "img": "/kaggle/working/out/05_g05_trap_1.jpg",
+     "prompt": "the boy carefully ties a tiny bell to the yellow sock and sets it down, looking around sneakily.",
+     "nf": 81
+    },
+    {
+     "name": "05_g05_trap_x1",
+     "img": "@prev",
+     "prompt": "the boy carefully ties a tiny bell to the yellow sock and sets it down, looking around sneakily.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g06_pretend",
+     "img": "/kaggle/working/out/05_g06_pretend_1.jpg",
+     "prompt": "the boy pretends to sleep, one eye opens and looks around, then closes, then opens again.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g07_doze",
+     "img": "/kaggle/working/out/05_g07_doze_1.jpg",
+     "prompt": "the boy yawns widely and his head slowly droops as he falls asleep, the clock ticks.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g08_torch",
+     "img": "/kaggle/working/out/05_g08_torch_1.jpg",
+     "prompt": "the boy jumps up in bed, switches on the torch and points the bright beam across the dark room.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g09_slide",
+     "img": "/kaggle/working/out/05_g09_slide_1.jpg",
+     "prompt": "the yellow sock slides slowly across the floor by itself toward the bed, the tiny bell jingling.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g10_town",
+     "img": "/kaggle/working/out/05_g10_town_1.jpg",
+     "prompt": "the boy peeks under the bed with the torch, his mouth opens in wonder as the tiny lanterns of the mouse town flicker.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g11_sew",
+     "img": "/kaggle/working/out/05_g11_sew_1.jpg",
+     "prompt": "the tiny mice in hard hats sew the socks together busily, needles going in and out, thread pulling.",
+     "nf": 81
+    },
+    {
+     "name": "05_g11_sew_x1",
+     "img": "@prev",
+     "prompt": "the tiny mice in hard hats sew the socks together busily, needles going in and out, thread pulling.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g12_drop",
+     "img": "/kaggle/working/out/05_g12_drop_1.jpg",
+     "prompt": "the tiny mouse looks up, freezes in shock, and the spool of thread falls and rolls away.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g13_chuki",
+     "img": "/kaggle/working/out/05_g13_chuki_1.jpg",
+     "prompt": "the little mouse girl with the pink bow steps forward, holds her paws together and bows apologetically.",
+     "nf": 81
+    },
+    {
+     "name": "05_g13_chuki_x1",
+     "img": "@prev",
+     "prompt": "the little mouse girl with the pink bow steps forward, holds her paws together and bows apologetically.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g14_nani",
+     "img": "/kaggle/working/out/05_g14_nani_1.jpg",
+     "prompt": "the little mouse girl points to the grandma mouse who coughs softly and smiles weakly in her matchbox bed.",
+     "nf": 81
+    },
+    {
+     "name": "05_g14_nani_x1",
+     "img": "@prev",
+     "prompt": "the little mouse girl points to the grandma mouse who coughs softly and smiles weakly in her matchbox bed.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g15_plan",
+     "img": "/kaggle/working/out/05_g15_plan_1.jpg",
+     "prompt": "the little mouse girl points at the sock train drawing and nods proudly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g16_think",
+     "img": "/kaggle/working/out/05_g16_think_1.jpg",
+     "prompt": "the boy taps his chin, thinking, then his eyes light up and he runs to the cupboard.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g17_bring",
+     "img": "/kaggle/working/out/05_g17_bring_1.jpg",
+     "prompt": "the boy holds up the woollen socks and toy wheels and grins proudly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g18_build",
+     "img": "/kaggle/working/out/05_g18_build_1.jpg",
+     "prompt": "the boy pushes toy wheels onto the sock train while the tiny mice sew, everyone working together.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g19_done",
+     "img": "/kaggle/working/out/05_g19_done_1.jpg",
+     "prompt": "the tiny mice jump and cheer around the finished sock train, the little bell on the front jingles.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g20_nani",
+     "img": "/kaggle/working/out/05_g20_nani_1.jpg",
+     "prompt": "the grandma mouse snuggles into the warm wool inside the train and smiles happily.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g21_fair",
+     "img": "/kaggle/working/out/05_g21_fair_1.jpg",
+     "prompt": "the sock train rolls out through the tiny door into the glowing garden fair, the little lights twinkle.",
+     "nf": 81
+    },
+    {
+     "name": "05_g21_fair_x1",
+     "img": "@prev",
+     "prompt": "the sock train rolls out through the tiny door into the glowing garden fair, the little lights twinkle.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g22_wave",
+     "img": "/kaggle/working/out/05_g22_wave_1.jpg",
+     "prompt": "the boy smiles and waves from the window, the tiny mice in the garden wave back up at him.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g23_gift",
+     "img": "/kaggle/working/out/05_g23_gift_1.jpg",
+     "prompt": "the little mouse girl holds up the cheese wrapped in a leaf and places it in the boy's hand, bowing happily.",
+     "nf": 81
+    },
+    {
+     "name": "05_g23_gift_x1",
+     "img": "@prev",
+     "prompt": "the little mouse girl holds up the cheese wrapped in a leaf and places it in the boy's hand, bowing happily.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g24_pairs",
+     "img": "/kaggle/working/out/05_g24_pairs_1.jpg",
+     "prompt": "the mother holds up the pairs of socks, her eyes go wide and she laughs in surprise.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g25_wink",
+     "img": "/kaggle/working/out/05_g25_wink_1.jpg",
+     "prompt": "the boy smiles and winks one eye at the camera.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g26_note",
+     "img": "/kaggle/working/out/05_g26_note_1.jpg",
+     "prompt": "the boy slides the folded note under the bed and smiles.",
+     "nf": 81
+    },
+    {
+     "name": "05_g26_note_x1",
+     "img": "@prev",
+     "prompt": "the boy slides the folded note under the bed and smiles.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "05_g27_green",
+     "img": "/kaggle/working/out/05_g27_green_1.jpg",
+     "prompt": "a green sock slowly slides across the floor and disappears under the bed.",
+     "nf": 81
+    },
+    {
+     "name": "05_g27_green_x1",
+     "img": "@prev",
+     "prompt": "a green sock slowly slides across the floor and disappears under the bed.",
+     "nf": 57
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p01_stone",
+     "img": "/kaggle/working/out/06_p01_stone_1.jpg",
+     "prompt": "the tiny ants huddle on the stone as rain pours and the muddy water rushes past on both sides.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p02_climb",
+     "img": "/kaggle/working/out/06_p02_climb_1.jpg",
+     "prompt": "the scared tiny ants climb on top of each other and wave their arms, raindrops splashing around them.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p03_look",
+     "img": "/kaggle/working/out/06_p03_look_1.jpg",
+     "prompt": "the little sparrow peeks down from her nest, blinks and tilts her head with a worried face, rain falling.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p04_decide",
+     "img": "/kaggle/working/out/06_p04_decide_1.jpg",
+     "prompt": "the little sparrow looks at her nest, then turns her head down toward the ants, then nods bravely.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p05_straws",
+     "img": "/kaggle/working/out/06_p05_straws_1.jpg",
+     "prompt": "the little sparrow pulls straws from her nest with her beak and flies down, laying them across the water one by one.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p06_bridge",
+     "img": "/kaggle/working/out/06_p06_bridge_1.jpg",
+     "prompt": "the tiny ants march across the straw bridge in a neat line over the rushing water, reaching the other side.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p07_alone",
+     "img": "/kaggle/working/out/06_p07_alone_1.jpg",
+     "prompt": "the little sparrow sits alone on the bare branch, fluffs up her wet feathers and shivers, drops falling from the leaves.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p08_morning",
+     "img": "/kaggle/working/out/06_p08_morning_1.jpg",
+     "prompt": "the little sparrow opens her eyes, looks down and her eyes grow wide as the line of ants carries straws up the tree.",
+     "nf": 81
+    },
+    {
+     "name": "06_p08_morning_x1",
+     "img": "@prev",
+     "prompt": "the little sparrow opens her eyes, looks down and her eyes grow wide as the line of ants carries straws up the tree.",
+     "nf": 57
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p09_newnest",
+     "img": "/kaggle/working/out/06_p09_newnest_1.jpg",
+     "prompt": "the little sparrow hops toward the new flower nest with shining eyes, the ants wave proudly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "06_p10_dance",
+     "img": "/kaggle/working/out/06_p10_dance_1.jpg",
+     "prompt": "the little sparrow sings happily in her new nest, the tiny ants dance on the branch, butterflies flutter.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}

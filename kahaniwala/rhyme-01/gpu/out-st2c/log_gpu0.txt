@@ -1,0 +1,50 @@
+23:08:24 [gpu0] loaded 576 1024 81 [1000, 757, 522] 0 MB
+23:08:26 [gpu0] 02_c08_frogwit_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:09:17 [gpu0] 02_c11_bone_s1 latents 51 ok
+23:09:17 [gpu0] 02_c11_bone_s1 queued
+23:09:17 [gpu0] 02_c11_bone_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:09:57 [gpu0] 02_c13_buf_s1 latents 40 ok
+23:09:57 [gpu0] 02_c13_buf_s1 queued
+23:09:57 [gpu0] 02_c13_buf_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:09:57 [gpu0] 02_c14_splash_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:09:57 [gpu0] 02_c20_glass_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:09:57 [gpu0] 02_c24_shiver_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:10:34 [gpu0] 02_c25_blanket_s1 latents 36 ok
+23:10:34 [gpu0] 02_c25_blanket_s1 queued
+23:10:34 [gpu0] 02_c25_blanket_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:10:34 [gpu0] 02_c32_moral_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:09 [gpu0] 02_c33_rooster_s1 latents 35 ok
+23:11:09 [gpu0] 02_c33_rooster_s1 queued
+23:11:09 [gpu0] 02_c33_rooster_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:11:09 [gpu0] 03_b03_tie_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:09 [gpu0] 03_b07_kite_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:09 [gpu0] 03_b09_land_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:09 [gpu0] 04_x07_roli_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:45 [gpu0] 04_x08_jingle_s1 latents 36 ok
+23:11:45 [gpu0] 04_x08_jingle_s1 queued
+23:11:45 [gpu0] 04_x08_jingle_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:11:45 [gpu0] 04_x09_box_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:45 [gpu0] 05_g05_trap_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:45 [gpu0] 05_g11_sew_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:11:45 [gpu0] 05_g13_chuki_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:12:19 [gpu0] 05_g14_nani_s1 latents 34 ok
+23:12:19 [gpu0] 05_g14_nani_s1 queued
+23:12:19 [gpu0] 05_g14_nani_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:12:19 [gpu0] 05_g21_fair_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:12:19 [gpu0] 05_g23_gift_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:12:52 [gpu0] 05_g26_note_s1 latents 33 ok
+23:12:52 [gpu0] 05_g26_note_s1 queued
+23:12:52 [gpu0] 05_g26_note_x1_s1 FAILED AttributeError("'NoneType' object has no attribute 'width'")
+23:12:52 [gpu0] 05_g27_green_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:12:52 [gpu0] 06_p08_morning_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:13:29 [gpu0] 02_c01_pond_s1 latents 36 ok
+23:13:29 [gpu0] 02_c01_pond_s1 queued
+23:13:29 [gpu0] 02_c02_frogs_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:14:02 [gpu0] 02_c03_lanterns_s1 latents 33 ok
+23:14:02 [gpu0] 02_c03_lanterns_s1 queued
+23:14:02 [gpu0] 02_c04_sky_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:14:36 [gpu0] 02_c05_owl_s1 latents 34 ok
+23:14:36 [gpu0] 02_c05_owl_s1 queued
+23:14:36 [gpu0] 02_c06_court_s1 FAILED FileNotFoundError(2, 'No such file or directory')
+23:15:09 [gpu0] 02_c07_gavel_s1 latents 34 ok
+23:15:09 [gpu0] 02_c07_gavel_s1 queued

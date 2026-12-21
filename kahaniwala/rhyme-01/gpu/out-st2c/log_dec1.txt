@@ -1,0 +1,11 @@
+23:10:07 [dec1] 02_c11_bone_s1 saved 48 s untiled 77.24083359068388
+23:10:55 [dec1] 02_c13_buf_s1 saved 48 s untiled 77.4861755631764
+23:11:43 [dec1] 02_c25_blanket_s1 saved 47 s untiled 73.50205576692007
+23:12:32 [dec1] 02_c33_rooster_s1 saved 49 s untiled 81.713729179507
+23:13:22 [dec1] 04_x08_jingle_s1 saved 48 s untiled 72.84376362703155
+23:14:10 [dec1] 05_g14_nani_s1 saved 48 s untiled 79.277829871614
+23:14:59 [dec1] 02_c01_pond_s1 saved 48 s untiled 66.02469060611155
+23:15:50 [dec1] 02_c03_lanterns_s1 saved 51 s untiled 79.76561507904088
+23:16:40 [dec1] 02_c05_owl_s1 saved 49 s untiled 70.20277861385806
+23:17:31 [dec1] 05_g26_note_s1 saved 50 s untiled 74.86334780203507
+23:17:31 [dec1] decoder done 10

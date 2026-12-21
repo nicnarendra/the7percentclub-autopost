@@ -1,0 +1,37 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 11 files:   9%|▉         | 1/11 [00:00<00:01,  7.91it/s]Fetching 11 files:  64%|██████▎   | 7/11 [00:00<00:00, 31.53it/s]Fetching 11 files:  91%|█████████ | 10/11 [00:19<00:00, 31.53it/s]Fetching 11 files: 100%|██████████| 11/11 [01:45<00:00, 12.16s/it]Fetching 11 files: 100%|██████████| 11/11 [01:45<00:00,  9.62s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:08<00:16,  8.38s/it]Fetching 3 files: 100%|██████████| 3/3 [00:34<00:00, 12.00s/it]Fetching 3 files: 100%|██████████| 3/3 [00:34<00:00, 11.63s/it]
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:15<00:00,  7.68s/it]Fetching 2 files: 100%|██████████| 2/2 [00:15<00:00,  7.68s/it]
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 62/350 [00:00<00:00, 593.08it/s]Loading weights:  43%|████▎     | 149/350 [00:00<00:00, 737.10it/s]Loading weights: 100%|██████████| 350/350 [00:00<00:00, 1138.82it/s]
+take 02_p1 1 22.5 s in 13 s
+take 02_p1 2 26.5 s in 15 s
+take 02_p2 1 22.5 s in 13 s
+take 02_p2 2 21.1 s in 12 s
+take 02_p3 1 50.5 s in 29 s
+take 02_p3 2 48.1 s in 27 s
+take 02_p4 1 21.4 s in 12 s
+take 02_p4 2 23.9 s in 14 s
+take 02_p5 1 24.8 s in 14 s
+take 02_p5 2 21.8 s in 12 s
+take 02_p6 1 26.9 s in 15 s
+take 02_p6 2 28.1 s in 16 s
+take 03_p1 1 48.8 s in 27 s
+take 03_p1 2 48.6 s in 27 s
+take 04_p1 1 52.5 s in 29 s
+take 04_p1 2 49.8 s in 28 s
+take 05_p1 1 19.6 s in 11 s
+take 05_p1 2 18.8 s in 11 s
+take 05_p2 1 21.5 s in 12 s
+take 05_p2 2 20.2 s in 11 s
+take 05_p3 1 34.1 s in 19 s
+take 05_p3 2 35.4 s in 20 s
+take 05_p4 1 22.5 s in 13 s
+take 05_p4 2 23.0 s in 13 s
+take 05_p5 1 18.4 s in 10 s
+take 05_p5 2 19.0 s in 11 s
+take 05_p6 1 19.3 s in 11 s
+take 05_p6 2 18.2 s in 10 s
+take 06_p1 1 48.6 s in 27 s
+take 06_p1 2 49.7 s in 28 s
