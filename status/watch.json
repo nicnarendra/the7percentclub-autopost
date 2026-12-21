@@ -1,20 +1,9 @@
 {
- "checked_at": "2026-12-21T12:59:32.694118+05:30",
- "checked_at_ist": "21 Dec 12:59 IST",
+ "checked_at": "2026-12-21T14:30:38.862438+05:30",
+ "checked_at_ist": "21 Dec 14:30 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-19-1500-somerton-man",
-   "slot_ist": "20 Dec 01:30 IST",
-   "slot": "2026-12-19T15:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-19-1900-short-costco-chicken",
