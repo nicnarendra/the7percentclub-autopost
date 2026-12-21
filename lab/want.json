@@ -1,0 +1,18 @@
+{"commons": [
+ "Great Train Robbery 1963", "Bridego Bridge Ledburn", "Leatherslade Farm", "Great Train Robbery locomotive", "Ronnie Biggs", "Bruce Reynolds robber",
+ "Pascal Payet", "Grasse prison maison d'arret", "Luynes prison Aix", "helicopter prison escape France",
+ "Lloyds Bank Baker Street 1971", "Baker Street London 1970s", "Baker Street robbery", "amateur radio station 1970s",
+ "Clinton Correctional Facility Dannemora", "Dannemora New York", "Richard Matt David Sweat", "Adirondack forest manhunt",
+ "Banco Central Fortaleza", "Fortaleza assalto Banco Central 2005", "Fortaleza Ceara city 2005",
+ "Dunbar Armored", "armored car 1990s Los Angeles", "Los Angeles 1997 skyline",
+ "John Dillinger", "Dillinger wooden gun", "Crown Point Indiana jail", "Lake County Jail Crown Point", "Dillinger wanted poster"
+],
+"maps": [
+ {"id": "gt_route", "lat": 51.84, "lon": -0.86, "zoom": 10, "pins": {"bridge": [51.8853, -0.6722], "farm": [51.7867, -1.0256], "london": [51.53, -0.12]}},
+ {"id": "pp_provence", "lat": 43.55, "lon": 6.15, "zoom": 9, "pins": {"luynes": [43.4762, 5.3897], "grasse": [43.6580, 6.9240]}},
+ {"id": "bs_street", "lat": 51.5222, "lon": -0.1562, "zoom": 16, "pins": {"bank": [51.5226, -0.1574], "radio": [51.5196, -0.1480]}},
+ {"id": "dn_region", "lat": 44.85, "lon": -74.05, "zoom": 9, "pins": {"prison": [44.7206, -73.7219], "malone": [44.8487, -74.2949], "border": [44.9590, -74.2830]}},
+ {"id": "fz_bank", "lat": -3.7275, "lon": -38.5235, "zoom": 16, "pins": {"bank": [-3.7272, -38.5240]}},
+ {"id": "dn_la", "lat": 34.03, "lon": -118.24, "zoom": 11, "pins": {"la": [34.0522, -118.2437]}},
+ {"id": "jd_crownpoint", "lat": 41.62, "lon": -87.52, "zoom": 9, "pins": {"jail": [41.4170, -87.3653], "chicago": [41.8781, -87.6298]}}
+]}

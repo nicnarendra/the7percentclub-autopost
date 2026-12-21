@@ -1,0 +1,19 @@
+name: Photo lab gyvkan (fetch licensed archive photos for an episode; lab branch only)
+on:
+  push:
+    branches: [claude/project-thread-gyvkan]
+    paths: ["lab/photos.json"]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -u docstudio/tools/fetch_photos.py lab/photos.json lab/out/archive
+      - run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f lab/out/archive; git commit -qm "Photo lab results" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push origin HEAD:claude/project-thread-gyvkan && break; sleep 5; done || true

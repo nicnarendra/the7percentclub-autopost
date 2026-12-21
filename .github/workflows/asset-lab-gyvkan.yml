@@ -1,0 +1,21 @@
+name: Asset lab gyvkan (archive photos, real maps, music; lab branch only)
+on:
+  push:
+    branches: [claude/project-thread-gyvkan]
+    paths: ["lab/want.json", "lab/fetch_lab.py"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy: {fail-fast: false, matrix: {part: [commons, maps, music]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow numpy && if [ ${{ matrix.part }} = music ]; then pip install -q librosa; sudo apt-get install -y -qq ffmpeg >/dev/null; fi
+      - run: python -u lab/fetch_lab.py ${{ matrix.part }}
+      - run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f lab/out; git commit -qm "Asset lab results: ${{ matrix.part }}" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push origin HEAD:claude/project-thread-gyvkan && break; sleep 5; done || true
