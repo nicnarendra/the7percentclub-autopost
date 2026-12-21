@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:17:09.857547+00:00",
+ "generated_at": "2026-12-21T11:57:26.224115+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -1082,7 +1082,9 @@
    {
     "dir": "2026-12-02-1900-ctc-in-hand",
     "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
-    "error": "An unexpected error has occurred. Please retry your request later."
+    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
+    "post_video_followers": 0
    },
    {
     "dir": "2026-12-03-1900-room-rent-trap",
@@ -1227,6 +1229,12 @@
    {
     "dir": "2026-12-22-1900-flash-crash-v2",
     "title": "London Ke Ek Ladke Ne Ghar Se Wall Street Hila Diya #FlashCrash #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-23-1900-opening-range-v2",
+    "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -1817,9 +1825,9 @@
    "format": "short",
    "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
    "publish_at": "2026-12-23T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "v_M2bSF92pE",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "2271770447077679",
    "playlist": "trading-lessons"
   },
   {
