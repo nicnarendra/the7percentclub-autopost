@@ -1,23 +1,6 @@
-mode=post channel=kw at 2026-12-21T04:02:17Z
+mode=post channel=kw at 2026-12-21T13:33:55Z
 Channel: Kahani Wala (kw)
-== 2026-12-22-1900-story-monkey-postman: scheduling now on youtube; they publish it themselves at 2026-12-22T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/5dNTWm5RBjU
-== 2026-12-23-1900-story-moon-court: scheduling now on youtube; they publish it themselves at 2026-12-23T19:00:00+05:30
-   youtube: OK https://youtube.com/watch?v=4ScCYb23-RU
-== 2026-12-24-1900-story-flying-buffalo: scheduling now on youtube; they publish it themselves at 2026-12-24T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/4sWK-xgmaVI
-== 2026-12-25-1900-story-santa-elephant: scheduling now on youtube; they publish it themselves at 2026-12-25T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/Q1k0FhWcp0A
-== 2026-12-26-1900-story-socks: scheduling now on youtube; they publish it themselves at 2026-12-26T19:00:00+05:30
-   youtube: OK https://youtube.com/watch?v=emAhWzQWgSA
-== 2026-12-27-1900-story-sparrow-bridge: scheduling now on youtube; they publish it themselves at 2026-12-27T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/O-gHyFSc0SU
+== 2026-12-21-1900-rhyme-johny-johny-5min: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-22-1900-story-monkey-postman: title/description/tags updated
-2026-12-23-1900-story-moon-court: title/description/tags updated
-2026-12-24-1900-story-flying-buffalo: title/description/tags updated
-2026-12-25-1900-story-santa-elephant: title/description/tags updated
-2026-12-26-1900-story-socks: title/description/tags updated
-2026-12-27-1900-story-sparrow-bridge: title/description/tags updated
-Profile picture saved to status/kw-avatar.jpg; subscribers 26, videos 34, views 8140
+Profile picture saved to status/kw-avatar.jpg; subscribers 26, videos 35, views 8140
 Analytics saved to status/analytics-kw.json: 2 videos with data
