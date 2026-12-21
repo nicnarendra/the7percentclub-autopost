@@ -46,19 +46,20 @@
       "id": "0Ucymc8QPt4",
       "url": "https://youtube.com/shorts/0Ucymc8QPt4",
       "privacy": "private",
-      "scheduled_for": "2026-12-22T19:00:00+05:30",
       "posted_at": "2026-12-20T17:44:06.837429+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
         "playlist": "trading-lessons"
-      }
+      },
+      "unscheduled": "2026-12-21T09:29:46.009911+05:30"
     },
     "facebook": {
       "id": "2544533059373628",
       "url": "https://www.facebook.com/reel/2544533059373628",
       "scheduled_for": "2026-12-22T19:00:00+05:30",
-      "posted_at": "2026-12-20T17:44:18.421262+05:30"
+      "posted_at": "2026-12-20T17:44:18.421262+05:30",
+      "unschedule_error": "2026-12-21T09:29:46.009911+05:30: still scheduled after unpublish; kept (no_delete set)"
     }
   },
   "hold_note": "21 Dec 2026, 9:23 AM IST: owner approved the 12 new matched-music Shorts for 21 Dec-1 Jan (\"All videos are fine post them for schedule\"); this one is replaced by the new Short for its date and kept, not posted.",
