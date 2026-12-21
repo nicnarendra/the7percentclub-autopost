@@ -35,6 +35,12 @@ if fb.get("id"):
     print("facebook before:", info())
     r = requests.post(f"{G}/{vid}", data={"published": "false", "access_token": tok}, timeout=30); print("facebook unpublish:", r.status_code, r.text[:300])
     after = info(); print("facebook after:", after)
+    # A scheduled reel keeps its time after published=false; move it back to an unscheduled draft instead (nothing deleted).
+    for extra in ({"unpublished_content_type": "DRAFT"}, {"published": "false", "scheduled_publish_time": "0"}):
+        if r.status_code < 300 and not after.get("scheduled_publish_time"): break
+        r2 = requests.post(f"{G}/{vid}", data={**extra, "access_token": tok}, timeout=30); print("facebook", extra, "->", r2.status_code, r2.text[:300])
+        after = info(); print("facebook after:", after)
+        if r2.status_code < 300 and not after.get("scheduled_publish_time") and not after.get("published"): r = r2
     if r.status_code < 300 and not after.get("scheduled_publish_time") and not after.get("published"):
         fb["unscheduled"] = now; fb.pop("scheduled_for", None)
     elif item.get("no_delete"):
