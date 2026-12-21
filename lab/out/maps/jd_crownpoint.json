@@ -1,0 +1,19 @@
+{
+ "id": "jd_crownpoint",
+ "zoom": 9,
+ "center": [
+  41.62,
+  -87.52
+ ],
+ "pins_px": {
+  "jail": [
+   1016.3,
+   638.7
+  ],
+  "chicago": [
+   920.0,
+   414.0
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

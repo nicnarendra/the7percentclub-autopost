@@ -1,0 +1,19 @@
+{
+ "id": "pp_provence",
+ "zoom": 9,
+ "center": [
+  43.55,
+  6.15
+ ],
+ "pins_px": {
+  "luynes": [
+   683.2,
+   577.1
+  ],
+  "grasse": [
+   1241.8,
+   485.7
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

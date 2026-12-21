@@ -1,0 +1,23 @@
+{
+ "id": "gt_route",
+ "zoom": 10,
+ "center": [
+  51.84,
+  -0.86
+ ],
+ "pins_px": {
+  "bridge": [
+   1096.8,
+   486.6
+  ],
+  "farm": [
+   839.4,
+   602.8
+  ],
+  "london": [
+   1498.9,
+   904.1
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
