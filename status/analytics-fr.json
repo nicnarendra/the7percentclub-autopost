@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-20T02:21:47.704469+00:00",
+ "generated_at": "2026-12-21T00:04:25.511367+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-22",
-   "2026-12-20"
+   "2026-11-23",
+   "2026-12-21"
   ],
   "channel": {
-   "viewCount": "4956",
+   "viewCount": "6056",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "19"
+   "videoCount": "20"
   },
   "videos": [
    {
@@ -29,14 +29,29 @@
     "publish_at": "2026-12-06T21:30:00+05:30"
    },
    {
+    "video": "u4-kEjMicXM",
+    "views": 1170,
+    "estimatedMinutesWatched": 519,
+    "averageViewDuration": 50,
+    "averageViewPercentage": 96,
+    "subscribersGained": 1,
+    "likes": 24,
+    "comments": 1,
+    "shares": 0,
+    "title": "The real heist behind Goodfellas #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-16T19:00:00-05:00"
+   },
+   {
     "video": "WLI6XSZ3SqM",
-    "views": 1177,
-    "estimatedMinutesWatched": 418,
+    "views": 1169,
+    "estimatedMinutesWatched": 416,
     "averageViewDuration": 33,
-    "averageViewPercentage": 61.36000000000001,
+    "averageViewPercentage": 61.21,
     "subscribersGained": 5,
     "likes": 18,
-    "comments": 2,
+    "comments": 3,
     "shares": 2,
     "title": "$5 million in 64 minutes: the JFK Lufthansa heist #shorts",
     "format": "short",
@@ -44,19 +59,19 @@
     "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
-    "video": "u4-kEjMicXM",
-    "views": 1124,
-    "estimatedMinutesWatched": 507,
-    "averageViewDuration": 51,
-    "averageViewPercentage": 96.76,
-    "subscribersGained": 1,
-    "likes": 23,
-    "comments": 1,
+    "video": "2TbHn4tm1jY",
+    "views": 463,
+    "estimatedMinutesWatched": 151,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 54.04,
+    "subscribersGained": 0,
+    "likes": 3,
+    "comments": 0,
     "shares": 0,
-    "title": "The real heist behind Goodfellas #shorts",
+    "title": "A dead man on a beach, and no one knew his name (Part 1) #shorts",
     "format": "short",
     "playlist": "shorts",
-    "publish_at": "2026-12-16T19:00:00-05:00"
+    "publish_at": "2026-12-17T19:00:00-05:00"
    },
    {
     "video": "FZluVzo9suM",
@@ -89,26 +104,26 @@
     "publish_at": "2026-12-10T21:30:00+05:30"
    },
    {
-    "video": "2TbHn4tm1jY",
-    "views": 153,
-    "estimatedMinutesWatched": 50,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 54.39000000000001,
+    "video": "XnbiAR8bPFo",
+    "views": 100,
+    "estimatedMinutesWatched": 30,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 71.05,
     "subscribersGained": 0,
-    "likes": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
-    "title": "A dead man on a beach, and no one knew his name (Part 1) #shorts",
+    "title": "The scrap of paper hidden in his trousers (Part 2) #shorts",
     "format": "short",
     "playlist": "shorts",
-    "publish_at": "2026-12-17T19:00:00-05:00"
+    "publish_at": "2026-12-18T19:00:00-05:00"
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 81,
-    "estimatedMinutesWatched": 528,
-    "averageViewDuration": 473,
-    "averageViewPercentage": 50.88,
+    "views": 82,
+    "estimatedMinutesWatched": 529,
+    "averageViewDuration": 466,
+    "averageViewPercentage": 50.1,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -120,7 +135,7 @@
    },
    {
     "video": "Bca89blPdhI",
-    "views": 56,
+    "views": 57,
     "estimatedMinutesWatched": 31,
     "averageViewDuration": 73,
     "averageViewPercentage": 135.55,
@@ -165,10 +180,10 @@
    },
    {
     "video": "ZQb5edYnJIk",
-    "views": 16,
+    "views": 17,
     "estimatedMinutesWatched": 58,
-    "averageViewDuration": 232,
-    "averageViewPercentage": 42.11,
+    "averageViewDuration": 218,
+    "averageViewPercentage": 39.57,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -195,7 +210,7 @@
    },
    {
     "video": "Sx4e0YdhkX4",
-    "views": 7,
+    "views": 8,
     "estimatedMinutesWatched": 40,
     "averageViewDuration": 346,
     "averageViewPercentage": 81.81,
@@ -257,27 +272,27 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4186
+    4618
    ],
    [
     "YT_SEARCH",
-    114
+    126
    ],
    [
     "RELATED_VIDEO",
-    76
+    77
    ],
    [
     "YT_OTHER_PAGE",
-    31
+    38
+   ],
+   [
+    "YT_CHANNEL",
+    29
    ],
    [
     "SUBSCRIBER",
     23
-   ],
-   [
-    "YT_CHANNEL",
-    21
    ],
    [
     "NO_LINK_OTHER",
