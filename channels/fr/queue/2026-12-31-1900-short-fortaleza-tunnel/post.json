@@ -22,5 +22,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: where did the rest of the money go? Tell us below."
+  "comment": "Case file question: where did the rest of the money go? Tell us below.",
+  "results": {
+    "youtube": {
+      "id": "BD-wjeyxlu0",
+      "url": "https://youtube.com/shorts/BD-wjeyxlu0",
+      "privacy": "private",
+      "scheduled_for": "2026-12-31T19:00:00-05:00",
+      "posted_at": "2026-12-21T21:29:19.446551+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

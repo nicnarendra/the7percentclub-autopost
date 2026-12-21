@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:04:25.511367+00:00",
+ "generated_at": "2026-12-21T15:59:33.057186+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-21"
   ],
   "channel": {
-   "viewCount": "6056",
+   "viewCount": "6473",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "20"
@@ -272,11 +272,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4618
+    4612
    ],
    [
     "YT_SEARCH",
-    126
+    127
    ],
    [
     "RELATED_VIDEO",
@@ -564,6 +564,76 @@
    "title": "The theories that never closed the case (Part 3) #shorts",
    "publish_at": "2026-12-25T19:00:00-05:00",
    "youtube_id": "EEgeCMVEy3w",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-27-1900-short-train-robbery",
+   "format": "short",
+   "title": "15 men stopped a train with a glove and a battery #shorts",
+   "publish_at": "2026-12-27T19:00:00-05:00",
+   "youtube_id": "e678sUjXupo",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-28-1900-short-payet-helicopter",
+   "format": "short",
+   "title": "He escaped prison by helicopter. Then did it again #shorts",
+   "publish_at": "2026-12-28T19:00:00-05:00",
+   "youtube_id": "7BXW3XdrPb4",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-29-1900-short-baker-street",
+   "format": "short",
+   "title": "A radio ham heard a bank robbery as it happened #shorts",
+   "publish_at": "2026-12-29T19:00:00-05:00",
+   "youtube_id": "6bNrw7wqwNE",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-30-1900-short-dannemora-escape",
+   "format": "short",
+   "title": "Two killers vanished from a maximum-security prison #shorts",
+   "publish_at": "2026-12-30T19:00:00-05:00",
+   "youtube_id": "hPJ9po8F4bA",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-31-1900-short-fortaleza-tunnel",
+   "format": "short",
+   "title": "They dug a 78-metre tunnel into a central bank #shorts",
+   "publish_at": "2026-12-31T19:00:00-05:00",
+   "youtube_id": "BD-wjeyxlu0",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2027-01-01-1900-short-dunbar-inside-job",
+   "format": "short",
+   "title": "$18.9 million gone, and not one shot fired #shorts",
+   "publish_at": "2027-01-01T19:00:00-05:00",
+   "youtube_id": "PwCs6b5T3Xc",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2027-01-02-1900-short-dillinger-wooden-gun",
+   "format": "short",
+   "title": "He broke out of jail with a wooden gun #shorts",
+   "publish_at": "2027-01-02T19:00:00-05:00",
+   "youtube_id": "5B1CoyGQB_k",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"

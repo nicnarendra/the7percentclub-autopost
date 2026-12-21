@@ -22,5 +22,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: what was really in those 268 boxes? Tell us below."
+  "comment": "Case file question: what was really in those 268 boxes? Tell us below.",
+  "results": {
+    "youtube": {
+      "id": "6bNrw7wqwNE",
+      "url": "https://youtube.com/shorts/6bNrw7wqwNE",
+      "privacy": "private",
+      "scheduled_for": "2026-12-29T19:00:00-05:00",
+      "posted_at": "2026-12-21T21:29:14.656584+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

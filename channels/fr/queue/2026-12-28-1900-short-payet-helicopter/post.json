@@ -22,5 +22,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: why didn't prisons stop the second helicopter? Tell us below."
+  "comment": "Case file question: why didn't prisons stop the second helicopter? Tell us below.",
+  "results": {
+    "youtube": {
+      "id": "7BXW3XdrPb4",
+      "url": "https://youtube.com/shorts/7BXW3XdrPb4",
+      "privacy": "private",
+      "scheduled_for": "2026-12-28T19:00:00-05:00",
+      "posted_at": "2026-12-21T21:29:11.680251+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

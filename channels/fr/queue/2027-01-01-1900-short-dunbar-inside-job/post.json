@@ -22,5 +22,18 @@
     "playlist": "shorts",
     "synthetic": false
   },
-  "comment": "Case file question: where is the missing money? Tell us below."
+  "comment": "Case file question: where is the missing money? Tell us below.",
+  "results": {
+    "youtube": {
+      "id": "PwCs6b5T3Xc",
+      "url": "https://youtube.com/shorts/PwCs6b5T3Xc",
+      "privacy": "private",
+      "scheduled_for": "2027-01-01T19:00:00-05:00",
+      "posted_at": "2026-12-21T21:29:22.398360+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }
