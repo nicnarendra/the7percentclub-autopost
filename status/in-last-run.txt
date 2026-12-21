@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-20T13:39:51Z
+mode=post channel=in at 2026-12-21T04:16:43Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -17,10 +17,17 @@ Channel: The 7% Club (in)
 == 2026-12-19-1900-nifty-golden-cross: waiting for owner approval, skipped
 == 2026-12-20-1900-employer-nps-tax: waiting for owner approval, skipped
 == 2026-12-20-1900-silver-crash-64: waiting for owner approval, skipped
+== 2026-12-21-1900-10-candles-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-21T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/YF5Z38KLjrc
+   facebook: OK https://www.facebook.com/reel/1541944417840392
 == 2026-12-21-1900-ctc-20-lakh-in-hand: waiting for owner approval, skipped
-== 2026-12-20-1900-elder-triple-screen: live on time (YouTube scheduled publish worked)
-== 2026-12-20-1900-elder-triple-screen: live on Facebook on time (scheduled publish worked)
+== 2026-12-22-1900-flash-crash-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-22T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/THGXgQejgkk
+   facebook: OK https://www.facebook.com/reel/1178332848261125
 Channel description, keywords, country and language updated
-2026-12-20-1900-elder-triple-screen: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 30, views 1615
-Analytics saved to status/analytics-in.json: 27 videos with data
+2026-12-21-1900-10-candles-v2: title/description/tags updated
+2026-12-21-1900-10-candles-v2: added to playlist 'Trading Lessons from Famous Books'
+2026-12-22-1900-flash-crash-v2: title/description/tags updated
+2026-12-22-1900-flash-crash-v2: added to playlist 'Trading Lessons from Famous Books'
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 30, views 1748
+Analytics saved to status/analytics-in.json: 28 videos with data

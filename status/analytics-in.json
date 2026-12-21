@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T13:39:54.789441+00:00",
+ "generated_at": "2026-12-21T04:17:09.857547+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-22",
-   "2026-12-20"
+   "2026-11-23",
+   "2026-12-21"
   ],
   "channel": {
-   "viewCount": "1615",
+   "viewCount": "1748",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
    "videoCount": "30"
@@ -74,6 +74,21 @@
     "publish_at": "2026-11-27T19:30:00+05:30"
    },
    {
+    "video": "hPSYvc7XsXs",
+    "views": 70,
+    "estimatedMinutesWatched": 24,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 61.15999999999999,
+    "subscribersGained": 1,
+    "likes": 2,
+    "comments": 1,
+    "shares": 1,
+    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
+    "format": "short",
+    "playlist": "options-basics",
+    "publish_at": "2026-12-07T19:00:00+05:30"
+   },
+   {
     "video": "i2fugX2E_l0",
     "views": 68,
     "estimatedMinutesWatched": 10,
@@ -89,21 +104,6 @@
     "publish_at": "2026-12-13T19:00:00+05:30"
    },
    {
-    "video": "hPSYvc7XsXs",
-    "views": 67,
-    "estimatedMinutesWatched": 22,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 60.69,
-    "subscribersGained": 1,
-    "likes": 2,
-    "comments": 1,
-    "shares": 1,
-    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
-    "format": "short",
-    "playlist": "options-basics",
-    "publish_at": "2026-12-07T19:00:00+05:30"
-   },
-   {
     "video": "LzDHoKfWxao",
     "views": 64,
     "estimatedMinutesWatched": 9,
@@ -117,6 +117,21 @@
     "format": "short",
     "playlist": "money-traps",
     "publish_at": "2026-12-04T19:00:00+05:30"
+   },
+   {
+    "video": "qB7XMJ_vUkI",
+    "views": 64,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 40.68,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-12-17T19:00:00+05:30"
    },
    {
     "video": "BlZJoG1wXTI",
@@ -150,7 +165,7 @@
    },
    {
     "video": "k9SVHdHbaXI",
-    "views": 45,
+    "views": 46,
     "estimatedMinutesWatched": 6,
     "averageViewDuration": 22,
     "averageViewPercentage": 49.56,
@@ -162,6 +177,21 @@
     "format": null,
     "playlist": null,
     "publish_at": null
+   },
+   {
+    "video": "lIhuryNmpmo",
+    "views": 42,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 55.40999999999999,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "₹1,640 Se ₹2,494! NSE Share Ki Asli Kamaai Kahan Se? #NSE #StockMarket #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-12-18T19:00:00+05:30"
    },
    {
     "video": "bxWI4B5MJpU",
@@ -314,21 +344,6 @@
     "publish_at": "2026-12-03T19:00:00+05:30"
    },
    {
-    "video": "qB7XMJ_vUkI",
-    "views": 19,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 36.71,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
-    "format": "short",
-    "playlist": "investing-india",
-    "publish_at": "2026-12-17T19:00:00+05:30"
-   },
-   {
     "video": "SLgtFDjZqPM",
     "views": 18,
     "estimatedMinutesWatched": 1,
@@ -422,11 +437,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1081
+    1168
    ],
    [
     "YT_SEARCH",
-    342
+    346
    ],
    [
     "YT_CHANNEL",
@@ -967,14 +982,14 @@
     "title": "Scalper Ho? Trade Se Pehle Yeh 1 Kaam Karo | Elder Triple Screen #Scalping #Shorts",
     "id": "18102668054449638",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 1,
     "media_product_type": "REELS",
     "timestamp": "2026-12-20T13:35:36+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
+     "reach": 103,
+     "views": 120,
      "saved": 0,
-     "shares": 0
+     "shares": 1
     }
    }
   ],
@@ -1067,9 +1082,7 @@
    {
     "dir": "2026-12-02-1900-ctc-in-hand",
     "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
-    "post_video_avg_time_watched": 0,
-    "fb_reels_total_plays": 0,
-    "post_video_followers": 0
+    "error": "An unexpected error has occurred. Please retry your request later."
    },
    {
     "dir": "2026-12-03-1900-room-rent-trap",
@@ -1194,6 +1207,12 @@
     "post_video_followers": 0
    },
    {
+    "dir": "2026-12-21-1900-10-candles-v2",
+    "title": "Sirf 10 Candle Pehchaan Lo, Chart Padhna Aa Jayega #Candlestick #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
     "dir": "2026-12-21-1900-darvas-box",
     "title": "Ek Dancer Ne Market Se $2 Million Banaye: Darvas Box #Trading #Shorts",
     "post_video_avg_time_watched": 0,
@@ -1202,6 +1221,12 @@
    {
     "dir": "2026-12-22-1900-brooks-second-entry",
     "title": "Breakout Pe Trade Liya, Price Wapas Gira? Second Entry Rule #PriceAction #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-22-1900-flash-crash-v2",
+    "title": "London Ke Ek Ladke Ne Ghar Se Wall Street Hila Diya #FlashCrash #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -1738,6 +1763,16 @@
    "playlist": "trading-psychology"
   },
   {
+   "dir": "2026-12-21-1900-10-candles-v2",
+   "format": "short",
+   "title": "Sirf 10 Candle Pehchaan Lo, Chart Padhna Aa Jayega #Candlestick #Shorts",
+   "publish_at": "2026-12-21T19:00:00+05:30",
+   "youtube_id": "YF5Z38KLjrc",
+   "instagram_id": null,
+   "facebook_id": "1541944417840392",
+   "playlist": "trading-lessons"
+  },
+  {
    "dir": "2026-12-21-1900-ctc-20-lakh-in-hand",
    "format": "short",
    "title": "₹20 Lakh CTC = Haath Mein Kitna? ₹1.67 Lakh Nahi! Asli Hisaab #4 #Shorts",
@@ -1768,6 +1803,26 @@
    "playlist": "trading-lessons"
   },
   {
+   "dir": "2026-12-22-1900-flash-crash-v2",
+   "format": "short",
+   "title": "London Ke Ek Ladke Ne Ghar Se Wall Street Hila Diya #FlashCrash #Shorts",
+   "publish_at": "2026-12-22T19:00:00+05:30",
+   "youtube_id": "THGXgQejgkk",
+   "instagram_id": null,
+   "facebook_id": "1178332848261125",
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-23-1900-opening-range-v2",
+   "format": "short",
+   "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
+   "publish_at": "2026-12-23T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
    "dir": "2026-12-23-1900-weinstein-stages",
    "format": "short",
    "title": "Girta Share Sasta Nahi Hota: Weinstein Ke 4 Stages #StockMarket #Shorts",
@@ -1788,10 +1843,40 @@
    "playlist": "trading-lessons"
   },
   {
+   "dir": "2026-12-24-1900-stop-hunt-v2",
+   "format": "short",
+   "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
+   "publish_at": "2026-12-24T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-25-1900-harshad-1992-v2",
+   "format": "short",
+   "title": "1992: 3 Mahine Mein ₹200 Se ₹9,000. Paisa Kahan Se Aaya? #HarshadMehta #Shorts",
+   "publish_at": "2026-12-25T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
    "dir": "2026-12-25-1900-minervini-vcp",
    "format": "short",
    "title": "2 Baar Trading Champion Yeh 1 Pattern Dhoondhta Hai: VCP #Trading #Shorts",
    "publish_at": "2026-12-25T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-26-1900-ema-9-21-v2",
+   "format": "short",
+   "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
+   "publish_at": "2026-12-26T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
@@ -1808,10 +1893,30 @@
    "playlist": "trading-lessons"
   },
   {
+   "dir": "2026-12-27-1900-7-patterns-v2",
+   "format": "short",
+   "title": "Ye 7 Chart Pattern Pehchaan Lo, Badi Chaal Se Pehle Taiyaar #ChartPatterns #Shorts",
+   "publish_at": "2026-12-27T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
    "dir": "2026-12-27-1900-hammer-confirm",
    "format": "short",
    "title": "Hammer Candle Dekh Ke Turant Mat Kharido #Trading #Shorts",
    "publish_at": "2026-12-27T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-28-1900-fibonacci-v2",
+   "format": "short",
+   "title": "Trend Mein Bhaav Kitna Peechhe Aayega? Fibonacci Retracement #Fibonacci #Shorts",
+   "publish_at": "2026-12-28T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
@@ -1838,9 +1943,29 @@
    "playlist": "trading-lessons"
   },
   {
+   "dir": "2026-12-29-1900-volume-breakout-v2",
+   "format": "short",
+   "title": "Breakout Pe Khareeda, Agle Din Bhaav Neeche? Volume Dekha Tha? #Breakout #Shorts",
+   "publish_at": "2026-12-29T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
    "dir": "2026-12-30-1900-holy-grail",
    "format": "short",
    "title": "Linda Raschke Ka Holy Grail Setup #Trading #Shorts",
+   "publish_at": "2026-12-30T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2026-12-30-1900-jhunjhunwala-v2",
+   "format": "short",
+   "title": "₹5,000 Se Big Bull Tak: Rakesh Jhunjhunwala Ka Asli Raaz #BigBull #Shorts",
    "publish_at": "2026-12-30T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
@@ -1858,9 +1983,29 @@
    "playlist": "trading-lessons"
   },
   {
+   "dir": "2026-12-31-1900-one-percent-v2",
+   "format": "short",
+   "title": "Trade Se Pehle Ye Ek Hisaab Zaroor Karo: 1% Rule #RiskManagement #Shorts",
+   "publish_at": "2026-12-31T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
    "dir": "2027-01-01-1900-bollinger-tags",
    "format": "short",
    "title": "Bollinger Band Chhua To Bech Do? Galat #Trading #Shorts",
+   "publish_at": "2027-01-01T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-01-1900-vwap-v2",
+   "format": "short",
+   "title": "Intraday Mein Bade Khilaadi Ye Ek Line Dekhte Hain: VWAP #VWAP #Shorts",
    "publish_at": "2027-01-01T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
