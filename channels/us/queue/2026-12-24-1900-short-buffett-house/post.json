@@ -27,5 +27,19 @@
   "question": "Would you stay in your first house if you had billions?",
   "approved": true,
   "script": "plans/scripts/scripts-us-2026-12-16.md",
-  "checks": "originality ok; layouts new; synthetic false; sources: Al Jazeera; Fortune/Forbes; Yahoo Finance; Bloomberg; Slickcharts"
+  "checks": "originality ok; layouts new; synthetic false; sources: Al Jazeera; Fortune/Forbes; Yahoo Finance; Bloomberg; Slickcharts",
+  "results": {
+    "youtube": {
+      "id": "SAy5RoI6Fds",
+      "url": "https://youtube.com/shorts/SAy5RoI6Fds",
+      "privacy": "private",
+      "scheduled_for": "2026-12-24T19:00:00-05:00",
+      "posted_at": "2026-12-23T03:53:13.714769+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "index-funds"
+      }
+    }
+  }
 }

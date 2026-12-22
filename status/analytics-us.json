@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:04:28.788889+00:00",
+ "generated_at": "2026-12-22T22:23:16.902143+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-22"
   ],
   "channel": {
-   "viewCount": "5880",
+   "viewCount": "6100",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "33"
@@ -45,12 +45,12 @@
    },
    {
     "video": "GUB47pMtM7M",
-    "views": 449,
-    "estimatedMinutesWatched": 143,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 69.74,
+    "views": 626,
+    "estimatedMinutesWatched": 242,
+    "averageViewDuration": 45,
+    "averageViewPercentage": 84.05,
     "subscribersGained": 1,
-    "likes": 10,
+    "likes": 12,
     "comments": 0,
     "shares": 0,
     "title": "Costco Gives Up Millions on Its $4.99 Chicken. On Purpose #Shorts",
@@ -149,6 +149,21 @@
     "publish_at": "2026-12-10T19:00:00-05:00"
    },
    {
+    "video": "VnYUBcb6HgU",
+    "views": 135,
+    "estimatedMinutesWatched": 51,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 63.24000000000001,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 2,
+    "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-20T19:00:00-05:00"
+   },
+   {
     "video": "TEn8_O-Dtr0",
     "views": 95,
     "estimatedMinutesWatched": 12,
@@ -164,26 +179,11 @@
     "publish_at": "2026-12-16T19:00:00-05:00"
    },
    {
-    "video": "N22-yT9R9rc",
-    "views": 83,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 56.330000000000005,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
-    "format": "short",
-    "playlist": "debt",
-    "publish_at": "2026-12-15T19:00:00-05:00"
-   },
-   {
     "video": "TlbHKWS2pLQ",
-    "views": 83,
+    "views": 88,
     "estimatedMinutesWatched": 13,
     "averageViewDuration": 18,
-    "averageViewPercentage": 51.07000000000001,
+    "averageViewPercentage": 50.080000000000005,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -192,6 +192,21 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-12-18T19:00:00-05:00"
+   },
+   {
+    "video": "N22-yT9R9rc",
+    "views": 84,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 54.99000000000001,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "A Debt Collector Calls? Say This One Sentence First #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
     "video": "tsLnFrBlq_Y",
@@ -255,7 +270,7 @@
    },
    {
     "video": "w03o5qSMD2c",
-    "views": 51,
+    "views": 52,
     "estimatedMinutesWatched": 13,
     "averageViewDuration": 38,
     "averageViewPercentage": 83.44,
@@ -282,6 +297,21 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-12-05T19:00:00-05:00"
+   },
+   {
+    "video": "JDSeJEy4AsU",
+    "views": 23,
+    "estimatedMinutesWatched": 72,
+    "averageViewDuration": 289,
+    "averageViewPercentage": 77.7,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-05T15:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
@@ -312,21 +342,6 @@
     "format": "short",
     "playlist": "index-funds",
     "publish_at": "2026-12-14T19:00:00-05:00"
-   },
-   {
-    "video": "JDSeJEy4AsU",
-    "views": 20,
-    "estimatedMinutesWatched": 53,
-    "averageViewDuration": 268,
-    "averageViewPercentage": 72.18,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "HYSA vs CDs vs T-Bills: Where to Park Your Cash in 2026",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-05T15:00:00-05:00"
    },
    {
     "video": "7zc5DZWGj5o",
@@ -482,15 +497,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    5166
+    5478
    ],
    [
     "YT_SEARCH",
-    143
+    147
    ],
    [
     "YT_OTHER_PAGE",
-    134
+    137
    ],
    [
     "SUBSCRIBER",
@@ -498,7 +513,7 @@
    ],
    [
     "RELATED_VIDEO",
-    33
+    36
    ],
    [
     "YT_CHANNEL",
@@ -879,7 +894,7 @@
    "format": "short",
    "title": "Warren Buffett Had $157 Billion. He Never Left His $31,500 House #Shorts",
    "publish_at": "2026-12-24T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "SAy5RoI6Fds",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "index-funds"
