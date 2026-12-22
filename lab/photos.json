@@ -1,9 +1,74 @@
-{"photos":[
- {"id":"H01","what":"Jimmy Hoffa, 1965 (New York World-Telegram & Sun collection)","commons":"File:Jimmy Hoffa.jpg"},
- {"id":"H02","what":"Jimmy Hoffa waves after his arraignment, 1962","commons":"File:Jimmy Hoffa waves after arraignment 1962.jpg"},
- {"id":"H03","what":"Jimmy Hoffa with his son James P. Hoffa, 1965","commons":"File:James R. Hoffa and James P. Hoffa NYWTS.jpg"},
- {"id":"H04","what":"Giants Stadium, East Rutherford, New Jersey, aerial view, 2006","commons":"File:Giants Stadium aerial.jpg"},
- {"id":"H05","what":"Lake Orion, Michigan, 2016","commons":"File:Lake Orion.jpg"},
- {"id":"H06","what":"Giants Stadium beside the new stadium, 2008","commons":"File:Giant's Stadium Old and New.jpg"},
- {"id":"H07","what":"Jimmy Hoffa (New York World-Telegram & Sun collection), cropped","commons":"File:James R. Hoffa NYWTS (cropped).jpg"}
-]}
+{
+ "photos": [
+  {
+   "id": "D01",
+   "what": "Schupstraat, Antwerp, the street of the Diamond Center",
+   "commons": "File:Schupstraat, Antwerp.jpg"
+  },
+  {
+   "id": "D02",
+   "what": "Hoveniersstraat, Antwerp diamond district",
+   "commons": "File:Hoveniersstraat, Antwerp.jpg"
+  },
+  {
+   "id": "D03",
+   "what": "Hoveniersstraat, Antwerp",
+   "commons": "File:Antwerpen Hoveniersstraat.JPG"
+  },
+  {
+   "id": "D04",
+   "what": "Diamond shops in Antwerp's diamond district, 2009",
+   "commons": "File:Antwerp diamond district - shops.jpg"
+  },
+  {
+   "id": "D05",
+   "what": "Antwerp city centre, 2011",
+   "commons": "File:Antwerp diamond district - street view.jpg"
+  },
+  {
+   "id": "D06",
+   "what": "Pelikaanstraat, Antwerp, at night, 2016",
+   "commons": "File:Night-view of Pelikaanstraat in Antwerp (3).jpg"
+  },
+  {
+   "id": "D07",
+   "what": "Safe deposit boxes (a bank vault, not the Antwerp vault)",
+   "commons": "File:Safe Deposit Boxes (5588034454).jpg"
+  },
+  {
+   "id": "D08",
+   "what": "A safe key from a German vault (not the key in the case)",
+   "commons": "File:Tresorraum Deutschland 1.jpg"
+  },
+  {
+   "id": "D09",
+   "what": "Antwerp Central Station, 2011",
+   "commons": "File:Centraal Station Antwerpen.jpg"
+  },
+  {
+   "id": "D10",
+   "what": "A diamond held with tweezers",
+   "commons": "File:Diamante con pinzas sobre fondo oscuro.jpg"
+  },
+  {
+   "id": "D12",
+   "what": "Part of the Antwerp Diamond Exchange",
+   "commons": "File:Part of the Antwerp Diamond Exchange - panoramio.jpg"
+  },
+  {
+   "id": "D13",
+   "what": "Diamond cutter at work with a loupe, 1964 (not linked to the case)",
+   "commons": "File:Diamantbewerker met een loep aan het werk in Natanya, Bestanddeelnr 255-4361.jpg"
+  },
+  {
+   "id": "D14",
+   "what": "Charles de Gaulle Airport, terminal 2E",
+   "commons": "File:Charles de Gaulle Airport terminal 2E.jpg"
+  },
+  {
+   "id": "D15",
+   "what": "A bank vault door, 1967 (not the Antwerp vault)",
+   "commons": "File:Porta caveau banca - Bank vault door - 1967.png"
+  }
+ ]
+}
