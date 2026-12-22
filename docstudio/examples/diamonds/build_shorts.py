@@ -59,7 +59,23 @@ s3 = {"voice": "am_michael", "speed": 1.04, "head": {"kicker": "ANTWERP · 2003 
  b("And most of the diamonds never came back.", A("d_gone", mode="after"), pause=0.5),
  b("So where did they go? The full story, Saturday.", [A("archive", img="D06", tag="ANTWERP, NEAR THE DIAMOND DISTRICT · 2016"), A("big", text="WHERE ARE", text2="THEY NOW?", bg=A("d_dial"))]),
 ]}
-for name, s in (("part1", s1), ("part2", s2), ("part3", s3)):
+
+# Recap Short (Sat 26 Dec 2026, 7 PM ET), same day as the full episode; facts re-checked 22 Dec 2026 (see build_ep.py).
+s4 = {"voice": "am_michael", "speed": 1.04, "head": {"kicker": "ANTWERP · 2003", "l1": "THE PERFECT HEIST", "l2": "AND ONE MISTAKE"}, "beats": [
+ b("They beat ten layers of security, and got away with an estimated one hundred million dollars in diamonds.", [A("d_layers", mode="peel"), A("d_loot", dt=3.4)],
+   cap="They beat 10 layers of security, and got away with an estimated $100 million in diamonds."),
+ b("Hair spray on the heat sensor. Tape on the light sensor. A plate of aluminium to fool the magnets.", [A("d_spray", mode="fog"), A("d_tape", mode="light", at=1), A("d_magnet", mode="slide", at=2)]),
+ b("Not one alarm went off.", A("d_door", mode="open"), pause=0.4),
+ b("Then two of them drove off, with a bag of rubbish from the job.", [A("archive", img="D01", tag="SCHUPSTRAAT · ANTWERP'S DIAMOND DISTRICT"), A("d_drive", dt=1.6)]),
+ b("But instead of destroying it, they dumped it in a wood beside the motorway.", A("d_scatter")),
+ b("The landowner was sick of litter. So he called the police.", [A("d_vancamp", mode="angry"), A("d_phone", at=1)]),
+ b("Envelopes from the Diamond Center. Paperwork with a name. And a half-eaten salami sandwich.", [A("d_mud"), A("d_puzzle", mode="name", at=1), A("d_sandwich", mode="zoom", at=2)]),
+ b("Five days after the heist, Leonardo Notarbartolo walked back into the Diamond Center, and was arrested.", [A("d_arrest", mode="walk"), A("d_arrest", mode="caught", dt=3.2)],
+   cap="5 days after the heist, Leonardo Notarbartolo walked back into the Diamond Center, and was arrested.", pause=0.4),
+ b("But most of the diamonds were never found.", [A("archive", img="D06", tag="ANTWERP, NEAR THE DIAMOND DISTRICT · 2016"), A("d_gone", mode="after", dt=1.2)], pause=0.4),
+ b("So where did they go? The full documentary is on our channel now.", A("big", text="WHERE DID", text2="THEY GO?", bg=A("d_where"))),
+]}
+for name, s in (("part1", s1), ("part2", s2), ("part3", s3), ("recap", s4)):
     d = f"/tmp/fr/antwerp-{name}"; os.makedirs(d, exist_ok=True)
     s["kind"] = "short"; print(name, sum(len(x["say"].split()) for x in s["beats"]), "words")
     try:

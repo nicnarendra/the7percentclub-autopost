@@ -34,4 +34,15 @@ SC = {
   "fx": [F("thud", 0.25, 0.4, "hit"), F("boom", 3.1, 0.45, "reveal"), F("wind", 5.7, 0.10, "ambience", dur=8.0, fade=1.0), F("whoosh", 10.35, 0.4, "turn"), F("thud", 15.55, 0.35, "hit"), F("thud", 19.1, 0.4, "turn"),
          F("tick", 21.0, 0.4, "hit"), F("tick", 21.4, 0.4, "hit"), F("tick", 21.8, 0.4, "hit"), F("riser", 26.3, 0.28, "turn"), F("boom", 28.8, 0.5, "reveal"), F("thud", 38.65, 0.6, "reveal"),
          F("thud", 40.9, 0.45, "hit"), F("thud", 42.0, 0.35, "hit"), F("thud", 42.3, 0.35, "hit"), F("thud", 42.6, 0.35, "hit"), F("boom", 46.3, 0.4, "turn"), F("thud", 50.95, 0.45, "hit")]},
+ "recap": {"turns": [14.16, 16.27, 32.74, 35.31, 41.6, 42.71, 45.45], "score": [
+   C("The Descent", 0.0, 14.0, "tense", "ten layers beaten: hair spray, tape, an aluminium plate", off=10, fi=0.2, fo=0.3),
+   C("Ether Vox", 14.0, 16.2, "eerie", "not one alarm: the silent, open vault", off=3, fi=0.1, fo=0.4),
+   C("Investigations", 16.2, 35.2, "curious", "the bag of rubbish, the wrong wood, the angry landowner, the evidence", off=12, fo=0.4),
+   C("Dark Walk", 35.2, 42.6, "tense", "he walks back into the Diamond Center and is arrested", off=8, lvl=0.04, fo=0.4),
+   C("Lightless Dawn", 42.6, 45.4, "sad", "most of the diamonds were never found", off=20, lvl=0.042, fi=0.4, fo=0.4),
+   C("Ghost Story", 45.4, 52.8, "suspense", "where did they go? the full documentary", off=4, lvl=0.04)],
+  "fx": [F("thud", 0.25, 0.4, "hit"), F("tick", 7.3, 0.3, "hit"), F("tick", 9.4, 0.3, "hit"), F("tick", 11.2, 0.3, "hit"), F("boom", 14.2, 0.5, "reveal"),
+         F("whoosh", 16.3, 0.35, "turn"), F("thud", 20.4, 0.35, "hit"), F("wind", 20.5, 0.10, "ambience", dur=4.0, fade=1.0), F("thud", 24.8, 0.35, "hit"),
+         F("tick", 28.65, 0.35, "hit"), F("tick", 31.0, 0.35, "hit"), F("boom", 32.8, 0.5, "reveal"), F("whoosh", 35.35, 0.35, "turn"), F("thud", 41.6, 0.5, "hit"),
+         F("boom", 42.75, 0.45, "turn"), F("thud", 45.5, 0.45, "hit")]},
 }

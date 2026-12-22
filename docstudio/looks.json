@@ -30,6 +30,12 @@
    "case": "somerton",
    "look": "painted",
    "prefix": "s_"
+  },
+  {
+   "date": "2026-12-26",
+   "case": "diamonds",
+   "look": "cutout",
+   "prefix": "d_"
   }
  ]
 }
