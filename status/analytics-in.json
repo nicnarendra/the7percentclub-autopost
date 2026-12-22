@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T13:37:52.233088+00:00",
+ "generated_at": "2026-12-22T11:43:41.869548+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-23",
-   "2026-12-21"
+   "2026-11-24",
+   "2026-12-22"
   ],
   "channel": {
-   "viewCount": "1748",
+   "viewCount": "1825",
    "subscriberCount": "5",
    "hiddenSubscriberCount": false,
    "videoCount": "31"
@@ -57,6 +57,21 @@
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-11-24T20:55:00+05:30"
+   },
+   {
+    "video": "qB7XMJ_vUkI",
+    "views": 90,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 35.9,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-12-17T19:00:00+05:30"
    },
    {
     "video": "nKWz_rqt6Pw",
@@ -119,21 +134,6 @@
     "publish_at": "2026-12-04T19:00:00+05:30"
    },
    {
-    "video": "qB7XMJ_vUkI",
-    "views": 64,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 40.68,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "₹41 Lakh Ki Shaadi = 1 Saal Ki Kamaai? Har Mehmaan Pe ₹13,600 #WeddingSeason #Shorts",
-    "format": "short",
-    "playlist": "investing-india",
-    "publish_at": "2026-12-17T19:00:00+05:30"
-   },
-   {
     "video": "BlZJoG1wXTI",
     "views": 62,
     "estimatedMinutesWatched": 9,
@@ -164,6 +164,21 @@
     "publish_at": "2026-11-25T19:30:00+05:30"
    },
    {
+    "video": "42eqHPEd2_8",
+    "views": 48,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 71.29,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Stop Loss Hit, Phir Share Upar? Yeh Hai Wyckoff Spring Trap #Trading #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-19T19:00:00+05:30"
+   },
+   {
     "video": "k9SVHdHbaXI",
     "views": 46,
     "estimatedMinutesWatched": 6,
@@ -180,10 +195,10 @@
    },
    {
     "video": "lIhuryNmpmo",
-    "views": 42,
+    "views": 45,
     "estimatedMinutesWatched": 5,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 55.40999999999999,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 58.31000000000001,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -314,6 +329,21 @@
     "publish_at": "2026-12-11T19:00:00+05:30"
    },
    {
+    "video": "SLgtFDjZqPM",
+    "views": 23,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 26.31,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
+    "format": "short",
+    "playlist": "tax",
+    "publish_at": "2026-12-14T19:00:00+05:30"
+   },
+   {
     "video": "o_2GKI1PA9k",
     "views": 23,
     "estimatedMinutesWatched": 4,
@@ -342,21 +372,6 @@
     "format": "short",
     "playlist": "money-traps",
     "publish_at": "2026-12-03T19:00:00+05:30"
-   },
-   {
-    "video": "SLgtFDjZqPM",
-    "views": 18,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 6,
-    "averageViewPercentage": 14.04,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
-    "format": "short",
-    "playlist": "tax",
-    "publish_at": "2026-12-14T19:00:00+05:30"
    },
    {
     "video": "vX7UGKhP_x4",
@@ -437,11 +452,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1168
+    1242
    ],
    [
     "YT_SEARCH",
-    346
+    353
    ],
    [
     "YT_CHANNEL",
@@ -458,6 +473,10 @@
    [
     "NOTIFICATION",
     5
+   ],
+   [
+    "SUBSCRIBER",
+    1
    ],
    [
     "NO_LINK_OTHER",
@@ -986,8 +1005,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-20T13:35:36+0000",
     "insights": {
-     "reach": 103,
-     "views": 121,
+     "reach": 105,
+     "views": 122,
      "saved": 0,
      "shares": 1
     }
@@ -997,14 +1016,14 @@
     "title": "Sirf 10 Candle Pehchaan Lo, Chart Padhna Aa Jayega #Candlestick #Shorts",
     "id": "18206516125377190",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 3,
     "media_product_type": "REELS",
     "timestamp": "2026-12-21T13:37:40+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
-     "saved": 0,
-     "shares": 0
+     "reach": 96,
+     "views": 124,
+     "saved": 4,
+     "shares": 6
     }
    }
   ],
@@ -1251,6 +1270,12 @@
    {
     "dir": "2026-12-23-1900-opening-range-v2",
     "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-24-1900-stop-hunt-v2",
+    "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -1871,9 +1896,9 @@
    "format": "short",
    "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
    "publish_at": "2026-12-24T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "7ITENQE7fMI",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "1357002889867977",
    "playlist": "trading-lessons"
   },
   {
