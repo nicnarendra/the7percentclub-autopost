@@ -22,5 +22,18 @@
     "synthetic": false
   },
   "comment": "Case file question: 10 layers of security beaten, then caught over a sandwich. Where do you think the diamonds went? 💎 Full documentary on the channel.",
-  "voice": "kokoro am_michael"
+  "voice": "kokoro am_michael",
+  "results": {
+    "youtube": {
+      "id": "LhgPJj1TH2I",
+      "url": "https://youtube.com/shorts/LhgPJj1TH2I",
+      "privacy": "private",
+      "scheduled_for": "2026-12-26T19:00:00-05:00",
+      "posted_at": "2026-12-22T11:43:17.386012+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

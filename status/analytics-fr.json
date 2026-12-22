@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:04:06.364491+00:00",
+ "generated_at": "2026-12-22T06:13:21.860773+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-22"
   ],
   "channel": {
-   "viewCount": "6546",
+   "viewCount": "6603",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "21"
@@ -302,11 +302,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    5649
+    5644
    ],
    [
     "YT_SEARCH",
-    140
+    142
    ],
    [
     "RELATED_VIDEO",
@@ -314,7 +314,7 @@
    ],
    [
     "YT_OTHER_PAGE",
-    47
+    46
    ],
    [
     "YT_CHANNEL",
@@ -594,6 +594,26 @@
    "title": "The theories that never closed the case (Part 3) #shorts",
    "publish_at": "2026-12-25T19:00:00-05:00",
    "youtube_id": "EEgeCMVEy3w",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "shorts"
+  },
+  {
+   "dir": "2026-12-26-1500-antwerp-diamond-heist",
+   "format": "long",
+   "title": "The Antwerp Diamond Heist: Beating 10 Layers of Security",
+   "publish_at": "2026-12-26T15:00:00-05:00",
+   "youtube_id": "mREzyoulDgc",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "heists"
+  },
+  {
+   "dir": "2026-12-26-1900-short-antwerp-recap",
+   "format": "short",
+   "title": "The one mistake that undid the perfect heist",
+   "publish_at": "2026-12-26T19:00:00-05:00",
+   "youtube_id": "LhgPJj1TH2I",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"

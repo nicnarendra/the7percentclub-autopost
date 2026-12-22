@@ -34,5 +34,20 @@
     "part02",
     "part03"
   ],
-  "video_bytes": 310657191
+  "video_bytes": 310657191,
+  "results": {
+    "youtube": {
+      "id": "mREzyoulDgc",
+      "url": "https://youtube.com/watch?v=mREzyoulDgc",
+      "privacy": "private",
+      "scheduled_for": "2026-12-26T15:00:00-05:00",
+      "thumbnail": "set",
+      "posted_at": "2026-12-22T11:43:14.588221+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "heists"
+      }
+    }
+  }
 }
