@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-22T16:18:09.506192+05:30",
- "checked_at_ist": "22 Dec 16:18 IST",
+ "checked_at": "2026-12-22T17:17:49.228287+05:30",
+ "checked_at_ist": "22 Dec 17:17 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -192,6 +192,43 @@
    "item": "2026-12-23-1900-short-hoffa-part1",
    "slot_ist": "24 Dec 05:30 IST",
    "slot": "2026-12-23T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-24-1900-livermore-pivot",
+   "slot_ist": "24 Dec 19:00 IST",
+   "slot": "2026-12-24T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-24-1900-stop-hunt-v2",
+   "slot_ist": "24 Dec 19:00 IST",
+   "slot": "2026-12-24T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "Kahani Wala",
+   "item": "2026-12-24-1900-story-flying-buffalo",
+   "slot_ist": "24 Dec 19:00 IST",
+   "slot": "2026-12-24T19:00:00+05:30",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
