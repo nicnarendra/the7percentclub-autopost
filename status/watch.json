@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-22T19:05:42.323932+05:30",
- "checked_at_ist": "22 Dec 19:05 IST",
+ "checked_at": "2026-12-22T19:14:32.354999+05:30",
+ "checked_at_ist": "22 Dec 19:14 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -90,9 +90,9 @@
    "slot_ist": "22 Dec 19:00 IST",
    "slot": "2026-12-22T19:00:00+05:30",
    "slot_passed": true,
-   "state": "scheduled",
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    },
    "youtube_url": "https://www.youtube.com/watch?v=5dNTWm5RBjU",
    "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=5dNTWm5RBjU&format=json"
