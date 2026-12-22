@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-23T02:43:55.954947+05:30",
- "checked_at_ist": "23 Dec 02:43 IST",
+ "checked_at": "2026-12-23T03:55:35.219325+05:30",
+ "checked_at_ist": "23 Dec 03:55 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -209,6 +209,28 @@
    "item": "2026-12-24-1900-story-flying-buffalo",
    "slot_ist": "24 Dec 19:00 IST",
    "slot": "2026-12-24T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-24-1900-short-buffett-house",
+   "slot_ist": "25 Dec 05:30 IST",
+   "slot": "2026-12-24T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-24-1900-short-hoffa-part2",
+   "slot_ist": "25 Dec 05:30 IST",
+   "slot": "2026-12-24T19:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
