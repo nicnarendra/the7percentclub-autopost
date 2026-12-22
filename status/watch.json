@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-22T17:17:49.228287+05:30",
- "checked_at_ist": "22 Dec 17:17 IST",
+ "checked_at": "2026-12-22T19:05:42.323932+05:30",
+ "checked_at_ist": "22 Dec 19:05 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-20-1900-short-bonus-5000",
-   "slot_ist": "21 Dec 05:30 IST",
-   "slot": "2026-12-20T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=VnYUBcb6HgU",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VnYUBcb6HgU&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-20-1900-short-antwerp-part1",
-   "slot_ist": "21 Dec 05:30 IST",
-   "slot": "2026-12-20T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-21-1900-10-candles-v2",
@@ -98,24 +74,28 @@
    "item": "2026-12-22-1900-flash-crash-v2",
    "slot_ist": "22 Dec 19:00 IST",
    "slot": "2026-12-22T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled",
-    "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=THGXgQejgkk",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=THGXgQejgkk&format=json"
   },
   {
    "channel": "Kahani Wala",
    "item": "2026-12-22-1900-story-monkey-postman",
    "slot_ist": "22 Dec 19:00 IST",
    "slot": "2026-12-22T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=5dNTWm5RBjU",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=5dNTWm5RBjU&format=json"
   },
   {
    "channel": "The Boring Rich Club",
