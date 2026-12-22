@@ -1,6 +1,6 @@
-mode=post channel=kw at 2026-12-21T13:33:55Z
+mode=post channel=kw at 2026-12-22T13:34:23Z
 Channel: Kahani Wala (kw)
-== 2026-12-21-1900-rhyme-johny-johny-5min: live on time (YouTube scheduled publish worked)
+== 2026-12-22-1900-story-monkey-postman: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-Profile picture saved to status/kw-avatar.jpg; subscribers 26, videos 35, views 8140
+Profile picture saved to status/kw-avatar.jpg; subscribers 26, videos 36, views 8140
 Analytics saved to status/analytics-kw.json: 2 videos with data
