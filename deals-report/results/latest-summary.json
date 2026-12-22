@@ -1,21 +1,16 @@
 {
- "run_at_ist": "2026-12-21 19:06",
- "data_date": "2026-12-21",
+ "run_at_ist": "2026-12-22 19:06",
+ "data_date": "2026-12-22",
  "complete_for_today": true,
  "sessions": [
-  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "deals_by_date": [
-  [
-   "2026-12-14",
-   "NSE",
-   "191"
-  ],
   [
    "2026-12-15",
    "NSE",
@@ -40,21 +35,25 @@
    "2026-12-21",
    "NSE",
    "107"
+  ],
+  [
+   "2026-12-22",
+   "NSE",
+   "164"
   ]
  ],
- "deals_total": 1036,
- "institutional": 85,
- "institutional_transfers": 0,
+ "deals_total": 1009,
+ "institutional": 83,
+ "institutional_transfers": 2,
  "sources": {
-  "nse_bulk_history": "ok 984 rows, dates ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21']",
-  "nse_bulk_today_file": "ok 107 rows, dates ['2026-12-21']",
-  "nse_block_history": "ok 65 rows, dates ['2026-12-14', '2026-12-16', '2026-12-17', '2026-12-18']",
-  "nse_block_today_file": "ok 0 rows, dates []",
-  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=13/12/2026&TDate=21/12/2026: HTT",
+  "nse_bulk_history": "ok 1144 rows, dates ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22']",
+  "nse_bulk_today_file": "ok 160 rows, dates ['2026-12-22']",
+  "nse_block_history": "ok 71 rows, dates ['2026-12-14', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-22']",
+  "nse_block_today_file": "ok 6 rows, dates ['2026-12-22']",
+  "bse_bulk": "BulkDealData_ng/w: https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType=Bulk&sc_code=&FDate=14/12/2026&TDate=22/12/2026: HTT",
   "bse_block": "BlockDealData_ng/w: Expecting value: line 3 column 1 (char 4)"
  },
  "log_tail": [
-  "sessions: ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21']",
-  "bad NSE row block {'Date': 'NO RECORDS', 'Symbol': nan, 'Security Name': nan, 'Client Name': nan, 'Buy/Sell': nan, 'Quantity Traded': nan, 'Trade Price / Wght. Avg. Price': nan} Unknown datetime string format, unable to parse: NO RECORDS"
+  "sessions: ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22']"
  ]
 }
