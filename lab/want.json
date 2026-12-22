@@ -1,120 +1,21 @@
 {
  "commons": [
-  "Jimmy Hoffa",
-  "Jimmy Hoffa 1965",
-  "Jimmy Hoffa Teamsters",
-  "Machus Red Fox restaurant",
-  "Teamsters truck drivers 1960s",
-  "Hoffa Robert Kennedy hearing",
-  "Lake Orion Michigan",
-  "Telegraph Road Bloomfield Township",
-  "Pulaski Skyway",
-  "Giants Stadium East Rutherford",
-  "Giants Stadium demolition 2010",
-  "Detroit 1975",
-  "pay phone booth 1970s",
-  "Hoffa missing poster",
-  "Frank Sheeran",
-  "Oakland County Michigan farm field",
-  "excavator digging field police search",
-  "newspaper Hoffa missing 1975"
+  "Antwerp diamond",
+  "Diamantwijk Antwerpen",
+  "Hoveniersstraat Antwerpen",
+  "Antwerpen-Centraal",
+  "rough diamonds",
+  "diamonds tweezers",
+  "diamond cutting",
+  "bank vault door",
+  "safe deposit boxes vault",
+  "E19 Belgium",
+  "Antwerp Diamond Bourse",
+  "Turin Porta Nuova",
+  "Charles de Gaulle Airport terminal",
+  "diamond loupe",
+  "Antwerpen Jacob Jacobsstraat",
+  "Antwerp 2003"
  ],
- "maps": [
-  {
-   "id": "hf_detroit",
-   "lat": 42.66,
-   "lon": -83.27,
-   "zoom": 11,
-   "pins": {
-    "home": [
-     42.7845,
-     -83.2397
-    ],
-    "redfox": [
-     42.5462,
-     -83.282
-    ],
-    "pontiac": [
-     42.6389,
-     -83.291
-    ],
-    "detroit": [
-     42.3314,
-     -83.0458
-    ]
-   }
-  },
-  {
-   "id": "hf_redfox",
-   "lat": 42.5462,
-   "lon": -83.282,
-   "zoom": 16,
-   "pins": {
-    "redfox": [
-     42.5462,
-     -83.282
-    ]
-   }
-  },
-  {
-   "id": "hf_digs",
-   "lat": 42.55,
-   "lon": -83.27,
-   "zoom": 10,
-   "pins": {
-    "redfox": [
-     42.5462,
-     -83.282
-    ],
-    "milford": [
-     42.585,
-     -83.62
-    ],
-    "roseville": [
-     42.497,
-     -82.937
-    ],
-    "oakland": [
-     42.755,
-     -83.12
-    ],
-    "detroit": [
-     42.39,
-     -83.1
-    ]
-   }
-  },
-  {
-   "id": "hf_nj",
-   "lat": 40.775,
-   "lon": -74.09,
-   "zoom": 13,
-   "pins": {
-    "skyway": [
-     40.735,
-     -74.1
-    ],
-    "stadium": [
-     40.8135,
-     -74.0745
-    ]
-   }
-  },
-  {
-   "id": "hf_usa",
-   "lat": 40.5,
-   "lon": -79.0,
-   "zoom": 6,
-   "pins": {
-    "detroit": [
-     42.3314,
-     -83.0458
-    ],
-    "jersey": [
-     40.7282,
-     -74.0776
-    ]
-   }
-  }
- ]
+ "maps": []
 }
