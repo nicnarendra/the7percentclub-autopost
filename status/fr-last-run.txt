@@ -1,33 +1,7 @@
-mode=post channel=fr at 2026-12-21T15:59:06Z
+mode=post channel=fr at 2026-12-22T00:04:03Z
 Channel: The Fileroom (fr)
-== 2026-12-27-1900-short-train-robbery: scheduling now on youtube; they publish it themselves at 2026-12-27T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/e678sUjXupo
-== 2026-12-28-1900-short-payet-helicopter: scheduling now on youtube; they publish it themselves at 2026-12-28T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/7BXW3XdrPb4
-== 2026-12-29-1900-short-baker-street: scheduling now on youtube; they publish it themselves at 2026-12-29T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/6bNrw7wqwNE
-== 2026-12-30-1900-short-dannemora-escape: scheduling now on youtube; they publish it themselves at 2026-12-30T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/hPJ9po8F4bA
-== 2026-12-31-1900-short-fortaleza-tunnel: scheduling now on youtube; they publish it themselves at 2026-12-31T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/BD-wjeyxlu0
-== 2027-01-01-1900-short-dunbar-inside-job: scheduling now on youtube; they publish it themselves at 2027-01-01T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/PwCs6b5T3Xc
-== 2027-01-02-1900-short-dillinger-wooden-gun: scheduling now on youtube; they publish it themselves at 2027-01-02T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/5B1CoyGQB_k
+== 2026-12-21-1900-short-antwerp-part2: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-27-1900-short-train-robbery: title/description/tags updated
-2026-12-27-1900-short-train-robbery: added to playlist 'Case Files in 60 Seconds'
-2026-12-28-1900-short-payet-helicopter: title/description/tags updated
-2026-12-28-1900-short-payet-helicopter: added to playlist 'Case Files in 60 Seconds'
-2026-12-29-1900-short-baker-street: title/description/tags updated
-2026-12-29-1900-short-baker-street: added to playlist 'Case Files in 60 Seconds'
-2026-12-30-1900-short-dannemora-escape: title/description/tags updated
-2026-12-30-1900-short-dannemora-escape: added to playlist 'Case Files in 60 Seconds'
-2026-12-31-1900-short-fortaleza-tunnel: title/description/tags updated
-2026-12-31-1900-short-fortaleza-tunnel: added to playlist 'Case Files in 60 Seconds'
-2027-01-01-1900-short-dunbar-inside-job: title/description/tags updated
-2027-01-01-1900-short-dunbar-inside-job: added to playlist 'Case Files in 60 Seconds'
-2027-01-02-1900-short-dillinger-wooden-gun: title/description/tags updated
-2027-01-02-1900-short-dillinger-wooden-gun: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 20, views 6473
-Analytics saved to status/analytics-fr.json: 17 videos with data
+2026-12-21-1900-short-antwerp-part2: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 21, views 6546
+Analytics saved to status/analytics-fr.json: 19 videos with data

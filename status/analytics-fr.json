@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-21T15:59:33.057186+00:00",
+ "generated_at": "2026-12-22T00:04:06.364491+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-23",
-   "2026-12-21"
+   "2026-11-24",
+   "2026-12-22"
   ],
   "channel": {
-   "viewCount": "6473",
+   "viewCount": "6546",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "20"
+   "videoCount": "21"
   },
   "videos": [
    {
@@ -30,10 +30,10 @@
    },
    {
     "video": "u4-kEjMicXM",
-    "views": 1170,
-    "estimatedMinutesWatched": 519,
+    "views": 1175,
+    "estimatedMinutesWatched": 518,
     "averageViewDuration": 50,
-    "averageViewPercentage": 96,
+    "averageViewPercentage": 96.09,
     "subscribersGained": 1,
     "likes": 24,
     "comments": 1,
@@ -45,10 +45,10 @@
    },
    {
     "video": "WLI6XSZ3SqM",
-    "views": 1169,
+    "views": 1170,
     "estimatedMinutesWatched": 416,
     "averageViewDuration": 33,
-    "averageViewPercentage": 61.21,
+    "averageViewPercentage": 61.22,
     "subscribersGained": 5,
     "likes": 18,
     "comments": 3,
@@ -60,18 +60,33 @@
    },
    {
     "video": "2TbHn4tm1jY",
-    "views": 463,
-    "estimatedMinutesWatched": 151,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 54.04,
-    "subscribersGained": 0,
-    "likes": 3,
-    "comments": 0,
+    "views": 750,
+    "estimatedMinutesWatched": 256,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 55.27000000000001,
+    "subscribersGained": 1,
+    "likes": 5,
+    "comments": 2,
     "shares": 0,
     "title": "A dead man on a beach, and no one knew his name (Part 1) #shorts",
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-17T19:00:00-05:00"
+   },
+   {
+    "video": "b54MzhxUqi0",
+    "views": 662,
+    "estimatedMinutesWatched": 287,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 63.86999999999999,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "title": "How DNA from one hair finally named him (Part 3) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-19T19:00:00-05:00"
    },
    {
     "video": "FZluVzo9suM",
@@ -105,12 +120,12 @@
    },
    {
     "video": "XnbiAR8bPFo",
-    "views": 100,
-    "estimatedMinutesWatched": 30,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 71.05,
+    "views": 205,
+    "estimatedMinutesWatched": 114,
+    "averageViewDuration": 60,
+    "averageViewPercentage": 113.28,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "title": "The scrap of paper hidden in his trousers (Part 2) #shorts",
@@ -180,10 +195,10 @@
    },
    {
     "video": "ZQb5edYnJIk",
-    "views": 17,
+    "views": 18,
     "estimatedMinutesWatched": 58,
-    "averageViewDuration": 218,
-    "averageViewPercentage": 39.57,
+    "averageViewDuration": 207,
+    "averageViewPercentage": 37.59,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -195,10 +210,10 @@
    },
    {
     "video": "6788HzCJGBs",
-    "views": 14,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 89,
-    "averageViewPercentage": 12.6,
+    "views": 15,
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 128,
+    "averageViewPercentage": 18.13,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -239,6 +254,21 @@
     "publish_at": null
    },
    {
+    "video": "oVxpY0n5zJU",
+    "views": 7,
+    "estimatedMinutesWatched": 31,
+    "averageViewDuration": 316,
+    "averageViewPercentage": 41.99,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
+    "format": "long",
+    "playlist": "heists",
+    "publish_at": "2026-12-14T19:00:00-05:00"
+   },
+   {
     "video": "oPA7XoQBY_I",
     "views": 6,
     "estimatedMinutesWatched": 2,
@@ -254,41 +284,41 @@
     "publish_at": "2026-12-13T19:00:00-05:00"
    },
    {
-    "video": "oVxpY0n5zJU",
-    "views": 6,
-    "estimatedMinutesWatched": 28,
-    "averageViewDuration": 347,
-    "averageViewPercentage": 46.08,
+    "video": "wG25S6oC8i8",
+    "views": 1,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 431,
+    "averageViewPercentage": 53.57999999999999,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
-    "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
+    "title": "The Somerton Man: A Name After 74 Years",
     "format": "long",
-    "playlist": "heists",
-    "publish_at": "2026-12-14T19:00:00-05:00"
+    "playlist": "cracked",
+    "publish_at": "2026-12-19T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    4612
+    5649
    ],
    [
     "YT_SEARCH",
-    127
+    140
    ],
    [
     "RELATED_VIDEO",
-    77
+    80
    ],
    [
     "YT_OTHER_PAGE",
-    38
+    47
    ],
    [
     "YT_CHANNEL",
-    29
+    36
    ],
    [
     "SUBSCRIBER",
