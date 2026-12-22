@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-22T04:18:39.073913+05:30",
- "checked_at_ist": "22 Dec 04:18 IST",
+ "checked_at": "2026-12-22T05:32:05.981441+05:30",
+ "checked_at_ist": "22 Dec 05:32 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -115,18 +115,20 @@
    "item": "2026-12-21-1900-short-arizona-99-cents",
    "slot_ist": "22 Dec 05:30 IST",
    "slot": "2026-12-21T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=-d4xU_VVg2M",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-d4xU_VVg2M&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-21-1900-short-antwerp-part2",
    "slot_ist": "22 Dec 05:30 IST",
    "slot": "2026-12-21T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
