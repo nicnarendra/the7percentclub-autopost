@@ -1,0 +1,612 @@
+[
+{
+"text": "McDonald's",
+"start": 0.0,
+"end": 0.68
+},
+{
+"text": "made",
+"start": 0.739,
+"end": 1.111
+},
+{
+"text": "$10.4",
+"start": 1.143,
+"end": 1.452
+},
+{
+"text": "billion",
+"start": 1.479,
+"end": 2.036
+},
+{
+"text": "last",
+"start": 2.084,
+"end": 2.455
+},
+{
+"text": "year",
+"start": 2.487,
+"end": 2.858
+},
+{
+"text": "from",
+"start": 2.891,
+"end": 3.262
+},
+{
+"text": "rent.",
+"start": 3.294,
+"end": 3.665
+},
+{
+"text": "More",
+"start": 3.697,
+"end": 4.069
+},
+{
+"text": "than",
+"start": 4.101,
+"end": 4.472
+},
+{
+"text": "its",
+"start": 4.504,
+"end": 4.813
+},
+{
+"text": "own",
+"start": 4.84,
+"end": 5.15
+},
+{
+"text": "restaurants",
+"start": 5.176,
+"end": 5.981
+},
+{
+"text": "sold.",
+"start": 6.05,
+"end": 6.422
+},
+{
+"text": "95%",
+"start": 6.754,
+"end": 7.014
+},
+{
+"text": "of",
+"start": 7.037,
+"end": 7.297
+},
+{
+"text": "its",
+"start": 7.319,
+"end": 7.645
+},
+{
+"text": "restaurants",
+"start": 7.673,
+"end": 8.519
+},
+{
+"text": "are",
+"start": 8.592,
+"end": 8.917
+},
+{
+"text": "run",
+"start": 8.946,
+"end": 9.271
+},
+{
+"text": "by",
+"start": 9.299,
+"end": 9.559
+},
+{
+"text": "franchisees.",
+"start": 9.582,
+"end": 10.428
+},
+{
+"text": "But",
+"start": 10.801,
+"end": 11.048
+},
+{
+"text": "McDonald's",
+"start": 11.069,
+"end": 11.612
+},
+{
+"text": "usually",
+"start": 11.659,
+"end": 12.103
+},
+{
+"text": "owns",
+"start": 12.142,
+"end": 12.438
+},
+{
+"text": "or",
+"start": 12.464,
+"end": 12.661
+},
+{
+"text": "leases",
+"start": 12.678,
+"end": 13.073
+},
+{
+"text": "the",
+"start": 13.107,
+"end": 13.354
+},
+{
+"text": "land",
+"start": 13.375,
+"end": 13.672
+},
+{
+"text": "and",
+"start": 13.697,
+"end": 13.944
+},
+{
+"text": "the",
+"start": 13.965,
+"end": 14.212
+},
+{
+"text": "building.",
+"start": 14.234,
+"end": 14.727
+},
+{
+"text": "So",
+"start": 15.07,
+"end": 15.248
+},
+{
+"text": "every",
+"start": 15.263,
+"end": 15.575
+},
+{
+"text": "month,",
+"start": 15.602,
+"end": 15.913
+},
+{
+"text": "the",
+"start": 15.94,
+"end": 16.163
+},
+{
+"text": "franchisee",
+"start": 16.182,
+"end": 16.716
+},
+{
+"text": "pays",
+"start": 16.763,
+"end": 17.03
+},
+{
+"text": "rent,",
+"start": 17.053,
+"end": 17.32
+},
+{
+"text": "as",
+"start": 17.343,
+"end": 17.521
+},
+{
+"text": "a",
+"start": 17.537,
+"end": 17.67
+},
+{
+"text": "share",
+"start": 17.682,
+"end": 17.993
+},
+{
+"text": "of",
+"start": 18.02,
+"end": 18.198
+},
+{
+"text": "sales,",
+"start": 18.214,
+"end": 18.525
+},
+{
+"text": "with",
+"start": 18.552,
+"end": 18.819
+},
+{
+"text": "a",
+"start": 18.842,
+"end": 18.976
+},
+{
+"text": "minimum.",
+"start": 18.988,
+"end": 19.388
+},
+{
+"text": "Plus",
+"start": 19.723,
+"end": 20.008
+},
+{
+"text": "about",
+"start": 20.033,
+"end": 20.365
+},
+{
+"text": "$6",
+"start": 20.394,
+"end": 20.537
+},
+{
+"text": "billion",
+"start": 20.549,
+"end": 20.977
+},
+{
+"text": "a",
+"start": 21.014,
+"end": 21.157
+},
+{
+"text": "year",
+"start": 21.169,
+"end": 21.454
+},
+{
+"text": "in",
+"start": 21.479,
+"end": 21.669
+},
+{
+"text": "royalties.",
+"start": 21.686,
+"end": 22.209
+},
+{
+"text": "Rent:",
+"start": 22.554,
+"end": 22.988
+},
+{
+"text": "$10.4",
+"start": 23.026,
+"end": 23.388
+},
+{
+"text": "billion.",
+"start": 23.419,
+"end": 24.07
+},
+{
+"text": "Its",
+"start": 24.127,
+"end": 24.489
+},
+{
+"text": "own",
+"start": 24.52,
+"end": 24.882
+},
+{
+"text": "restaurants:",
+"start": 24.913,
+"end": 25.854
+},
+{
+"text": "$9.7",
+"start": 25.935,
+"end": 26.225
+},
+{
+"text": "billion.",
+"start": 26.25,
+"end": 26.901
+},
+{
+"text": "A",
+"start": 27.258,
+"end": 27.402
+},
+{
+"text": "slow",
+"start": 27.415,
+"end": 27.703
+},
+{
+"text": "burger",
+"start": 27.728,
+"end": 28.113
+},
+{
+"text": "year",
+"start": 28.146,
+"end": 28.435
+},
+{
+"text": "hurts",
+"start": 28.46,
+"end": 28.797
+},
+{
+"text": "the",
+"start": 28.826,
+"end": 29.066
+},
+{
+"text": "franchisee",
+"start": 29.087,
+"end": 29.664
+},
+{
+"text": "first.",
+"start": 29.714,
+"end": 30.051
+},
+{
+"text": "The",
+"start": 30.08,
+"end": 30.321
+},
+{
+"text": "rent",
+"start": 30.342,
+"end": 30.63
+},
+{
+"text": "is",
+"start": 30.655,
+"end": 30.848
+},
+{
+"text": "still",
+"start": 30.864,
+"end": 31.201
+},
+{
+"text": "due.",
+"start": 31.23,
+"end": 31.471
+},
+{
+"text": "The",
+"start": 31.792,
+"end": 32.023
+},
+{
+"text": "lesson:",
+"start": 32.043,
+"end": 32.412
+},
+{
+"text": "the",
+"start": 32.444,
+"end": 32.675
+},
+{
+"text": "money",
+"start": 32.695,
+"end": 33.018
+},
+{
+"text": "is",
+"start": 33.046,
+"end": 33.231
+},
+{
+"text": "in",
+"start": 33.247,
+"end": 33.431
+},
+{
+"text": "owning",
+"start": 33.447,
+"end": 33.816
+},
+{
+"text": "what",
+"start": 33.849,
+"end": 34.125
+},
+{
+"text": "other",
+"start": 34.15,
+"end": 34.473
+},
+{
+"text": "people",
+"start": 34.501,
+"end": 34.87
+},
+{
+"text": "keep",
+"start": 34.902,
+"end": 35.179
+},
+{
+"text": "paying",
+"start": 35.203,
+"end": 35.572
+},
+{
+"text": "for.",
+"start": 35.604,
+"end": 35.835
+},
+{
+"text": "$200",
+"start": 36.155,
+"end": 36.406
+},
+{
+"text": "a",
+"start": 36.428,
+"end": 36.578
+},
+{
+"text": "month",
+"start": 36.591,
+"end": 36.942
+},
+{
+"text": "in",
+"start": 36.973,
+"end": 37.173
+},
+{
+"text": "a",
+"start": 37.191,
+"end": 37.341
+},
+{
+"text": "broad",
+"start": 37.354,
+"end": 37.705
+},
+{
+"text": "index",
+"start": 37.736,
+"end": 38.087
+},
+{
+"text": "fund",
+"start": 38.117,
+"end": 38.418
+},
+{
+"text": "owns",
+"start": 38.444,
+"end": 38.745
+},
+{
+"text": "a",
+"start": 38.771,
+"end": 38.922
+},
+{
+"text": "slice",
+"start": 38.935,
+"end": 39.286
+},
+{
+"text": "of",
+"start": 39.316,
+"end": 39.517
+},
+{
+"text": "companies",
+"start": 39.534,
+"end": 40.086
+},
+{
+"text": "like",
+"start": 40.134,
+"end": 40.435
+},
+{
+"text": "that.",
+"start": 40.461,
+"end": 40.762
+},
+{
+"text": "At",
+"start": 41.088,
+"end": 41.411
+},
+{
+"text": "7%",
+"start": 41.439,
+"end": 41.681
+},
+{
+"text": "a",
+"start": 41.702,
+"end": 41.945
+},
+{
+"text": "year,",
+"start": 41.966,
+"end": 42.45
+},
+{
+"text": "that's",
+"start": 42.492,
+"end": 43.058
+},
+{
+"text": "about",
+"start": 43.107,
+"end": 43.672
+},
+{
+"text": "$104,000",
+"start": 43.721,
+"end": 44.367
+},
+{
+"text": "in",
+"start": 44.424,
+"end": 44.747
+},
+{
+"text": "20",
+"start": 44.775,
+"end": 45.098
+},
+{
+"text": "years.",
+"start": 45.126,
+"end": 45.691
+},
+{
+"text": "Burger",
+"start": 46.04,
+"end": 46.466
+},
+{
+"text": "company",
+"start": 46.503,
+"end": 46.982
+},
+{
+"text": "or",
+"start": 47.024,
+"end": 47.237
+},
+{
+"text": "landlord?",
+"start": 47.255,
+"end": 47.787
+},
+{
+"text": "Tell",
+"start": 47.834,
+"end": 48.153
+},
+{
+"text": "me",
+"start": 48.181,
+"end": 48.394
+},
+{
+"text": "below.",
+"start": 48.412,
+"end": 48.785
+}
+]

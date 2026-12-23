@@ -1,0 +1,30 @@
+{
+  "day": 36,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-30T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Got a New Car? It Loses About $6,400 in Year One #Shorts",
+    "description": "The average new car sold for $51,091 in November 2026, and Carfax says a new car loses about 12.5% of its value in year one: about $6,400. Here's how that loss works, and the move that lets someone else pay it.\n\nNumbers in this video:\n\u2022 $51,091 average new-vehicle transaction price, November 2026: Kelley Blue Book / Cox Automotive, released Dec 9, 2026: https://www.coxautoinc.com/insights/nov-2026-atp-report/\n\u2022 About 12.5% drop in the first year, roughly 5% a year for the next four, worth about 66% after five years (2026 Carfax data): https://www.carfax.com/buying/car-depreciation\n\u2022 KBB puts first-year loss at \"20% or more\" for many cars, so yours could lose more: https://www.kbb.com/car-advice/how-to-beat-car-depreciation/\n\u2022 Our maths: 12.5% \u00d7 $51,091 = $6,386 (about $532 a month); 34% \u00d7 $51,091 = $17,371 over five years; a one-year-old car at that average \u2248 $44,700. Averages only; real used prices vary by model, mileage and market.\n\nNew car smell: worth $6,400 or not? \ud83d\udc47\n\nDrawn illustration; no brand artwork used.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Covert Affair\", \"Investigations\", \"Deliberate Thought\", \"Pamgaea\", \"Wallpaper\"\n\n\ud83d\udccc Educational content only, not financial advice.\n\n#shorts #newcar #cardepreciation #carbuying #personalfinance",
+    "tags": [
+      "new car",
+      "car depreciation",
+      "car buying",
+      "used car",
+      "kelley blue book",
+      "money mistakes",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "New car smell: worth $6,400 or not?",
+  "script": "plans/scripts/scripts-us-2026-12-23.md",
+  "script_approved": "Owner approved script 23 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Kelley Blue Book Nov 2026 ATP; Carfax 2026 depreciation; KBB depreciation page"
+}

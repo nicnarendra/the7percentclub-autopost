@@ -1,0 +1,30 @@
+{
+  "day": 35,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-29T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "McDonald's Sells Burgers. It Makes More From Rent ($10.4 Billion) #Shorts",
+    "description": "McDonald's made $10.4 billion from rent in 2025, more than its own restaurants sold ($9.7 billion). Here's how a burger chain became a landlord, and the one move that lets you own a slice of businesses like it.\n\nNumbers in this video:\n\u2022 Rents $10,442M, royalties $6,018M, initial fees $88M (revenues from franchised restaurants $16,548M); company-operated sales $9,690M, 2025: McDonald's 2025 Form 10-K, Franchise Arrangements note and income statement (SEC): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm\n\u2022 \"Of the 45,356 McDonald's restaurants at year-end 2025, approximately 95% were franchised\": same 10-K\n\u2022 Rent and royalties \"based on a percent of sales with minimum rent payments\": same 10-K\n\u2022 Owned \"approximately 56% of the land and approximately 80% of the buildings for restaurants in its consolidated markets\": same 10-K (MD&A)\n\u2022 $200 a month at 7% a year for 20 years \u2248 $104,000: our illustration (compounded monthly). 7% is an assumption, not a guarantee. Not a recommendation of any stock or fund.\n\nIs McDonald's a burger company or a landlord? \ud83d\udc47\n\nDrawn illustration; no brand artwork used.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Sneaky Snitch\", \"Investigations\", \"Hidden Agenda\", \"Heartwarming\", \"Carefree\"\n\n\ud83d\udccc Educational content only, not financial advice.\n\n#shorts #mcdonalds #realestate #indexfunds #personalfinance",
+    "tags": [
+      "mcdonalds",
+      "mcdonalds real estate",
+      "franchise",
+      "rent",
+      "index funds",
+      "money lessons",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Is McDonald's a burger company or a landlord?",
+  "script": "plans/scripts/scripts-us-2026-12-23.md",
+  "script_approved": "Owner approved script 23 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: McDonald's 2025 Form 10-K (SEC)"
+}
