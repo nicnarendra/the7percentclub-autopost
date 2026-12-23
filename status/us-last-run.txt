@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-22T22:23:11Z
+mode=post channel=us at 2026-12-23T00:02:24Z
 Channel: The Boring Rich Club (us)
-== 2026-12-24-1900-short-buffett-house: scheduling now on youtube; they publish it themselves at 2026-12-24T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/SAy5RoI6Fds
+== 2026-12-22-1900-short-kodak-digital-camera: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-24-1900-short-buffett-house: title/description/tags updated
-2026-12-24-1900-short-buffett-house: English captions uploaded
-2026-12-24-1900-short-buffett-house: added to playlist 'Index Funds & ETFs for Beginners'
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 33, views 6100
+2026-12-22-1900-short-kodak-digital-camera: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 34, views 6100
 Analytics saved to status/analytics-us.json: 32 videos with data
