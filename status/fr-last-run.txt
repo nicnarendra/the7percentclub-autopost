@@ -1,18 +1,7 @@
-mode=post channel=fr at 2026-12-22T06:12:57Z
+mode=post channel=fr at 2026-12-23T00:04:00Z
 Channel: The Fileroom (fr)
-== 2026-12-26-1500-antwerp-diamond-heist: scheduling now on youtube; they publish it themselves at 2026-12-26T15:00:00-05:00
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-26-1500-antwerp-diamond-heist/part00
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-26-1500-antwerp-diamond-heist/part01
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-26-1500-antwerp-diamond-heist/part02
-   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2026-12-26-1500-antwerp-diamond-heist/part03
-   youtube: OK https://youtube.com/watch?v=mREzyoulDgc
-== 2026-12-26-1900-short-antwerp-recap: scheduling now on youtube; they publish it themselves at 2026-12-26T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/LhgPJj1TH2I
+== 2026-12-22-1900-short-antwerp-part3: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-26-1500-antwerp-diamond-heist: title/description/tags updated
-2026-12-26-1500-antwerp-diamond-heist: English captions uploaded
-2026-12-26-1500-antwerp-diamond-heist: added to playlist 'The Greatest Heists'
-2026-12-26-1900-short-antwerp-recap: title/description/tags updated
-2026-12-26-1900-short-antwerp-recap: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 21, views 6603
-Analytics saved to status/analytics-fr.json: 19 videos with data
+2026-12-22-1900-short-antwerp-part3: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 22, views 6642
+Analytics saved to status/analytics-fr.json: 20 videos with data
