@@ -41,5 +41,24 @@
   "approved": true,
   "hold": false,
   "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
-  "source_build": "branch claude/project-thread-qvxdrz remakes/build/harshad-1992"
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/harshad-1992",
+  "results": {
+    "youtube": {
+      "id": "5PZh0fVS98g",
+      "url": "https://youtube.com/shorts/5PZh0fVS98g",
+      "privacy": "private",
+      "scheduled_for": "2026-12-25T19:00:00+05:30",
+      "posted_at": "2026-12-23T17:04:37.771764+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "trading-lessons"
+      }
+    },
+    "facebook": {
+      "id": "2251084938807391",
+      "url": "https://www.facebook.com/reel/2251084938807391",
+      "scheduled_for": "2026-12-25T19:00:00+05:30",
+      "posted_at": "2026-12-23T17:04:50.675352+05:30"
+    }
+  }
 }
