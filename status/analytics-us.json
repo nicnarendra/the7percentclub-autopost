@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:07:24.181398+00:00",
+ "generated_at": "2026-12-23T22:19:05.377276+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-23"
   ],
   "channel": {
-   "viewCount": "6100",
+   "viewCount": "6135",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "34"
@@ -45,13 +45,13 @@
    },
    {
     "video": "GUB47pMtM7M",
-    "views": 626,
-    "estimatedMinutesWatched": 242,
-    "averageViewDuration": 45,
-    "averageViewPercentage": 84.05,
+    "views": 636,
+    "estimatedMinutesWatched": 243,
+    "averageViewDuration": 44,
+    "averageViewPercentage": 83.16,
     "subscribersGained": 1,
     "likes": 12,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Costco Gives Up Millions on Its $4.99 Chicken. On Purpose #Shorts",
     "format": "short",
@@ -134,6 +134,21 @@
     "publish_at": "2026-11-25T19:00:00-05:00"
    },
    {
+    "video": "VnYUBcb6HgU",
+    "views": 253,
+    "estimatedMinutesWatched": 92,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 68.23,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 2,
+    "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-20T19:00:00-05:00"
+   },
+   {
     "video": "RCSRsHlBFG8",
     "views": 242,
     "estimatedMinutesWatched": 59,
@@ -149,19 +164,19 @@
     "publish_at": "2026-12-10T19:00:00-05:00"
    },
    {
-    "video": "VnYUBcb6HgU",
-    "views": 135,
-    "estimatedMinutesWatched": 51,
-    "averageViewDuration": 34,
-    "averageViewPercentage": 63.24000000000001,
+    "video": "-d4xU_VVg2M",
+    "views": 103,
+    "estimatedMinutesWatched": 19,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 57.57,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "shares": 2,
-    "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
+    "shares": 0,
+    "title": "Arizona Iced Tea Has Cost 99 Cents Since 1992. How? #Shorts",
     "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-20T19:00:00-05:00"
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-21T19:00:00-05:00"
    },
    {
     "video": "TEn8_O-Dtr0",
@@ -180,13 +195,13 @@
    },
    {
     "video": "TlbHKWS2pLQ",
-    "views": 88,
+    "views": 89,
     "estimatedMinutesWatched": 13,
     "averageViewDuration": 18,
     "averageViewPercentage": 50.080000000000005,
     "subscribersGained": 0,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Starbucks Is Holding $1.75 Billion of Customers' Money #Shorts",
     "format": "short",
@@ -195,7 +210,7 @@
    },
    {
     "video": "N22-yT9R9rc",
-    "views": 84,
+    "views": 85,
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 18,
     "averageViewPercentage": 54.99000000000001,
@@ -225,11 +240,11 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 70,
-    "estimatedMinutesWatched": 95,
-    "averageViewDuration": 196,
-    "averageViewPercentage": 52.01,
-    "subscribersGained": 1,
+    "views": 72,
+    "estimatedMinutesWatched": 99,
+    "averageViewDuration": 195,
+    "averageViewPercentage": 51.94,
+    "subscribersGained": 2,
     "likes": 2,
     "comments": 2,
     "shares": 0,
@@ -497,15 +512,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    5478
+    5705
    ],
    [
     "YT_SEARCH",
-    147
+    153
    ],
    [
     "YT_OTHER_PAGE",
-    137
+    139
    ],
    [
     "SUBSCRIBER",
@@ -904,7 +919,7 @@
    "format": "short",
    "title": "Toys R Us Paid $400 Million a Year in Interest. Then Came Its Last Christmas #Shorts",
    "publish_at": "2026-12-25T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "3NExztQSwI8",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "debt"
@@ -934,6 +949,26 @@
    "format": "short",
    "title": "Hershey's Bar Cost 5 Cents for 69 Years. The Bar Kept Shrinking #Shorts",
    "publish_at": "2026-12-28T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-29-1900-short-mcdonalds-rent",
+   "format": "short",
+   "title": "McDonald's Sells Burgers. It Makes More From Rent ($10.4 Billion) #Shorts",
+   "publish_at": "2026-12-29T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-30-1900-short-new-car-6400",
+   "format": "short",
+   "title": "Got a New Car? It Loses About $6,400 in Year One #Shorts",
+   "publish_at": "2026-12-30T19:00:00-05:00",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,

@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-23T00:07:21Z
+mode=post channel=us at 2026-12-23T22:18:58Z
 Channel: The Boring Rich Club (us)
-== 2026-12-22-1900-short-kodak-digital-camera: live on time (YouTube scheduled publish worked)
+== 2026-12-25-1900-short-toysrus-interest: scheduling now on youtube; they publish it themselves at 2026-12-25T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/3NExztQSwI8
 Channel description, keywords, country and language updated
-2026-12-22-1900-short-kodak-digital-camera: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 34, views 6100
-Analytics saved to status/analytics-us.json: 32 videos with data
+2026-12-25-1900-short-toysrus-interest: title/description/tags updated
+2026-12-25-1900-short-toysrus-interest: English captions uploaded
+2026-12-25-1900-short-toysrus-interest: added to playlist 'Debt, Credit Cards & Credit Scores'
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 34, views 6135
+Analytics saved to status/analytics-us.json: 33 videos with data
