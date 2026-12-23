@@ -1,0 +1,447 @@
+name: Kahani Wala week GPU jobs (waits for Kaggle quota, then k1 k2 k3)
+on:
+  push:
+    branches: [claude/project-thread-kodkmc]
+    paths: ["kahaniwala/rhyme-01/gpu/week.txt"]
+permissions:
+  contents: write
+concurrency: {group: kw-week-gpu, cancel-in-progress: false}
+jobs:
+  w1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w1
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w2
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w3
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w5:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w4
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w5
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w7:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w6
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w8:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w7
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w9:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w8
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w9
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w11:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w10
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w12:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w11
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w13:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w12
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w14:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w13
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w15:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w14
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w16:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w15
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w17:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w16
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w18:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w17
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w19:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w18
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
+  w20:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    needs: w19
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      MAXH: "5.6"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-kodkmc, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.py\nkahaniwala/rhyme-01/gpu/*.txt\nkahaniwala/rhyme-01/gpu/*.json", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - name: Done already?
+        id: c
+        run: |
+          git pull -q origin claude/project-thread-kodkmc || true
+          python -c "import json,sys;s=json.load(open('kahaniwala/rhyme-01/gpu/week-state.json'));sys.exit(0 if all(s.get(j) in ('done','error') for j in open('kahaniwala/rhyme-01/gpu/week.txt').read().split()[1:]) else 1)" && echo done=1 >> $GITHUB_OUTPUT || echo done=0 >> $GITHUB_OUTPUT
+      - if: steps.c.outputs.done != '1'
+        run: python kahaniwala/rhyme-01/gpu/kweek.py
