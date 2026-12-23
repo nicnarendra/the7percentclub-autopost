@@ -1,7 +1,7 @@
 name: Kahani Wala rhyme GPU job (Kaggle T4)
 on:
   push:
-    branches: [claude/project-thread-onyy0c]
+    branches: [claude/project-thread-kodkmc]
     paths: ["kahaniwala/rhyme-01/gpu/go.txt"]
 permissions:
   contents: write
@@ -48,4 +48,4 @@ jobs:
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
           git add -f kahaniwala/rhyme-01/gpu; git diff --cached --quiet && exit 0
           git commit -m "Kahani Wala rhyme: GPU job $JOB output"
-          for i in $(seq 1 12); do git pull --rebase origin claude/project-thread-onyy0c && git push origin HEAD:claude/project-thread-onyy0c && break; sleep 30; done
+          for i in $(seq 1 12); do git pull --rebase origin claude/project-thread-kodkmc && git push origin HEAD:claude/project-thread-kodkmc && break; sleep 30; done

@@ -1,0 +1,229 @@
+# kjob: Kahani Wala week 28 Dec - 3 Jan. One Kaggle T4 x2 job for a set of stories or rhymes (k1/k2/k3.py set JOBN and run this).
+# Stories: Vaidehi narration (Maya 2 Native, Apache-2.0) on GPU0, seeds 1-2 per part; Whisper (CPU) word timings.
+# Rhymes: ACE-Step 1.5 (MIT) sung takes, girl voice, several seeds, Whisper ratio check against the lyrics.
+# Then FLUX.1-schnell (Apache-2.0) stills on both GPUs, then FastWan2.2-TI2V-5B (Apache-2.0) clips via st2b.py, one clip per line.
+import os, subprocess, sys, time, json, glob, textwrap
+def sh(c, tail=2500):
+    print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True); print((r.stdout + r.stderr)[-tail:], flush=True); return r.returncode
+JOBS = {"k1": dict(stories=["story-07", "story-08"], songs=[]),
+        "k2": dict(stories=["story-09", "story-10", "story-11"], songs=[]),
+        "k3": dict(stories=[], songs=["rhyme-02", "rhyme-03"])}
+JOBN = os.environ.get("KJOB") or (sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in JOBS else "k1")
+CF = JOBS[JOBN]; STORIES, SONGS = CF["stories"], CF["songs"]
+O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); W0 = "/kaggle/working"; R = "/tmp/repo"; K = R + "/kahaniwala/"; G = K + "rhyme-01/gpu/"
+ME = G + "kjob.py"
+MID_PAT = ["model_index.json","scheduler/*","text_encoder/*","text_encoder_2/*","tokenizer/*","tokenizer_2/*","transformer/*","vae/*"]
+
+def units():  # (key, still prompt, motion prompt, wide)
+    out = []
+    for st in STORIES + SONGS:
+        g = {}; exec(open(K + st + "/prompts.py", encoding="utf-8").read(), g); tag = st.replace("story-", "").replace("rhyme-", "r")
+        for k in g["P"]: out.append((tag + "_" + k, g["P"][k], g["A"][k], g["WIDE"]))
+    return out
+
+def worker(gi, keys):
+    import torch
+    from diffusers import FluxPipeline, FluxTransformer2DModel, AutoencoderKL, BitsAndBytesConfig
+    from diffusers.image_processor import VaeImageProcessor
+    from huggingface_hub import snapshot_download
+    MID = snapshot_download("unsloth/FLUX.1-schnell", allow_patterns=MID_PAT)
+    E = torch.load("/tmp/femb.pt"); S = {k: w for k, _, _, w in units()}
+    q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
+    tr = FluxTransformer2DModel.from_pretrained(MID, subfolder="transformer", quantization_config=q, torch_dtype=torch.float16)
+    pipe = FluxPipeline.from_pretrained(MID, transformer=tr, text_encoder=None, text_encoder_2=None, tokenizer=None, tokenizer_2=None, vae=None, torch_dtype=torch.float16)
+    dev = "cuda:0"; pipe.to(dev)
+    vae = AutoencoderKL.from_pretrained(MID, subfolder="vae", torch_dtype=torch.float32).to(dev); proc = VaeImageProcessor(vae_scale_factor=16)
+    for k in keys:
+        pe, pp = E[k]; Wd, Hd = (1344, 768) if S[k] else (768, 1344); t0 = time.time()
+        try:
+            lat = pipe(prompt_embeds=pe.to(dev), pooled_prompt_embeds=pp.to(dev), guidance_scale=0.0, num_inference_steps=4, height=Hd, width=Wd,
+                       generator=torch.Generator(dev).manual_seed(1), output_type="latent").images
+            lat = pipe._unpack_latents(lat, Hd, Wd, pipe.vae_scale_factor)
+            lat = (lat.float() / vae.config.scaling_factor) + vae.config.shift_factor
+            with torch.no_grad(): img = vae.decode(lat.to(dev), return_dict=False)[0]
+            proc.postprocess(img, output_type="pil")[0].save(f"{O}/{k}_1.jpg", quality=92)
+            print(f"[gpu{gi}]", k, "nan" if torch.isnan(img).any() else "ok", round(time.time() - t0, 1), "s", flush=True)
+        except Exception as e:
+            print(f"[gpu{gi}]", k, "FAILED", repr(e)[:300], flush=True); torch.cuda.empty_cache()
+
+if len(sys.argv) > 2 and sys.argv[1] == "worker":
+    worker(int(sys.argv[2]), json.loads(open(sys.argv[3]).read())); sys.exit(0)
+
+sh("nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc; df -h /kaggle/working | tail -1")
+print("JOB", JOBN, STORIES, SONGS, flush=True)
+PV = None
+# ---- A1. narration in its own venv on GPU0, in the background
+if STORIES:
+    us = []
+    for st in STORIES:
+        v = json.load(open(K + st + "/voice.json", encoding="utf-8"))
+        for i, p in enumerate(v["parts"]): us.append((f"{st[-2:]}_p{i+1}", " ".join(p)))
+    json.dump(us, open(f"{W0}/units.json", "w"), ensure_ascii=False)
+    open(f"{W0}/job.py", "w").write('''
+import json, time, numpy as np, soundfile as sf
+from maya3 import Maya3TTS
+units = json.load(open("/kaggle/working/units.json"))
+tts = Maya3TTS.from_pretrained("maya-research/maya2-native", max_seats=1)
+for name, text in units:
+    for s in [1, 2]:
+        t0 = time.time()
+        try:
+            a = np.asarray(tts.generate(text, lang="hi", voice="Vaidehi", normalize=True, seed=s), dtype=np.float32)
+            sf.write(f"/kaggle/working/out/nar_{name}_{s}.wav", a, 24000); print("take", name, s, round(len(a)/24000, 1), "s in", round(time.time()-t0), "s", flush=True)
+        except Exception as e:
+            print("take", name, s, "failed", repr(e)[:400], flush=True)
+tts.close()
+''')
+    VOICE = ("pip install -q uv && uv venv -q /tmp/maya && uv pip install -q --python /tmp/maya/bin/python soundfile numpy "
+             "\"maya3 @ git+https://github.com/MayaResearch/maya2-native\" --extra-index-url https://download.pytorch.org/whl/cu128 "
+             f"--index-strategy unsafe-best-match && CUDA_VISIBLE_DEVICES=0 /tmp/maya/bin/python {W0}/job.py")
+    PV = subprocess.Popen(f"({VOICE}) > {O}/voice_log.txt 2>&1", shell=True)
+
+# ---- A2. sung takes with ACE-Step (both GPUs), before the stills
+if SONGS:
+    A = "/tmp/ace"
+    sh("pip install -q uv"); sh(f"git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 {A}")
+    sh(f"sed -i 's/self.dtype = torch.float16/self.dtype = torch.float32/' {A}/acestep/core/generation/handler/init_service_orchestrator.py")
+    t = time.time(); rc = sh(f"cd {A} && uv sync 2>&1 | tail -30", 4000); print("uv sync rc", rc, round(time.time() - t), "s", flush=True)
+    SJ = []
+    for r in SONGS:
+        s = json.load(open(K + r + "/song.json", encoding="utf-8"))
+        lyr = "[Intro]\n\n" + "\n\n".join(f"[{h}]\n" + "\n".join(ls) for h, ls in s["sections"]) + "\n\n[Outro]"
+        SJ.append(dict(name=r.replace("rhyme-", "r"), caption=s["caption"], lyrics=lyr, seeds=s["seeds"], bpm=s["bpm"], duration=s["duration"],
+                       ref=" ".join(l for _, ls in s["sections"] for l in ls)))
+    json.dump(SJ, open("/tmp/jobs.json", "w"), ensure_ascii=False)
+    open("/tmp/gen.py", "w").write(textwrap.dedent('''
+        import sys, os, json, time, shutil, traceback, torch
+        A = "/tmp/ace"; sys.path.insert(0, A); os.chdir(A); O = "/kaggle/working/out"
+        from acestep.handler import AceStepHandler
+        from acestep.llm_inference import LLMHandler
+        from acestep.inference import GenerationParams, GenerationConfig, generate_music
+        from acestep.model_downloader import ensure_main_model, ensure_lm_model, get_checkpoints_dir
+        ck = get_checkpoints_dir(); print("ckpt", ck, ensure_main_model(ck), flush=True)
+        dit = AceStepHandler()
+        print(dit.initialize_service(project_root=A, config_path="acestep-v15-turbo", device="cuda", offload_to_cpu=False), flush=True)
+        llm = LLMHandler(); avail = llm.get_available_5hz_lm_models(); lm = "acestep-5Hz-lm-1.7B"
+        if lm not in avail: print(ensure_lm_model(lm, checkpoints_dir=ck), flush=True)
+        print(llm.initialize(checkpoint_dir=str(ck), lm_model_path=lm, backend="pt", device="cuda:1" if torch.cuda.device_count() > 1 else "cuda", offload_to_cpu=torch.cuda.device_count() < 2, dtype=torch.float32), flush=True)
+        TK = O + "/takes.json"; takes = json.load(open(TK)) if os.path.exists(TK) else []
+        j = json.load(open("/tmp/jobs.json"))[int(sys.argv[1])]
+        for s in j["seeds"]:
+            t = time.time()
+            try:
+                p = GenerationParams(task_type="text2music", caption=j["caption"], lyrics=j["lyrics"], vocal_language="hi",
+                                     bpm=j["bpm"], keyscale="C major", timesignature="4", duration=j["duration"], inference_steps=8, shift=3.0,
+                                     seed=s, thinking=True, use_cot_language=False)
+                c = GenerationConfig(batch_size=1, use_random_seed=False, seeds=[s], audio_format="wav")
+                r = generate_music(dit, llm, p, c, save_dir="/tmp/gen_out")
+                if not r.success: print("FAIL", j["name"], s, r.error, flush=True); continue
+                a = r.audios[0]; dst = f"{O}/{j['name']}_s{s}.wav"; shutil.copy(a["path"], dst)
+                takes.append(dict(file=os.path.basename(dst), job=j["name"], seed=s, secs=round(time.time() - t, 1))); print("OK", dst, flush=True)
+            except Exception:
+                print("ERR", j["name"], s, traceback.format_exc()[-3000:], flush=True)
+            json.dump(takes, open(TK, "w"), ensure_ascii=False, indent=1, default=str)
+    '''))
+    for ji in range(len(SJ)):
+        sh(f"cd {A} && uv run --no-sync python /tmp/gen.py {ji} >> {O}/gen_log.txt 2>&1; grep -a '^OK\\|^FAIL\\|^ERR' {O}/gen_log.txt | tail -12")
+    import re, difflib
+    open("/tmp/sw.py", "w").write(textwrap.dedent('''
+        import glob, json, os, re, difflib, numpy as np, soundfile as sf, torch
+        from scipy.signal import resample_poly
+        from transformers import pipeline
+        O = "/kaggle/working/out"; SJ = {j["name"]: j for j in json.load(open("/tmp/jobs.json"))}
+        asr = pipeline("automatic-speech-recognition", model="openai/whisper-large-v3", torch_dtype=torch.float16, device=0)
+        def norm(x): return re.sub(r"[^\\u0900-\\u097F ]", "", x).replace("ं", "").replace("़", "").split()
+        res = {}
+        for f in sorted(glob.glob(O + "/r*_s*.wav")):
+            k = os.path.basename(f); ref = SJ[k.split("_")[0]]["ref"]
+            a, sr = sf.read(f); a = a.mean(1) if a.ndim > 1 else a; a = resample_poly(a, 16000, sr).astype(np.float32)
+            try:
+                o = asr({"raw": a, "sampling_rate": 16000}, generate_kwargs={"language": "hindi", "task": "transcribe", "num_beams": 5}, return_timestamps="word")
+                words = [dict(w=c["text"], t=[round(x, 2) if x is not None else None for x in c["timestamp"]]) for c in o.get("chunks", [])]
+            except Exception:
+                o = asr({"raw": a, "sampling_rate": 16000}, generate_kwargs={"language": "hindi", "task": "transcribe"}, return_timestamps=True); words = []
+            ratio = difflib.SequenceMatcher(None, norm(ref), norm(o["text"])).ratio()
+            res[k] = dict(text=o["text"], ratio=round(ratio, 3), dur=round(len(a) / 16000, 1), words=words); print(k, res[k]["ratio"], o["text"], flush=True)
+            json.dump(res, open(O + "/song_whisper.json", "w"), ensure_ascii=False, indent=1)
+    '''))
+    sh("pip install -q -U transformers accelerate"); sh(f"{sys.executable} /tmp/sw.py 2>&1 | grep -v Warning | tail -20", 6000)
+
+# ---- B. stills: encode prompts on GPU1 (T5 8-bit), FLUX worker on GPU1 now, GPU0 once the voice is done
+sh("pip install -q -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf faster-whisper")
+import torch, gc
+from huggingface_hub import snapshot_download
+MID = snapshot_download("unsloth/FLUX.1-schnell", allow_patterns=MID_PAT); print("downloaded", MID, flush=True)
+from diffusers import FluxPipeline
+SH = units(); E = {}
+try:
+    from transformers import T5EncoderModel, BitsAndBytesConfig as TBB
+    te2 = T5EncoderModel.from_pretrained(MID, subfolder="text_encoder_2", quantization_config=TBB(load_in_8bit=True), device_map={"": 1})
+    pipe = FluxPipeline.from_pretrained(MID, text_encoder_2=te2, transformer=None, vae=None, torch_dtype=torch.float16)
+    pipe.text_encoder.to("cuda:1"); edev = "cuda:1"
+except Exception as e:
+    print("8-bit T5 failed, CPU", repr(e)[:300], flush=True)
+    pipe = FluxPipeline.from_pretrained(MID, transformer=None, vae=None, torch_dtype=torch.bfloat16); edev = "cpu"
+with torch.no_grad():
+    for k, v, _, _ in SH:
+        pe, pp, _ = pipe.encode_prompt(prompt=v, prompt_2=v, device=edev, max_sequence_length=256)
+        E[k] = (pe.to(torch.float16).cpu(), pp.to(torch.float16).cpu())
+torch.save(E, "/tmp/femb.pt"); print("encoded", len(E), flush=True); del pipe
+try: del te2
+except Exception: pass
+gc.collect(); torch.cuda.empty_cache()
+keys = [k for k, _, _, _ in SH]
+def wk(g, f): return subprocess.Popen([sys.executable, ME, "worker", str(g), f], env={**os.environ, "CUDA_VISIBLE_DEVICES": str(g)})
+open("/tmp/k1.json", "w").write(json.dumps(keys[1::2])); P1 = wk(1, "/tmp/k1.json")
+PW = None
+if PV:
+    PV.wait(); print(open(f"{O}/voice_log.txt").read()[-3000:], flush=True)
+    open("/tmp/w.py", "w").write(r'''
+import glob, json, numpy as np, soundfile as sf
+from scipy.signal import resample_poly
+from faster_whisper import WhisperModel
+wm = WhisperModel("large-v3", device="cpu", compute_type="int8", cpu_threads=3); res = {}
+for f in sorted(glob.glob("/kaggle/working/out/nar_*_1.wav")) + sorted(glob.glob("/kaggle/working/out/nar_*_2.wav")):
+    a, sr = sf.read(f); a = a.mean(1) if a.ndim > 1 else a; a = resample_poly(a, 16000, sr).astype(np.float32)
+    segs, _ = wm.transcribe(a, language="hi", beam_size=5, word_timestamps=True)
+    ws = [dict(w=x.word, s=round(x.start, 2), e=round(x.end, 2), p=round(x.probability, 2)) for sg in segs for x in sg.words]
+    k = f.split("/")[-1]; res[k] = dict(text="".join(w["w"] for w in ws), words=ws); print(k, res[k]["text"], flush=True)
+    json.dump(res, open("/kaggle/working/out/whisper.json", "w"), ensure_ascii=False, indent=1)
+''')
+    PW = subprocess.Popen(f"{sys.executable} /tmp/w.py > {O}/whisper_log.txt 2>&1", shell=True)
+open("/tmp/k0.json", "w").write(json.dumps(keys[0::2])); P0 = wk(0, "/tmp/k0.json")
+P0.wait(); P1.wait()
+miss = [k for k in keys if not os.path.exists(f"{O}/{k}_1.jpg")]
+if miss:
+    print("retry stills", miss, flush=True); open("/tmp/k2.json", "w").write(json.dumps(miss)); wk(0, "/tmp/k2.json").wait()
+
+# ---- C. one clip per line (a second seed for long story lines), via st2b.py
+import soundfile as sf
+chains = []
+for st in STORIES:
+    g = {}; exec(open(K + st + "/prompts.py", encoding="utf-8").read(), g); ks = list(g["P"]); wide = g["WIDE"]
+    v = json.load(open(K + st + "/voice.json", encoding="utf-8")); li = 0
+    for pi, lines in enumerate(v["parts"]):
+        try: D = sf.info(f"{O}/nar_{st[-2:]}_p{pi+1}_1.wav").duration
+        except Exception: D = 5.0 * len(lines)
+        tot = sum(len(l) for l in lines)
+        for l in lines:
+            d = D * len(l) / tot + 0.4; key = ks[li]; li += 1; nm = f"{st[-2:]}_{key}"
+            chains.append(dict(seeds=[1, 2] if d > 5.8 else [1], shots=[dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=g["A"][key], nf=81)],
+                               W=832 if wide else 480, H=480 if wide else 832))
+for r in SONGS:
+    g = {}; exec(open(K + r + "/prompts.py", encoding="utf-8").read(), g); tag = r.replace("rhyme-", "r")
+    for key in g["P"]:
+        nm = f"{tag}_{key}"; chains.append(dict(seeds=[1], shots=[dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=g["A"][key], nf=81)], W=480, H=832))
+chains = [c for c in chains if os.path.exists(c["shots"][0]["img"])]
+sty = ("3D animated preschool cartoon, cute human characters, smooth lively character animation, expressive faces, static camera. " if SONGS else
+       "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ")
+cfg = {"W": 480, "H": 832, "NF": 81, "whisper": False, "style": sty, "chains": chains}
+json.dump(cfg, open(G + JOBN + ".json", "w"), ensure_ascii=False, indent=1); json.dump(cfg, open(O + f"/{JOBN}.json", "w"), ensure_ascii=False, indent=1)
+print("animating", len(chains), "lines", sum(len(c["seeds"]) for c in chains), "clips", flush=True)
+os.environ["ST2B_CFG"] = JOBN + ".json"
+sh(f"{sys.executable} {G}st2b.py", 6000)
+if PW: PW.wait()
+for f in ("job.py", "units.json"):
+    try: os.remove(f"{W0}/{f}")
+    except Exception: pass
+sh(f"ls {O} | wc -l; du -sh {O}; tail -3 {O}/whisper_log.txt 2>/dev/null")
+print("ALL DONE")
