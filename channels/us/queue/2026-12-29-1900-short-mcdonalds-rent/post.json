@@ -26,5 +26,7 @@
   "question": "Is McDonald's a burger company or a landlord?",
   "script": "plans/scripts/scripts-us-2026-12-23.md",
   "script_approved": "Owner approved script 23 Dec 2026 (\"Approved\")",
-  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: McDonald's 2025 Form 10-K (SEC)"
+  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: McDonald's 2025 Form 10-K (SEC)",
+  "approved": true,
+  "approved_note": "Owner approved the video (\"Approved\", 23 Dec 2026)"
 }

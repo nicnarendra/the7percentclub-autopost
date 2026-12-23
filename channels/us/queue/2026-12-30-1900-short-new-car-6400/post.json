@@ -26,5 +26,7 @@
   "question": "New car smell: worth $6,400 or not?",
   "script": "plans/scripts/scripts-us-2026-12-23.md",
   "script_approved": "Owner approved script 23 Dec 2026 (\"Approved\")",
-  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Kelley Blue Book Nov 2026 ATP; Carfax 2026 depreciation; KBB depreciation page"
+  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Kelley Blue Book Nov 2026 ATP; Carfax 2026 depreciation; KBB depreciation page",
+  "approved": true,
+  "approved_note": "Owner approved the video (\"Approved\", 23 Dec 2026)"
 }
