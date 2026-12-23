@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-23T05:03:17.818457+05:30",
- "checked_at_ist": "23 Dec 05:03 IST",
+ "checked_at": "2026-12-23T05:37:31.457631+05:30",
+ "checked_at_ist": "23 Dec 05:37 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -102,21 +102,23 @@
    "item": "2026-12-22-1900-short-kodak-digital-camera",
    "slot_ist": "23 Dec 05:30 IST",
    "slot": "2026-12-22T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=Kr9sdTIt6f8",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Kr9sdTIt6f8&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-22-1900-short-antwerp-part3",
    "slot_ist": "23 Dec 05:30 IST",
    "slot": "2026-12-22T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    }
   },
   {
