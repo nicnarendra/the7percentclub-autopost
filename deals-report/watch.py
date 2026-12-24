@@ -195,6 +195,9 @@ def block_report(kind, day, trades, names, prices, stamp):
                 s_ = [n for n in nm if n["side"].startswith("S")]
                 if b: line += f". Bought by {who(b)}"
                 if s_: line += f". Sold by {who(s_)}"
+                fw = lambda n: deals_short(n["client"]).split(" ")[0]
+                if b and s_ and {fw(n) for n in b} & {fw(n) for n in s_}:
+                    line += ". Same group on both sides, likely an internal transfer"
             L.append(line + ".")
         L.append("")
         if not names:
