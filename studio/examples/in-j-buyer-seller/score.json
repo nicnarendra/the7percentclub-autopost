@@ -1,0 +1,35 @@
+{
+ "bed": "Sneaky Snitch",
+ "mood": "curious",
+ "why": "A sneaky pizzicato walk at 86 BPM: feels like peeking behind the screen at the order book; playful enough for buyers racing sellers",
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: every buy has a seller, so why does price rise?"
+  },
+  {
+   "line": 1,
+   "story": "the answer: urgency"
+  },
+  {
+   "line": 2,
+   "story": "the order book, bids and asks"
+  },
+  {
+   "line": 4,
+   "story": "the hurried buyer eats the asks"
+  },
+  {
+   "line": 8,
+   "story": "what to watch on a breakout"
+  },
+  {
+   "line": 10,
+   "story": "the lesson (music drops out for a beat)"
+  },
+  {
+   "line": 11,
+   "story": "comment ask"
+  }
+ ]
+}

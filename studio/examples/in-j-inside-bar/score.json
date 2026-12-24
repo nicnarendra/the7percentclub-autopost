@@ -1,0 +1,31 @@
+{
+ "bed": "Covert Affair",
+ "mood": "suspense",
+ "why": "A slow 68 BPM spy theme: the coiled, waiting feel of a range about to break; tension without rush",
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: the small candle before a big move"
+  },
+  {
+   "line": 1,
+   "story": "mother bar and inside bar"
+  },
+  {
+   "line": 4,
+   "story": "the spring and the breakout rule"
+  },
+  {
+   "line": 8,
+   "story": "the false break warning"
+  },
+  {
+   "line": 10,
+   "story": "the lesson (music drops out for a beat)"
+  },
+  {
+   "line": 11,
+   "story": "comment ask"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "bed": "Hidden Agenda",
+ "mood": "suspense",
+ "why": "A quiet minor suspense groove at 129 BPM: the chart is hiding a turn, and the viewer learns to spot the first clue",
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: two words that tell a trend is turning"
+  },
+  {
+   "line": 1,
+   "story": "uptrend and BOS"
+  },
+  {
+   "line": 4,
+   "story": "the failed high and broken low"
+  },
+  {
+   "line": 6,
+   "story": "CHoCH, the first warning"
+  },
+  {
+   "line": 9,
+   "story": "the lesson (music drops out for a beat)"
+  },
+  {
+   "line": 10,
+   "story": "comment ask"
+  }
+ ]
+}

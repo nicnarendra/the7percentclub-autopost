@@ -48,7 +48,7 @@ function s4(ctx, t) { // Ab ek khareedaar ko, abhi chahiye. Wo market order daal
   const ta = at(4, 'abhi'), tm = at(4, 'market');
   J.runner(ctx, t, lerp(160, 520, ramp(t, S(4), 1.6)), 1180, 1.1, GRN, 'shock', 51);
   if (t > ta - 0.1) R.bubble(ctx, 560, 520, 430, 130, 'ABHI CHAHIYE!', pop(t, ta, 0.35), '#fff3d6', 52, 50);
-  if (t > tm - 0.1) { P.slip(ctx, 'MARKET BUY', 820, 1000, GRN, pop(t, tm, 0.35), 54); H.hit('click', tm + 0.05, 0.3); }
+  if (t > tm - 0.1) { P.pill(ctx, 'MARKET BUY', 820, 1000, GRN, pop(t, tm, 0.35), 44); H.hit('click', tm + 0.05, 0.3); }
   w(ctx, 'JALDBAAZ KHAREEDAAR', 540, 330, S(4), t, { size: 76, c: NAVY });
 }
 function s5(ctx, t) { // Wo sabse sasta ask kha jaata hai. Phir agla, phir agla.
@@ -70,7 +70,7 @@ function s6(ctx, t) { // Har khaali hoti seedhi par, bhaav ek kadam upar.
 }
 function s7(ctx, t) { // Yaani bhaav khareedaar nahi, jaldbaaz khareedaar badhaata hai.
   const tn = at(7, 'nahi'), tj = at(7, 'jaldbaaz');
-  J.waiter(ctx, t, 290, 1200, 0.9, SLATE, 'neutral', 71); P.slip(ctx, 'LIMIT ₹99.90', 290, 820, SLATE, pop(t, S(7) + 0.2, 0.3), 72);
+  J.waiter(ctx, t, 290, 1200, 0.9, SLATE, 'neutral', 71); P.pill(ctx, 'LIMIT ₹99.90', 290, 820, SLATE, pop(t, S(7) + 0.2, 0.3), 40);
   if (t > tn - 0.1) crossMark(ctx, 290, 680, clamp((t - tn) / 0.35), 2, 73);
   if (t > tj - 0.2) { J.runner(ctx, t, 780, 1200, 0.9, GRN, 'shock', 74); P.arrow(ctx, 780, 760, 780, 520, GRN, ramp(t, tj, 0.5), 14, 75); checkMark(ctx, 900, 620, clamp((t - tj - 0.3) / 0.3), 2, 76); }
   stamp(ctx, 'JALDBAAZ', 540, 330, tj, t, { size: 120, c: GRN, why: 'turn' });

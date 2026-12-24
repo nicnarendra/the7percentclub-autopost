@@ -1,0 +1,35 @@
+{
+ "bed": "Crypto",
+ "mood": "curious",
+ "why": "A light, ticking 161 BPM electronic bed: measuring and calculating, numbers on a screen; keeps the maths lively",
+ "sections": [
+  {
+   "line": 0,
+   "story": "hook: stop loss hit again and again"
+  },
+  {
+   "line": 1,
+   "story": "what ATR measures"
+  },
+  {
+   "line": 3,
+   "story": "the too-tight stop"
+  },
+  {
+   "line": 5,
+   "story": "1.5 to 2 times ATR"
+  },
+  {
+   "line": 7,
+   "story": "position size"
+  },
+  {
+   "line": 9,
+   "story": "the lesson (music drops out for a beat)"
+  },
+  {
+   "line": 10,
+   "story": "comment ask"
+  }
+ ]
+}

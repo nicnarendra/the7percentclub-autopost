@@ -1,0 +1,31 @@
+{
+ "bed": "Prelude and Action",
+ "mood": "urgent",
+ "why": "A driving, tense action cue at 129 BPM: a real two-minute market crash told like a heist; steady pulse under the story",
+ "sections": [
+  {
+   "line": 0,
+   "story": "cold open: Nifty falls 900 points in 2 minutes"
+  },
+  {
+   "line": 2,
+   "story": "the dealer, the client, the extra zero"
+  },
+  {
+   "line": 4,
+   "story": "market order eats the book"
+  },
+  {
+   "line": 7,
+   "story": "circuit and recovery"
+  },
+  {
+   "line": 9,
+   "story": "the lesson: limit orders"
+  },
+  {
+   "line": 10,
+   "story": "comment ask"
+  }
+ ]
+}
