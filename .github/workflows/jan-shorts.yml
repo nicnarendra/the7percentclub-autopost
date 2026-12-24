@@ -1,0 +1,64 @@
+name: 7% Club January Shorts (voice on Kaggle T4, build, scored mix; previews only, never posted)
+on:
+  push:
+    branches: [claude/project-thread-k81sto]
+    paths: ["remakes/go.txt"]
+permissions:
+  contents: write
+jobs:
+  remake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: pip install -q kaggle six
+      - name: Push voice job to Kaggle (private, GPU T4)
+        run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]'); KN=$(cat remakes/kernel.txt 2>/dev/null || echo seven-club-remakes); echo "KID=$U/$KN" >> $GITHUB_ENV; echo "KU=$U" >> $GITHUB_ENV
+          mkdir -p /tmp/k && cp remakes/maya.py /tmp/k/run.py; echo "DAYS=$(grep -v "^#" remakes/go.txt | tr '\n' ' ')" >> $GITHUB_ENV
+          if [ -f remakes/reuse ]; then echo "REUSE=1" >> $GITHUB_ENV; echo "reusing last Kaggle output"; exit 0; fi
+          cat > /tmp/k/kernel-metadata.json <<JSON
+          {"id": "$U/$KN", "title": "$KN", "code_file": "run.py", "language": "python",
+           "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p /tmp/k --accelerator NvidiaTeslaT4
+      - name: Wait
+        run: |
+          [ -n "$REUSE" ] && exit 0; sleep 60; for i in $(seq 1 340); do s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date -u +%T) $s"
+            case "$s" in *COMPLETE*|*ERROR*|*error*|*CANCEL*) exit 0;; esac; sleep 45; done
+      - name: Download
+        run: |
+          # every kernel's last output (the 2 first remakes live in seven-club-remakes, the week in seven-club-week)
+          for k in seven-club-jan; do mkdir -p /tmp/o/$k && kaggle kernels output "$KU/$k" -p /tmp/o/$k --force || true; done; ls -la /tmp/o/*
+          for d in $(cut -d" " -f1 remakes/builds.txt) $DAYS; do mkdir -p remakes/$d/out
+            for k in seven-club-jan; do ls /tmp/o/$k/${d}_maya_*.wav >/dev/null 2>&1 || continue
+              cp /tmp/o/$k/*.log remakes/$d/out/kaggle.log 2>/dev/null || true
+              for f in /tmp/o/$k/${d}_maya_*.wav; do cp "$f" "remakes/$d/out/$(basename "$f" | sed "s/^${d}_//")"; done; done; ls remakes/$d/out; done
+      - run: sudo rm -f /etc/apt/sources.list.d/microsoft* /etc/apt/sources.list.d/*azure*; for i in 1 2 3 4; do sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg && break; sleep 25; done; which ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper librosa scipy soundfile webrtcvad-wheels typing numpy pillow && pip install -q --no-deps resemblyzer
+      - name: Measure takes
+        run: for d in $DAYS; do if [ -f remakes/$d/out/measure.json ] && { [ -n "$REUSE" ] || [ -f remakes/$d/keep ]; }; then echo "keep measure $d"; continue; fi; python remakes/$d/measure.py || true; done
+      - run: cd studio && (npm ci --silent || npm install --silent)
+      - name: Build and mix
+        run: |
+          while read day ex slug; do if [ -s remakes/only.txt ] && ! grep -qx "$slug" remakes/only.txt; then continue; fi; echo "== $day $slug"; python remakes/build.py "$day" "$ex" "$slug" < /dev/null || echo "FAILED $slug"; done < remakes/builds.txt
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f remakes || true; for f in studio/examples/in-j-*/sound.json; do [ -e "$f" ] && git add -f "$f" || true; done
+          git rm -q --cached -r --ignore-unmatch "remakes/*/out/*.wav" || true; git diff --cached --quiet && exit 0
+          git commit -m "7% Club remake tests: Abhay takes, builds and scored mixes (lab only)"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin claude/project-thread-k81sto && git push origin HEAD:claude/project-thread-k81sto && break; sleep 7; done
