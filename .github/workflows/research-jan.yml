@@ -1,0 +1,25 @@
+name: Research for the 7% Club January Shorts (read-only)
+on:
+  push:
+    branches: [claude/project-thread-k81sto]
+    paths: [research/go.txt, .github/workflows/research-top-shorts.yml]
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python research/$(head -1 research/go.txt).py
+      - name: Save
+        run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f research/out; git commit -m "Research output" && git push origin HEAD:claude/project-thread-k81sto
