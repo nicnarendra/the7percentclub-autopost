@@ -28,5 +28,6 @@
   "script": "plans/scripts/scripts-us-2026-12-24.md",
   "script_approved": "Owner approved script 24 Dec 2026 (\"Approved\")",
   "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Wharton Knowledge (Brick by Brick); Roland Berger Think:Act; LEGO 2025 results; Mattel and Hasbro FY2025 releases; Fed SHED 2025",
-  "approved": false
+  "approved": true,
+  "approved_note": "Owner approved the video (\"Approved\", 24 Dec 2026)"
 }
