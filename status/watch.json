@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-24T05:00:37.180683+05:30",
- "checked_at_ist": "24 Dec 05:00 IST",
+ "checked_at": "2026-12-24T05:32:19.991163+05:30",
+ "checked_at_ist": "24 Dec 05:32 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -102,18 +102,20 @@
    "item": "2026-12-23-1900-short-gift-card",
    "slot_ist": "24 Dec 05:30 IST",
    "slot": "2026-12-23T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=gP0BP9v-EOE",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=gP0BP9v-EOE&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-23-1900-short-hoffa-part1",
    "slot_ist": "24 Dec 05:30 IST",
    "slot": "2026-12-23T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
