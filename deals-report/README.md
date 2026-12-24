@@ -23,3 +23,15 @@ Public raw files (for scheduled Claude runs):
   https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/claude/project-thread-15rmy3/deals-report/results/latest-institutional-deals.csv
 
 Information only, not investment advice.
+
+## Same-day reports (from 28 Dec 2026)
+
+The main-branch workflow `deals-report-daily.yml` runs `deals-report/watch.py`, which makes three reports each NSE trading day (IST):
+
+| Report | Written | Safe to read (raw cache ~5 min) | Files in `deals-report/results/` |
+|---|---|---|---|
+| Morning block deals, 8:45-9:00 AM window | ~9:01 AM | 9:07 AM | `latest-block-morning.md`, `latest-block-morning.json`, `block-morning-YYYY-MM-DD.md` |
+| Day block deals, both windows, price now (Yahoo) | ~3:01 PM | 3:07 PM | `latest-block-day.md`, `latest-block-day.json`, `block-day-YYYY-MM-DD.md` |
+| Full bulk + block report | ~6:40-6:50 PM (polls from 6:25 PM) | 7:00 PM | `latest-report.md`, `latest-summary.json` |
+
+Check `data_date` in the .json (and `complete_for_today` in latest-summary.json) before posting. NSE publishes block buyer/seller names only after the close, so the 9 AM and 3 PM reports list trades, size, price and move; names and DII/FII tags come in the evening report.
