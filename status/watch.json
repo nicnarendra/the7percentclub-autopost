@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-24T23:09:38.527198+05:30",
- "checked_at_ist": "24 Dec 23:09 IST",
+ "checked_at": "2026-12-24T23:32:50.358067+05:30",
+ "checked_at_ist": "24 Dec 23:32 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -185,6 +185,17 @@
    "item": "2026-12-25-1900-short-hoffa-part3",
    "slot_ist": "26 Dec 05:30 IST",
    "slot": "2026-12-25T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-26-1500-antwerp-diamond-heist",
+   "slot_ist": "27 Dec 01:30 IST",
+   "slot": "2026-12-26T15:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
