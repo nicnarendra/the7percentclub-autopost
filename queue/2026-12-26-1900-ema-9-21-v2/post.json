@@ -44,11 +44,11 @@
   "source_build": "branch claude/project-thread-qvxdrz remakes/build/ema-9-21",
   "results": {
     "youtube": {
-      "id": "F5FCpGgX6z4",
-      "url": "https://youtube.com/shorts/F5FCpGgX6z4",
+      "id": "8x-olZIY7NY",
+      "url": "https://youtube.com/shorts/8x-olZIY7NY",
       "privacy": "private",
       "scheduled_for": "2026-12-26T19:00:00+05:30",
-      "posted_at": "2026-12-24T19:00:59.919814+05:30",
+      "posted_at": "2026-12-24T19:05:57.421274+05:30",
       "seo": {
         "metadata": true,
         "playlist": "trading-lessons"
@@ -57,8 +57,9 @@
     "facebook": {
       "id": "1509605931388741",
       "url": "https://www.facebook.com/reel/1509605931388741",
+      "reused": "scheduled",
       "scheduled_for": "2026-12-26T19:00:00+05:30",
-      "posted_at": "2026-12-24T19:01:12.567077+05:30"
+      "posted_at": "2026-12-24T19:05:57.950129+05:30"
     }
   }
 }
