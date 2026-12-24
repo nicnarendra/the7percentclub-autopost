@@ -1,5 +1,6 @@
-mode=post channel=in at 2026-12-23T13:36:09Z
+mode=post channel=in at 2026-12-24T10:56:03Z
 Channel: The 7% Club (in)
+Early start: waiting 154.0 min to post at 2026-12-24T19:00:00+05:30
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
 == 2026-12-01-1300-carousel-sip-for-child: waiting for owner approval, skipped
@@ -20,14 +21,17 @@ Channel: The 7% Club (in)
 == 2026-12-21-1900-ctc-20-lakh-in-hand: waiting for owner approval, skipped
 == 2026-12-21-1900-darvas-box: waiting for owner approval, skipped
 == 2026-12-22-1900-brooks-second-entry: waiting for owner approval, skipped
-== 2026-12-23-1900-opening-range-v2: due 2026-12-23T19:00:00+05:30, posting to instagram
-   instagram: OK https://www.instagram.com/reel/DhSv-XNBzfv/
 == 2026-12-23-1900-weinstein-stages: waiting for owner approval, skipped
 == 2026-12-24-1900-livermore-pivot: waiting for owner approval, skipped
+== 2026-12-24-1900-stop-hunt-v2: due 2026-12-24T19:00:00+05:30, posting to instagram
+   instagram: OK https://www.instagram.com/reel/DhVUEi3B2tt/
 == 2026-12-25-1900-minervini-vcp: waiting for owner approval, skipped
-== 2026-12-23-1900-opening-range-v2: live on time (YouTube scheduled publish worked)
-== 2026-12-23-1900-opening-range-v2: live on Facebook on time (scheduled publish worked)
+== 2026-12-26-1900-ema-9-21-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-26T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/F5FCpGgX6z4
+   facebook: OK https://www.facebook.com/reel/1509605931388741
+== 2026-12-26-1900-turtle-20-10: waiting for owner approval, skipped
 Channel description, keywords, country and language updated
-2026-12-23-1900-opening-range-v2: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 33, views 1880
-Analytics saved to status/analytics-in.json: 30 videos with data
+2026-12-26-1900-ema-9-21-v2: title/description/tags updated
+2026-12-26-1900-ema-9-21-v2: added to playlist 'Trading Lessons from Famous Books'
+Profile picture saved to status/in-avatar.jpg; subscribers 5, videos 34, views 1964
+Analytics saved to status/analytics-in.json: 31 videos with data
