@@ -1,0 +1,66 @@
+{
+ "run_at_ist": "2026-12-25 00:15",
+ "data_date": "2026-12-24",
+ "report": "day",
+ "trades": 6,
+ "value_cr": 312.05,
+ "names_published": true,
+ "prices_found": 6,
+ "nse_stamp": "24-Dec-2026 14:07:12",
+ "rows": [
+  {
+   "session": "Session 2",
+   "symbol": "DIVISLAB",
+   "price": 12888.0,
+   "prev_close": 12887.0,
+   "qty": 68025.0,
+   "value_cr": 87.67062,
+   "time": "14:07"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "ZOTA",
+   "price": 1371.6,
+   "prev_close": 1344.8,
+   "qty": 489571.0,
+   "value_cr": 67.14955836,
+   "time": "14:07"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "TITAN",
+   "price": 4802.9,
+   "prev_close": 4845.0,
+   "qty": 108905.0,
+   "value_cr": 52.30598245,
+   "time": "14:07"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "RELIANCE",
+   "price": 1225.2,
+   "prev_close": 1235.0,
+   "qty": 337692.0,
+   "value_cr": 41.37402384,
+   "time": "14:07"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "M&MFIN",
+   "price": 254.05,
+   "prev_close": 257.4,
+   "qty": 1273502.0,
+   "value_cr": 32.353318310000006,
+   "time": "14:06"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "DMART",
+   "price": 3414.0,
+   "prev_close": 3466.0,
+   "qty": 91382.0,
+   "value_cr": 31.1978148,
+   "time": "14:07"
+  }
+ ]
+}
