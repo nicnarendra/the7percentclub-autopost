@@ -1,6 +1,6 @@
-mode=post channel=kw at 2026-12-23T13:34:54Z
+mode=post channel=kw at 2026-12-24T13:34:06Z
 Channel: Kahani Wala (kw)
-== 2026-12-23-1900-story-moon-court: live on time (YouTube scheduled publish worked)
+== 2026-12-24-1900-story-flying-buffalo: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-Profile picture saved to status/kw-avatar.jpg; subscribers 26, videos 37, views 8140
+Profile picture saved to status/kw-avatar.jpg; subscribers 26, videos 38, views 8140
 Analytics saved to status/analytics-kw.json: 2 videos with data
