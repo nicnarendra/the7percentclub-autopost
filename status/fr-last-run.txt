@@ -1,4 +1,4 @@
-mode=post channel=fr at 2026-12-24T00:02:03Z
+mode=post channel=fr at 2026-12-24T00:05:20Z
 Channel: The Fileroom (fr)
 == 2026-12-23-1900-short-hoffa-part1: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
