@@ -2,18 +2,22 @@ name: Deals probe (one-off)
 on:
   push:
     branches: [claude/project-thread-15rmy3]
-    paths: ["deals-report/probe/probe.py", ".github/workflows/deals-probe.yml"]
+    paths: ["deals-report/probe/probe.py", "deals-report/watch.py", ".github/workflows/deals-probe.yml"]
 permissions: {contents: write}
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with: {ref: claude/project-thread-15rmy3}
-      - run: pip install -q requests
-      - run: python deals-report/probe/probe.py
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pandas requests lxml
       - run: |
           git config user.name "deals-report-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deals-report/probe/out && git commit -q -m "probe output" && git pull --rebase -q origin claude/project-thread-15rmy3 && git push -q origin HEAD:claude/project-thread-15rmy3
+          export DEALS_OUT=deals-report/probe/out-watch
+          python deals-report/watch.py --only morning || true
+          python deals-report/watch.py --only day || true
+          git add deals-report/probe && git commit -q -m "probe output" ; git pull --rebase -q origin claude/project-thread-15rmy3 && git push -q origin HEAD:claude/project-thread-15rmy3
