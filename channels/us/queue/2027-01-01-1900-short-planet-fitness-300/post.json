@@ -1,0 +1,31 @@
+{
+  "day": 38,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-01T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Planet Fitness Has 7,000 Members Per Gym. The Gym Holds About 300 #Shorts",
+    "description": "Planet Fitness has about 21.5 million members and 2,962 clubs, which works out to roughly 7,000 members per gym, yet a gym holds only a few hundred people at once. Here's how the $15-a-month model works, and the Feb 1 rule that can save you $180 a year.\n\nNumbers in this video:\n• About 21.5 million members and 2,962 clubs as of Sep 30, 2026: Planet Fitness Q3 2026 results: https://finviz.com/news/416588/planet-fitness-inc-announces-third-quarter-2026-results . Our maths: 21.5M / 2,962 = about 7,260 per club. Sherwood News reports a peak of 7,262 members per unit: https://sherwood.news/business/how-many-people-can-you-cram-into-one-gym-for-planet-fitness-the-jurys-still/\n• \"Most of its gyms can hold around 300 people\": NPR Planet Money (2014): https://www.npr.org/sections/money/2014/12/30/373996649/why-we-sign-up-for-gym-memberships\n• Classic plan raised from $10 to $15 a month for new members in summer 2024, the first increase since 1998: Fortune: https://fortune.com/2024/05/10/planet-fitness-price-hike-classic-membership/\n• Analysts say the price is low enough that members don't cancel when they don't go often: CNN via ABC7: https://abc7.com/post/planet-fitness-raising-prices-increase-membership-gym/14795537/\n• Our maths: $15 x 12 = $180 a year; $1,800 over ten years. Prices, annual fees and cancellation terms vary by club.\n\nWill you still be going in March? 👇\n\nDrawn illustration; no brand artwork or logos used. Not affiliated with Planet Fitness.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Sneaky Snitch\", \"Monkeys Spinning Monkeys\", \"Pamgaea\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #planetfitness #gym #newyearsresolution #personalfinance",
+    "tags": [
+      "planet fitness",
+      "gym membership",
+      "new years resolution",
+      "cancel subscriptions",
+      "saving money",
+      "business model",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Will you still be going in March?",
+  "script": "plans/scripts/scripts-us-2026-12-24.md",
+  "script_approved": "Owner approved script 24 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Planet Fitness Q3 2026 results; Sherwood News Feb 2026; NPR Planet Money 2014; Fortune May 2024; CNN/ABC7 May 2024",
+  "approved": false
+}

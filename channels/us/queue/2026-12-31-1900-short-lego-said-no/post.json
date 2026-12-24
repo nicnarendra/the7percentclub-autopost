@@ -1,0 +1,32 @@
+{
+  "day": 37,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2026-12-31T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "LEGO Lost $300 Million in One Year. Now It Outsells Mattel and Hasbro Combined #Shorts",
+    "description": "In 2003 LEGO lost about $300 million and was nearly out of cash. A new CEO cut back to the brick, sold most of the Legoland parks, and LEGO now outsells Mattel and Hasbro combined. Here's the comeback, and the boring cash move it teaches.\n\nNumbers in this video:\n• 2003 loss of about $300M, a projected loss of up to $400M the next year, \"virtually out of cash\", 70% Legoland stake sold to Blackstone: Wharton Knowledge (drawing on Brick by Brick by David Robertson): https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/\n• Knudstorp took the top job in 2004, cut the number of parts and sold side businesses: Roland Berger Think:Act: https://www.rolandberger.com/en/insights/publications/thinkact-magazine/restacking-the-rules-of-innovation\n• LEGO 2025 revenue DKK 83.5 billion, up 12% (LEGO Group, 10 Mar 2026): https://www.lego.com/en-us/aboutus/news/2026/march/the-lego-group-delivers-record-results-in-2025-driven-by-strong-brand-and-innovative-portfolio . About $12.95B in USD (as reported by WhatNow): https://whatnow.com/news/trending/lego-is-quietly-overtaking-americas-biggest-toy-giants/\n• Mattel 2025 net sales $5,348M: https://www.businesswire.com/news/home/20260210523373/en/Mattel-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/\n• Hasbro 2025 net revenues $4,701M: https://www.businesswire.com/news/home/20260209085774/en/Hasbro-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/\n• 63% of US adults would cover a $400 emergency with cash or its equivalent, so 37% would not: Federal Reserve, Economic Well-Being of U.S. Households in 2025: https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm\n• Our maths: $50 x 52 weeks = $2,600, before any interest.\n\nWhat would you say no to first? 👇\n\nDrawn illustration; no brand artwork or logos used. LEGO is a trademark of the LEGO Group; this video is not affiliated with or endorsed by it.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Covert Affair\", \"Investigations\", \"Inspired\", \"Pamgaea\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #lego #businessstory #emergencyfund #personalfinance",
+    "tags": [
+      "lego",
+      "lego comeback",
+      "business story",
+      "emergency fund",
+      "saving money",
+      "mattel",
+      "hasbro",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "What would you say no to first?",
+  "script": "plans/scripts/scripts-us-2026-12-24.md",
+  "script_approved": "Owner approved script 24 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Wharton Knowledge (Brick by Brick); Roland Berger Think:Act; LEGO 2025 results; Mattel and Hasbro FY2025 releases; Fed SHED 2025",
+  "approved": false
+}

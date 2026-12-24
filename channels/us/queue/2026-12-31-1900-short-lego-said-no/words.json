@@ -1,0 +1,622 @@
+[
+{
+"text": "In",
+"start": 0.0,
+"end": 0.296
+},
+{
+"text": "2003,",
+"start": 0.321,
+"end": 0.765
+},
+{
+"text": "LEGO",
+"start": 0.804,
+"end": 1.247
+},
+{
+"text": "lost",
+"start": 1.286,
+"end": 1.729
+},
+{
+"text": "$300",
+"start": 1.768,
+"end": 2.138
+},
+{
+"text": "million.",
+"start": 2.17,
+"end": 2.835
+},
+{
+"text": "And",
+"start": 2.893,
+"end": 3.263
+},
+{
+"text": "it",
+"start": 3.295,
+"end": 3.591
+},
+{
+"text": "was",
+"start": 3.616,
+"end": 3.986
+},
+{
+"text": "almost",
+"start": 4.018,
+"end": 4.61
+},
+{
+"text": "out",
+"start": 4.661,
+"end": 5.031
+},
+{
+"text": "of",
+"start": 5.063,
+"end": 5.359
+},
+{
+"text": "cash.",
+"start": 5.384,
+"end": 5.828
+},
+{
+"text": "The",
+"start": 6.166,
+"end": 6.369
+},
+{
+"text": "next",
+"start": 6.386,
+"end": 6.629
+},
+{
+"text": "year",
+"start": 6.65,
+"end": 6.892
+},
+{
+"text": "looked",
+"start": 6.913,
+"end": 7.237
+},
+{
+"text": "even",
+"start": 7.265,
+"end": 7.508
+},
+{
+"text": "worse.",
+"start": 7.529,
+"end": 7.812
+},
+{
+"text": "It",
+"start": 8.136,
+"end": 8.329
+},
+{
+"text": "had",
+"start": 8.346,
+"end": 8.588
+},
+{
+"text": "built",
+"start": 8.609,
+"end": 8.947
+},
+{
+"text": "too",
+"start": 8.976,
+"end": 9.217
+},
+{
+"text": "much.",
+"start": 9.238,
+"end": 9.528
+},
+{
+"text": "Theme",
+"start": 9.553,
+"end": 9.891
+},
+{
+"text": "parks,",
+"start": 9.921,
+"end": 10.259
+},
+{
+"text": "video",
+"start": 10.288,
+"end": 10.626
+},
+{
+"text": "games,",
+"start": 10.655,
+"end": 10.993
+},
+{
+"text": "clothes,",
+"start": 11.023,
+"end": 11.457
+},
+{
+"text": "and",
+"start": 11.495,
+"end": 11.736
+},
+{
+"text": "thousands",
+"start": 11.757,
+"end": 12.289
+},
+{
+"text": "of",
+"start": 12.335,
+"end": 12.528
+},
+{
+"text": "different",
+"start": 12.545,
+"end": 13.076
+},
+{
+"text": "pieces.",
+"start": 13.122,
+"end": 13.508
+},
+{
+"text": "So",
+"start": 13.842,
+"end": 14.048
+},
+{
+"text": "a",
+"start": 14.066,
+"end": 14.221
+},
+{
+"text": "new",
+"start": 14.235,
+"end": 14.493
+},
+{
+"text": "CEO",
+"start": 14.515,
+"end": 14.773
+},
+{
+"text": "did",
+"start": 14.796,
+"end": 15.054
+},
+{
+"text": "the",
+"start": 15.076,
+"end": 15.335
+},
+{
+"text": "boring",
+"start": 15.357,
+"end": 15.77
+},
+{
+"text": "thing.",
+"start": 15.806,
+"end": 16.167
+},
+{
+"text": "He",
+"start": 16.199,
+"end": 16.405
+},
+{
+"text": "started",
+"start": 16.423,
+"end": 16.888
+},
+{
+"text": "saying",
+"start": 16.929,
+"end": 17.342
+},
+{
+"text": "no.",
+"start": 17.378,
+"end": 17.584
+},
+{
+"text": "Fewer",
+"start": 17.902,
+"end": 18.212
+},
+{
+"text": "pieces.",
+"start": 18.239,
+"end": 18.593
+},
+{
+"text": "Back",
+"start": 18.624,
+"end": 18.89
+},
+{
+"text": "to",
+"start": 18.913,
+"end": 19.09
+},
+{
+"text": "the",
+"start": 19.105,
+"end": 19.327
+},
+{
+"text": "brick.",
+"start": 19.346,
+"end": 19.656
+},
+{
+"text": "It",
+"start": 19.983,
+"end": 20.174
+},
+{
+"text": "even",
+"start": 20.19,
+"end": 20.477
+},
+{
+"text": "sold",
+"start": 20.502,
+"end": 20.788
+},
+{
+"text": "most",
+"start": 20.813,
+"end": 21.1
+},
+{
+"text": "of",
+"start": 21.125,
+"end": 21.316
+},
+{
+"text": "its",
+"start": 21.332,
+"end": 21.571
+},
+{
+"text": "Legoland",
+"start": 21.592,
+"end": 22.069
+},
+{
+"text": "parks",
+"start": 22.111,
+"end": 22.445
+},
+{
+"text": "for",
+"start": 22.474,
+"end": 22.713
+},
+{
+"text": "cash.",
+"start": 22.734,
+"end": 23.02
+},
+{
+"text": "Then",
+"start": 23.345,
+"end": 23.64
+},
+{
+"text": "it",
+"start": 23.666,
+"end": 23.863
+},
+{
+"text": "rebuilt.",
+"start": 23.88,
+"end": 24.323
+},
+{
+"text": "Last",
+"start": 24.662,
+"end": 25.024
+},
+{
+"text": "year,",
+"start": 25.056,
+"end": 25.418
+},
+{
+"text": "LEGO",
+"start": 25.45,
+"end": 25.812
+},
+{
+"text": "made",
+"start": 25.844,
+"end": 26.206
+},
+{
+"text": "about",
+"start": 26.238,
+"end": 26.661
+},
+{
+"text": "$13",
+"start": 26.698,
+"end": 26.939
+},
+{
+"text": "billion",
+"start": 26.96,
+"end": 27.504
+},
+{
+"text": "in",
+"start": 27.551,
+"end": 27.793
+},
+{
+"text": "sales.",
+"start": 27.814,
+"end": 28.237
+},
+{
+"text": "More",
+"start": 28.274,
+"end": 28.636
+},
+{
+"text": "than",
+"start": 28.668,
+"end": 29.03
+},
+{
+"text": "Mattel",
+"start": 29.062,
+"end": 29.545
+},
+{
+"text": "and",
+"start": 29.587,
+"end": 29.889
+},
+{
+"text": "Hasbro",
+"start": 29.915,
+"end": 30.399
+},
+{
+"text": "combined.",
+"start": 30.441,
+"end": 31.045
+},
+{
+"text": "Here's",
+"start": 31.397,
+"end": 31.753
+},
+{
+"text": "your",
+"start": 31.784,
+"end": 32.089
+},
+{
+"text": "version.",
+"start": 32.116,
+"end": 32.574
+},
+{
+"text": "LEGO",
+"start": 32.613,
+"end": 32.919
+},
+{
+"text": "nearly",
+"start": 32.945,
+"end": 33.352
+},
+{
+"text": "died",
+"start": 33.387,
+"end": 33.692
+},
+{
+"text": "from",
+"start": 33.719,
+"end": 34.024
+},
+{
+"text": "having",
+"start": 34.051,
+"end": 34.457
+},
+{
+"text": "no",
+"start": 34.493,
+"end": 34.696
+},
+{
+"text": "cash.",
+"start": 34.714,
+"end": 35.019
+},
+{
+"text": "37%",
+"start": 35.346,
+"end": 35.668
+},
+{
+"text": "of",
+"start": 35.696,
+"end": 36.019
+},
+{
+"text": "US",
+"start": 36.047,
+"end": 36.37
+},
+{
+"text": "adults",
+"start": 36.398,
+"end": 37.043
+},
+{
+"text": "couldn't",
+"start": 37.099,
+"end": 37.825
+},
+{
+"text": "cover",
+"start": 37.889,
+"end": 38.453
+},
+{
+"text": "a",
+"start": 38.502,
+"end": 38.744
+},
+{
+"text": "$400",
+"start": 38.765,
+"end": 39.169
+},
+{
+"text": "surprise",
+"start": 39.204,
+"end": 40.011
+},
+{
+"text": "with",
+"start": 40.081,
+"end": 40.565
+},
+{
+"text": "cash.",
+"start": 40.607,
+"end": 41.091
+},
+{
+"text": "$50",
+"start": 41.433,
+"end": 41.718
+},
+{
+"text": "a",
+"start": 41.742,
+"end": 41.956
+},
+{
+"text": "week",
+"start": 41.974,
+"end": 42.402
+},
+{
+"text": "into",
+"start": 42.439,
+"end": 42.866
+},
+{
+"text": "a",
+"start": 42.903,
+"end": 43.116
+},
+{
+"text": "separate",
+"start": 43.135,
+"end": 43.847
+},
+{
+"text": "savings",
+"start": 43.909,
+"end": 44.549
+},
+{
+"text": "account",
+"start": 44.605,
+"end": 45.246
+},
+{
+"text": "is",
+"start": 45.301,
+"end": 45.586
+},
+{
+"text": "$2,600",
+"start": 45.611,
+"end": 46.038
+},
+{
+"text": "by",
+"start": 46.075,
+"end": 46.36
+},
+{
+"text": "next",
+"start": 46.384,
+"end": 46.812
+},
+{
+"text": "Christmas.",
+"start": 46.849,
+"end": 47.632
+},
+{
+"text": "What",
+"start": 48.0,
+"end": 48.256
+},
+{
+"text": "would",
+"start": 48.279,
+"end": 48.578
+},
+{
+"text": "you",
+"start": 48.604,
+"end": 48.818
+},
+{
+"text": "say",
+"start": 48.837,
+"end": 49.05
+},
+{
+"text": "no",
+"start": 49.069,
+"end": 49.24
+},
+{
+"text": "to",
+"start": 49.255,
+"end": 49.426
+},
+{
+"text": "first?",
+"start": 49.441,
+"end": 49.74
+},
+{
+"text": "Tell",
+"start": 49.766,
+"end": 50.023
+},
+{
+"text": "me",
+"start": 50.045,
+"end": 50.217
+},
+{
+"text": "below.",
+"start": 50.231,
+"end": 50.531
+}
+]
