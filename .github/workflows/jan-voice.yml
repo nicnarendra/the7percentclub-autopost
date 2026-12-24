@@ -1,0 +1,349 @@
+name: 7% Club January voice (waits for Kaggle GPU quota, then starts the build)
+on:
+  push:
+    branches: [claude/project-thread-k81sto]
+    paths: ["remakes/jvoice.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: {group: jan-voice, cancel-in-progress: false}
+jobs:
+  v1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v1
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v2
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v3
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v5:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v4
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v5
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v7:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v6
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v8:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v7
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v9:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v8
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v9
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v11:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v10
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v12:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v11
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v13:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v12
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v14:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v13
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v15:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v14
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v16:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v15
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v17:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v16
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v18:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v17
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v19:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v18
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
+  v20:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    needs: v19
+    if: always()
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MAXH: "5.4"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-k81sto, sparse-checkout: "remakes/*.py\nremakes/*.txt\nremakes/*.json\nremakes/reuse", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q kaggle six
+      - run: python remakes/jvoice.py
