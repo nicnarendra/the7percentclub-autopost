@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:04:59.098926+00:00",
+ "generated_at": "2026-12-24T22:01:18.290250+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-24"
   ],
   "channel": {
-   "viewCount": "6135",
+   "viewCount": "6161",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "35"
@@ -48,7 +48,7 @@
     "views": 636,
     "estimatedMinutesWatched": 243,
     "averageViewDuration": 44,
-    "averageViewPercentage": 83.16,
+    "averageViewPercentage": 82.99,
     "subscribersGained": 1,
     "likes": 12,
     "comments": 1,
@@ -120,13 +120,13 @@
    },
    {
     "video": "VnYUBcb6HgU",
-    "views": 253,
-    "estimatedMinutesWatched": 92,
-    "averageViewDuration": 36,
-    "averageViewPercentage": 68.23,
+    "views": 261,
+    "estimatedMinutesWatched": 97,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 70.37,
     "subscribersGained": 0,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 2,
     "title": "Got a $5,000 Bonus? Why Only About $3,500 Hits Your Account #Shorts",
     "format": "short",
@@ -150,10 +150,10 @@
    },
    {
     "video": "-d4xU_VVg2M",
-    "views": 103,
-    "estimatedMinutesWatched": 19,
+    "views": 111,
+    "estimatedMinutesWatched": 21,
     "averageViewDuration": 26,
-    "averageViewPercentage": 57.57,
+    "averageViewPercentage": 57.10999999999999,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -315,7 +315,7 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 23,
+    "views": 24,
     "estimatedMinutesWatched": 72,
     "averageViewDuration": 289,
     "averageViewPercentage": 77.7,
@@ -357,6 +357,21 @@
     "format": "short",
     "playlist": "index-funds",
     "publish_at": "2026-12-14T19:00:00-05:00"
+   },
+   {
+    "video": "Kr9sdTIt6f8",
+    "views": 17,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 67.14,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "Kodak Invented the Digital Camera in 1975. Then It Went Bankrupt #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-22T19:00:00-05:00"
    },
    {
     "video": "7zc5DZWGj5o",
@@ -512,11 +527,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    5489
+    5515
    ],
    [
     "YT_SEARCH",
-    151
+    159
    ],
    [
     "YT_OTHER_PAGE",
@@ -929,7 +944,7 @@
    "format": "short",
    "title": "Ford Pawned Its Own Logo for $23.5 Billion. Then the Crash Came #Shorts",
    "publish_at": "2026-12-26T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "peWPCe47ETk",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "start-here"
@@ -969,6 +984,26 @@
    "format": "short",
    "title": "Got a New Car? It Loses About $6,400 in Year One #Shorts",
    "publish_at": "2026-12-30T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2026-12-31-1900-short-lego-said-no",
+   "format": "short",
+   "title": "LEGO Lost $300 Million in One Year. Now It Outsells Mattel and Hasbro Combined #Shorts",
+   "publish_at": "2026-12-31T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2027-01-01-1900-short-planet-fitness-300",
+   "format": "short",
+   "title": "Planet Fitness Has 7,000 Members Per Gym. The Gym Holds About 300 #Shorts",
+   "publish_at": "2027-01-01T19:00:00-05:00",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,

@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-24T00:04:56Z
+mode=post channel=us at 2026-12-24T22:01:11Z
 Channel: The Boring Rich Club (us)
-== 2026-12-23-1900-short-gift-card: live on time (YouTube scheduled publish worked)
+== 2026-12-26-1900-short-ford-logo: scheduling now on youtube; they publish it themselves at 2026-12-26T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/peWPCe47ETk
 Channel description, keywords, country and language updated
-2026-12-23-1900-short-gift-card: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 35, views 6135
-Analytics saved to status/analytics-us.json: 33 videos with data
+2026-12-26-1900-short-ford-logo: title/description/tags updated
+2026-12-26-1900-short-ford-logo: English captions uploaded
+2026-12-26-1900-short-ford-logo: added to playlist 'Start Here: Investing From $0'
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 35, views 6161
+Analytics saved to status/analytics-us.json: 34 videos with data
