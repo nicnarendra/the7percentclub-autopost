@@ -211,7 +211,7 @@ def run_block(kind, day):
     trades, stamp = block_trades(s, day)
     if kind == "morning":
         trades = [t for t in trades if "1" in t["session"] or t["time"] <= "09:05"]
-        while not trades and now() < at(day, "09:05"):   # give NSE a few minutes to show the window
+        while not trades and at(day, "08:59") < now() < at(day, "09:05"):   # give NSE a few minutes to show the window
             time.sleep(30)
             trades, stamp = block_trades(s, day)
             trades = [t for t in trades if "1" in t["session"] or t["time"] <= "09:05"]
@@ -257,9 +257,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--budget-min", type=float, default=340)
     ap.add_argument("--only", choices=["morning", "day", "evening"], help="make one report now and stop")
+    ap.add_argument("--date", default="", help="with --only morning/day: the trading day (for tests)")
     a = ap.parse_args()
     t0 = time.time(); deadline = t0 + a.budget_min * 60
-    day = now().date()
+    day = dt.date.fromisoformat(a.date) if a.date else now().date()
     if a.only:
         (run_evening(day) if a.only == "evening" else run_block(a.only, day)); return
     if day.weekday() >= 5:
