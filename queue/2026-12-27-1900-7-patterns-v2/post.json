@@ -41,5 +41,24 @@
   "approved": true,
   "hold": false,
   "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
-  "source_build": "branch claude/project-thread-qvxdrz remakes/build/7-patterns"
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/7-patterns",
+  "results": {
+    "youtube": {
+      "id": "YlZ60TSCaGI",
+      "url": "https://youtube.com/shorts/YlZ60TSCaGI",
+      "privacy": "private",
+      "scheduled_for": "2026-12-27T19:00:00+05:30",
+      "posted_at": "2026-12-25T19:01:00.127464+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "trading-lessons"
+      }
+    },
+    "facebook": {
+      "id": "1168409232747067",
+      "url": "https://www.facebook.com/reel/1168409232747067",
+      "scheduled_for": "2026-12-27T19:00:00+05:30",
+      "posted_at": "2026-12-25T19:01:08.120323+05:30"
+    }
+  }
 }
