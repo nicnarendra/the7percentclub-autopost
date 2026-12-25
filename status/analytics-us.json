@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T22:01:18.290250+00:00",
+ "generated_at": "2026-12-25T00:04:05.204055+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-26",
-   "2026-12-24"
+   "2026-11-27",
+   "2026-12-25"
   ],
   "channel": {
    "viewCount": "6161",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "35"
+   "videoCount": "36"
   },
   "videos": [
    {
@@ -87,21 +87,6 @@
     "format": "short",
     "playlist": "retirement",
     "publish_at": "2026-11-29T19:00:00-05:00"
-   },
-   {
-    "video": "Z7XTPkqhdO8",
-    "views": 376,
-    "estimatedMinutesWatched": 77,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 70.83,
-    "subscribersGained": 1,
-    "likes": 7,
-    "comments": 2,
-    "shares": 0,
-    "title": "Are You Actually Behind? What the Typical American Has #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-11-26T19:00:00-05:00"
    },
    {
     "video": "0IvmkH6LG2E",
@@ -269,6 +254,21 @@
     "publish_at": "2026-12-09T19:00:00-05:00"
    },
    {
+    "video": "Z7XTPkqhdO8",
+    "views": 57,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 72.82,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Are You Actually Behind? What the Typical American Has #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-11-26T19:00:00-05:00"
+   },
+   {
     "video": "w03o5qSMD2c",
     "views": 52,
     "estimatedMinutesWatched": 13,
@@ -297,21 +297,6 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-12-05T19:00:00-05:00"
-   },
-   {
-    "video": "YH2SlorNmJY",
-    "views": 30,
-    "estimatedMinutesWatched": 5,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 49.01,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 1,
-    "title": "Starting From $0? Do These 7 Money Steps in This Order #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-11-25T19:00:00-05:00"
    },
    {
     "video": "JDSeJEy4AsU",
@@ -404,6 +389,21 @@
     "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
+    "video": "YH2SlorNmJY",
+    "views": 11,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 68.14,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "title": "Starting From $0? Do These 7 Money Steps in This Order #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-11-25T19:00:00-05:00"
+   },
+   {
     "video": "BqnUYXPTCLE",
     "views": 6,
     "estimatedMinutesWatched": 7,
@@ -426,7 +426,7 @@
     "averageViewPercentage": 54.2,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
     "title": "You're Not Behind: What the Average American Actually Has (2025 Fed Data)",
     "format": "long",
@@ -527,15 +527,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    5515
+    5192
    ],
    [
     "YT_SEARCH",
-    159
+    156
    ],
    [
     "YT_OTHER_PAGE",
-    128
+    116
    ],
    [
     "SUBSCRIBER",
