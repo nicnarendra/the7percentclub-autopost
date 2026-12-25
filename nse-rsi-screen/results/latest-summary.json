@@ -1,5 +1,5 @@
 {
- "run_at_ist": "2026-12-25 20:42",
+ "run_at_ist": "2026-12-25 20:58",
  "data_date": "2026-12-24",
  "bse_bhavcopy_date": "2026-12-24",
  "rule": "monthly RSI>60, weekly RSI>60, daily RSI 37-43 (RSI 14, Wilder)",
