@@ -1,7 +1,7 @@
-mode=post channel=fr at 2026-12-24T00:05:20Z
+mode=post channel=fr at 2026-12-25T00:04:25Z
 Channel: The Fileroom (fr)
-== 2026-12-23-1900-short-hoffa-part1: live on time (YouTube scheduled publish worked)
+== 2026-12-24-1900-short-hoffa-part2: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2026-12-23-1900-short-hoffa-part1: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 23, views 6736
-Analytics saved to status/analytics-fr.json: 21 videos with data
+2026-12-24-1900-short-hoffa-part2: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 9, videos 24, views 6761
+Analytics saved to status/analytics-fr.json: 22 videos with data
