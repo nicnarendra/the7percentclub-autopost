@@ -2,7 +2,7 @@
 
 monthly RSI>60, weekly RSI>60, daily RSI 37-43 (RSI 14, Wilder)
 
-Scanned 4148 stocks (2663 NSE + 2246 BSE-only listed; 401 without price data, 1 not traded recently, 359 too new for a monthly RSI).
+Scanned 4141 stocks (2663 NSE + 2246 BSE-only listed; 401 without price data, 1 not traded recently, 366 too new for a monthly RSI).
 
 ## Matches (4)
 
