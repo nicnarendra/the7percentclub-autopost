@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:04:05.204055+00:00",
+ "generated_at": "2026-12-25T22:01:45.011627+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-25"
   ],
   "channel": {
-   "viewCount": "6161",
+   "viewCount": "6287",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "36"
@@ -45,12 +45,12 @@
    },
    {
     "video": "GUB47pMtM7M",
-    "views": 636,
-    "estimatedMinutesWatched": 243,
+    "views": 637,
+    "estimatedMinutesWatched": 244,
     "averageViewDuration": 44,
-    "averageViewPercentage": 82.99,
+    "averageViewPercentage": 83,
     "subscribersGained": 1,
-    "likes": 12,
+    "likes": 13,
     "comments": 1,
     "shares": 0,
     "title": "Costco Gives Up Millions on Its $4.99 Chicken. On Purpose #Shorts",
@@ -135,13 +135,13 @@
    },
    {
     "video": "-d4xU_VVg2M",
-    "views": 111,
-    "estimatedMinutesWatched": 21,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 57.10999999999999,
+    "views": 121,
+    "estimatedMinutesWatched": 27,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 69.31,
     "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
+    "likes": 2,
+    "comments": 1,
     "shares": 0,
     "title": "Arizona Iced Tea Has Cost 99 Cents Since 1992. How? #Shorts",
     "format": "short",
@@ -300,10 +300,10 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 24,
-    "estimatedMinutesWatched": 72,
-    "averageViewDuration": 289,
-    "averageViewPercentage": 77.7,
+    "views": 28,
+    "estimatedMinutesWatched": 78,
+    "averageViewDuration": 274,
+    "averageViewPercentage": 73.83,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -402,6 +402,21 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-11-25T19:00:00-05:00"
+   },
+   {
+    "video": "gP0BP9v-EOE",
+    "views": 11,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 50.42,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "Got a Gift Card? 43% of Americans Are Sitting on Unspent Ones #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
     "video": "BqnUYXPTCLE",
@@ -527,11 +542,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    5192
+    5214
    ],
    [
     "YT_SEARCH",
-    156
+    159
    ],
    [
     "YT_OTHER_PAGE",
@@ -543,7 +558,7 @@
    ],
    [
     "RELATED_VIDEO",
-    34
+    35
    ],
    [
     "YT_CHANNEL",
@@ -954,7 +969,7 @@
    "format": "short",
    "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
    "publish_at": "2026-12-27T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "JkJ8i6JLEmI",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "debt"
