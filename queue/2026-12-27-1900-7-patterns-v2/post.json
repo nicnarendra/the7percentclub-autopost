@@ -44,11 +44,11 @@
   "source_build": "branch claude/project-thread-qvxdrz remakes/build/7-patterns",
   "results": {
     "youtube": {
-      "id": "YlZ60TSCaGI",
-      "url": "https://youtube.com/shorts/YlZ60TSCaGI",
+      "id": "D2mfRi6tcqw",
+      "url": "https://youtube.com/shorts/D2mfRi6tcqw",
       "privacy": "private",
       "scheduled_for": "2026-12-27T19:00:00+05:30",
-      "posted_at": "2026-12-25T19:01:00.127464+05:30",
+      "posted_at": "2026-12-25T19:06:16.418254+05:30",
       "seo": {
         "metadata": true,
         "playlist": "trading-lessons"
@@ -57,8 +57,9 @@
     "facebook": {
       "id": "1168409232747067",
       "url": "https://www.facebook.com/reel/1168409232747067",
+      "reused": "scheduled",
       "scheduled_for": "2026-12-27T19:00:00+05:30",
-      "posted_at": "2026-12-25T19:01:08.120323+05:30"
+      "posted_at": "2026-12-25T19:06:17.454855+05:30"
     }
   }
 }

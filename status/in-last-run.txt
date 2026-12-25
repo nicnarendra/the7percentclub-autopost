@@ -1,6 +1,5 @@
-mode=post channel=in at 2026-12-25T11:05:47Z
+mode=post channel=in at 2026-12-25T13:35:09Z
 Channel: The 7% Club (in)
-Early start: waiting 144.3 min to post at 2026-12-25T19:00:00+05:30
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
 == 2026-12-01-1300-carousel-sip-for-child: waiting for owner approval, skipped
@@ -24,14 +23,18 @@ Early start: waiting 144.3 min to post at 2026-12-25T19:00:00+05:30
 == 2026-12-23-1900-weinstein-stages: waiting for owner approval, skipped
 == 2026-12-24-1900-livermore-pivot: waiting for owner approval, skipped
 == 2026-12-25-1900-harshad-1992-v2: due 2026-12-25T19:00:00+05:30, posting to instagram
-   instagram: OK https://www.instagram.com/reel/DhX43UVtS-H/
+   instagram: OK https://www.instagram.com/reel/DhX5cnjhFJH/
 == 2026-12-25-1900-minervini-vcp: waiting for owner approval, skipped
 == 2026-12-26-1900-turtle-20-10: waiting for owner approval, skipped
 == 2026-12-27-1900-7-patterns-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-27T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/YlZ60TSCaGI
+   youtube: OK https://youtube.com/shorts/D2mfRi6tcqw
+   facebook: this reel is already on the Page (scheduled), not uploading it again
    facebook: OK https://www.facebook.com/reel/1168409232747067
 == 2026-12-27-1900-hammer-confirm: waiting for owner approval, skipped
+== 2026-12-25-1900-harshad-1992-v2: live on time (YouTube scheduled publish worked)
+== 2026-12-25-1900-harshad-1992-v2: live on Facebook on time (scheduled publish worked)
 Channel description, keywords, country and language updated
+2026-12-25-1900-harshad-1992-v2: link comment posted (pin it in Studio for best results)
 2026-12-27-1900-7-patterns-v2: title/description/tags updated
 2026-12-27-1900-7-patterns-v2: added to playlist 'Trading Lessons from Famous Books'
 Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 35, views 2086
