@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-26T02:32:10.578147+05:30",
- "checked_at_ist": "26 Dec 02:32 IST",
+ "checked_at": "2026-12-26T03:34:04.435026+05:30",
+ "checked_at_ist": "26 Dec 03:34 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -233,6 +233,28 @@
    "item": "2026-12-27-1900-story-sparrow-bridge",
    "slot_ist": "27 Dec 19:00 IST",
    "slot": "2026-12-27T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-27-1900-short-card-minimum",
+   "slot_ist": "28 Dec 05:30 IST",
+   "slot": "2026-12-27T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-27-1900-short-train-robbery",
+   "slot_ist": "28 Dec 05:30 IST",
+   "slot": "2026-12-27T19:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
