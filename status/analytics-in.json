@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:03:57.594300+00:00",
+ "generated_at": "2026-12-26T13:32:00.399658+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "2099",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "35"
+   "videoCount": "37"
   },
   "videos": [
    {
@@ -1130,6 +1130,21 @@
      "saved": 1,
      "shares": 6
     }
+   },
+   {
+    "dir": "2026-12-26-1900-ema-9-21-v2",
+    "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
+    "id": "18125165254982113",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-26T13:31:52+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0
+    }
    }
   ],
   "notes": [],
@@ -1398,6 +1413,7 @@
     "dir": "2026-12-26-1900-ema-9-21-v2",
     "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
     "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
     "post_video_followers": 0
    },
    {
@@ -1420,7 +1436,7 @@
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 2,
-   "media_count": 53
+   "media_count": 54
   }
  },
  "queue": [
@@ -2060,7 +2076,7 @@
    "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
    "publish_at": "2026-12-26T19:00:00+05:30",
    "youtube_id": "8x-olZIY7NY",
-   "instagram_id": null,
+   "instagram_id": "18125165254982113",
    "facebook_id": "1509605931388741",
    "playlist": "trading-lessons"
   },

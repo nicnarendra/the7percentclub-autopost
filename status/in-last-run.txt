@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-26T13:03:43Z
+mode=post channel=in at 2026-12-26T13:31:05Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -23,14 +23,11 @@ Channel: The 7% Club (in)
 == 2026-12-23-1900-weinstein-stages: waiting for owner approval, skipped
 == 2026-12-24-1900-livermore-pivot: waiting for owner approval, skipped
 == 2026-12-25-1900-minervini-vcp: waiting for owner approval, skipped
+== 2026-12-26-1900-ema-9-21-v2: due 2026-12-26T19:00:00+05:30, posting to instagram
+   instagram: OK https://www.instagram.com/reel/DhadxxPTJ9z/
 == 2026-12-26-1900-turtle-20-10: waiting for owner approval, skipped
 == 2026-12-27-1900-hammer-confirm: waiting for owner approval, skipped
-== 2026-12-28-1900-fibonacci-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-28T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/M0GZ9TWGDM0
-   facebook: OK https://www.facebook.com/reel/1170696212357466
 == 2026-12-28-1900-opening-range: waiting for owner approval, skipped
 Channel description, keywords, country and language updated
-2026-12-28-1900-fibonacci-v2: title/description/tags updated
-2026-12-28-1900-fibonacci-v2: added to playlist 'Trading Lessons from Famous Books'
-Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 35, views 2099
+Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 37, views 2099
 Analytics saved to status/analytics-in.json: 32 videos with data
