@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-25T22:01:39Z
+mode=post channel=us at 2026-12-26T00:04:22Z
 Channel: The Boring Rich Club (us)
-== 2026-12-27-1900-short-card-minimum: scheduling now on youtube; they publish it themselves at 2026-12-27T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/JkJ8i6JLEmI
+== 2026-12-25-1900-short-toysrus-interest: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-27-1900-short-card-minimum: title/description/tags updated
-2026-12-27-1900-short-card-minimum: English captions uploaded
-2026-12-27-1900-short-card-minimum: added to playlist 'Debt, Credit Cards & Credit Scores'
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 36, views 6287
+2026-12-25-1900-short-toysrus-interest: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 37, views 6287
 Analytics saved to status/analytics-us.json: 35 videos with data

@@ -33,14 +33,16 @@
     "youtube": {
       "id": "3NExztQSwI8",
       "url": "https://youtube.com/shorts/3NExztQSwI8",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-25T19:00:00-05:00",
       "posted_at": "2026-12-24T03:49:01.164607+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "debt"
-      }
+        "playlist": "debt",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-26T05:34:22.425690+05:30"
     }
   }
 }
