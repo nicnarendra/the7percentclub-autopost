@@ -1,0 +1,62 @@
+[
+ {
+  "file": "r02_s11.wav",
+  "job": "r02",
+  "seed": 11,
+  "secs": 32.6
+ },
+ {
+  "file": "r02_s12.wav",
+  "job": "r02",
+  "seed": 12,
+  "secs": 29.6
+ },
+ {
+  "file": "r02_s13.wav",
+  "job": "r02",
+  "seed": 13,
+  "secs": 29.9
+ },
+ {
+  "file": "r02_s14.wav",
+  "job": "r02",
+  "seed": 14,
+  "secs": 30.2
+ },
+ {
+  "file": "r02_s15.wav",
+  "job": "r02",
+  "seed": 15,
+  "secs": 30.5
+ },
+ {
+  "file": "r03_s21.wav",
+  "job": "r03",
+  "seed": 21,
+  "secs": 33.4
+ },
+ {
+  "file": "r03_s22.wav",
+  "job": "r03",
+  "seed": 22,
+  "secs": 32.3
+ },
+ {
+  "file": "r03_s23.wav",
+  "job": "r03",
+  "seed": 23,
+  "secs": 32.6
+ },
+ {
+  "file": "r03_s24.wav",
+  "job": "r03",
+  "seed": 24,
+  "secs": 32.2
+ },
+ {
+  "file": "r03_s25.wav",
+  "job": "r03",
+  "seed": 25,
+  "secs": 32.3
+ }
+]

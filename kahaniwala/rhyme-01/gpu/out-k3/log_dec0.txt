@@ -1,0 +1,7 @@
+02:41:42 [dec0] r03_l05_brush_s1 saved 45 s untiled 82.44226946557531
+02:42:25 [dec0] r03_l06_pearls_s1 saved 43 s untiled 84.0649657321091
+02:43:09 [dec0] r03_l08_toffee_s1 saved 43 s untiled 90.75300580677856
+02:43:52 [dec0] r03_l10_clean_s1 saved 43 s untiled 85.2401274792881
+02:44:36 [dec0] r03_l12_run_s1 saved 43 s untiled 81.4449978273442
+02:45:19 [dec0] r03_l14_sleep_s1 saved 42 s untiled 77.31484331898773
+02:45:19 [dec0] decoder done 6

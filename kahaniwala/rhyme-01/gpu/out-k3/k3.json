@@ -1,0 +1,489 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated preschool cartoon, cute human characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_i00_fog",
+     "img": "/kaggle/working/out/r02_i00_fog_1.jpg",
+     "prompt": "the fog drifts slowly through the courtyard, the leaves sway softly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l01_shiver",
+     "img": "/kaggle/working/out/r02_l01_shiver_1.jpg",
+     "prompt": "the little girl shivers and rubs her arms, her breath puffs in the cold air.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l02_teeth",
+     "img": "/kaggle/working/out/r02_l02_teeth_1.jpg",
+     "prompt": "the girl's teeth chatter quickly, she shivers and blinks.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l03_nose",
+     "img": "/kaggle/working/out/r02_l03_nose_1.jpg",
+     "prompt": "the girl crosses her eyes at her red nose and giggles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l04_sweater",
+     "img": "/kaggle/working/out/r02_l04_sweater_1.jpg",
+     "prompt": "mummy pulls the sweater down over the girl's head, the girl's face pops out smiling.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l05_call",
+     "img": "/kaggle/working/out/r02_l05_call_1.jpg",
+     "prompt": "the girl cups her hands and calls up to the sky, bouncing on her toes.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l06_peek",
+     "img": "/kaggle/working/out/r02_l06_peek_1.jpg",
+     "prompt": "the sun peeks out from behind the fog cloud and blinks shyly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l07_quilt",
+     "img": "/kaggle/working/out/r02_l07_quilt_1.jpg",
+     "prompt": "the grandmother tucks the quilt around the girl, the girl snuggles in.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l08_cat",
+     "img": "/kaggle/working/out/r02_l08_cat_1.jpg",
+     "prompt": "the cat pops its head out of the quilt, the girl gasps and laughs.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l09_halwa",
+     "img": "/kaggle/working/out/r02_l09_halwa_1.jpg",
+     "prompt": "mummy walks in with the steaming bowl, steam rises, the girl sniffs happily.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l10_bro",
+     "img": "/kaggle/working/out/r02_l10_bro_1.jpg",
+     "prompt": "the boy licks the spoon happily, the girl stares at him in shock.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l11_smile",
+     "img": "/kaggle/working/out/r02_l11_smile_1.jpg",
+     "prompt": "the sun pushes the fog away with his rays and smiles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l12_sunshine",
+     "img": "/kaggle/working/out/r02_l12_sunshine_1.jpg",
+     "prompt": "golden light spreads across the courtyard, the fog melts away.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l13_run",
+     "img": "/kaggle/working/out/r02_l13_run_1.jpg",
+     "prompt": "the girl throws off her shawl and spins in the sunshine, the cat jumps.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r02_l14_world",
+     "img": "/kaggle/working/out/r02_l14_world_1.jpg",
+     "prompt": "children run out and play, birds fly across, everyone waves.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_i00_sunrise",
+     "img": "/kaggle/working/out/r03_i00_sunrise_1.jpg",
+     "prompt": "the sun rises slowly, the sky glows, the rooster flaps his wings.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l01_rooster",
+     "img": "/kaggle/working/out/r03_l01_rooster_1.jpg",
+     "prompt": "the rooster puffs up and crows loudly, his comb shaking.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l02_wake",
+     "img": "/kaggle/working/out/r03_l02_wake_1.jpg",
+     "prompt": "the little girl sits up, rubs her eyes and yawns.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l03_paste",
+     "img": "/kaggle/working/out/r03_l03_paste_1.jpg",
+     "prompt": "the girl squeezes toothpaste onto the toothbrush carefully.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l04_shine",
+     "img": "/kaggle/working/out/r03_l04_shine_1.jpg",
+     "prompt": "the girl grins at the mirror, her teeth sparkle and twinkle.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l05_brush",
+     "img": "/kaggle/working/out/r03_l05_brush_1.jpg",
+     "prompt": "the girl brushes her teeth up and down, foam bubbles, she bounces.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l06_pearls",
+     "img": "/kaggle/working/out/r03_l06_pearls_1.jpg",
+     "prompt": "the girl smiles wide, sparkles and bubbles float around her.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l07_germ",
+     "img": "/kaggle/working/out/r03_l07_germ_1.jpg",
+     "prompt": "the little black germ peeks out from behind the tooth and looks around sneakily.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l08_toffee",
+     "img": "/kaggle/working/out/r03_l08_toffee_1.jpg",
+     "prompt": "the germ waves his toffee and grins cheekily.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l09_chase",
+     "img": "/kaggle/working/out/r03_l09_chase_1.jpg",
+     "prompt": "the toothbrush charges forward, the germ jumps in fright.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l10_clean",
+     "img": "/kaggle/working/out/r03_l10_clean_1.jpg",
+     "prompt": "the teeth sparkle, bubbles float up, the toothbrush gives a thumbs up.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l11_gargle",
+     "img": "/kaggle/working/out/r03_l11_gargle_1.jpg",
+     "prompt": "the girl gargles, her cheeks puff in and out.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l12_run",
+     "img": "/kaggle/working/out/r03_l12_run_1.jpg",
+     "prompt": "the little germ runs away fast, looking back in fright, bubbles burst.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l13_night",
+     "img": "/kaggle/working/out/r03_l13_night_1.jpg",
+     "prompt": "the girl brushes her teeth at the sink, the stars twinkle outside.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_l14_sleep",
+     "img": "/kaggle/working/out/r03_l14_sleep_1.jpg",
+     "prompt": "the girl sleeps peacefully, breathing slowly, the stars twinkle.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_c2_dance",
+     "img": "/kaggle/working/out/r03_c2_dance_1.jpg",
+     "prompt": "the girl dances and sings into her toothbrush, the toothbrush dances beside her.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r03_c2_family",
+     "img": "/kaggle/working/out/r03_c2_family_1.jpg",
+     "prompt": "the family brushes their teeth together and smiles at the mirror.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}

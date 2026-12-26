@@ -1,0 +1,27 @@
+02:25:00 [dec1] r02_i00_fog_s1 saved 48 s untiled 81.75892319302028
+02:25:48 [dec1] r02_l01_shiver_s1 saved 47 s untiled 75.31036381993212
+02:26:36 [dec1] r02_l02_teeth_s1 saved 47 s untiled 81.14650032950016
+02:27:24 [dec1] r02_l03_nose_s1 saved 48 s untiled 84.58067864818402
+02:28:11 [dec1] r02_l04_sweater_s1 saved 47 s untiled 83.3384045913836
+02:28:59 [dec1] r02_l05_call_s1 saved 47 s untiled 86.23756113433906
+02:29:47 [dec1] r02_l06_peek_s1 saved 47 s untiled 67.9842607880685
+02:30:35 [dec1] r02_l07_quilt_s1 saved 48 s untiled 81.07786551576008
+02:31:23 [dec1] r02_l08_cat_s1 saved 47 s untiled 80.81969062973688
+02:32:11 [dec1] r02_l09_halwa_s1 saved 47 s untiled 79.39825018180821
+02:32:58 [dec1] r02_l10_bro_s1 saved 47 s untiled 79.77179943457817
+02:33:46 [dec1] r02_l11_smile_s1 saved 48 s untiled 84.8713280672133
+02:34:34 [dec1] r02_l12_sunshine_s1 saved 47 s untiled 80.23321544939458
+02:35:22 [dec1] r02_l13_run_s1 saved 47 s untiled 77.8352448859339
+02:36:09 [dec1] r02_l14_world_s1 saved 47 s untiled 79.7578633981631
+02:36:56 [dec1] r03_i00_sunrise_s1 saved 47 s untiled 81.22673150926788
+02:37:44 [dec1] r03_l01_rooster_s1 saved 47 s untiled 87.46573336422838
+02:38:32 [dec1] r03_l02_wake_s1 saved 48 s untiled 83.74591506405346
+02:39:20 [dec1] r03_l03_paste_s1 saved 47 s untiled 84.4295082346722
+02:40:07 [dec1] r03_l04_shine_s1 saved 47 s untiled 87.08844878894222
+02:40:54 [dec1] r03_c2_dance_s1 saved 47 s untiled 81.9544545725567
+02:41:44 [dec1] r03_c2_family_s1 saved 49 s untiled 84.67330760512377
+02:42:31 [dec1] r03_l07_germ_s1 saved 47 s untiled 85.93797107320934
+02:43:19 [dec1] r03_l09_chase_s1 saved 47 s untiled 84.50504694882159
+02:44:06 [dec1] r03_l11_gargle_s1 saved 47 s untiled 81.44023870132781
+02:44:53 [dec1] r03_l13_night_s1 saved 47 s untiled 74.7683343092059
+02:44:53 [dec1] decoder done 26
