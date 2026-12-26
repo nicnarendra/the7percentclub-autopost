@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-27T02:34:21.814295+05:30",
- "checked_at_ist": "27 Dec 02:34 IST",
+ "checked_at": "2026-12-27T03:57:08.693553+05:30",
+ "checked_at_ist": "27 Dec 03:57 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -226,6 +226,28 @@
     "youtube": "not_posted",
     "facebook": "not_posted",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-28-1900-short-hershey-nickel",
+   "slot_ist": "29 Dec 05:30 IST",
+   "slot": "2026-12-28T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-28-1900-short-payet-helicopter",
+   "slot_ist": "29 Dec 05:30 IST",
+   "slot": "2026-12-28T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
