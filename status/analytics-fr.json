@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:04:25.371848+00:00",
+ "generated_at": "2026-12-26T20:04:07.276576+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-26"
   ],
   "channel": {
-   "viewCount": "7015",
-   "subscriberCount": "9",
+   "viewCount": "7017",
+   "subscriberCount": "11",
    "hiddenSubscriberCount": false,
-   "videoCount": "25"
+   "videoCount": "26"
   },
   "videos": [
    {
@@ -119,6 +119,21 @@
     "publish_at": "2026-12-10T21:30:00+05:30"
    },
    {
+    "video": "f-gYFOdStmc",
+    "views": 251,
+    "estimatedMinutesWatched": 78,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 58.4,
+    "subscribersGained": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "title": "Every place they searched for him (Part 2) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-24T19:00:00-05:00"
+   },
+   {
     "video": "XnbiAR8bPFo",
     "views": 219,
     "estimatedMinutesWatched": 189,
@@ -225,10 +240,10 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 37,
-    "estimatedMinutesWatched": 249,
-    "averageViewDuration": 452,
-    "averageViewPercentage": 59.99,
+    "views": 38,
+    "estimatedMinutesWatched": 250,
+    "averageViewDuration": 440,
+    "averageViewPercentage": 58.39,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -270,10 +285,10 @@
    },
    {
     "video": "5XmYL1ifp7M",
-    "views": 17,
+    "views": 18,
     "estimatedMinutesWatched": 8,
-    "averageViewDuration": 31,
-    "averageViewPercentage": 57.82000000000001,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 60.17,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 2,
@@ -362,19 +377,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    6360
+    6604
    ],
    [
     "YT_SEARCH",
-    144
+    149
    ],
    [
     "RELATED_VIDEO",
-    123
+    124
    ],
    [
     "YT_OTHER_PAGE",
-    58
+    60
    ],
    [
     "YT_CHANNEL",
