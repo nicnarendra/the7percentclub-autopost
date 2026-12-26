@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-26T00:04:22Z
+mode=post channel=us at 2026-12-26T22:21:27Z
 Channel: The Boring Rich Club (us)
-== 2026-12-25-1900-short-toysrus-interest: live on time (YouTube scheduled publish worked)
+== 2026-12-28-1900-short-hershey-nickel: scheduling now on youtube; they publish it themselves at 2026-12-28T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/n5ugfkn8MVA
 Channel description, keywords, country and language updated
-2026-12-25-1900-short-toysrus-interest: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 37, views 6287
-Analytics saved to status/analytics-us.json: 35 videos with data
+2026-12-28-1900-short-hershey-nickel: title/description/tags updated
+2026-12-28-1900-short-hershey-nickel: English captions uploaded
+2026-12-28-1900-short-hershey-nickel: added to playlist 'Money Mistakes That Keep You Broke'
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 36, views 6421
+Analytics saved to status/analytics-us.json: 36 videos with data

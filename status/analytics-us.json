@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:04:24.652015+00:00",
+ "generated_at": "2026-12-26T22:21:33.364880+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-26"
   ],
   "channel": {
-   "viewCount": "6287",
+   "viewCount": "6421",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "37"
+   "videoCount": "36"
   },
   "videos": [
    {
@@ -284,6 +284,21 @@
     "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
+    "video": "SAy5RoI6Fds",
+    "views": 47,
+    "estimatedMinutesWatched": 19,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 69.63,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Warren Buffett Had $157 Billion. He Never Left His $31,500 House #Shorts",
+    "format": "short",
+    "playlist": "index-funds",
+    "publish_at": "2026-12-24T19:00:00-05:00"
+   },
+   {
     "video": "JDSeJEy4AsU",
     "views": 28,
     "estimatedMinutesWatched": 78,
@@ -359,6 +374,21 @@
     "publish_at": "2026-12-13T19:00:00-05:00"
    },
    {
+    "video": "gP0BP9v-EOE",
+    "views": 13,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 46.32,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "Got a Gift Card? 43% of Americans Are Sitting on Unspent Ones #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-23T19:00:00-05:00"
+   },
+   {
     "video": "v7iHDkJ7QN8",
     "views": 12,
     "estimatedMinutesWatched": 1,
@@ -372,21 +402,6 @@
     "format": "short",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T19:00:00-05:00"
-   },
-   {
-    "video": "gP0BP9v-EOE",
-    "views": 11,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 50.42,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 2,
-    "shares": 0,
-    "title": "Got a Gift Card? 43% of Americans Are Sitting on Unspent Ones #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
     "video": "Z7XTPkqhdO8",
@@ -542,15 +557,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    4897
+    4943
    ],
    [
     "YT_SEARCH",
-    159
+    161
    ],
    [
     "YT_OTHER_PAGE",
-    110
+    111
    ],
    [
     "SUBSCRIBER",
@@ -979,7 +994,7 @@
    "format": "short",
    "title": "Hershey's Bar Cost 5 Cents for 69 Years. The Bar Kept Shrinking #Shorts",
    "publish_at": "2026-12-28T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "n5ugfkn8MVA",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
