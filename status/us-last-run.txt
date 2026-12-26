@@ -1,7 +1,7 @@
-mode=post channel=us at 2026-12-26T22:21:27Z
+mode=post channel=us at 2026-12-26T22:27:19Z
 Channel: The Boring Rich Club (us)
 == 2026-12-28-1900-short-hershey-nickel: scheduling now on youtube; they publish it themselves at 2026-12-28T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/n5ugfkn8MVA
+   youtube: OK https://youtube.com/shorts/GiHf69Egeas
 Channel description, keywords, country and language updated
 2026-12-28-1900-short-hershey-nickel: title/description/tags updated
 2026-12-28-1900-short-hershey-nickel: English captions uploaded
