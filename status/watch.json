@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-27T01:20:28.211020+05:30",
- "checked_at_ist": "27 Dec 01:20 IST",
+ "checked_at": "2026-12-27T01:32:30.326898+05:30",
+ "checked_at_ist": "27 Dec 01:32 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -74,7 +74,7 @@
    "item": "2026-12-26-1500-antwerp-diamond-heist",
    "slot_ist": "27 Dec 01:30 IST",
    "slot": "2026-12-26T15:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
