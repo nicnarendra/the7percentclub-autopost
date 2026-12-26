@@ -1,0 +1,756 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "09_k01_stop",
+     "img": "/kaggle/working/out/09_k01_stop_1.jpg",
+     "prompt": "the clock hands tremble and stop, the villagers below gasp and point up.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "09_k02_intro",
+     "img": "/kaggle/working/out/09_k02_intro_1.jpg",
+     "prompt": "the clock tower's eyes blink kindly, string lights twinkle, villagers dance and clap.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "09_k03_stuck",
+     "img": "/kaggle/working/out/09_k03_stuck_1.jpg",
+     "prompt": "the minute hand twitches but cannot move, the clock's eyes squeeze tight.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "09_k04_panic",
+     "img": "/kaggle/working/out/09_k04_panic_1.jpg",
+     "prompt": "the villagers wave their hands and talk worriedly, looking up at the tower.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "09_k05_climb",
+     "img": "/kaggle/working/out/09_k05_climb_1.jpg",
+     "prompt": "the boy climbs the wooden stairs step by step, the lantern swings, shadows move on the gears.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "09_k06_nest",
+     "img": "/kaggle/working/out/09_k06_nest_1.jpg",
+     "prompt": "the mother myna flutters her wings worriedly over the nest, the boy's eyes go wide.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "09_k07_kind",
+     "img": "/kaggle/working/out/09_k07_kind_1.jpg",
+     "prompt": "the clock face looks down softly and smiles gently.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "09_k08_carry",
+     "img": "/kaggle/working/out/09_k08_carry_1.jpg",
+     "prompt": "the boy slowly carries the nest to the window corner, the myna flies along beside him.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "09_k09_twelve",
+     "img": "/kaggle/working/out/09_k09_twelve_1.jpg",
+     "prompt": "bells swing and ring, villagers jump and cheer, sky lanterns float upward.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "09_k10_hatch",
+     "img": "/kaggle/working/out/09_k10_hatch_1.jpg",
+     "prompt": "the egg cracks and a tiny fluffy chick pops its head out and chirps, the boy and the bird smile.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "09_k11_wisdom",
+     "img": "/kaggle/working/out/09_k11_wisdom_1.jpg",
+     "prompt": "the clock face winks happily, the boy waves, sky lanterns drift across the stars.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "10_b01_promise",
+     "img": "/kaggle/working/out/10_b01_promise_1.jpg",
+     "prompt": "the bear raises his paw high and thumps his chest proudly, nodding.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "10_b02_yawn",
+     "img": "/kaggle/working/out/10_b02_yawn_1.jpg",
+     "prompt": "the bear yawns hugely, his eyelids droop, snow falls softly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "10_b03_water",
+     "img": "/kaggle/working/out/10_b03_water_1.jpg",
+     "prompt": "the bear splashes cold water on his face and shivers all over, droplets fly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "10_b04_joke",
+     "img": "/kaggle/working/out/10_b04_joke_1.jpg",
+     "prompt": "the monkey waves his arms telling a joke, the bear laughs and then slowly nods off to sleep.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "10_b05_dance",
+     "img": "/kaggle/working/out/10_b05_dance_1.jpg",
+     "prompt": "the bear dances clumsily on one leg, wobbles, then stops and sleeps standing up.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "10_b06_gather",
+     "img": "/kaggle/working/out/10_b06_gather_1.jpg",
+     "prompt": "the friends tiptoe around the sleeping bear and whisper to each other worriedly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "10_b07_idea",
+     "img": "/kaggle/working/out/10_b07_idea_1.jpg",
+     "prompt": "the rabbit raises her paw, her ears perk up, she smiles brightly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "10_b08_tuck",
+     "img": "/kaggle/working/out/10_b08_tuck_1.jpg",
+     "prompt": "the friends gently pull the quilt up over the sleeping bear, he smiles in his sleep.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "10_b09_vow",
+     "img": "/kaggle/working/out/10_b09_vow_1.jpg",
+     "prompt": "the friends stack their paws together and cheer quietly, snow falls.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "10_b10_spring",
+     "img": "/kaggle/working/out/10_b10_spring_1.jpg",
+     "prompt": "the bear blinks awake, the friends jump and cheer holding up the cake.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "10_b11_hug",
+     "img": "/kaggle/working/out/10_b11_hug_1.jpg",
+     "prompt": "the bear hugs all his friends, everyone laughs together.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s01_complaint",
+     "img": "/kaggle/working/out/11_s01_complaint_1.jpg",
+     "prompt": "the rooster flaps his wings and complains loudly, pointing at the sky.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s02_gavel",
+     "img": "/kaggle/working/out/11_s02_gavel_1.jpg",
+     "prompt": "the owl bangs the gavel twice and pushes up his spectacles.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s03_crow",
+     "img": "/kaggle/working/out/11_s03_crow_1.jpg",
+     "prompt": "the rooster crows with his beak wide open, the sky stays dark, stars twinkle.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s04_agree",
+     "img": "/kaggle/working/out/11_s04_agree_1.jpg",
+     "prompt": "the animals shiver in their shawls and nod together.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s05_serious",
+     "img": "/kaggle/working/out/11_s05_serious_1.jpg",
+     "prompt": "the owl narrows his eyes and taps his chin thoughtfully.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s06_cloud",
+     "img": "/kaggle/working/out/11_s06_cloud_1.jpg",
+     "prompt": "the cloud floats nervously and wobbles, the owl points his wing.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s07_cloudcry",
+     "img": "/kaggle/working/out/11_s07_cloudcry_1.jpg",
+     "prompt": "the cloud sniffles, a tiny raindrop tear rolls down.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s08_mountain",
+     "img": "/kaggle/working/out/11_s08_mountain_1.jpg",
+     "prompt": "the mountain slowly opens his eyes, the animals look up in awe.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s09_mtnvoice",
+     "img": "/kaggle/working/out/11_s09_mtnvoice_1.jpg",
+     "prompt": "the mountain's mouth moves slowly as he speaks, pebbles and leaves tremble.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s10_chintu",
+     "img": "/kaggle/working/out/11_s10_chintu_1.jpg",
+     "prompt": "the animals turn their heads toward the monkey, his jaw drops and he points at himself.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s11_bag",
+     "img": "/kaggle/working/out/11_s11_bag_1.jpg",
+     "prompt": "the monkey opens his bag and shakes it to show the bananas.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s12_laugh",
+     "img": "/kaggle/working/out/11_s12_laugh_1.jpg",
+     "prompt": "everyone bursts out laughing, rocking back and forth.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s13_witness",
+     "img": "/kaggle/working/out/11_s13_witness_1.jpg",
+     "prompt": "the owl stands up and points his wing toward the far hill.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s14_climb",
+     "img": "/kaggle/working/out/11_s14_climb_1.jpg",
+     "prompt": "the animals trudge up the frosty path, shivering, breath steaming.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s15_shh",
+     "img": "/kaggle/working/out/11_s15_shh_1.jpg",
+     "prompt": "the owl puts his wing to his beak, the rooster nods nervously.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s16_nervous",
+     "img": "/kaggle/working/out/11_s16_nervous_1.jpg",
+     "prompt": "the rooster fidgets nervously, bites his feather and looks around.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s17_wait",
+     "img": "/kaggle/working/out/11_s17_wait_1.jpg",
+     "prompt": "the animals sit very still staring at the horizon, mist drifts.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s18_sunrise",
+     "img": "/kaggle/working/out/11_s18_sunrise_1.jpg",
+     "prompt": "the sun slowly rises, golden light spreads across the animals' amazed faces.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s19_sad",
+     "img": "/kaggle/working/out/11_s19_sad_1.jpg",
+     "prompt": "the rooster slowly lowers his head and his comb droops.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s20_verdict",
+     "img": "/kaggle/working/out/11_s20_verdict_1.jpg",
+     "prompt": "the owl smiles and taps his gavel, the sun glows behind him.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s21_summer",
+     "img": "/kaggle/working/out/11_s21_summer_1.jpg",
+     "prompt": "the sun shines brightly, flowers open, birds fly across the sky.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s22_stillsad",
+     "img": "/kaggle/working/out/11_s22_stillsad_1.jpg",
+     "prompt": "the rooster sighs and his feathers droop.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s23_village",
+     "img": "/kaggle/working/out/11_s23_village_1.jpg",
+     "prompt": "the milkman snores, his belly rising and falling, the cat yawns.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s24_owllaugh",
+     "img": "/kaggle/working/out/11_s24_owllaugh_1.jpg",
+     "prompt": "the owl laughs and pats the rooster's shoulder, pointing down.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "11_s25_bigcrow",
+     "img": "/kaggle/working/out/11_s25_bigcrow_1.jpg",
+     "prompt": "the rooster puffs up and crows loudly, windows light up in the village below.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "11_s26_bananas",
+     "img": "/kaggle/working/out/11_s26_bananas_1.jpg",
+     "prompt": "the monkey runs in waving banana peels and shouting, the owl raises his eyebrows.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  }
+ ]
+}

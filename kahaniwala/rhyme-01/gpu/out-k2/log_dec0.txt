@@ -1,0 +1,13 @@
+01:37:43 [dec0] 11_s12_laugh_s1 saved 49 s untiled 80.44852725459859
+01:38:33 [dec0] 11_s13_witness_s2 saved 49 s untiled 81.48931743187184
+01:39:24 [dec0] 11_s14_climb_s2 saved 51 s untiled 77.7440404214034
+01:40:16 [dec0] 11_s15_shh_s2 saved 51 s untiled 76.75766815555556
+01:41:07 [dec0] 11_s17_wait_s1 saved 51 s untiled 65.45021013996694
+01:41:59 [dec0] 11_s18_sunrise_s2 saved 51 s untiled 82.47956825522274
+01:42:51 [dec0] 11_s20_verdict_s1 saved 52 s untiled 77.5423070551718
+01:43:44 [dec0] 11_s21_summer_s1 saved 52 s untiled 87.4827143008785
+01:44:36 [dec0] 11_s23_village_s1 saved 51 s untiled 64.42471777651417
+01:45:29 [dec0] 11_s24_owllaugh_s1 saved 53 s untiled 75.38103164616777
+01:46:21 [dec0] 11_s25_bigcrow_s1 saved 52 s untiled 82.17863189063176
+01:47:13 [dec0] 11_s26_bananas_s2 saved 51 s untiled 82.60612648797648
+01:47:13 [dec0] decoder done 12
