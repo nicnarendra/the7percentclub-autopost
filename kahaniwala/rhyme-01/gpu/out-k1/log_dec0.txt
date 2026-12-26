@@ -1,0 +1,7 @@
+01:16:14 [dec0] 08_t23_window_s2 saved 53 s untiled 87.19025966853224
+01:17:01 [dec0] 08_t25_gate_s1 saved 47 s untiled 81.84452197189238
+01:17:50 [dec0] 08_t27_bundle_s1 saved 48 s untiled 86.19534933312755
+01:18:39 [dec0] 08_t28_explain_s2 saved 49 s untiled 85.6365758161044
+01:19:29 [dec0] 08_t29_laugh_s2 saved 49 s untiled 86.6060825263962
+01:20:19 [dec0] 08_t30_wheel_s2 saved 50 s untiled 86.14177991830155
+01:20:19 [dec0] decoder done 6

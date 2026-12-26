@@ -1,0 +1,627 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "07_r01_map",
+     "img": "/kaggle/working/out/07_r01_map_1.jpg",
+     "prompt": "the little girl lifts the map shaped dough up high, her eyes go wide in surprise, flour dust floats in the sunlight.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "07_r02_plan",
+     "img": "/kaggle/working/out/07_r02_plan_1.jpg",
+     "prompt": "the little girl ties her apron, rolls up her sleeves and nods with a determined smile.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "07_r03_butterfly",
+     "img": "/kaggle/working/out/07_r03_butterfly_1.jpg",
+     "prompt": "the rolling pin rolls over the dough, the dough spreads into a butterfly shape, the girl giggles happily.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "07_r04_elephant",
+     "img": "/kaggle/working/out/07_r04_elephant_1.jpg",
+     "prompt": "the girl lifts the elephant shaped dough, its trunk flops down, she tilts her head and blinks.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "07_r05_push",
+     "img": "/kaggle/working/out/07_r05_push_1.jpg",
+     "prompt": "the girl pushes the rolling pin hard back and forth, cheeks puffed, flour flies up into the air.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "07_r06_cry",
+     "img": "/kaggle/working/out/07_r06_cry_1.jpg",
+     "prompt": "the girl sniffles, rubs her eyes and her lip trembles sadly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "07_r07_mom",
+     "img": "/kaggle/working/out/07_r07_mom_1.jpg",
+     "prompt": "the mother walks into the kitchen, looks at the plate and bursts out laughing, holding her cheek.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "07_r08_hug",
+     "img": "/kaggle/working/out/07_r08_hug_1.jpg",
+     "prompt": "the mother hugs the little girl warmly and lifts the butterfly roti, the girl starts to smile.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "07_r09_family",
+     "img": "/kaggle/working/out/07_r09_family_1.jpg",
+     "prompt": "the father takes a big bite of the elephant roti, the grandmother laughs and waves the map roti, everyone smiles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "07_r10_round",
+     "img": "/kaggle/working/out/07_r10_round_1.jpg",
+     "prompt": "the girl lifts the round roti proudly, the family behind her laugh and shake their heads.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t01_stopped",
+     "img": "/kaggle/working/out/08_t01_stopped_1.jpg",
+     "prompt": "the train stands still with steam puffing, the animals lean out of the windows looking confused.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t02_intro",
+     "img": "/kaggle/working/out/08_t02_intro_1.jpg",
+     "prompt": "the train chugs along, the bear driver waves happily, smoke puffs from the chimney.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t03_chug",
+     "img": "/kaggle/working/out/08_t03_chug_1.jpg",
+     "prompt": "the train chugs fast, the wheels turn, smoke puffs, the animals wave from the windows.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t04_passengers",
+     "img": "/kaggle/working/out/08_t04_passengers_1.jpg",
+     "prompt": "the passengers sway with the moving train, the giraffe's neck bobs, the baby elephant waves his trunk.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t05_brake",
+     "img": "/kaggle/working/out/08_t05_brake_1.jpg",
+     "prompt": "the train brakes hard, sparks fly from the wheels, the passengers lurch forward.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t06_roar",
+     "img": "/kaggle/working/out/08_t06_roar_1.jpg",
+     "prompt": "the lion roars loudly, his mane blowing back.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t07_engine",
+     "img": "/kaggle/working/out/08_t07_engine_1.jpg",
+     "prompt": "the bear taps the engine with his spanner, looks at it and shrugs.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t08_monkey",
+     "img": "/kaggle/working/out/08_t08_monkey_1.jpg",
+     "prompt": "the monkey taps the engine with his little hammer and listens, then shakes his head.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t09_giraffe",
+     "img": "/kaggle/working/out/08_t09_giraffe_1.jpg",
+     "prompt": "the giraffe stretches her neck higher and looks left and right down the track.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t10_worried",
+     "img": "/kaggle/working/out/08_t10_worried_1.jpg",
+     "prompt": "the animals scratch their heads and shrug at each other.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t11_push",
+     "img": "/kaggle/working/out/08_t11_push_1.jpg",
+     "prompt": "the animals push hard against the carriage, straining and grunting.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t12_stopnow",
+     "img": "/kaggle/working/out/08_t12_stopnow_1.jpg",
+     "prompt": "the bear jumps down and waves both arms, shouting.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t13_silence",
+     "img": "/kaggle/working/out/08_t13_silence_1.jpg",
+     "prompt": "the animals stand very still and slowly look around, mist drifts.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t14_golu",
+     "img": "/kaggle/working/out/08_t14_golu_1.jpg",
+     "prompt": "the baby elephant walks slowly forward and lowers his trunk to the track.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t15_snails",
+     "img": "/kaggle/working/out/08_t15_snails_1.jpg",
+     "prompt": "the little snails crawl slowly across the rail one after another.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t16_grandma",
+     "img": "/kaggle/working/out/08_t16_grandma_1.jpg",
+     "prompt": "the grandma snail inches forward, the baby snail on top looks around.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t17_ask",
+     "img": "/kaggle/working/out/08_t17_ask_1.jpg",
+     "prompt": "the baby elephant tilts his head and gently asks the snail.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t18_slow",
+     "img": "/kaggle/working/out/08_t18_slow_1.jpg",
+     "prompt": "the grandma snail sighs and looks sadly at the long track.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t19_cry",
+     "img": "/kaggle/working/out/08_t19_cry_1.jpg",
+     "prompt": "the baby snail cries, tears roll down.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t20_lion",
+     "img": "/kaggle/working/out/08_t20_lion_1.jpg",
+     "prompt": "the lion walks slowly forward, the other animals step back nervously.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t21_smile",
+     "img": "/kaggle/working/out/08_t21_smile_1.jpg",
+     "prompt": "the lion smiles warmly and points to the empty carriage, the bear nods.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t22_lift",
+     "img": "/kaggle/working/out/08_t22_lift_1.jpg",
+     "prompt": "the baby elephant gently lifts a snail with his trunk and places it on the seat.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t23_window",
+     "img": "/kaggle/working/out/08_t23_window_1.jpg",
+     "prompt": "the baby snail cheers at the window, the wind blows, trees rush past.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t24_go",
+     "img": "/kaggle/working/out/08_t24_go_1.jpg",
+     "prompt": "the train chugs forward happily, smoke puffs, everyone waves.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t25_gate",
+     "img": "/kaggle/working/out/08_t25_gate_1.jpg",
+     "prompt": "the little turtle holds out his flipper and blinks, asking for tickets.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t26_pockets",
+     "img": "/kaggle/working/out/08_t26_pockets_1.jpg",
+     "prompt": "the lion pats his pockets and turns them out, empty, the others search too.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "08_t27_bundle",
+     "img": "/kaggle/working/out/08_t27_bundle_1.jpg",
+     "prompt": "the grandma snail pulls a bundle of tickets out of her shell and holds it up.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t28_explain",
+     "img": "/kaggle/working/out/08_t28_explain_1.jpg",
+     "prompt": "the grandma snail talks wisely, the animals listen and nod slowly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t29_laugh",
+     "img": "/kaggle/working/out/08_t29_laugh_1.jpg",
+     "prompt": "the lion laughs holding his belly, everyone laughs together.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "08_t30_wheel",
+     "img": "/kaggle/working/out/08_t30_wheel_1.jpg",
+     "prompt": "the giant wheel turns slowly, the lights twinkle, the baby snail cheers.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  }
+ ]
+}
