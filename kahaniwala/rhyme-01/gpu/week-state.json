@@ -1,6 +1,8 @@
 {
- "k1": "new",
- "k2": "new",
+ "k1": "running",
+ "k2": "running",
  "k3": "new",
- "blocked": "Kaggle weekly GPU quota used up, last tried 2026-12-25 23:24 UTC"
+ "blocked": "Kaggle weekly GPU quota used up, last tried 2026-12-25 23:55 UTC",
+ "k1_started": "2026-12-26T00:00:49Z",
+ "k2_started": "2026-12-26T00:01:21Z"
 }
