@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-25T00:04:27.721762+00:00",
+ "generated_at": "2026-12-26T00:04:25.371848+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-27",
-   "2026-12-25"
+   "2026-11-28",
+   "2026-12-26"
   ],
   "channel": {
-   "viewCount": "6761",
+   "viewCount": "7015",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "24"
+   "videoCount": "25"
   },
   "videos": [
    {
@@ -225,10 +225,10 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 32,
-    "estimatedMinutesWatched": 214,
-    "averageViewDuration": 458,
-    "averageViewPercentage": 60.75000000000001,
+    "views": 37,
+    "estimatedMinutesWatched": 249,
+    "averageViewDuration": 452,
+    "averageViewPercentage": 59.99,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -242,8 +242,8 @@
     "video": "ZQb5edYnJIk",
     "views": 21,
     "estimatedMinutesWatched": 66,
-    "averageViewDuration": 215,
-    "averageViewPercentage": 39.04,
+    "averageViewDuration": 199,
+    "averageViewPercentage": 36,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -255,10 +255,10 @@
    },
    {
     "video": "6788HzCJGBs",
-    "views": 18,
-    "estimatedMinutesWatched": 31,
-    "averageViewDuration": 156,
-    "averageViewPercentage": 22.02,
+    "views": 19,
+    "estimatedMinutesWatched": 37,
+    "averageViewDuration": 174,
+    "averageViewPercentage": 24.6,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -269,6 +269,21 @@
     "publish_at": "2026-12-11T15:00:00-05:00"
    },
    {
+    "video": "5XmYL1ifp7M",
+    "views": 17,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 57.82000000000001,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "He walked into a parking lot and vanished (Part 1) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-23T19:00:00-05:00"
+   },
+   {
     "video": "DzfKjxp97Vs",
     "views": 17,
     "estimatedMinutesWatched": 4,
@@ -276,7 +291,7 @@
     "averageViewPercentage": 50.09,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "How they beat 10 layers of security (Part 2) #shorts",
     "format": "short",
@@ -297,6 +312,21 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-08T20:30:00+05:30"
+   },
+   {
+    "video": "wG25S6oC8i8",
+    "views": 8,
+    "estimatedMinutesWatched": 41,
+    "averageViewDuration": 356,
+    "averageViewPercentage": 44.24,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "The Somerton Man: A Name After 74 Years",
+    "format": "long",
+    "playlist": "cracked",
+    "publish_at": "2026-12-19T15:00:00-05:00"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -327,27 +357,12 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
-    "video": "wG25S6oC8i8",
-    "views": 5,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 118,
-    "averageViewPercentage": 14.719999999999999,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "The Somerton Man: A Name After 74 Years",
-    "format": "long",
-    "playlist": "cracked",
-    "publish_at": "2026-12-19T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    6343
+    6360
    ],
    [
     "YT_SEARCH",
@@ -355,7 +370,7 @@
    ],
    [
     "RELATED_VIDEO",
-    114
+    123
    ],
    [
     "YT_OTHER_PAGE",
