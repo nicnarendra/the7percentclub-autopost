@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-26T16:34:44.722929+05:30",
- "checked_at_ist": "26 Dec 16:34 IST",
+ "checked_at": "2026-12-26T18:40:06.038985+05:30",
+ "checked_at_ist": "26 Dec 18:40 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-24-1900-short-buffett-house",
-   "slot_ist": "25 Dec 05:30 IST",
-   "slot": "2026-12-24T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=SAy5RoI6Fds",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=SAy5RoI6Fds&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-24-1900-short-hoffa-part2",
-   "slot_ist": "25 Dec 05:30 IST",
-   "slot": "2026-12-24T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-25-1900-harshad-1992-v2",
@@ -220,6 +196,32 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-28-1900-fibonacci-v2",
+   "slot_ist": "28 Dec 19:00 IST",
+   "slot": "2026-12-28T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-28-1900-opening-range",
+   "slot_ist": "28 Dec 19:00 IST",
+   "slot": "2026-12-28T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
    }
   }
  ]
