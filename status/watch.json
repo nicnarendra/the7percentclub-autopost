@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-26T18:40:06.038985+05:30",
- "checked_at_ist": "26 Dec 18:40 IST",
+ "checked_at": "2026-12-26T19:08:42.037286+05:30",
+ "checked_at_ist": "26 Dec 19:08 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -85,25 +85,27 @@
    "item": "2026-12-26-1900-ema-9-21-v2",
    "slot_ist": "26 Dec 19:00 IST",
    "slot": "2026-12-26T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "partly_live",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=8x-olZIY7NY",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8x-olZIY7NY&format=json"
   },
   {
    "channel": "The 7% Club",
    "item": "2026-12-26-1900-turtle-20-10",
    "slot_ist": "26 Dec 19:00 IST",
    "slot": "2026-12-26T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -111,11 +113,13 @@
    "item": "2026-12-26-1900-story-socks",
    "slot_ist": "26 Dec 19:00 IST",
    "slot": "2026-12-26T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=emAhWzQWgSA",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=emAhWzQWgSA&format=json"
   },
   {
    "channel": "The Boring Rich Club",
