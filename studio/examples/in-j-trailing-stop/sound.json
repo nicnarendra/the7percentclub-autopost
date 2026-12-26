@@ -1,0 +1,107 @@
+{
+ "kind": "short",
+ "duration": 59.3,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.32,
+   "story": "hook: sold at 10%, it ran 40%",
+   "mood": "hopeful",
+   "music": "Inspired"
+  },
+  {
+   "start": 6.32,
+   "end": 15.76,
+   "story": "the fear behind early exits",
+   "mood": "hopeful",
+   "music": "Inspired"
+  },
+  {
+   "start": 15.76,
+   "end": 21.64,
+   "story": "what a trailing stop does",
+   "mood": "hopeful",
+   "music": "Inspired"
+  },
+  {
+   "start": 21.64,
+   "end": 38.56,
+   "story": "moving the stop up swing by swing",
+   "mood": "hopeful",
+   "music": "Inspired"
+  },
+  {
+   "start": 38.56,
+   "end": 49.59,
+   "story": "stop hit, most of the move kept",
+   "mood": "hopeful",
+   "music": "Inspired"
+  },
+  {
+   "start": 49.59,
+   "end": 54.16,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "hopeful",
+   "music": "Inspired"
+  },
+  {
+   "start": 54.16,
+   "end": 59.3,
+   "story": "comment ask",
+   "mood": "hopeful",
+   "music": "Inspired"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.578,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.435,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 32.664,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 41.867,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 49.96,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 56.624,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  5.578,
+  49.96
+ ],
+ "bed": {
+  "track": "Inspired",
+  "start": 13.0,
+  "beat_fit": 0.69,
+  "why": "An uplifting 117 BPM theme: riding a trend and keeping most of the move; ends the week on a hopeful note",
+  "loudness_5s_spread_db": 0.9,
+  "credit": "\"Inspired\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.6,
+  "music_db": -46.5
+ },
+ "loudness": {
+  "I": -14.2,
+  "TP": -1.3
+ }
+}

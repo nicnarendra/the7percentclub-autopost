@@ -1,0 +1,173 @@
+{
+ "kind": "short",
+ "duration": 56.47,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.82,
+   "story": "hook: every buy has a seller, so why does price rise?",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 4.82,
+   "end": 8.6,
+   "story": "the answer: urgency",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 8.6,
+   "end": 19.56,
+   "story": "the order book, bids and asks",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 19.56,
+   "end": 36.54,
+   "story": "the hurried buyer eats the asks",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 36.54,
+   "end": 46.34,
+   "story": "what to watch on a breakout",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 46.34,
+   "end": 50.98,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  },
+  {
+   "start": 50.98,
+   "end": 56.47,
+   "story": "comment ask",
+   "mood": "curious",
+   "music": "Sneaky Snitch"
+  }
+ ],
+ "cues": [
+  {
+   "t": 2.128,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 4.065,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 6.203,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 18.828,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 22.753,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 26.204,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 27.455,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 28.398,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 29.81,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 34.531,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 39.766,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 39.946,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 40.126,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 40.306,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 40.486,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 40.666,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 45.756,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 46.71,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 53.801,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  4.065,
+  34.531,
+  46.71
+ ],
+ "bed": {
+  "track": "Sneaky Snitch",
+  "start": 24.88,
+  "beat_fit": 0.66,
+  "why": "A sneaky pizzicato walk at 86 BPM: feels like peeking behind the screen at the order book; playful enough for buyers racing sellers",
+  "loudness_5s_spread_db": 6.1,
+  "credit": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -48.0
+ },
+ "loudness": {
+  "I": -13.9,
+  "TP": -1.9
+ }
+}

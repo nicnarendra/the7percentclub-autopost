@@ -1,0 +1,15 @@
+{
+ "take": "maya_Abhay_4.wav",
+ "score": 84.6,
+ "dur": 59.3,
+ "speaker_sim_min": 0.949,
+ "pitch_spread_pct": 13.7,
+ "pace_spread_pct": 6.8,
+ "heard": "आपका stop loss बार बार हिट होता है, शायद वो बहुत पास है, इसे नापने का तरीका है ATR, ATR याने average true range, एक candle आम तोर पर कितना हिलती है, हर share की चाल अलग, कोई दिन में 10 रुपे हिलता है, कोई 100, 200 रुपे के share का ATR 4 रुपे और आपने stop loss 2 रुपे पर लगाया, तो रोज का � आम शोर ही आपको बाहर कर देगा, इसलिए बहुत से trader, stop loss ATR के date से 2 गुना दूर रखते हैं, चार का ATR तो stop loss 6-8 रुपे दूर, पर दूर stop loss का मतलब हर share पर ज्यादा risk, तो quantity कम करो, एक trade में जितना गवाना तैय किया, उसे stop की दूरी से भाग दो, उतने ही share, याद रखो stop loss आपकी मर्जी से नहीं, share की चार्ज से लगता है, आप stop loss कैसे तैय करते हो, कमेंट करो",
+ "all": {
+  "maya_Abhay_1.wav": 83.9,
+  "maya_Abhay_2.wav": 72.8,
+  "maya_Abhay_3.wav": 67.5,
+  "maya_Abhay_4.wav": 84.6
+ }
+}

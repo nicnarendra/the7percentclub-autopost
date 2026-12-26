@@ -1,0 +1,127 @@
+{
+ "kind": "short",
+ "duration": 61.53,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 10.68,
+   "story": "cold open: Nifty falls 900 points in 2 minutes",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 10.68,
+   "end": 21.06,
+   "story": "the dealer, the client, the extra zero",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 21.06,
+   "end": 36.66,
+   "story": "market order eats the book",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 36.66,
+   "end": 48.62,
+   "story": "circuit and recovery",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 48.62,
+   "end": 55.15,
+   "story": "the lesson: limit orders",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  },
+  {
+   "start": 55.15,
+   "end": 61.53,
+   "story": "comment ask",
+   "mood": "urgent",
+   "music": "Prelude and Action"
+  }
+ ],
+ "cues": [
+  {
+   "t": 7.175,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 15.72,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 20.128,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 28.04,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 28.39,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 28.74,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 29.09,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 30.405,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 37.31,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 49.13,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 58.851,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  7.175,
+  20.128,
+  37.31,
+  49.13
+ ],
+ "bed": {
+  "track": "Prelude and Action",
+  "start": 16.86,
+  "beat_fit": 0.62,
+  "why": "A driving, tense action cue at 129 BPM: a real two-minute market crash told like a heist; steady pulse under the story",
+  "loudness_5s_spread_db": 7.0,
+  "credit": "\"Prelude and Action\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.5,
+  "music_db": -47.9
+ },
+ "loudness": {
+  "I": -13.9,
+  "TP": -1.8
+ }
+}

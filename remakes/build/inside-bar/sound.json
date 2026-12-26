@@ -1,0 +1,106 @@
+{
+ "kind": "short",
+ "duration": 60.9,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.76,
+   "story": "hook: the small candle before a big move",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 5.76,
+   "end": 21.16,
+   "story": "mother bar and inside bar",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 21.16,
+   "end": 41.34,
+   "story": "the spring and the breakout rule",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 41.34,
+   "end": 50.08,
+   "story": "the false break warning",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 50.08,
+   "end": 55.98,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  },
+  {
+   "start": 55.98,
+   "end": 60.9,
+   "story": "comment ask",
+   "mood": "suspense",
+   "music": "Covert Affair"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.343,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 19.591,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 25.38,
+   "sfx": "pop",
+   "why": "turn"
+  },
+  {
+   "t": 25.44,
+   "sfx": true,
+   "why": "hit"
+  },
+  {
+   "t": 49.529,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 50.45,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 58.353,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  5.343,
+  25.38,
+  50.45
+ ],
+ "bed": {
+  "track": "Covert Affair",
+  "start": 15.86,
+  "beat_fit": 0.85,
+  "why": "A slow 68 BPM spy theme: the coiled, waiting feel of a range about to break; tension without rush",
+  "loudness_5s_spread_db": 2.0,
+  "credit": "\"Covert Affair\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.9,
+  "music_db": -47.0
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.3
+ }
+}

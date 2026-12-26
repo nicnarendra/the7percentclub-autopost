@@ -1,0 +1,126 @@
+{
+ "kind": "short",
+ "duration": 60.73,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 7.31,
+   "story": "hook: stop loss hit again and again",
+   "mood": "curious",
+   "music": "Crypto"
+  },
+  {
+   "start": 7.31,
+   "end": 17.89,
+   "story": "what ATR measures",
+   "mood": "curious",
+   "music": "Crypto"
+  },
+  {
+   "start": 17.89,
+   "end": 28.04,
+   "story": "the too-tight stop",
+   "mood": "curious",
+   "music": "Crypto"
+  },
+  {
+   "start": 28.04,
+   "end": 37.36,
+   "story": "1.5 to 2 times ATR",
+   "mood": "curious",
+   "music": "Crypto"
+  },
+  {
+   "start": 37.36,
+   "end": 50.18,
+   "story": "position size",
+   "mood": "curious",
+   "music": "Crypto"
+  },
+  {
+   "start": 50.18,
+   "end": 55.48,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Crypto"
+  },
+  {
+   "start": 55.48,
+   "end": 60.73,
+   "story": "comment ask",
+   "mood": "curious",
+   "music": "Crypto"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.46,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 0.78,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 1.32,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 1.92,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 7.301,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 27.216,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 42.422,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 49.321,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 50.55,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 58.033,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  50.55
+ ],
+ "bed": {
+  "track": "Crypto",
+  "start": 29.5,
+  "beat_fit": 0.61,
+  "why": "A light, ticking 161 BPM electronic bed: measuring and calculating, numbers on a screen; keeps the maths lively",
+  "loudness_5s_spread_db": 2.0,
+  "credit": "\"Crypto\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -46.5
+ },
+ "loudness": {
+  "I": -13.9,
+  "TP": -1.9
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "kind": "short",
+ "duration": 55.53,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.04,
+   "story": "hook: two words that tell a trend is turning",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 6.04,
+   "end": 23.18,
+   "story": "uptrend and BOS",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 23.18,
+   "end": 28.98,
+   "story": "the failed high and broken low",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 28.98,
+   "end": 44.42,
+   "story": "CHoCH, the first warning",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 44.42,
+   "end": 50.28,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  },
+  {
+   "start": 50.28,
+   "end": 55.53,
+   "story": "comment ask",
+   "mood": "suspense",
+   "music": "Hidden Agenda"
+  }
+ ],
+ "cues": [
+  {
+   "t": 15.485,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 18.021,
+   "sfx": true,
+   "why": "hit"
+  },
+  {
+   "t": 28.451,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 29.44,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 41.463,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 44.79,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 47.813,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 52.939,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  28.451,
+  44.79
+ ],
+ "bed": {
+  "track": "Hidden Agenda",
+  "start": 64.8,
+  "beat_fit": 0.67,
+  "why": "A quiet minor suspense groove at 129 BPM: the chart is hiding a turn, and the viewer learns to spot the first clue",
+  "loudness_5s_spread_db": 3.6,
+  "credit": "\"Hidden Agenda\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -46.6
+ },
+ "loudness": {
+  "I": -14.3,
+  "TP": -1.2
+ }
+}

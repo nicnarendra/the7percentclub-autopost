@@ -1,0 +1,106 @@
+{
+ "kind": "short",
+ "duration": 56.9,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.46,
+   "story": "hook: new high, tired trend",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 6.46,
+   "end": 22.74,
+   "story": "price up, RSI down",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 22.74,
+   "end": 30.06,
+   "story": "the bullish mirror",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 30.06,
+   "end": 45.84,
+   "story": "the biggest mistake",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 45.84,
+   "end": 51.68,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  },
+  {
+   "start": 51.68,
+   "end": 56.9,
+   "story": "comment ask",
+   "mood": "curious",
+   "music": "Movement Proposition"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.995,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 18.81,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 23.15,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 27.027,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 30.57,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 46.21,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 54.139,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  5.995,
+  30.57,
+  46.21
+ ],
+ "bed": {
+  "track": "Movement Proposition",
+  "start": 27.88,
+  "beat_fit": 0.7,
+  "why": "A thoughtful minor groove at 83 BPM: a trend that looks strong but is tiring inside; reflective, not alarming",
+  "loudness_5s_spread_db": 5.1,
+  "credit": "\"Movement Proposition\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -28.3,
+  "music_db": -46.8
+ },
+ "loudness": {
+  "I": -13.9,
+  "TP": -1.6
+ }
+}

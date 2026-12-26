@@ -1,0 +1,45 @@
+[
+ {
+  "t": 5.343,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "turn"
+ },
+ {
+  "t": 19.591,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "hit"
+ },
+ {
+  "t": 25.38,
+  "sfx": "pop",
+  "gain": 0.45,
+  "why": "turn"
+ },
+ {
+  "t": 25.44,
+  "sfx": true,
+  "gain": 0.5,
+  "why": "hit"
+ },
+ {
+  "t": 49.529,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "hit"
+ },
+ {
+  "t": 50.45,
+  "sfx": "drop",
+  "gain": 0.5,
+  "why": "turn",
+  "cut": 0.7
+ },
+ {
+  "t": 58.353,
+  "sfx": "pop",
+  "gain": 0.35,
+  "why": "hit"
+ }
+]
