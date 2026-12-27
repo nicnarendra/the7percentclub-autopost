@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T11:29:31.055430Z",
+ "checked_at": "2026-12-27T17:39:12.743199Z",
  "channel": {
   "id": "UCvq7anRqO7gcZML4ZJzx88A",
   "title": "Kahani Wala",
@@ -14,10 +14,10 @@
    "isChannelMonetizationEnabled": false
   },
   "statistics": {
-   "viewCount": "8140",
+   "viewCount": "8165",
    "subscriberCount": "26",
    "hiddenSubscriberCount": false,
-   "videoCount": "36"
+   "videoCount": "40"
   },
   "branding": {
    "title": "Kahani Wala",
@@ -29,16 +29,43 @@
   "desc_len": 470,
   "topics": {
    "topicIds": [
+    "/m/02vxn",
     "/m/02jjt",
-    "/m/02vxn"
+    "/m/019_rr"
    ],
    "topicCategories": [
+    "https://en.wikipedia.org/wiki/Film",
     "https://en.wikipedia.org/wiki/Entertainment",
-    "https://en.wikipedia.org/wiki/Film"
+    "https://en.wikipedia.org/wiki/Lifestyle_(sociology)"
    ]
   }
  },
  "uploads_playlist_order": [
+  [
+   "O-gHyFSc0SU",
+   "2026-12-27T13:30:24Z",
+   "public"
+  ],
+  [
+   "emAhWzQWgSA",
+   "2026-12-26T13:30:38Z",
+   "public"
+  ],
+  [
+   "Q1k0FhWcp0A",
+   "2026-12-25T13:30:16Z",
+   "public"
+  ],
+  [
+   "4sWK-xgmaVI",
+   "2026-12-24T13:30:07Z",
+   "public"
+  ],
+  [
+   "4ScCYb23-RU",
+   "2026-12-23T13:30:07Z",
+   "public"
+  ],
   [
    "5dNTWm5RBjU",
    "2026-12-22T13:30:24Z",
@@ -48,31 +75,6 @@
    "0Fn37KHIr2E",
    "2026-12-21T13:30:22Z",
    "public"
-  ],
-  [
-   "O-gHyFSc0SU",
-   "2026-12-21T04:02:38Z",
-   "private"
-  ],
-  [
-   "emAhWzQWgSA",
-   "2026-12-21T04:02:32Z",
-   "private"
-  ],
-  [
-   "Q1k0FhWcp0A",
-   "2026-12-21T04:02:29Z",
-   "private"
-  ],
-  [
-   "4sWK-xgmaVI",
-   "2026-12-21T04:02:26Z",
-   "private"
-  ],
-  [
-   "4ScCYb23-RU",
-   "2026-12-21T04:02:20Z",
-   "private"
   ],
   [
    "Z_CcypNm-qw",
@@ -141,6 +143,241 @@
   ]
  ],
  "videos": [
+  {
+   "id": "O-gHyFSc0SU",
+   "title": "चींटियाँ फँस गईं बारिश में! 🐜 गौरैया ने क्या किया? | Hindi Kahani #shorts",
+   "publishedAt": "2026-12-27T13:30:24Z",
+   "categoryId": "24",
+   "lang": "hi",
+   "audio": "hi",
+   "tags": 9,
+   "desc_len": 256,
+   "desc_start": "बारिश में चींटियाँ फँस गईं! चीकू गौरैया ने उन्हें बचाने के लिए अपना ही घोंसला तोड़ दिया। फिर अगली सुबह कुछ ऐसा हुआ जो ची",
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": true,
+    "selfDeclaredMadeForKids": true
+   },
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "duration": "PT53S",
+   "contentRating": {},
+   "regionRestriction": null,
+   "licensed": false,
+   "projection": "rectangular",
+   "processing": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "available"
+   },
+   "suggestions": {},
+   "topics": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "id": "emAhWzQWgSA",
+   "title": "मोज़े कहाँ जाते हैं? 🧦 पलंग के नीचे का राज़ | Hindi Kahani for Kids",
+   "publishedAt": "2026-12-26T13:30:38Z",
+   "categoryId": "24",
+   "lang": "hi",
+   "audio": "hi",
+   "tags": 9,
+   "desc_len": 381,
+   "desc_start": "गोलू का एक मोज़ा रोज़ ग़ायब हो जाता है! एक रात वो जासूस बनकर पलंग के नीचे झाँकता है, और वहाँ मिलता है एक ऐसा राज़ जो आपक",
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": true,
+    "selfDeclaredMadeForKids": true
+   },
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "duration": "PT2M23S",
+   "contentRating": {},
+   "regionRestriction": null,
+   "licensed": false,
+   "projection": "rectangular",
+   "processing": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "available"
+   },
+   "suggestions": {},
+   "topics": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "id": "Q1k0FhWcp0A",
+   "title": "सांता जंगल में फँस गया! 🎅 हाथी ने बचाया | Christmas Story in Hindi #shorts",
+   "publishedAt": "2026-12-25T13:30:16Z",
+   "categoryId": "24",
+   "lang": "hi",
+   "audio": "hi",
+   "tags": 9,
+   "desc_len": 255,
+   "desc_start": "क्रिसमस की रात सांता की गाड़ी जंगल में फँस गई! गज्जू हाथी ने मदद की, और फिर अपना तोहफ़ा भी किसी और को दे दिया।\n\nA Christ",
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": true,
+    "selfDeclaredMadeForKids": true
+   },
+   "stats": {
+    "viewCount": "21",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "duration": "PT53S",
+   "contentRating": {},
+   "regionRestriction": null,
+   "licensed": false,
+   "projection": "rectangular",
+   "processing": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "available"
+   },
+   "suggestions": {},
+   "topics": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "id": "4sWK-xgmaVI",
+   "title": "भैंस उड़ गई आसमान में! 🎈 Bhains Rani ki Kahani | Funny Hindi Story #shorts",
+   "publishedAt": "2026-12-24T13:30:07Z",
+   "categoryId": "24",
+   "lang": "hi",
+   "audio": "hi",
+   "tags": 9,
+   "desc_len": 231,
+   "desc_start": "भैंस रानी का सपना था ऊपर से गाँव देखना। उनके बेटे छोटू ने ऐसा तोहफ़ा दिया कि पूरा गाँव हैरान रह गया!\n\nA funny Hindi stor",
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": true,
+    "selfDeclaredMadeForKids": true
+   },
+   "stats": {
+    "viewCount": "5",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "duration": "PT52S",
+   "contentRating": {},
+   "regionRestriction": null,
+   "licensed": false,
+   "projection": "rectangular",
+   "processing": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "available"
+   },
+   "suggestions": {},
+   "topics": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
+  {
+   "id": "4ScCYb23-RU",
+   "title": "चाँद की चोरी! 🌙 जंगल की अदालत में सबसे अजीब केस | Hindi Moral Story for Kids",
+   "publishedAt": "2026-12-23T13:30:07Z",
+   "categoryId": "24",
+   "lang": "hi",
+   "audio": "hi",
+   "tags": 10,
+   "desc_len": 436,
+   "desc_start": "जंगल के तालाब से चाँद ग़ायब हो गया! उल्लू बाबा की अदालत में लोमड़ी, भैंस रानी और चिंटू बंदर पर शक है। पर असली कहानी कुछ ",
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": true,
+    "selfDeclaredMadeForKids": true
+   },
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "duration": "PT2M56S",
+   "contentRating": {},
+   "regionRestriction": null,
+   "licensed": false,
+   "projection": "rectangular",
+   "processing": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "available"
+   },
+   "suggestions": {},
+   "topics": {
+    "topicCategories": [
+     "https://en.wikipedia.org/wiki/Entertainment",
+     "https://en.wikipedia.org/wiki/Film"
+    ]
+   }
+  },
   {
    "id": "5dNTWm5RBjU",
    "title": "बंदर बना जंगल का डाकिया! 📦 पार्सल किसका है? | Hindi Kahani for Kids #shorts",
@@ -233,221 +470,6 @@
      "https://en.wikipedia.org/wiki/Music"
     ]
    }
-  },
-  {
-   "id": "O-gHyFSc0SU",
-   "title": "चींटियाँ फँस गईं बारिश में! 🐜 गौरैया ने क्या किया? | Hindi Kahani #shorts",
-   "publishedAt": "2026-12-21T04:02:38Z",
-   "categoryId": "24",
-   "lang": "hi",
-   "audio": "hi",
-   "tags": 9,
-   "desc_len": 256,
-   "desc_start": "बारिश में चींटियाँ फँस गईं! चीकू गौरैया ने उन्हें बचाने के लिए अपना ही घोंसला तोड़ दिया। फिर अगली सुबह कुछ ऐसा हुआ जो ची",
-   "status": {
-    "uploadStatus": "processed",
-    "privacyStatus": "private",
-    "publishAt": "2026-12-27T13:30:00Z",
-    "license": "youtube",
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "madeForKids": true,
-    "selfDeclaredMadeForKids": true
-   },
-   "stats": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "duration": "PT53S",
-   "contentRating": {},
-   "regionRestriction": null,
-   "licensed": false,
-   "projection": "rectangular",
-   "processing": {
-    "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
-    "tagSuggestionsAvailability": "inProgress",
-    "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
-   },
-   "suggestions": {},
-   "topics": null
-  },
-  {
-   "id": "emAhWzQWgSA",
-   "title": "मोज़े कहाँ जाते हैं? 🧦 पलंग के नीचे का राज़ | Hindi Kahani for Kids",
-   "publishedAt": "2026-12-21T04:02:32Z",
-   "categoryId": "24",
-   "lang": "hi",
-   "audio": "hi",
-   "tags": 9,
-   "desc_len": 381,
-   "desc_start": "गोलू का एक मोज़ा रोज़ ग़ायब हो जाता है! एक रात वो जासूस बनकर पलंग के नीचे झाँकता है, और वहाँ मिलता है एक ऐसा राज़ जो आपक",
-   "status": {
-    "uploadStatus": "processed",
-    "privacyStatus": "private",
-    "publishAt": "2026-12-26T13:30:00Z",
-    "license": "youtube",
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "madeForKids": true,
-    "selfDeclaredMadeForKids": true
-   },
-   "stats": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "duration": "PT2M23S",
-   "contentRating": {},
-   "regionRestriction": null,
-   "licensed": false,
-   "projection": "rectangular",
-   "processing": {
-    "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
-    "tagSuggestionsAvailability": "inProgress",
-    "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
-   },
-   "suggestions": {},
-   "topics": null
-  },
-  {
-   "id": "Q1k0FhWcp0A",
-   "title": "सांता जंगल में फँस गया! 🎅 हाथी ने बचाया | Christmas Story in Hindi #shorts",
-   "publishedAt": "2026-12-21T04:02:29Z",
-   "categoryId": "24",
-   "lang": "hi",
-   "audio": "hi",
-   "tags": 9,
-   "desc_len": 255,
-   "desc_start": "क्रिसमस की रात सांता की गाड़ी जंगल में फँस गई! गज्जू हाथी ने मदद की, और फिर अपना तोहफ़ा भी किसी और को दे दिया।\n\nA Christ",
-   "status": {
-    "uploadStatus": "processed",
-    "privacyStatus": "private",
-    "publishAt": "2026-12-25T13:30:00Z",
-    "license": "youtube",
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "madeForKids": true,
-    "selfDeclaredMadeForKids": true
-   },
-   "stats": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "duration": "PT53S",
-   "contentRating": {},
-   "regionRestriction": null,
-   "licensed": false,
-   "projection": "rectangular",
-   "processing": {
-    "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
-    "tagSuggestionsAvailability": "inProgress",
-    "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
-   },
-   "suggestions": {},
-   "topics": null
-  },
-  {
-   "id": "4sWK-xgmaVI",
-   "title": "भैंस उड़ गई आसमान में! 🎈 Bhains Rani ki Kahani | Funny Hindi Story #shorts",
-   "publishedAt": "2026-12-21T04:02:26Z",
-   "categoryId": "24",
-   "lang": "hi",
-   "audio": "hi",
-   "tags": 9,
-   "desc_len": 231,
-   "desc_start": "भैंस रानी का सपना था ऊपर से गाँव देखना। उनके बेटे छोटू ने ऐसा तोहफ़ा दिया कि पूरा गाँव हैरान रह गया!\n\nA funny Hindi stor",
-   "status": {
-    "uploadStatus": "processed",
-    "privacyStatus": "private",
-    "publishAt": "2026-12-24T13:30:00Z",
-    "license": "youtube",
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "madeForKids": true,
-    "selfDeclaredMadeForKids": true
-   },
-   "stats": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "duration": "PT52S",
-   "contentRating": {},
-   "regionRestriction": null,
-   "licensed": false,
-   "projection": "rectangular",
-   "processing": {
-    "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
-    "tagSuggestionsAvailability": "inProgress",
-    "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
-   },
-   "suggestions": {},
-   "topics": null
-  },
-  {
-   "id": "4ScCYb23-RU",
-   "title": "चाँद की चोरी! 🌙 जंगल की अदालत में सबसे अजीब केस | Hindi Moral Story for Kids",
-   "publishedAt": "2026-12-21T04:02:20Z",
-   "categoryId": "24",
-   "lang": "hi",
-   "audio": "hi",
-   "tags": 10,
-   "desc_len": 436,
-   "desc_start": "जंगल के तालाब से चाँद ग़ायब हो गया! उल्लू बाबा की अदालत में लोमड़ी, भैंस रानी और चिंटू बंदर पर शक है। पर असली कहानी कुछ ",
-   "status": {
-    "uploadStatus": "processed",
-    "privacyStatus": "private",
-    "publishAt": "2026-12-23T13:30:00Z",
-    "license": "youtube",
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "madeForKids": true,
-    "selfDeclaredMadeForKids": true
-   },
-   "stats": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "duration": "PT2M56S",
-   "contentRating": {},
-   "regionRestriction": null,
-   "licensed": false,
-   "projection": "rectangular",
-   "processing": {
-    "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
-    "tagSuggestionsAvailability": "inProgress",
-    "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
-   },
-   "suggestions": {},
-   "topics": null
   },
   {
    "id": "Z_CcypNm-qw",
@@ -1043,100 +1065,100 @@
  ],
  "public_check": [
   {
+   "id": "O-gHyFSc0SU",
+   "oembed": 200,
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
+   "playability": [
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
+   ],
+   "madeForKidsFlag": false
+  },
+  {
+   "id": "emAhWzQWgSA",
+   "oembed": 200,
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
+   "playability": [
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
+   ],
+   "madeForKidsFlag": false
+  },
+  {
+   "id": "Q1k0FhWcp0A",
+   "oembed": 200,
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
+   "playability": [
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
+   ],
+   "madeForKidsFlag": false
+  },
+  {
+   "id": "4sWK-xgmaVI",
+   "oembed": 200,
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
+   "playability": [
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
+   ],
+   "madeForKidsFlag": false
+  },
+  {
+   "id": "4ScCYb23-RU",
+   "oembed": 200,
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
+   "playability": [
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
+   ],
+   "madeForKidsFlag": false
+  },
+  {
    "id": "5dNTWm5RBjU",
    "oembed": 200,
-   "isFamilySafe": "true",
-   "isUnlisted": "false",
-   "isShortsEligible": "true",
-   "viewCount": "0",
-   "isCrawlable": "true",
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
    "playability": [
-    "UNPLAYABLE",
-    "Video unavailable"
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
    ],
    "madeForKidsFlag": false
   },
   {
    "id": "0Fn37KHIr2E",
    "oembed": 200,
-   "isFamilySafe": "true",
-   "isUnlisted": "false",
-   "isShortsEligible": "false",
-   "viewCount": "0",
-   "isCrawlable": "true",
-   "playability": [
-    "UNPLAYABLE",
-    "Video unavailable"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "O-gHyFSc0SU",
-   "oembed": 403,
    "isFamilySafe": null,
    "isUnlisted": null,
    "isShortsEligible": null,
-   "viewCount": null,
+   "viewCount": "{",
    "isCrawlable": null,
    "playability": [
     "LOGIN_REQUIRED",
-    "Private video"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "emAhWzQWgSA",
-   "oembed": 403,
-   "isFamilySafe": null,
-   "isUnlisted": null,
-   "isShortsEligible": null,
-   "viewCount": null,
-   "isCrawlable": null,
-   "playability": [
-    "LOGIN_REQUIRED",
-    "Private video"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "Q1k0FhWcp0A",
-   "oembed": 403,
-   "isFamilySafe": null,
-   "isUnlisted": null,
-   "isShortsEligible": null,
-   "viewCount": null,
-   "isCrawlable": null,
-   "playability": [
-    "LOGIN_REQUIRED",
-    "Private video"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "4sWK-xgmaVI",
-   "oembed": 403,
-   "isFamilySafe": null,
-   "isUnlisted": null,
-   "isShortsEligible": null,
-   "viewCount": null,
-   "isCrawlable": null,
-   "playability": [
-    "LOGIN_REQUIRED",
-    "Private video"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "4ScCYb23-RU",
-   "oembed": 403,
-   "isFamilySafe": null,
-   "isUnlisted": null,
-   "isShortsEligible": null,
-   "viewCount": null,
-   "isCrawlable": null,
-   "playability": [
-    "LOGIN_REQUIRED",
-    "Private video"
+    "Sign in to confirm you’re not a bot"
    ],
    "madeForKidsFlag": false
   },
@@ -1157,61 +1179,44 @@
   {
    "id": "mu1QYWq_e2Q",
    "oembed": 200,
-   "isFamilySafe": "true",
-   "isUnlisted": "false",
-   "isShortsEligible": "true",
-   "viewCount": "11",
-   "isCrawlable": "true",
+   "isFamilySafe": null,
+   "isUnlisted": null,
+   "isShortsEligible": null,
+   "viewCount": "{",
+   "isCrawlable": null,
    "playability": [
-    "UNPLAYABLE",
-    "Video unavailable"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "UcOiHNw2mYU",
-   "oembed": 401,
-   "isFamilySafe": "true",
-   "isUnlisted": "false",
-   "isShortsEligible": "true",
-   "viewCount": "16",
-   "isCrawlable": "true",
-   "playability": [
-    "UNPLAYABLE",
-    "Video unavailable"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "FysiitBHEpU",
-   "oembed": 200,
-   "isFamilySafe": "true",
-   "isUnlisted": "false",
-   "isShortsEligible": "true",
-   "viewCount": "191",
-   "isCrawlable": "true",
-   "playability": [
-    "UNPLAYABLE",
-    "Video unavailable"
-   ],
-   "madeForKidsFlag": false
-  },
-  {
-   "id": "XO0AjDkaNHQ",
-   "oembed": 200,
-   "isFamilySafe": "true",
-   "isUnlisted": "false",
-   "isShortsEligible": "true",
-   "viewCount": "1693",
-   "isCrawlable": "true",
-   "playability": [
-    "UNPLAYABLE",
-    "Video unavailable"
+    "LOGIN_REQUIRED",
+    "Sign in to confirm you’re not a bot"
    ],
    "madeForKidsFlag": false
   }
  ],
  "search_public_latest": [
+  [
+   "O-gHyFSc0SU",
+   "चींटियाँ फँस गईं बारिश में! 🐜 गौरैया ने क्या किया?",
+   "2026-12-27T13:30:24Z"
+  ],
+  [
+   "emAhWzQWgSA",
+   "मोज़े कहाँ जाते हैं? 🧦 पलंग के नीचे का राज़ | Hind",
+   "2026-12-26T13:30:38Z"
+  ],
+  [
+   "Q1k0FhWcp0A",
+   "सांता जंगल में फँस गया! 🎅 हाथी ने बचाया | Christma",
+   "2026-12-25T13:30:16Z"
+  ],
+  [
+   "4sWK-xgmaVI",
+   "भैंस उड़ गई आसमान में! 🎈 Bhains Rani ki Kahani | F",
+   "2026-12-24T13:30:07Z"
+  ],
+  [
+   "4ScCYb23-RU",
+   "चाँद की चोरी! 🌙 जंगल की अदालत में सबसे अजीब केस | ",
+   "2026-12-23T13:30:07Z"
+  ],
   [
    "5dNTWm5RBjU",
    "बंदर बना जंगल का डाकिया! 📦 पार्सल किसका है? | Hind",
@@ -1236,76 +1241,1140 @@
    "FysiitBHEpU",
    "एक प्यारी बिल्ली की म्याऊं कहीं खो गई... लेकिन क्य",
    "2025-07-26T17:22:01Z"
-  ],
-  [
-   "XO0AjDkaNHQ",
-   "जब जंगल में चलता है न्याय… तो हंगामा तय है! 🍌⚖️#ca",
-   "2025-07-22T15:05:07Z"
-  ],
-  [
-   "MGzucRokFfA",
-   "बंदर का इंटरव्यू...#cartoon #aivideo #bedtimestori",
-   "2025-07-19T14:57:13Z"
-  ],
-  [
-   "v66mbhljjOo",
-   "ABC Song with Pixar-Style Animation | Learn Alphab",
-   "2025-07-18T13:46:18Z"
-  ],
-  [
-   "P3ndWkgsJE8",
-   "बंदर ने कोशिश की, बादल बरसे… पर किसी ने लाइक नहीं ",
-   "2025-07-15T14:27:39Z"
-  ],
-  [
-   "X8selI7UB9g",
-   "जब इंसानियत ज़िंदा हो, तो किसान भी फ़रिश्ता लगता ह",
-   "2025-07-14T14:39:12Z"
   ]
  ],
  "search_hindi_kahani": [
   [
+   "Toonistan ",
+   "6jGBhMu9yiw"
+  ],
+  [
    "AIMahabharat ",
    "0DuGvPchzl0"
+  ],
+  [
+   "The Nature Code ",
+   "LyP7FwZrAuM"
+  ],
+  [
+   "Bhopal Huner Legends ",
+   "6vpI-HV5y9c"
+  ],
+  [
+   "Desi toon tadka",
+   "WkqyOqdDA24"
+  ],
+  [
+   "Crime Reality Check",
+   "k0EKfbcqtRA"
   ],
   [
    "Pihu.animationworld28",
    "Vb2bJyZbjRc"
   ],
   [
-   "FIRE SAFETY GURU",
-   "DMR4Q349DCk"
-  ],
-  [
-   "SP Ai shorts",
-   "YdBtHHJXQqs"
-  ],
-  [
-   "Toonistan ",
-   "6jGBhMu9yiw"
+   "Little Story World",
+   "7wKbwGYh2es"
   ],
   [
    "BN TOONZ",
    "co3hJkFf-L4"
   ],
   [
-   "Little Story World",
-   "7wKbwGYh2es"
-  ],
-  [
-   "Tamma Toons - Hindi",
-   "RSxJaE2q77U"
-  ],
-  [
-   "ToonMasti World",
-   "UznUNL-9wMc"
-  ],
-  [
-   "Green Parrot",
-   "zGEVOFsDdBA"
+   "FIRE SAFETY GURU",
+   "DMR4Q349DCk"
   ]
  ],
  "analytics": {
+  "src_O-gHyFSc0SU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "day_O-gHyFSc0SU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_O-gHyFSc0SU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_emAhWzQWgSA": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "day_emAhWzQWgSA": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_emAhWzQWgSA": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_Q1k0FhWcp0A": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "day_Q1k0FhWcp0A": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_Q1k0FhWcp0A": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_4sWK-xgmaVI": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0,
+     0
+    ],
+    [
+     "YT_SEARCH",
+     3,
+     8.27,
+     4
+    ]
+   ]
+  },
+  "day_4sWK-xgmaVI": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": [
+    [
+     "2026-12-24",
+     3,
+     8.27
+    ]
+   ]
+  },
+  "country_4sWK-xgmaVI": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_4ScCYb23-RU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "day_4ScCYb23-RU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_4ScCYb23-RU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_5dNTWm5RBjU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "day_5dNTWm5RBjU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_5dNTWm5RBjU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_0Fn37KHIr2E": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "day_0Fn37KHIr2E": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_0Fn37KHIr2E": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "src_Z_CcypNm-qw": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "day_Z_CcypNm-qw": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": []
+  },
+  "country_Z_CcypNm-qw": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "country",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "oldsrc_XO0AjDkaNHQ": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     18,
+     74.11
+    ],
+    [
+     "YT_SEARCH",
+     113,
+     30.510000000000005
+    ],
+    [
+     "EXT_URL",
+     11,
+     100.94000000000001
+    ],
+    [
+     "SHORTS",
+     1551,
+     27.089999999999996
+    ]
+   ]
+  },
+  "oldday_XO0AjDkaNHQ": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "2025-07-22",
+     709
+    ],
+    [
+     "2025-07-23",
+     1
+    ],
+    [
+     "2025-07-24",
+     935
+    ],
+    [
+     "2025-07-25",
+     35
+    ],
+    [
+     "2025-07-26",
+     4
+    ],
+    [
+     "2025-07-30",
+     1
+    ],
+    [
+     "2025-07-31",
+     2
+    ],
+    [
+     "2025-09-08",
+     1
+    ],
+    [
+     "2025-09-18",
+     1
+    ],
+    [
+     "2025-09-19",
+     1
+    ]
+   ]
+  },
+  "oldsrc_MGzucRokFfA": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ],
+    [
+     "SUBSCRIBER",
+     1,
+     33.33
+    ],
+    [
+     "YT_CHANNEL",
+     25,
+     96.17
+    ],
+    [
+     "YT_SEARCH",
+     69,
+     38.52
+    ],
+    [
+     "EXT_URL",
+     19,
+     86.56
+    ],
+    [
+     "PLAYLIST",
+     1,
+     13.750000000000002
+    ],
+    [
+     "SHORTS",
+     993,
+     35.37
+    ]
+   ]
+  },
+  "oldday_MGzucRokFfA": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "2025-07-19",
+     1052
+    ],
+    [
+     "2025-07-20",
+     7
+    ],
+    [
+     "2025-07-21",
+     4
+    ],
+    [
+     "2025-07-22",
+     31
+    ],
+    [
+     "2025-07-24",
+     2
+    ],
+    [
+     "2025-07-25",
+     3
+    ],
+    [
+     "2025-07-31",
+     2
+    ],
+    [
+     "2025-09-18",
+     2
+    ],
+    [
+     "2025-09-19",
+     1
+    ]
+   ]
+  },
+  "oldsrc_FysiitBHEpU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     11,
+     58.78
+    ],
+    [
+     "YT_SEARCH",
+     8,
+     54.17000000000001
+    ],
+    [
+     "SHORTS",
+     172,
+     43.78
+    ]
+   ]
+  },
+  "oldday_FysiitBHEpU": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "2025-07-26",
+     54
+    ],
+    [
+     "2025-07-27",
+     38
+    ],
+    [
+     "2025-07-28",
+     69
+    ],
+    [
+     "2025-07-29",
+     24
+    ],
+    [
+     "2025-07-30",
+     3
+    ],
+    [
+     "2025-07-31",
+     1
+    ]
+   ]
+  },
+  "oldsrc_P3ndWkgsJE8": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ],
+    [
+     "SUBSCRIBER",
+     1,
+     2.63
+    ],
+    [
+     "YT_CHANNEL",
+     16,
+     82.27
+    ],
+    [
+     "YT_SEARCH",
+     7,
+     54.21
+    ],
+    [
+     "EXT_URL",
+     5,
+     79.82
+    ],
+    [
+     "SHORTS",
+     192,
+     62.36000000000001
+    ],
+    [
+     "SOUND_PAGE",
+     5,
+     669.47
+    ]
+   ]
+  },
+  "oldday_P3ndWkgsJE8": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "2025-07-15",
+     209
+    ],
+    [
+     "2025-07-19",
+     5
+    ],
+    [
+     "2025-07-21",
+     3
+    ],
+    [
+     "2025-07-22",
+     4
+    ],
+    [
+     "2025-07-24",
+     1
+    ],
+    [
+     "2025-07-27",
+     1
+    ],
+    [
+     "2025-07-29",
+     1
+    ],
+    [
+     "2025-07-31",
+     2
+    ]
+   ]
+  },
+  "oldsrc_X8selI7UB9g": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    }
+   ],
+   "rows": [
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ],
+    [
+     "SUBSCRIBER",
+     1,
+     98.78
+    ],
+    [
+     "YT_CHANNEL",
+     11,
+     104.99000000000001
+    ],
+    [
+     "YT_SEARCH",
+     8,
+     81.42
+    ],
+    [
+     "YT_OTHER_PAGE",
+     1,
+     0
+    ],
+    [
+     "SHORTS",
+     166,
+     65.6
+    ],
+    [
+     "SOUND_PAGE",
+     3,
+     8.05
+    ]
+   ]
+  },
+  "oldday_X8selI7UB9g": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "day",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "2025-07-14",
+     178
+    ],
+    [
+     "2025-07-18",
+     2
+    ],
+    [
+     "2025-07-19",
+     4
+    ],
+    [
+     "2025-07-21",
+     2
+    ],
+    [
+     "2025-07-22",
+     2
+    ],
+    [
+     "2025-07-31",
+     2
+    ]
+   ]
+  },
+  "new_by_video": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "video",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "likes",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "subscribersGained",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "4sWK-xgmaVI",
+     3,
+     0,
+     4,
+     8.27,
+     0,
+     0
+    ]
+   ]
+  },
   "by_day": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
@@ -1330,7 +2399,14 @@
      "dataType": "INTEGER"
     }
    ],
-   "rows": []
+   "rows": [
+    [
+     "2026-12-24",
+     3,
+     0,
+     0
+    ]
+   ]
   },
   "by_video": {
    "kind": "youtubeAnalytics#resultTable",
@@ -1361,7 +2437,15 @@
      "dataType": "FLOAT"
     }
    ],
-   "rows": []
+   "rows": [
+    [
+     "4sWK-xgmaVI",
+     3,
+     0,
+     4,
+     8.27
+    ]
+   ]
   },
   "traffic": {
    "kind": "youtubeAnalytics#resultTable",
@@ -1377,7 +2461,12 @@
      "dataType": "INTEGER"
     }
    ],
-   "rows": []
+   "rows": [
+    [
+     "YT_SEARCH",
+     3
+    ]
+   ]
   },
   "impressions_by_video": {
    "error": 400,
@@ -1401,14 +2490,30 @@
      "dataType": "INTEGER"
     }
    ],
-   "rows": []
+   "rows": [
+    [
+     "shorts",
+     3
+    ]
+   ]
   },
   "lifetime_by_month": {
    "error": 400,
-   "text": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Date range (2026-12-23) in field parameters.end-date does not align to chosen date dimension.\",\n    \"errors\": [\n      {\n        \"message\": \"Date range (2026-12-23) in field parameters.end-date does not align to chosen date dimension.\",\n        \"domain\""
+   "text": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Date range (2026-11-30) in field parameters.end-date does not align to chosen date dimension.\",\n    \"errors\": [\n      {\n        \"message\": \"Date range (2026-11-30) in field parameters.end-date does not align to chosen date dimension.\",\n        \"domain\""
   }
  },
+ "playlists_mine": [
+  [
+   "PLVTXsM9bLenHePLPrje3EvrrGQBm70fdr",
+   "New",
+   "private",
+   7
+  ]
+ ],
  "shorts_tab_ids": [
+  "O-gHyFSc0SU",
+  "Q1k0FhWcp0A",
+  "4sWK-xgmaVI",
   "5dNTWm5RBjU",
   "mu1QYWq_e2Q",
   "UcOiHNw2mYU",
@@ -1420,12 +2525,11 @@
   "tDJXhbggSoA",
   "GG964u9Rboc",
   "W13nc41QTi8",
-  "aaVS9va5PYw",
-  "FWgp7rXd35s",
-  "aZ-xbRoDWMQ",
-  "H1FQirENu4E"
+  "aaVS9va5PYw"
  ],
  "videos_tab_ids": [
+  "emAhWzQWgSA",
+  "4ScCYb23-RU",
   "0Fn37KHIr2E",
   "v66mbhljjOo",
   "EO9QW7L-cRM",
