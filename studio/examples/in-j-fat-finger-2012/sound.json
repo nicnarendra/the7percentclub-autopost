@@ -1,45 +1,45 @@
 {
  "kind": "short",
- "duration": 61.53,
+ "duration": 61.93,
  "sections": [
   {
    "start": 0.0,
-   "end": 10.68,
+   "end": 10.3,
    "story": "cold open: Nifty falls 900 points in 2 minutes",
    "mood": "urgent",
    "music": "Prelude and Action"
   },
   {
-   "start": 10.68,
-   "end": 21.06,
+   "start": 10.3,
+   "end": 19.92,
    "story": "the dealer, the client, the extra zero",
    "mood": "urgent",
    "music": "Prelude and Action"
   },
   {
-   "start": 21.06,
-   "end": 36.66,
+   "start": 19.92,
+   "end": 36.0,
    "story": "market order eats the book",
    "mood": "urgent",
    "music": "Prelude and Action"
   },
   {
-   "start": 36.66,
-   "end": 48.62,
+   "start": 36.0,
+   "end": 47.78,
    "story": "circuit and recovery",
    "mood": "urgent",
    "music": "Prelude and Action"
   },
   {
-   "start": 48.62,
-   "end": 55.15,
+   "start": 47.78,
+   "end": 54.72,
    "story": "the lesson: limit orders",
    "mood": "urgent",
    "music": "Prelude and Action"
   },
   {
-   "start": 55.15,
-   "end": 61.53,
+   "start": 54.72,
+   "end": 61.93,
    "story": "comment ask",
    "mood": "urgent",
    "music": "Prelude and Action"
@@ -47,81 +47,81 @@
  ],
  "cues": [
   {
-   "t": 7.175,
+   "t": 7.033,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 15.72,
+   "t": 15.34,
    "sfx": "click",
    "why": "hit"
   },
   {
-   "t": 20.128,
+   "t": 19.167,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 28.04,
+   "t": 27.23,
    "sfx": "pop",
    "why": "hit"
   },
   {
-   "t": 28.39,
+   "t": 27.58,
    "sfx": "pop",
    "why": "hit"
   },
   {
-   "t": 28.74,
+   "t": 27.93,
    "sfx": "pop",
    "why": "hit"
   },
   {
-   "t": 29.09,
+   "t": 28.28,
    "sfx": "pop",
    "why": "hit"
   },
   {
-   "t": 30.405,
+   "t": 29.88,
    "sfx": "drop",
    "why": "hit"
   },
   {
-   "t": 37.31,
-   "sfx": "drop",
-   "why": "turn"
-  },
-  {
-   "t": 49.13,
+   "t": 36.65,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 58.851,
+   "t": 48.29,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 59.075,
    "sfx": "pop",
    "why": "hit"
   }
  ],
  "turns": [
-  7.175,
-  20.128,
-  37.31,
-  49.13
+  7.033,
+  19.167,
+  36.65,
+  48.29
  ],
  "bed": {
   "track": "Prelude and Action",
-  "start": 16.86,
-  "beat_fit": 0.62,
+  "start": 13.74,
+  "beat_fit": 0.59,
   "why": "A driving, tense action cue at 129 BPM: a real two-minute market crash told like a heist; steady pulse under the story",
-  "loudness_5s_spread_db": 7.0,
+  "loudness_5s_spread_db": 5.0,
   "credit": "\"Prelude and Action\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
  },
  "speech": {
-  "voice_db": -27.5,
-  "music_db": -47.9
+  "voice_db": -27.4,
+  "music_db": -48.0
  },
  "loudness": {
-  "I": -13.9,
-  "TP": -1.8
+  "I": -14.3,
+  "TP": -1.2
  }
 }

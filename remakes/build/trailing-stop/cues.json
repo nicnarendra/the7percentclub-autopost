@@ -1,37 +1,37 @@
 [
  {
-  "t": 5.578,
+  "t": 5.66,
   "sfx": "drop",
   "gain": 0.5,
   "why": "turn"
  },
  {
-  "t": 29.435,
+  "t": 28.527,
   "sfx": "click",
   "gain": 0.3,
   "why": "hit"
  },
  {
-  "t": 32.664,
+  "t": 31.198,
   "sfx": "drop",
   "gain": 0.5,
   "why": "hit"
  },
  {
-  "t": 41.867,
+  "t": 39.714,
   "sfx": "drop",
   "gain": 0.5,
   "why": "hit"
  },
  {
-  "t": 49.96,
+  "t": 47.95,
   "sfx": "drop",
   "gain": 0.5,
   "why": "turn",
   "cut": 0.7
  },
  {
-  "t": 56.624,
+  "t": 55.252,
   "sfx": "pop",
   "gain": 0.35,
   "why": "hit"
