@@ -26,5 +26,18 @@
   "replaces": "2026-12-28-1900-short-payet-helicopter",
   "notes": [
     "2026-12-27: new opening (shock line first, under 3 s, hook visual in frame 1); Narendra approved the hook rework."
-  ]
+  ],
+  "results": {
+    "youtube": {
+      "id": "spi84pJ2_Jk",
+      "url": "https://youtube.com/shorts/spi84pJ2_Jk",
+      "privacy": "private",
+      "scheduled_for": "2026-12-28T19:00:00-05:00",
+      "posted_at": "2026-12-27T23:28:38.107743+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

@@ -26,5 +26,18 @@
   "replaces": "2026-12-27-1900-short-train-robbery",
   "notes": [
     "2026-12-27: new opening (shock line first, under 3 s, hook visual in frame 1); Narendra approved the hook rework."
-  ]
+  ],
+  "results": {
+    "youtube": {
+      "id": "rxtPAwCSqRA",
+      "url": "https://youtube.com/shorts/rxtPAwCSqRA",
+      "privacy": "private",
+      "scheduled_for": "2026-12-27T19:00:00-05:00",
+      "posted_at": "2026-12-27T23:28:35.343423+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }
