@@ -1,1 +1,435 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 9.216, "say": "Nobody fired a shot. Nobody forced a lock. And eighteen point nine million dollars vanished from a cash depot in Los Angeles."}, {"i": 1, "start": 9.565999999999999, "end": 14.579333333333333, "say": "The man behind it was Allen Pace, a safety inspector for Dunbar Armored."}, {"i": 2, "start": 14.929333333333332, "end": 20.866666666666667, "say": "His job let him walk the whole building. He took photos, and learned where every camera pointed."}, {"i": 3, "start": 21.216666666666665, "end": 27.595333333333333, "say": "Late one night in September 1997, he let five friends in, with his own keys."}, {"i": 4, "start": 27.94533333333333, "end": 31.486666666666665, "say": "They slipped past the cameras, and caught the guards on their break."}, {"i": 5, "start": 31.836666666666662, "end": 35.278, "say": "The guards were tied up. Not one shot was fired."}, {"i": 6, "start": 35.678, "end": 41.31666666666666, "say": "They loaded a rental truck with cash. It was the biggest cash robbery America had ever seen."}, {"i": 7, "start": 41.666666666666664, "end": 43.608, "say": "For two years, nobody was caught."}, {"i": 8, "start": 43.958, "end": 47.81933333333333, "say": "Then one of the gang paid a broker with bills still in their bank straps."}, {"i": 9, "start": 48.169333333333334, "end": 54.924, "say": "Pace got twenty four years. But more than thirteen million dollars was never found. So where is it?"}]}
+{
+ "total": 55.80466666666666,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 8.746666666666666,
+   "v": [
+    {
+     "t": "i_vault"
+    },
+    {
+     "t": "realmap",
+     "map": "dn_la",
+     "zoom": 1.3,
+     "at": [
+      960,
+      520
+     ],
+     "pins": {
+      "la": "DUNBAR DEPOT \u00b7 DOWNTOWN LA"
+     },
+     "dt": 4.64
+    }
+   ],
+   "cap": "$18.9 million vanished. Nobody fired a shot. Nobody forced a lock, at this cash depot in Los Angeles.",
+   "say": "Eighteen point nine million dollars vanished. Nobody fired a shot. Nobody forced a lock, at this cash depot in Los Angeles.",
+   "sents": [
+    [
+     0.2,
+     2.867,
+     "Eighteen point nine million dollars vanished."
+    ],
+    [
+     3.087,
+     4.623,
+     "Nobody fired a shot."
+    ],
+    [
+     4.843,
+     8.747,
+     "Nobody forced a lock, at this cash depot in Los Angeles."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 9.096666666666666,
+   "end": 14.11,
+   "v": [
+    {
+     "t": "i_depot",
+     "mode": "who"
+    }
+   ],
+   "say": "The man behind it was Allen Pace, a safety inspector for Dunbar Armored.",
+   "sents": [
+    [
+     9.097,
+     14.11,
+     "The man behind it was Allen Pace, a safety inspector for Dunbar Armored."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14.459999999999999,
+   "end": 20.397333333333332,
+   "v": [
+    {
+     "t": "i_depot"
+    },
+    {
+     "t": "i_plan",
+     "dt": 2.2
+    }
+   ],
+   "say": "His job let him walk the whole building. He took photos, and learned where every camera pointed.",
+   "sents": [
+    [
+     14.46,
+     16.956,
+     "His job let him walk the whole building."
+    ],
+    [
+     17.176,
+     20.397,
+     "He took photos, and learned where every camera pointed."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 20.74733333333333,
+   "end": 27.125999999999998,
+   "v": [
+    {
+     "t": "i_door"
+    }
+   ],
+   "cap": "Late one night in September 1997, he let 5 friends in, with his own keys.",
+   "say": "Late one night in September 1997, he let five friends in, with his own keys.",
+   "sents": [
+    [
+     20.747,
+     27.126,
+     "Late one night in September 1997, he let five friends in, with his own keys."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 27.475999999999996,
+   "end": 31.01733333333333,
+   "v": [
+    {
+     "t": "i_guards",
+     "mode": "break"
+    },
+    {
+     "t": "photo",
+     "img": "I01",
+     "tag": "AN ARMORED TRUCK \u00b7 NOT DUNBAR'S",
+     "dt": 2.4
+    }
+   ],
+   "say": "They slipped past the cameras, and caught the guards on their break.",
+   "sents": [
+    [
+     27.476,
+     31.017,
+     "They slipped past the cameras, and caught the guards on their break."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 31.367333333333328,
+   "end": 34.80866666666666,
+   "v": [
+    {
+     "t": "i_guards",
+     "mode": "tied"
+    }
+   ],
+   "pause": 0.4,
+   "say": "The guards were tied up. Not one shot was fired.",
+   "sents": [
+    [
+     31.367,
+     32.839,
+     "The guards were tied up."
+    ],
+    [
+     33.059,
+     34.809,
+     "Not one shot was fired."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 35.20866666666666,
+   "end": 40.847333333333324,
+   "v": [
+    {
+     "t": "i_vault"
+    }
+   ],
+   "say": "They loaded a rental truck with cash. It was the biggest cash robbery America had ever seen.",
+   "sents": [
+    [
+     35.209,
+     37.363,
+     "They loaded a rental truck with cash."
+    ],
+    [
+     37.583,
+     40.847,
+     "It was the biggest cash robbery America had ever seen."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 41.197333333333326,
+   "end": 43.13866666666666,
+   "v": [
+    {
+     "t": "i_calendar"
+    }
+   ],
+   "cap": "For 2 years, nobody was caught.",
+   "say": "For two years, nobody was caught.",
+   "sents": [
+    [
+     41.197,
+     43.139,
+     "For two years, nobody was caught."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 43.48866666666666,
+   "end": 47.349999999999994,
+   "v": [
+    {
+     "t": "i_broker"
+    }
+   ],
+   "say": "Then one of the gang paid a broker with bills still in their bank straps.",
+   "sents": [
+    [
+     43.489,
+     47.35,
+     "Then one of the gang paid a broker with bills still in their bank straps."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 47.699999999999996,
+   "end": 54.45466666666666,
+   "v": [
+    {
+     "t": "i_court"
+    },
+    {
+     "t": "big",
+     "text": "WHERE IS",
+     "text2": "THE MONEY?",
+     "bg": {
+      "t": "i_vault",
+      "still": 1
+     },
+     "at": 1
+    }
+   ],
+   "cap": "Pace got 24 years. But more than $13 million was never found. So where is it?",
+   "say": "Pace got twenty four years. But more than thirteen million dollars was never found. So where is it?",
+   "sents": [
+    [
+     47.7,
+     49.428,
+     "Pace got twenty four years."
+    ],
+    [
+     49.648,
+     52.997,
+     "But more than thirteen million dollars was never found."
+    ],
+    [
+     53.217,
+     54.455,
+     "So where is it?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "LOS ANGELES \u00b7 1997",
+  "l1": "NO GUNS FIRED",
+  "l2": "$18.9 MILLION GONE"
+ },
+ "score": [
+  {
+   "track": "Gathering Darkness",
+   "from": 0.0,
+   "to": 8.97,
+   "offset": 2,
+   "level": 0.04,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "no shot, no forced lock, and $18.9 million gone"
+  },
+  {
+   "track": "Crypto",
+   "from": 8.97,
+   "to": 20.53,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "the safety inspector who studied every camera"
+  },
+  {
+   "track": "Dark Walk",
+   "from": 20.53,
+   "to": 35.03,
+   "offset": 4,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "five men let in with his keys; guards caught on their break and tied up"
+  },
+  {
+   "track": "Volatile Reaction",
+   "from": 35.03,
+   "to": 41.03,
+   "offset": 8,
+   "level": 0.028,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "action",
+   "story": "the cash goes into a rental truck: the biggest cash robbery yet"
+  },
+  {
+   "track": "Investigations",
+   "from": 41.03,
+   "to": 47.53,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "two quiet years, then cash still in its bank straps gives them away"
+  },
+  {
+   "track": "Darkling",
+   "from": 47.53,
+   "to": 55.8,
+   "offset": 4,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "24 years for Pace, and more than $13 million still missing"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.47,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 4.57,
+   "vol": 0.4,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 9.12,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 16.68,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 20.77,
+   "vol": 0.35,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 27.5,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 29.9,
+   "vol": 0.25,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 31.39,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 35.23,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 41.22,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 43.51,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 47.72,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "wind",
+   "at": 49.73,
+   "vol": 0.08,
+   "why": "ambience",
+   "dur": 4.0,
+   "fade": 1.2
+  },
+  {
+   "name": "boom",
+   "at": 53.24,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ],
+ "turns": [
+  4.56,
+  9.1,
+  16.66,
+  20.75,
+  27.48,
+  31.37,
+  35.21,
+  41.2,
+  43.49,
+  47.7,
+  53.22
+ ]
+}

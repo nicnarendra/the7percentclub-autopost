@@ -1,1 +1,466 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 7.88, "say": "One night in 1971, a man in London switched on his radio, and heard a bank robbery happening live."}, {"i": 1, "start": 8.28, "end": 13.015999999999998, "say": "A gang had rented a leather shop on Baker Street, two doors from Lloyds Bank."}, {"i": 2, "start": 13.366, "end": 19.019333333333332, "say": "Over weekends, they dug a tunnel about forty feet long, under the restaurant in between."}, {"i": 3, "start": 19.369333333333334, "end": 23.294666666666668, "say": "On the night of September eleventh, they broke up through the vault floor."}, {"i": 4, "start": 23.644666666666666, "end": 26.780666666666665, "say": "A lookout on a rooftop talked to them by walkie-talkie."}, {"i": 5, "start": 27.130666666666666, "end": 33.79333333333334, "say": "A few streets away, radio ham Robert Rowlands heard every word. He recorded it, and called the police."}, {"i": 6, "start": 34.14333333333333, "end": 41.73, "say": "Police checked seven hundred and fifty banks. They even came to this one. But the vault door looked untouched, so they left."}, {"i": 7, "start": 42.129999999999995, "end": 48.28066666666666, "say": "On Monday morning, staff opened the vault. Two hundred and sixty-eight boxes had been emptied."}, {"i": 8, "start": 48.63066666666666, "end": 55.31466666666666, "say": "At least one and a half million pounds was gone. Only about two hundred and thirty thousand was ever found."}, {"i": 9, "start": 55.66466666666666, "end": 59.553999999999995, "say": "Four men went to prison. So what was really in those boxes?"}]}
+{
+ "total": 60.291999999999994,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 7.268,
+   "v": [
+    {
+     "t": "b_radio",
+     "mode": "listen"
+    }
+   ],
+   "pause": 0.4,
+   "say": "He heard a bank robbery live, on his radio. It was one night in London, in 1971.",
+   "sents": [
+    [
+     0.2,
+     3.101,
+     "He heard a bank robbery live, on his radio."
+    ],
+    [
+     3.321,
+     7.268,
+     "It was one night in London, in 1971."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7.668,
+   "end": 12.404,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "bs_street",
+     "zoom": 1.4,
+     "at": [
+      960,
+      540
+     ],
+     "pins": {
+      "bank": "LLOYDS BANK"
+     }
+    },
+    {
+     "t": "b_street",
+     "dt": 2.0
+    }
+   ],
+   "say": "A gang had rented a leather shop on Baker Street, two doors from Lloyds Bank.",
+   "sents": [
+    [
+     7.668,
+     12.404,
+     "A gang had rented a leather shop on Baker Street, two doors from Lloyds Bank."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 12.754,
+   "end": 18.407333333333334,
+   "v": [
+    {
+     "t": "b_tunnel"
+    }
+   ],
+   "cap": "Over weekends, they dug a tunnel about 40 feet long, under the restaurant in between.",
+   "say": "Over weekends, they dug a tunnel about forty feet long, under the restaurant in between.",
+   "sents": [
+    [
+     12.754,
+     18.407,
+     "Over weekends, they dug a tunnel about forty feet long, under the restaurant in between."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 18.75733333333333,
+   "end": 22.682666666666666,
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "break"
+    }
+   ],
+   "cap": "On the night of September 11, they broke up through the vault floor.",
+   "say": "On the night of September eleventh, they broke up through the vault floor.",
+   "sents": [
+    [
+     18.757,
+     22.683,
+     "On the night of September eleventh, they broke up through the vault floor."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 23.032666666666664,
+   "end": 26.168666666666663,
+   "v": [
+    {
+     "t": "b_roof"
+    }
+   ],
+   "say": "A lookout on a rooftop talked to them by walkie-talkie.",
+   "sents": [
+    [
+     23.033,
+     26.169,
+     "A lookout on a rooftop talked to them by walkie-talkie."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 26.518666666666665,
+   "end": 33.18133333333333,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "bs_street",
+     "zoom": 1.4,
+     "at": [
+      900,
+      540
+     ],
+     "pins": {
+      "radio": "WIMPOLE STREET",
+      "bank": "THE BANK"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "B01",
+     "tag": "WIMPOLE STREET TODAY",
+     "dt": 2.0
+    },
+    {
+     "t": "b_radio",
+     "mode": "call",
+     "at": 1
+    }
+   ],
+   "say": "A few streets away, radio ham Robert Rowlands heard every word. He recorded it, and called the police.",
+   "sents": [
+    [
+     26.519,
+     30.849,
+     "A few streets away, radio ham Robert Rowlands heard every word."
+    ],
+    [
+     31.069,
+     33.181,
+     "He recorded it, and called the police."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 33.53133333333333,
+   "end": 41.117999999999995,
+   "v": [
+    {
+     "t": "b_police",
+     "mode": "search"
+    },
+    {
+     "t": "b_police",
+     "mode": "door",
+     "at": 1
+    }
+   ],
+   "cap": "Police checked 750 banks. They even came to this one. But the vault door looked untouched, so they left.",
+   "pause": 0.4,
+   "say": "Police checked seven hundred and fifty banks. They even came to this one. But the vault door looked untouched, so they left.",
+   "sents": [
+    [
+     33.531,
+     36.07,
+     "Police checked seven hundred and fifty banks."
+    ],
+    [
+     36.29,
+     38.167,
+     "They even came to this one."
+    ],
+    [
+     38.387,
+     41.118,
+     "But the vault door looked untouched, so they left."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 41.517999999999994,
+   "end": 47.66866666666666,
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "break"
+    },
+    {
+     "t": "b_vault",
+     "mode": "empty",
+     "at": 1
+    }
+   ],
+   "cap": "On Monday morning, staff opened the vault. 268 boxes had been emptied.",
+   "say": "On Monday morning, staff opened the vault. Two hundred and sixty-eight boxes had been emptied.",
+   "sents": [
+    [
+     41.518,
+     44.206,
+     "On Monday morning, staff opened the vault."
+    ],
+    [
+     44.426,
+     47.669,
+     "Two hundred and sixty-eight boxes had been emptied."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 48.01866666666666,
+   "end": 54.70266666666666,
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "cash"
+    },
+    {
+     "t": "num",
+     "value": 231000,
+     "prefix": "£",
+     "caption": "ALL THAT WAS EVER FOUND",
+     "bg": {
+      "t": "b_vault",
+      "mode": "cash"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "At least £1.5 million was gone. Only about £230,000 was ever found.",
+   "say": "At least one and a half million pounds was gone. Only about two hundred and thirty thousand was ever found.",
+   "sents": [
+    [
+     48.019,
+     50.92,
+     "At least one and a half million pounds was gone."
+    ],
+    [
+     51.14,
+     54.703,
+     "Only about two hundred and thirty thousand was ever found."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 55.05266666666666,
+   "end": 58.94199999999999,
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "empty"
+    },
+    {
+     "t": "big",
+     "text": "WHAT WAS IN",
+     "text2": "THOSE BOXES?",
+     "bg": {
+      "t": "b_vault",
+      "mode": "empty"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "4 men went to prison. So what was really in those boxes?",
+   "say": "Four men went to prison. So what was really in those boxes?",
+   "sents": [
+    [
+     55.053,
+     56.631,
+     "Four men went to prison."
+    ],
+    [
+     56.851,
+     58.942,
+     "So what was really in those boxes?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "LONDON · 1971",
+  "l1": "THEY DUG UNDER A BANK",
+  "l2": "A MAN HEARD IT LIVE"
+ },
+ "turns": [
+  7.67,
+  12.76,
+  18.76,
+  23.03,
+  26.52,
+  31.07,
+  33.53,
+  38.39,
+  41.52,
+  44.43,
+  48.02,
+  55.05,
+  56.85
+ ],
+ "score": [
+  {
+   "track": "Ether Vox",
+   "from": 0.0,
+   "to": 7.5,
+   "offset": 3,
+   "level": 0.036,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "a man at his radio hears a bank robbery happening live"
+  },
+  {
+   "track": "Dark Walk",
+   "from": 7.5,
+   "to": 22.89,
+   "offset": 8,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "the leather shop, the tunnel under the restaurant, the break-in"
+  },
+  {
+   "track": "Night Vigil",
+   "from": 22.89,
+   "to": 41.29,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "tense",
+   "story": "the rooftop lookout; the radio ham calls police; they check the bank and leave"
+  },
+  {
+   "track": "Oppressive Gloom",
+   "from": 41.39,
+   "to": 54.79,
+   "offset": 8,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "dark",
+   "story": "Monday: 268 boxes emptied, at least £1.5 million gone"
+  },
+  {
+   "track": "Darkling",
+   "from": 54.89,
+   "to": 60.29,
+   "offset": 6,
+   "level": 0.032,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "four men jailed; what was really in those boxes?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.28,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "whoosh",
+   "at": 7.69,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 12.79,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 18.79,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "wind",
+   "at": 23.09,
+   "vol": 0.1,
+   "why": "ambience",
+   "dur": 3.2,
+   "fade": 1.0
+  },
+  {
+   "name": "tick",
+   "at": 26.54,
+   "vol": 0.35,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 31.09,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 33.59,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 38.41,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "drone",
+   "at": 41.54,
+   "vol": 0.12,
+   "why": "ambience",
+   "dur": 3.0,
+   "fade": 1.0
+  },
+  {
+   "name": "boom",
+   "at": 44.45,
+   "vol": 0.5,
+   "why": "reveal"
+  },
+  {
+   "name": "thud",
+   "at": 48.04,
+   "vol": 0.45,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 55.07,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 56.87,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ]
+}

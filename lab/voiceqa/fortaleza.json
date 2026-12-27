@@ -1,1 +1,442 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 8.882666666666665, "say": "On a Monday morning in 2005, staff at Brazil's Central Bank in Fortaleza opened the vault, and found a hole in the floor."}, {"i": 1, "start": 9.382666666666665, "end": 14.673333333333332, "say": "Three months earlier, a new shop had opened down the street, selling artificial grass."}, {"i": 2, "start": 15.023333333333332, "end": 17.391333333333332, "say": "Behind its door, a gang was digging."}, {"i": 3, "start": 17.74133333333333, "end": 22.242666666666665, "say": "Their tunnel ran seventy-eight metres, four metres down, under the streets."}, {"i": 4, "start": 22.592666666666663, "end": 26.133999999999997, "say": "It had lights, wooden supports, and even air conditioning."}, {"i": 5, "start": 26.483999999999995, "end": 31.987999999999992, "say": "One weekend in August, they broke into the vault, and carried the cash out, bag by bag."}, {"i": 6, "start": 32.337999999999994, "end": 39.42733333333333, "say": "Almost a hundred and sixty-five million reais, all in fifty-real notes. About three and a half tonnes of money."}, {"i": 7, "start": 39.777333333333324, "end": 42.93466666666666, "say": "It was the biggest bank robbery in Brazil's history."}, {"i": 8, "start": 43.28466666666666, "end": 48.645999999999994, "say": "Police tracked many of them down. Courts handed out a hundred and nineteen convictions."}, {"i": 9, "start": 48.995999999999995, "end": 53.44, "say": "But only about a third of the money came back. So where is the rest?"}]}
+{
+ "total": 54.114,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 8.164,
+   "v": [
+    {
+     "t": "f_vault",
+     "mode": "hole"
+    }
+   ],
+   "pause": 0.5,
+   "say": "They opened the vault and found a tunnel. This was Brazil's Central Bank in Fortaleza, on a Monday morning in 2005.",
+   "sents": [
+    [
+     0.2,
+     2.376,
+     "They opened the vault and found a tunnel."
+    ],
+    [
+     2.596,
+     8.164,
+     "This was Brazil's Central Bank in Fortaleza, on a Monday morning in 2005."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 8.664,
+   "end": 13.954666666666666,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "fz_bank",
+     "zoom": 1.4,
+     "at": [
+      960,
+      540
+     ],
+     "pins": {
+      "bank": "BANCO CENTRAL"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "F03",
+     "tag": "CENTRO, FORTALEZA",
+     "dt": 1.6
+    },
+    {
+     "t": "f_shop",
+     "dt": 3.4
+    }
+   ],
+   "say": "Three months earlier, a new shop had opened down the street, selling artificial grass.",
+   "sents": [
+    [
+     8.664,
+     13.955,
+     "Three months earlier, a new shop had opened down the street, selling artificial grass."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14.304666666666666,
+   "end": 16.672666666666665,
+   "v": [
+    {
+     "t": "f_dig"
+    }
+   ],
+   "say": "Behind its door, a gang was digging.",
+   "sents": [
+    [
+     14.305,
+     16.673,
+     "Behind its door, a gang was digging."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 17.022666666666666,
+   "end": 21.524,
+   "v": [
+    {
+     "t": "f_section",
+     "mode": "plain"
+    }
+   ],
+   "cap": "Their tunnel ran 78 metres, 4 metres down, under the streets.",
+   "say": "Their tunnel ran seventy-eight metres, four metres down, under the streets.",
+   "sents": [
+    [
+     17.023,
+     21.524,
+     "Their tunnel ran seventy-eight metres, four metres down, under the streets."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 21.874,
+   "end": 25.415333333333333,
+   "v": [
+    {
+     "t": "f_section",
+     "mode": "detail"
+    }
+   ],
+   "say": "It had lights, wooden supports, and even air conditioning.",
+   "sents": [
+    [
+     21.874,
+     25.415,
+     "It had lights, wooden supports, and even air conditioning."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 25.76533333333333,
+   "end": 31.26933333333333,
+   "v": [
+    {
+     "t": "f_vault",
+     "mode": "break"
+    }
+   ],
+   "say": "One weekend in August, they broke into the vault, and carried the cash out, bag by bag.",
+   "sents": [
+    [
+     25.765,
+     31.269,
+     "One weekend in August, they broke into the vault, and carried the cash out, bag by bag."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 31.61933333333333,
+   "end": 38.75133333333333,
+   "v": [
+    {
+     "t": "num",
+     "value": 165,
+     "prefix": "R$",
+     "suffix": "M",
+     "caption": "ALMOST, IN R$50 NOTES",
+     "bg": {
+      "t": "f_cash"
+     }
+    },
+    {
+     "t": "f_cash",
+     "at": 1
+    }
+   ],
+   "cap": "Almost R$165 million, all in R$50 notes. About 3.5 tonnes of money.",
+   "say": "Almost a hundred and sixty-five million ray-ice, all in fifty-real notes. About three and a half tonnes of money.",
+   "sents": [
+    [
+     31.619,
+     36.441,
+     "Almost a hundred and sixty-five million ray-ice, all in fifty-real notes."
+    ],
+    [
+     36.661,
+     38.751,
+     "About three and a half tonnes of money."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 39.10133333333333,
+   "end": 42.25866666666666,
+   "v": [
+    {
+     "t": "photo",
+     "img": "F01",
+     "tag": "BANCO CENTRAL DO BRASIL \u00b7 FORTALEZA"
+    },
+    {
+     "t": "photo",
+     "img": "F02",
+     "tag": "THE SAME BUILDING",
+     "dt": 2.0
+    }
+   ],
+   "say": "It was the biggest bank robbery in Brazil's history.",
+   "sents": [
+    [
+     39.101,
+     42.259,
+     "It was the biggest bank robbery in Brazil's history."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 42.608666666666664,
+   "end": 47.97,
+   "v": [
+    {
+     "t": "f_court"
+    },
+    {
+     "t": "f_court",
+     "at": 1
+    }
+   ],
+   "cap": "Police tracked many of them down. Courts handed out 119 convictions.",
+   "say": "Police tracked many of them down. Courts handed out a hundred and nineteen convictions.",
+   "sents": [
+    [
+     42.609,
+     44.657,
+     "Police tracked many of them down."
+    ],
+    [
+     44.877,
+     47.97,
+     "Courts handed out a hundred and nineteen convictions."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 48.32,
+   "end": 52.764,
+   "v": [
+    {
+     "t": "f_cash",
+     "mode": "empty"
+    },
+    {
+     "t": "big",
+     "text": "WHERE IS",
+     "text2": "THE REST?",
+     "bg": {
+      "t": "f_cash",
+      "mode": "empty"
+     },
+     "at": 1
+    }
+   ],
+   "say": "But only about a third of the money came back. So where is the rest?",
+   "sents": [
+    [
+     48.32,
+     51.029,
+     "But only about a third of the money came back."
+    ],
+    [
+     51.249,
+     52.764,
+     "So where is the rest?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "BRAZIL \u00b7 2005",
+  "l1": "THEY DUG 78 METRES",
+  "l2": "INTO A CENTRAL BANK"
+ },
+ "score": [
+  {
+   "track": "Gathering Darkness",
+   "from": 0.0,
+   "to": 8.5,
+   "offset": 5,
+   "level": 0.036,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "Monday morning: a hole in the floor of the Central Bank's vault"
+  },
+  {
+   "track": "Investigations",
+   "from": 8.5,
+   "to": 25.58,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "the artificial-grass shop, the 78-metre tunnel with lights and air conditioning"
+  },
+  {
+   "track": "Intended Force",
+   "from": 25.58,
+   "to": 38.92,
+   "offset": 12,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "action",
+   "story": "one weekend: the vault, the bags, R$165 million in R$50 notes"
+  },
+  {
+   "track": "The Descent",
+   "from": 38.92,
+   "to": 48.12,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "tense",
+   "story": "the biggest bank robbery in Brazil; police and 119 convictions"
+  },
+  {
+   "track": "Ether Vox",
+   "from": 48.22,
+   "to": 54.11,
+   "offset": 6,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "only a third came back; where is the rest?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.28,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 7.02,
+   "vol": 0.4,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 8.68,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 14.32,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 17.04,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 21.89,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "riser",
+   "at": 24.28,
+   "vol": 0.18,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 25.78,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 31.64,
+   "vol": 0.5,
+   "why": "reveal"
+  },
+  {
+   "name": "thud",
+   "at": 36.64,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 39.12,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 42.62,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 44.89,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "drone",
+   "at": 48.37,
+   "vol": 0.12,
+   "why": "ambience",
+   "dur": 3.0,
+   "fade": 1.0
+  },
+  {
+   "name": "thud",
+   "at": 48.34,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 51.26,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ],
+ "turns": [
+  8.66,
+  14.3,
+  17.02,
+  21.87,
+  25.76,
+  31.62,
+  36.62,
+  39.1,
+  42.6,
+  44.87,
+  48.32,
+  51.24
+ ]
+}

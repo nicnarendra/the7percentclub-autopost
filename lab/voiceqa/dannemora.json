@@ -1,1 +1,464 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 6.884, "say": "At the morning count, two beds held piles of clothes, shaped like sleeping men. The men were gone."}, {"i": 1, "start": 7.284000000000001, "end": 14.921333333333333, "say": "Richard Matt and David Sweat, both convicted killers, had broken out of Clinton Correctional, in Dannemora, New York."}, {"i": 2, "start": 15.271333333333335, "end": 21.991333333333333, "say": "A prison worker, Joyce Mitchell, had passed them hacksaw blades and drill bits, some hidden in ground beef."}, {"i": 3, "start": 22.341333333333335, "end": 27.717333333333336, "say": "They cut through the backs of their cells, and climbed down into a maze of tunnels and pipes."}, {"i": 4, "start": 28.067333333333334, "end": 33.806, "say": "They cut into a steam pipe, crawled through it, and came up out of a manhole, outside the walls."}, {"i": 5, "start": 34.156, "end": 37.85333333333333, "say": "On the pipe, they left a note. It said, have a nice day."}, {"i": 6, "start": 38.35333333333333, "end": 42.001333333333335, "say": "More than eight hundred officers searched the woods for three weeks."}, {"i": 7, "start": 42.35133333333333, "end": 44.86866666666666, "say": "Matt was shot dead near the town of Malone."}, {"i": 8, "start": 45.218666666666664, "end": 49.76266666666666, "say": "Two days later, Sweat was shot and caught, less than two miles from Canada."}, {"i": 9, "start": 50.11266666666666, "end": 54.21533333333333, "say": "Joyce Mitchell went to prison too. So how did nobody notice?"}]}
+{
+ "total": 55.18133333333333,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 6.5,
+   "v": [
+    {
+     "t": "d_cell"
+    },
+    {
+     "t": "d_cell",
+     "at": 1
+    }
+   ],
+   "pause": 0.4,
+   "say": "Two killers stuffed their beds with clothes, and vanished. At the morning count, the beds looked like sleeping men.",
+   "sents": [
+    [
+     0.2,
+     3.165,
+     "Two killers stuffed their beds with clothes, and vanished."
+    ],
+    [
+     3.385,
+     6.5,
+     "At the morning count, the beds looked like sleeping men."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 6.9,
+   "end": 14.537333333333333,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "dn_region",
+     "zoom": 1.3,
+     "at": [
+      900,
+      560
+     ],
+     "pins": {
+      "prison": "CLINTON CORRECTIONAL"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "D01",
+     "tag": "CLINTON PRISON FROM THE AIR \u00b7 1929",
+     "dt": 3.2
+    }
+   ],
+   "say": "Richard Matt and David Sweat, both convicted killers, had broken out of Clinton Correctional, in Dannemora, New York.",
+   "sents": [
+    [
+     6.9,
+     14.537,
+     "Richard Matt and David Sweat, both convicted killers, had broken out of Clinton Correctional, in Dannemora, New York."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14.887333333333334,
+   "end": 21.607333333333333,
+   "v": [
+    {
+     "t": "d_meat"
+    }
+   ],
+   "say": "A prison worker, Joyce Mitchell, had passed them hacksaw blades and drill bits, some hidden in ground beef.",
+   "sents": [
+    [
+     14.887,
+     21.607,
+     "A prison worker, Joyce Mitchell, had passed them hacksaw blades and drill bits, some hidden in ground beef."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 21.957333333333334,
+   "end": 27.333333333333336,
+   "v": [
+    {
+     "t": "d_cut"
+    },
+    {
+     "t": "d_pipe",
+     "mode": "maze",
+     "dt": 2.6
+    }
+   ],
+   "say": "They cut through the backs of their cells, and climbed down into a maze of tunnels and pipes.",
+   "sents": [
+    [
+     21.957,
+     27.333,
+     "They cut through the backs of their cells, and climbed down into a maze of tunnels and pipes."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 27.683333333333334,
+   "end": 33.422,
+   "v": [
+    {
+     "t": "d_pipe",
+     "mode": "crawl"
+    },
+    {
+     "t": "d_manhole",
+     "dt": 3.6
+    }
+   ],
+   "say": "They cut into a steam pipe, crawled through it, and came up out of a manhole, outside the walls.",
+   "sents": [
+    [
+     27.683,
+     33.422,
+     "They cut into a steam pipe, crawled through it, and came up out of a manhole, outside the walls."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 33.772,
+   "end": 37.46933333333333,
+   "v": [
+    {
+     "t": "d_note"
+    },
+    {
+     "t": "d_note",
+     "at": 1
+    }
+   ],
+   "pause": 0.5,
+   "say": "On the pipe, they left a note. It said, have a nice day.",
+   "sents": [
+    [
+     33.772,
+     35.607,
+     "On the pipe, they left a note."
+    ],
+    [
+     35.827,
+     37.469,
+     "It said, have a nice day."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 37.96933333333333,
+   "end": 41.617333333333335,
+   "v": [
+    {
+     "t": "d_search",
+     "mode": "woods"
+    },
+    {
+     "t": "photo",
+     "img": "D02",
+     "tag": "SEARCH TEAM IN THE WOODS \u00b7 JUNE 2015",
+     "dt": 2.4
+    }
+   ],
+   "cap": "More than 800 officers searched the woods for 3 weeks.",
+   "say": "More than eight hundred officers searched the woods for three weeks.",
+   "sents": [
+    [
+     37.969,
+     41.617,
+     "More than eight hundred officers searched the woods for three weeks."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 41.96733333333333,
+   "end": 44.48466666666666,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "dn_region",
+     "zoom": 1.3,
+     "at": [
+      1000,
+      520
+     ],
+     "pins": {
+      "malone": "MALONE"
+     }
+    },
+    {
+     "t": "d_search",
+     "mode": "end",
+     "dt": 1.6
+    }
+   ],
+   "say": "Matt was shot dead near the town of Malone.",
+   "sents": [
+    [
+     41.967,
+     44.485,
+     "Matt was shot dead near the town of Malone."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 44.834666666666664,
+   "end": 49.37866666666666,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "dn_region",
+     "zoom": 1.3,
+     "at": [
+      1000,
+      480
+     ],
+     "pins": {
+      "border": "CANADA BORDER"
+     }
+    },
+    {
+     "t": "d_search",
+     "mode": "caught",
+     "dt": 2.0
+    }
+   ],
+   "cap": "2 days later, Sweat was shot and caught, less than 2 miles from Canada.",
+   "say": "Two days later, Sweat was shot and caught, less than two miles from Canada.",
+   "sents": [
+    [
+     44.835,
+     49.379,
+     "Two days later, Sweat was shot and caught, less than two miles from Canada."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 49.72866666666666,
+   "end": 53.831333333333326,
+   "v": [
+    {
+     "t": "d_meat"
+    },
+    {
+     "t": "big",
+     "text": "HOW DID",
+     "text2": "NOBODY NOTICE?",
+     "bg": {
+      "t": "d_cell"
+     },
+     "at": 1
+    }
+   ],
+   "say": "Joyce Mitchell went to prison too. So how did nobody notice?",
+   "sents": [
+    [
+     49.729,
+     51.755,
+     "Joyce Mitchell went to prison too."
+    ],
+    [
+     51.975,
+     53.831,
+     "So how did nobody notice?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "NEW YORK \u00b7 2015",
+  "l1": "2 KILLERS VANISHED",
+  "l2": "FROM A MAX PRISON"
+ },
+ "turns": [
+  3.38,
+  6.89,
+  14.89,
+  21.96,
+  27.69,
+  33.78,
+  35.83,
+  37.97,
+  41.97,
+  44.84,
+  49.73,
+  51.98
+ ],
+ "score": [
+  {
+   "track": "Unseen Horrors",
+   "from": 0.0,
+   "to": 6.51,
+   "offset": 4,
+   "level": 0.04,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "the morning count: two beds hold clothes, not men"
+  },
+  {
+   "track": "Dark Fog",
+   "from": 6.51,
+   "to": 21.82,
+   "offset": 8,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "dark",
+   "story": "two convicted killers; the worker who smuggled them blades in meat"
+  },
+  {
+   "track": "The Descent",
+   "from": 21.82,
+   "to": 33.62,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "tense",
+   "story": "cutting through the cells, down into the pipes, out a manhole"
+  },
+  {
+   "track": "Ether Vox",
+   "from": 33.62,
+   "to": 37.82,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "eerie",
+   "story": "the note on the pipe: have a nice day"
+  },
+  {
+   "track": "Night Vigil",
+   "from": 37.82,
+   "to": 49.52,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "tense",
+   "story": "800 officers search the woods; one shot dead, one caught near Canada"
+  },
+  {
+   "track": "Ghost Story",
+   "from": 49.62,
+   "to": 55.18,
+   "offset": 4,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "the worker goes to prison too; how did nobody notice?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.18,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 3.42,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 6.92,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 14.92,
+   "vol": 0.35,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 21.98,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "drone",
+   "at": 27.72,
+   "vol": 0.12,
+   "why": "ambience",
+   "dur": 5.0,
+   "fade": 1.2
+  },
+  {
+   "name": "whoosh",
+   "at": 27.71,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 33.8,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 35.85,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "wind",
+   "at": 38.02,
+   "vol": 0.1,
+   "why": "ambience",
+   "dur": 3.5,
+   "fade": 1.0
+  },
+  {
+   "name": "thud",
+   "at": 37.99,
+   "vol": 0.35,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 41.99,
+   "vol": 0.5,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 44.86,
+   "vol": 0.5,
+   "why": "hit"
+  },
+  {
+   "name": "whoosh",
+   "at": 49.75,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 52.0,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ]
+}

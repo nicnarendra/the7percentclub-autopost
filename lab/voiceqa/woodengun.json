@@ -1,1 +1,478 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 6.222666666666667, "say": "He walked out of what the papers called the strongest jail in Indiana. His gun was carved from wood."}, {"i": 1, "start": 6.572666666666667, "end": 14.764666666666667, "say": "This was John Dillinger, the most famous bank robber in America, locked up in Crown Point in March 1934."}, {"i": 2, "start": 15.114666666666666, "end": 19.27466666666667, "say": "Days earlier, in his cell, he had carved a fake pistol out of wood."}, {"i": 3, "start": 19.624666666666666, "end": 24.367333333333335, "say": "On a Saturday morning, he pushed it at a guard. The deputies put their hands up."}, {"i": 4, "start": 24.717333333333332, "end": 29.645333333333333, "say": "He made it through five locked doors, and shut guards and prisoners in behind him."}, {"i": 5, "start": 29.99533333333333, "end": 33.66466666666666, "say": "He grabbed two machine guns, and took the sheriff's own Ford."}, {"i": 6, "start": 34.01466666666666, "end": 39.22, "say": "With two hostages, he drove west into Illinois, then let them go unharmed."}, {"i": 7, "start": 39.56999999999999, "end": 46.44599999999999, "say": "But driving a stolen car over a state line was a federal crime. Now federal agents were after him."}, {"i": 8, "start": 46.79599999999999, "end": 51.06266666666666, "say": "Four months later, agents shot him dead outside a Chicago cinema."}, {"i": 9, "start": 51.41266666666666, "end": 57.05799999999999, "say": "Some say a real gun was smuggled in. So was it really wood? What do you think?"}]}
+{
+ "total": 58.36533333333333,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 6.180000000000001,
+   "v": [
+    {
+     "t": "w_gun"
+    },
+    {
+     "t": "photo",
+     "img": "W01",
+     "tag": "LAKE COUNTY JAIL \u00b7 CROWN POINT",
+     "at": 1
+    }
+   ],
+   "say": "He broke out of jail with a gun carved from wood. The papers called it the strongest jail in Indiana.",
+   "sents": [
+    [
+     0.2,
+     2.973,
+     "He broke out of jail with a gun carved from wood."
+    ],
+    [
+     3.193,
+     6.18,
+     "The papers called it the strongest jail in Indiana."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 6.53,
+   "end": 14.722000000000001,
+   "v": [
+    {
+     "t": "photo",
+     "img": "W02F",
+     "tag": "JOHN DILLINGER \u00b7 FBI PHOTO",
+     "kb": [
+      1.0,
+      1.06,
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "realmap",
+     "map": "jd_crownpoint",
+     "zoom": 1.3,
+     "at": [
+      1060,
+      600
+     ],
+     "pins": {
+      "jail": "CROWN POINT JAIL"
+     },
+     "dt": 3.4
+    }
+   ],
+   "say": "This was John Dillinger, the most famous bank robber in America, locked up in Crown Point in March 1934.",
+   "sents": [
+    [
+     6.53,
+     14.722,
+     "This was John Dillinger, the most famous bank robber in America, locked up in Crown Point in March 1934."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 15.072,
+   "end": 19.232,
+   "v": [
+    {
+     "t": "w_carve"
+    }
+   ],
+   "say": "Days earlier, in his cell, he had carved a fake pistol out of wood.",
+   "sents": [
+    [
+     15.072,
+     19.232,
+     "Days earlier, in his cell, he had carved a fake pistol out of wood."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 19.582,
+   "end": 24.324666666666666,
+   "v": [
+    {
+     "t": "w_hands"
+    }
+   ],
+   "say": "On a Saturday morning, he pushed it at a guard. The deputies put their hands up.",
+   "sents": [
+    [
+     19.582,
+     22.377,
+     "On a Saturday morning, he pushed it at a guard."
+    ],
+    [
+     22.597,
+     24.325,
+     "The deputies put their hands up."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 24.674666666666667,
+   "end": 29.602666666666668,
+   "v": [
+    {
+     "t": "w_doors"
+    },
+    {
+     "t": "w_lock",
+     "dt": 2.8
+    }
+   ],
+   "cap": "He made it through 5 locked doors, and shut guards and prisoners in behind him.",
+   "say": "He made it through five locked doors, and shut guards and prisoners in behind him.",
+   "sents": [
+    [
+     24.675,
+     29.603,
+     "He made it through five locked doors, and shut guards and prisoners in behind him."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 29.952666666666666,
+   "end": 33.622,
+   "v": [
+    {
+     "t": "w_car",
+     "mode": "take"
+    }
+   ],
+   "say": "He grabbed two machine guns, and took the sheriff's own Ford.",
+   "sents": [
+    [
+     29.953,
+     33.622,
+     "He grabbed two machine guns, and took the sheriff's own Ford."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 33.972,
+   "end": 39.17733333333334,
+   "v": [
+    {
+     "t": "w_car",
+     "mode": "west"
+    },
+    {
+     "t": "realmap",
+     "map": "jd_crownpoint",
+     "zoom": 1.2,
+     "at": [
+      980,
+      520
+     ],
+     "pins": {
+      "chicago": "ILLINOIS"
+     },
+     "dt": 2.2
+    },
+    {
+     "t": "w_car",
+     "mode": "free",
+     "dt": 3.6
+    }
+   ],
+   "cap": "With 2 hostages, he drove west into Illinois, then let them go unharmed.",
+   "say": "With two hostages, he drove west into Illinois, then let them go unharmed.",
+   "sents": [
+    [
+     33.972,
+     39.177,
+     "With two hostages, he drove west into Illinois, then let them go unharmed."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 39.52733333333333,
+   "end": 46.40333333333333,
+   "v": [
+    {
+     "t": "photo",
+     "img": "W03",
+     "tag": "WANTED NOTICE \u00b7 12 MARCH 1934",
+     "kb": [
+      1.05,
+      1.35,
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       70
+      ]
+     ]
+    }
+   ],
+   "say": "But driving a stolen car over a state line was a federal crime. Now federal agents were after him.",
+   "sents": [
+    [
+     39.527,
+     43.901,
+     "But driving a stolen car over a state line was a federal crime."
+    ],
+    [
+     44.121,
+     46.403,
+     "Now federal agents were after him."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 46.75333333333333,
+   "end": 51.019999999999996,
+   "v": [
+    {
+     "t": "w_cinema"
+    }
+   ],
+   "cap": "4 months later, agents shot him dead outside a Chicago cinema.",
+   "say": "Four months later, agents shot him dead outside a Chicago cinema.",
+   "sents": [
+    [
+     46.753,
+     51.02,
+     "Four months later, agents shot him dead outside a Chicago cinema."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 51.37,
+   "end": 57.01533333333333,
+   "v": [
+    {
+     "t": "photo",
+     "img": "W04",
+     "tag": "THE OLD JAIL TODAY"
+    },
+    {
+     "t": "w_gun",
+     "mode": "ask",
+     "at": 1
+    }
+   ],
+   "say": "Some say a real gun was smuggled in. So was it really wood? What do you think?",
+   "sents": [
+    [
+     51.37,
+     53.781,
+     "Some say a real gun was smuggled in."
+    ],
+    [
+     54.001,
+     55.622,
+     "So was it really wood?"
+    ],
+    [
+     55.842,
+     57.015,
+     "What do you think?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "INDIANA \u00b7 1934",
+  "l1": "HE BROKE OUT OF JAIL",
+  "l2": "WITH A WOODEN GUN"
+ },
+ "score": [
+  {
+   "track": "Unseen Horrors",
+   "from": 0.0,
+   "to": 6.26,
+   "offset": 6,
+   "level": 0.04,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "tense",
+   "story": "out of the strongest jail in Indiana, with a gun made of wood"
+  },
+  {
+   "track": "Investigations",
+   "from": 6.26,
+   "to": 19.36,
+   "offset": 4,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "who Dillinger was, and the pistol he carved in his cell"
+  },
+  {
+   "track": "Intended Force",
+   "from": 19.36,
+   "to": 33.96,
+   "offset": 6,
+   "level": 0.03,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "action",
+   "story": "the bluff works: hands up, five doors, two machine guns, the sheriff's Ford"
+  },
+  {
+   "track": "Night Vigil",
+   "from": 33.96,
+   "to": 46.56,
+   "offset": 8,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "tense",
+   "story": "the drive into Illinois with hostages, and the federal crime it made"
+  },
+  {
+   "track": "Dark Times",
+   "from": 46.56,
+   "to": 51.26,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.6,
+   "mood": "sad",
+   "story": "four months later, shot dead outside the Biograph"
+  },
+  {
+   "track": "Ether Vox",
+   "from": 51.26,
+   "to": 58.37,
+   "offset": 6,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "was the gun really wood?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.22,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 3.12,
+   "vol": 0.4,
+   "why": "reveal"
+  },
+  {
+   "name": "tick",
+   "at": 6.55,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 9.95,
+   "vol": 0.25,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 15.09,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 22.5,
+   "vol": 0.45,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 24.7,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 27.5,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "whoosh",
+   "at": 29.98,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 33.99,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "wind",
+   "at": 34.16,
+   "vol": 0.08,
+   "why": "ambience",
+   "dur": 4.0,
+   "fade": 1.0
+  },
+  {
+   "name": "thud",
+   "at": 39.55,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 44.02,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 46.78,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "tick",
+   "at": 51.39,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 53.9,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ],
+ "turns": [
+  3.11,
+  6.53,
+  15.07,
+  22.48,
+  24.68,
+  29.96,
+  33.97,
+  39.53,
+  44.0,
+  46.76,
+  51.37,
+  53.88
+ ]
+}

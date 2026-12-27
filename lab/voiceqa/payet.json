@@ -1,1 +1,474 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 8.569333333333333, "say": "On Bastille Day, 2007, a helicopter landed on a French prison roof. Minutes later, it was gone, with one prisoner."}, {"i": 1, "start": 8.969333333333333, "end": 13.349333333333334, "say": "His name was Pascal Payet. He was serving thirty years for murder."}, {"i": 2, "start": 13.699333333333332, "end": 15.512666666666664, "say": "And it wasn't his first escape."}, {"i": 3, "start": 15.912666666666665, "end": 21.331333333333333, "say": "In 2001, a hijacked helicopter lifted him out of the prison at Luynes."}, {"i": 4, "start": 21.68133333333333, "end": 31.394666666666666, "say": "In 2003, he set up a helicopter escape from that same prison, for three other men. They were caught within weeks, and he got seven more years."}, {"i": 5, "start": 31.744666666666664, "end": 35.26466666666666, "say": "So France kept moving him, and locked him in solitary."}, {"i": 6, "start": 35.614666666666665, "end": 41.24666666666666, "say": "Then, on July fourteenth, four masked men hijacked a helicopter at Cannes airport."}, {"i": 7, "start": 41.596666666666664, "end": 46.33266666666666, "say": "They flew to the prison at Grasse, landed on the roof, and got him out in minutes."}, {"i": 8, "start": 46.68266666666666, "end": 49.007999999999996, "say": "The pilot was set free, unharmed."}, {"i": 9, "start": 49.358, "end": 52.34466666666666, "say": "Two months later, police caught him near Barcelona."}, {"i": 10, "start": 52.69466666666666, "end": 54.84933333333333, "say": "So how do you stop someone like that?"}]}
+{
+ "total": 56.37666666666666,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 8.746666666666666,
+   "v": [
+    {
+     "t": "p_heli",
+     "mode": "roof"
+    },
+    {
+     "t": "p_heli",
+     "mode": "away",
+     "at": 1
+    }
+   ],
+   "pause": 0.4,
+   "say": "A helicopter landed on a prison roof. Minutes later, it flew off with a killer. It was Bastille Day, 2007, in France.",
+   "sents": [
+    [
+     0.2,
+     2.803,
+     "A helicopter landed on a prison roof."
+    ],
+    [
+     3.023,
+     5.369,
+     "Minutes later, it flew off with a killer."
+    ],
+    [
+     5.589,
+     8.747,
+     "It was Bastille Day, 2007, in France."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 9.146666666666667,
+   "end": 13.526666666666667,
+   "v": [
+    {
+     "t": "photo",
+     "img": "P01",
+     "tag": "PASCAL PAYET \u00b7 2019"
+    },
+    {
+     "t": "p_cell",
+     "mode": "base",
+     "at": 1
+    }
+   ],
+   "cap": "His name was Pascal Payet. He was serving 30 years for murder.",
+   "say": "His name was Pascal Payet. He was serving thirty years for murder.",
+   "sents": [
+    [
+     9.147,
+     11.109,
+     "His name was Pascal Payet."
+    ],
+    [
+     11.329,
+     13.527,
+     "He was serving thirty years for murder."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 13.876666666666665,
+   "end": 15.689999999999998,
+   "v": [
+    {
+     "t": "big",
+     "text": "NOT HIS",
+     "text2": "FIRST ESCAPE",
+     "bg": {
+      "t": "p_cell",
+      "mode": "base"
+     }
+    }
+   ],
+   "pause": 0.4,
+   "say": "And it wasn't his first escape.",
+   "sents": [
+    [
+     13.877,
+     15.69,
+     "And it wasn't his first escape."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 16.09,
+   "end": 21.508666666666667,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "pp_provence",
+     "zoom": 1.3,
+     "at": [
+      960,
+      540
+     ],
+     "pins": {
+      "luynes": "LUYNES PRISON"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "P02",
+     "tag": "THE PRISON AT LUYNES",
+     "dt": 1.9
+    },
+    {
+     "t": "p_heli",
+     "mode": "luynes",
+     "dt": 3.4
+    }
+   ],
+   "say": "In 2001, a hijacked helicopter lifted him out of the prison at Luynes.",
+   "sents": [
+    [
+     16.09,
+     21.509,
+     "In 2001, a hijacked helicopter lifted him out of the prison at Luynes."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 21.858666666666664,
+   "end": 31.571999999999996,
+   "v": [
+    {
+     "t": "p_heli",
+     "mode": "three"
+    },
+    {
+     "t": "p_cell",
+     "mode": "add",
+     "at": 1
+    }
+   ],
+   "cap": "In 2003, he set up a helicopter escape from that same prison, for 3 other men. They were caught within weeks, and he got 7 more years.",
+   "say": "In 2003, he set up a helicopter escape from that same prison, for three other men. They were caught within weeks, and he got seven more years.",
+   "sents": [
+    [
+     21.859,
+     28.067,
+     "In 2003, he set up a helicopter escape from that same prison, for three other men."
+    ],
+    [
+     28.287,
+     31.572,
+     "They were caught within weeks, and he got seven more years."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 31.921999999999997,
+   "end": 35.442,
+   "v": [
+    {
+     "t": "p_cell",
+     "mode": "solitary"
+    }
+   ],
+   "say": "So France kept moving him, and locked him in solitary.",
+   "sents": [
+    [
+     31.922,
+     35.442,
+     "So France kept moving him, and locked him in solitary."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 35.791999999999994,
+   "end": 41.42399999999999,
+   "v": [
+    {
+     "t": "p_hijack"
+    }
+   ],
+   "cap": "Then, on July 14, 4 masked men hijacked a helicopter at Cannes airport.",
+   "say": "Then, on July fourteenth, four masked men hijacked a helicopter at Cannes airport.",
+   "sents": [
+    [
+     35.792,
+     41.424,
+     "Then, on July fourteenth, four masked men hijacked a helicopter at Cannes airport."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 41.773999999999994,
+   "end": 46.50999999999999,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "pp_provence",
+     "zoom": 1.3,
+     "at": [
+      1060,
+      560
+     ],
+     "route": [
+      "luynes",
+      "grasse"
+     ],
+     "pins": {
+      "grasse": "GRASSE PRISON"
+     }
+    },
+    {
+     "t": "p_heli",
+     "mode": "grasse",
+     "dt": 1.8
+    }
+   ],
+   "say": "They flew to the prison at Grasse, landed on the roof, and got him out in minutes.",
+   "sents": [
+    [
+     41.774,
+     46.51,
+     "They flew to the prison at Grasse, landed on the roof, and got him out in minutes."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 46.85999999999999,
+   "end": 49.185333333333325,
+   "v": [
+    {
+     "t": "p_pilot"
+    }
+   ],
+   "say": "The pilot was set free, unharmed.",
+   "sents": [
+    [
+     46.86,
+     49.185,
+     "The pilot was set free, unharmed."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 49.53533333333333,
+   "end": 52.52199999999999,
+   "v": [
+    {
+     "t": "p_caught"
+    }
+   ],
+   "cap": "2 months later, police caught him near Barcelona.",
+   "say": "Two months later, police caught him near Barcelona.",
+   "sents": [
+    [
+     49.535,
+     52.522,
+     "Two months later, police caught him near Barcelona."
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "start": 52.87199999999999,
+   "end": 55.02666666666666,
+   "v": [
+    {
+     "t": "big",
+     "text": "HOW DO YOU",
+     "text2": "STOP HIM?",
+     "bg": {
+      "t": "p_heli",
+      "mode": "away"
+     }
+    }
+   ],
+   "say": "So how do you stop someone like that?",
+   "sents": [
+    [
+     52.872,
+     55.027,
+     "So how do you stop someone like that?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "FRANCE \u00b7 2007",
+  "l1": "HE ESCAPED BY HELICOPTER",
+  "l2": "NOT ONCE. TWICE."
+ },
+ "turns": [
+  3.03,
+  9.15,
+  13.88,
+  16.09,
+  21.86,
+  28.29,
+  31.93,
+  35.8,
+  41.78,
+  46.86,
+  49.54,
+  52.88
+ ],
+ "score": [
+  {
+   "track": "Volatile Reaction",
+   "from": 0.0,
+   "to": 8.8,
+   "offset": 4,
+   "level": 0.026,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "action",
+   "story": "a helicopter lands on a prison roof and lifts a prisoner away"
+  },
+  {
+   "track": "Dark Fog",
+   "from": 8.8,
+   "to": 15.88,
+   "offset": 8,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "dark",
+   "story": "who he is: a man serving 30 years for murder"
+  },
+  {
+   "track": "Crypto",
+   "from": 15.88,
+   "to": 31.68,
+   "offset": 20,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "the earlier escapes from Luynes, 2001 and 2003, and 7 more years"
+  },
+  {
+   "track": "Night Vigil",
+   "from": 31.68,
+   "to": 46.58,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "tense",
+   "story": "solitary; masked men hijack a helicopter and land at Grasse"
+  },
+  {
+   "track": "Long Note Four",
+   "from": 46.58,
+   "to": 52.58,
+   "offset": 10,
+   "level": 0.042,
+   "fade_in": 0.5,
+   "fade_out": 0.3,
+   "mood": "reflective",
+   "story": "the pilot walks free; two months later he is caught"
+  },
+  {
+   "track": "Ghost Story",
+   "from": 52.78,
+   "to": 56.38,
+   "offset": 4,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "how do you stop someone like that?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "whoosh",
+   "at": 0.15,
+   "vol": 0.25,
+   "why": "transition"
+  },
+  {
+   "name": "boom",
+   "at": 3.07,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "thud",
+   "at": 9.18,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 13.9,
+   "vol": 0.5,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 16.11,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 21.88,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 28.31,
+   "vol": 0.45,
+   "why": "hit"
+  },
+  {
+   "name": "drone",
+   "at": 31.98,
+   "vol": 0.12,
+   "why": "ambience",
+   "dur": 3.5,
+   "fade": 1.0
+  },
+  {
+   "name": "riser",
+   "at": 34.58,
+   "vol": 0.18,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 35.82,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 41.8,
+   "vol": 0.25,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 46.88,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 49.56,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "boom",
+   "at": 52.9,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ]
+}

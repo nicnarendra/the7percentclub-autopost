@@ -1,1 +1,541 @@
-{"beats": [{"i": 0, "start": 0.2, "end": 6.244, "say": "Just after three in the morning, a mail train stopped at a red signal. The signal was a trap."}, {"i": 1, "start": 6.744, "end": 10.676, "say": "A glove covered the green light. A battery lit the red one."}, {"i": 2, "start": 11.026, "end": 14.866, "say": "A gang of fifteen, led by Bruce Reynolds, came out of the dark."}, {"i": 3, "start": 15.216, "end": 19.702666666666666, "say": "The driver, Jack Mills, was hit over the head. He never fully recovered."}, {"i": 4, "start": 20.052666666666667, "end": 23.295333333333332, "say": "They moved the train to Bridego Bridge, near Ledburn."}, {"i": 5, "start": 23.645333333333333, "end": 29.46933333333333, "say": "Then a human chain passed a hundred and twenty mailbags into a lorry, in about thirty minutes."}, {"i": 6, "start": 29.819333333333333, "end": 34.306, "say": "Inside, two point six million pounds. About fifty million today."}, {"i": 7, "start": 34.656, "end": 38.90133333333333, "say": "They hid at Leatherslade Farm, and played Monopoly with real cash."}, {"i": 8, "start": 39.251333333333335, "end": 46.646, "say": "The farm was meant to be wiped clean. It wasn't. Police found prints on the Monopoly board, and a ketchup bottle."}, {"i": 9, "start": 47.046, "end": 51.89533333333333, "say": "The leaders got thirty years. Ronnie Biggs went over the prison wall, and ran."}, {"i": 10, "start": 52.245333333333335, "end": 57.35066666666667, "say": "Less than four hundred thousand pounds was ever found. So where did the rest go?"}]}
+{
+ "total": 60.00866666666666,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.2,
+   "end": 7.5520000000000005,
+   "v": [
+    {
+     "t": "t_signal",
+     "mode": "approach"
+    },
+    {
+     "t": "t_cab",
+     "mode": "brake",
+     "at": 1
+    },
+    {
+     "t": "photo",
+     "img": "T02",
+     "tag": "SEARS CROSSING SIGNAL",
+     "at": 2
+    }
+   ],
+   "cap": "This red light was a fake. It stopped a mail train full of cash. It was just after 3 in the morning, in England.",
+   "pause": 0.5,
+   "say": "This red light was a fake. It stopped a mail train full of cash. It was just after three in the morning, in England.",
+   "sents": [
+    [
+     0.2,
+     1.949,
+     "This red light was a fake."
+    ],
+    [
+     2.169,
+     4.345,
+     "It stopped a mail train full of cash."
+    ],
+    [
+     4.565,
+     7.552,
+     "It was just after three in the morning, in England."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "start": 8.052,
+   "end": 11.984,
+   "v": [
+    {
+     "t": "t_signal",
+     "mode": "glove"
+    },
+    {
+     "t": "t_signal",
+     "mode": "battery",
+     "at": 1
+    }
+   ],
+   "say": "A glove covered the green light. A battery lit the red one.",
+   "sents": [
+    [
+     8.052,
+     9.887,
+     "A glove covered the green light."
+    ],
+    [
+     10.107,
+     11.984,
+     "A battery lit the red one."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "start": 12.334,
+   "end": 16.174,
+   "v": [
+    {
+     "t": "t_train",
+     "mode": "stop"
+    }
+   ],
+   "cap": "A gang of 15, led by Bruce Reynolds, came out of the dark.",
+   "say": "A gang of fifteen, led by Bruce Reynolds, came out of the dark.",
+   "sents": [
+    [
+     12.334,
+     16.174,
+     "A gang of fifteen, led by Bruce Reynolds, came out of the dark."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "start": 16.524,
+   "end": 21.010666666666665,
+   "v": [
+    {
+     "t": "t_cab",
+     "mode": "hurt"
+    },
+    {
+     "t": "archive",
+     "img": "T03",
+     "tag": "MEMORIAL TO DRIVER JACK MILLS",
+     "at": 1
+    }
+   ],
+   "say": "The driver, Jack Mills, was hit over the head. He never fully recovered.",
+   "sents": [
+    [
+     16.524,
+     19.169,
+     "The driver, Jack Mills, was hit over the head."
+    ],
+    [
+     19.389,
+     21.011,
+     "He never fully recovered."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "start": 21.360666666666667,
+   "end": 24.60333333333333,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "gt_route",
+     "zoom": 1.3,
+     "at": [
+      960,
+      560
+     ],
+     "pins": {
+      "bridge": "BRIDEGO BRIDGE"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "T01",
+     "tag": "THE BRIDGE TODAY",
+     "dt": 2.0
+    }
+   ],
+   "say": "They moved the train to Bridego Bridge, near Ledburn.",
+   "sents": [
+    [
+     21.361,
+     24.603,
+     "They moved the train to Bridego Bridge, near Ledburn."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "start": 24.953333333333333,
+   "end": 30.77733333333333,
+   "v": [
+    {
+     "t": "t_train",
+     "mode": "bridge"
+    },
+    {
+     "t": "t_chain",
+     "dt": 1.6
+    }
+   ],
+   "cap": "Then a human chain passed 120 mailbags into a lorry, in about 30 minutes.",
+   "say": "Then a human chain passed a hundred and twenty mailbags into a lorry, in about thirty minutes.",
+   "sents": [
+    [
+     24.953,
+     30.777,
+     "Then a human chain passed a hundred and twenty mailbags into a lorry, in about thirty minutes."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "start": 31.127333333333333,
+   "end": 35.614,
+   "v": [
+    {
+     "t": "t_cash"
+    },
+    {
+     "t": "num",
+     "value": 50,
+     "prefix": "\u00a3",
+     "suffix": "M",
+     "caption": "IN TODAY'S MONEY",
+     "bg": {
+      "t": "t_cash"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "Inside, \u00a32.6 million. About \u00a350 million today.",
+   "say": "Inside, two point six million pounds. About fifty million today.",
+   "sents": [
+    [
+     31.127,
+     33.709,
+     "Inside, two point six million pounds."
+    ],
+    [
+     33.929,
+     35.614,
+     "About fifty million today."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "start": 35.964,
+   "end": 40.20933333333333,
+   "v": [
+    {
+     "t": "realmap",
+     "map": "gt_route",
+     "zoom": 1.15,
+     "at": [
+      960,
+      540
+     ],
+     "route": [
+      "bridge",
+      "farm"
+     ],
+     "pins": {
+      "bridge": "BRIDGE",
+      "farm": "LEATHERSLADE FARM"
+     }
+    },
+    {
+     "t": "t_farm",
+     "mode": "hide",
+     "dt": 1.8
+    },
+    {
+     "t": "t_farm",
+     "mode": "monopoly",
+     "dt": 3.0
+    }
+   ],
+   "say": "They hid at Leatherslade Farm, and played Monopoly with real cash.",
+   "sents": [
+    [
+     35.964,
+     40.209,
+     "They hid at Leatherslade Farm, and played Monopoly with real cash."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "start": 40.55933333333333,
+   "end": 47.95399999999999,
+   "v": [
+    {
+     "t": "t_farm",
+     "mode": "wipe"
+    },
+    {
+     "t": "t_farm",
+     "mode": "prints",
+     "at": 1
+    }
+   ],
+   "pause": 0.4,
+   "say": "The farm was meant to be wiped clean. It wasn't. Police found prints on the Monopoly board, and a ketchup bottle.",
+   "sents": [
+    [
+     40.559,
+     42.693,
+     "The farm was meant to be wiped clean."
+    ],
+    [
+     42.913,
+     43.809,
+     "It wasn't."
+    ],
+    [
+     44.029,
+     47.954,
+     "Police found prints on the Monopoly board, and a ketchup bottle."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "start": 48.35399999999999,
+   "end": 53.203333333333326,
+   "v": [
+    {
+     "t": "t_court"
+    },
+    {
+     "t": "t_wall",
+     "at": 1
+    }
+   ],
+   "cap": "The leaders got 30 years. Ronnie Biggs went over the prison wall, and ran.",
+   "say": "The leaders got thirty years. Ronnie Biggs went over the prison wall, and ran.",
+   "sents": [
+    [
+     48.354,
+     50.125,
+     "The leaders got thirty years."
+    ],
+    [
+     50.345,
+     53.203,
+     "Ronnie Biggs went over the prison wall, and ran."
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "start": 53.55333333333333,
+   "end": 58.65866666666666,
+   "v": [
+    {
+     "t": "t_cash"
+    },
+    {
+     "t": "big",
+     "text": "WHERE DID",
+     "text2": "THE REST GO?",
+     "bg": {
+      "t": "t_cash"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "Less than \u00a3400,000 was ever found. So where did the rest go?",
+   "say": "Less than four hundred thousand pounds was ever found. So where did the rest go?",
+   "sents": [
+    [
+     53.553,
+     56.817,
+     "Less than four hundred thousand pounds was ever found."
+    ],
+    [
+     57.037,
+     58.659,
+     "So where did the rest go?"
+    ]
+   ]
+  }
+ ],
+ "head": {
+  "kicker": "ENGLAND \u00b7 1963",
+  "l1": "15 MEN STOPPED A TRAIN",
+  "l2": "AND TOOK \u00a32.6 MILLION"
+ },
+ "turns": [
+  2.17,
+  12.34,
+  16.53,
+  24.95,
+  31.13,
+  35.97,
+  42.91,
+  48.36,
+  50.35,
+  57.04
+ ],
+ "score": [
+  {
+   "track": "Gathering Darkness",
+   "from": 0.0,
+   "to": 12.21,
+   "offset": 5,
+   "level": 0.036,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "3 a.m.: a mail train stops at a red signal that is a trap"
+  },
+  {
+   "track": "Night Vigil",
+   "from": 12.21,
+   "to": 24.81,
+   "offset": 6,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "tense",
+   "story": "the gang comes out of the dark; the driver is hit; the train is moved"
+  },
+  {
+   "track": "Intended Force",
+   "from": 24.81,
+   "to": 35.81,
+   "offset": 12,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "action",
+   "story": "a human chain unloads 120 mailbags in half an hour; \u00a32.6 million"
+  },
+  {
+   "track": "Investigations",
+   "from": 35.81,
+   "to": 48.21,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "hiding at the farm, Monopoly with real cash, the prints they left"
+  },
+  {
+   "track": "The Descent",
+   "from": 48.21,
+   "to": 56.61,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.3,
+   "mood": "tense",
+   "story": "30-year sentences; Biggs goes over the wall and runs"
+  },
+  {
+   "track": "Ghost Story",
+   "from": 56.91,
+   "to": 60.01,
+   "offset": 4,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "most of the money was never found: where did it go?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.11,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 2.23,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "tick",
+   "at": 8.11,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 10.16,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "whoosh",
+   "at": 12.36,
+   "vol": 0.25,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 16.56,
+   "vol": 0.45,
+   "why": "hit"
+  },
+  {
+   "name": "wind",
+   "at": 21.41,
+   "vol": 0.1,
+   "why": "ambience",
+   "dur": 3.5,
+   "fade": 1.0
+  },
+  {
+   "name": "boom",
+   "at": 24.97,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 31.16,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 35.99,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 42.93,
+   "vol": 0.5,
+   "why": "reveal"
+  },
+  {
+   "name": "tick",
+   "at": 44.11,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 48.38,
+   "vol": 0.5,
+   "why": "turn"
+  },
+  {
+   "name": "riser",
+   "at": 48.91,
+   "vol": 0.18,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 50.37,
+   "vol": 0.25,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 57.06,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ]
+}
