@@ -1,0 +1,58 @@
+[{"stream_name":"stdout","time":0.837626438,"data":"$ git clone --depth 1 --filter=blob:none --sparse -b claude/project-thread-kodkmc https://github.com/nicnarendra/the7percentclub-autopost /tmp/repo \u0026\u0026 cd /tmp/repo \u0026\u0026 git sparse-checkout set --no-cone '/kahaniwala/rhyme-01/gpu/*.py' '/kahaniwala/rhyme-01/gpu/out-k1/07_r09_family_1.jpg'\n"}
+,{"stream_name":"stdout","time":3.63047707,"data":"Cloning into '/tmp/repo'...\n"}
+,{"stream_name":"stdout","time":3.630516209,"data":"\n"}
+,{"stream_name":"stdout","time":3.633572388,"data":"$ /usr/bin/python3 /tmp/repo/kahaniwala/rhyme-01/gpu/st2b.py\n"}
+,{"stream_name":"stdout","time":457.663403577,"data":"\u003c00:08,  8.30s/it]\n"}
+,{"stream_name":"stdout","time":457.664334155,"data":"100%|██████████| 3/3 [00:24\u003c00:00,  7.70s/it]\n"}
+,{"stream_name":"stdout","time":457.664353782,"data":"100%|██████████| 3/3 [00:24\u003c00:00,  8.06s/it]\n"}
+,{"stream_name":"stdout","time":457.664360142,"data":"\n"}
+,{"stream_name":"stdout","time":457.664365712,"data":"  0%|          | 0/3 [00:00\u003c?, ?it/s][vost#0:0/libx264 @ 0x57743cb23580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":457.664372331,"data":"\n"}
+,{"stream_name":"stdout","time":457.664378078,"data":" 33%|███▎      | 1/3 [00:10\u003c00:20, 10.32s/it]\n"}
+,{"stream_name":"stdout","time":457.664384293,"data":" 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.30s/it]\n"}
+,{"stream_name":"stdout","time":457.664389666,"data":"100%|██████████| 3/3 [00:24\u003c00:00,  7.69s/it]\n"}
+,{"stream_name":"stdout","time":457.664395464,"data":"100%|██████████| 3/3 [00:24\u003c00:00,  8.06s/it]\n"}
+,{"stream_name":"stdout","time":457.66440129,"data":"\n"}
+,{"stream_name":"stdout","time":457.664406542,"data":"  0%|          | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":457.664411524,"data":" 33%|███▎      | 1/3 [00:10\u003c00:20, 10.20s/it]\n"}
+,{"stream_name":"stdout","time":457.664416496,"data":" 67%|██████▋   | 2/3 [00:17\u003c00:08,  8.21s/it][vost#0:0/libx264 @ 0x59e10ec64580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":457.664423526,"data":"\n"}
+,{"stream_name":"stdout","time":457.664428842,"data":"100%|██████████| 3/3 [00:23\u003c00:00,  7.60s/it]\n"}
+,{"stream_name":"stdout","time":457.664434562,"data":"100%|██████████| 3/3 [00:23\u003c00:00,  7.96s/it]\n"}
+,{"stream_name":"stdout","time":457.664440388,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stdout","time":457.664446468,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stdout","time":457.664452077,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":457.664457204,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stdout","time":457.66446315,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":457.66446922,"data":"The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
+,{"stream_name":"stdout","time":457.664489961,"data":"[vost#0:0/libx264 @ 0x564a3cb32580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":457.664508165,"data":"[vost#0:0/libx264 @ 0x5c18b65ec580] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n"}
+,{"stream_name":"stdout","time":457.664513358,"data":"\n"}
+,{"stream_name":"stdout","time":457.664517484,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":457.667584965,"data":"total 24308\n"}
+,{"stream_name":"stdout","time":457.667606815,"data":"drwxr-xr-x 2 root root    4096 Dec 27 22:17 .\n"}
+,{"stream_name":"stdout","time":457.667611574,"data":"drwxr-xr-x 3 root root    4096 Dec 27 22:10 ..\n"}
+,{"stream_name":"stdout","time":457.667615553,"data":"-rw-r--r-- 1 root root  219236 Dec 27 22:10 07_r09_family_1.jpg\n"}
+,{"stream_name":"stdout","time":457.667619508,"data":"-rw-r--r-- 1 root root  109843 Dec 27 22:15 07_r09_family_s3_last.jpg\n"}
+,{"stream_name":"stdout","time":457.667623063,"data":"-rw-r--r-- 1 root root   85675 Dec 27 22:15 07_r09_family_s3_mid.jpg\n"}
+,{"stream_name":"stdout","time":457.667627004,"data":"-rw-r--r-- 1 root root 6849884 Dec 27 22:15 07_r09_family_s3.mp4\n"}
+,{"stream_name":"stdout","time":457.667630745,"data":"-rw-r--r-- 1 root root  112868 Dec 27 22:16 07_r09_family_s4_last.jpg\n"}
+,{"stream_name":"stdout","time":457.667635025,"data":"-rw-r--r-- 1 root root   82907 Dec 27 22:16 07_r09_family_s4_mid.jpg\n"}
+,{"stream_name":"stdout","time":457.667638842,"data":"-rw-r--r-- 1 root root 5379194 Dec 27 22:16 07_r09_family_s4.mp4\n"}
+,{"stream_name":"stdout","time":457.667642727,"data":"-rw-r--r-- 1 root root  113429 Dec 27 22:17 07_r09_family_s5_last.jpg\n"}
+,{"stream_name":"stdout","time":457.667646384,"data":"-rw-r--r-- 1 root root   84037 Dec 27 22:17 07_r09_family_s5_mid.jpg\n"}
+,{"stream_name":"stdout","time":457.66765024,"data":"-rw-r--r-- 1 root root 5610183 Dec 27 22:17 07_r09_family_s5.mp4\n"}
+,{"stream_name":"stdout","time":457.667653947,"data":"-rw-r--r-- 1 root root  114812 Dec 27 22:17 07_r09_family_s6_last.jpg\n"}
+,{"stream_name":"stdout","time":457.667657546,"data":"-rw-r--r-- 1 root root   82919 Dec 27 22:17 07_r09_family_s6_mid.jpg\n"}
+,{"stream_name":"stdout","time":457.667661653,"data":"-rw-r--r-- 1 root root 6000134 Dec 27 22:17 07_r09_family_s6.mp4\n"}
+,{"stream_name":"stdout","time":457.667665228,"data":"-rw-r--r-- 1 root root     101 Dec 27 22:17 log_dec0.txt\n"}
+,{"stream_name":"stdout","time":457.667669083,"data":"-rw-r--r-- 1 root root     241 Dec 27 22:17 log_dec1.txt\n"}
+,{"stream_name":"stdout","time":457.667673271,"data":"-rw-r--r-- 1 root root     404 Dec 27 22:16 log_gpu0.txt\n"}
+,{"stream_name":"stdout","time":457.667676922,"data":"\n"}
+,{"stream_name":"stderr","time":459.697418727,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":459.69744752,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":459.90281647,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":459.902841889,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":460.712732033,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":461.632527991,"data":"[NbConvertApp] Writing 280170 bytes to __results__.html\n"}
+]

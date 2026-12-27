@@ -1,0 +1,9 @@
+22:14:16 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+22:14:53 [gpu0] 07_r09_family_s3 latents 38 ok
+22:14:53 [gpu0] 07_r09_family_s3 queued
+22:15:29 [gpu0] 07_r09_family_s4 latents 36 ok
+22:15:29 [gpu0] 07_r09_family_s4 queued
+22:16:02 [gpu0] 07_r09_family_s5 latents 33 ok
+22:16:02 [gpu0] 07_r09_family_s5 queued
+22:16:34 [gpu0] 07_r09_family_s6 latents 32 ok
+22:16:34 [gpu0] 07_r09_family_s6 queued

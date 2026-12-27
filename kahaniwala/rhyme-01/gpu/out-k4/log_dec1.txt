@@ -1,0 +1,4 @@
+22:15:41 [dec1] 07_r09_family_s3 saved 45 s untiled 80.67882430399078
+22:16:26 [dec1] 07_r09_family_s4 saved 45 s untiled 81.67685325922665
+22:17:12 [dec1] 07_r09_family_s5 saved 45 s untiled 82.25148598015646
+22:17:12 [dec1] decoder done 3
