@@ -35,5 +35,10 @@
         "playlist": "shorts"
       }
     }
-  }
+  },
+  "unschedule": true,
+  "replaced_by": "2026-12-28-1900-short-payet-helicopter-v2",
+  "notes": [
+    "2026-12-27: replaced by 2026-12-28-1900-short-payet-helicopter-v2 (new opening); kept private, not deleted."
+  ]
 }

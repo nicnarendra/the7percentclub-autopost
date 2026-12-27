@@ -35,5 +35,10 @@
         "playlist": "shorts"
       }
     }
-  }
+  },
+  "unschedule": true,
+  "replaced_by": "2027-01-02-1900-short-dillinger-wooden-gun-v2",
+  "notes": [
+    "2026-12-27: replaced by 2027-01-02-1900-short-dillinger-wooden-gun-v2 (new opening); kept private, not deleted."
+  ]
 }

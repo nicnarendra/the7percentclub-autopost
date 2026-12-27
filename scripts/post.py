@@ -380,6 +380,12 @@ def unschedule(dry):
         if not pj.exists(): continue
         item = json.loads(pj.read_text()); yt = item.get("results", {}).get("youtube", {})
         if not item.get("unschedule") or not yt.get("id") or yt.get("unscheduled"): continue
+        # Keep the old upload scheduled until its replacement is on YouTube, so the slot is never left empty.
+        rep = item.get("replaced_by")
+        if rep and (QUEUE / rep / "post.json").exists():
+            r_yt = json.loads((QUEUE / rep / "post.json").read_text()).get("results", {}).get("youtube", {})
+            if not r_yt.get("id"):
+                log(f"== {d.name}: kept on schedule until {rep} is uploaded"); continue
         acted += 1
         if dry: log(f"== {d.name}: would unschedule {yt['id']}"); continue
         try:
