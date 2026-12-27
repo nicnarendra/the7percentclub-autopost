@@ -37,7 +37,7 @@ try:
     out["videos"] = vids
     # Public checks from outside the account (no auth): oEmbed + watch page flags + public search
     pub = []
-    for x in vids[:12]:
+    for x in vids[:9]:
         vid = x["id"]; d = {"id": vid}
         try:
             o = requests.get("https://www.youtube.com/oembed", params={"url": f"https://www.youtube.com/watch?v={vid}", "format": "json"}, timeout=20)
@@ -58,15 +58,26 @@ try:
     # Analytics
     end = dt.date.today().isoformat(); start = "2026-12-15"
     def rep(name, **p):
-        x = requests.get(AN, params={"ids": "channel==MINE", "startDate": p.pop("startDate", start), "endDate": end, **p}, headers=H, timeout=60)
+        x = requests.get(AN, params={"ids": "channel==MINE", "startDate": p.pop("startDate", start), "endDate": p.pop("endDate", end), **p}, headers=H, timeout=60)
         out.setdefault("analytics", {})[name] = x.json() if x.status_code == 200 else {"error": x.status_code, "text": x.text[:300]}
+    NEW = [x["id"] for x in vids if x["publishedAt"] >= "2026-12-20"]
+    OLD = ["XO0AjDkaNHQ", "MGzucRokFfA", "FysiitBHEpU", "P3ndWkgsJE8", "X8selI7UB9g"]
+    for vid in NEW:
+        rep(f"src_{vid}", dimensions="insightTrafficSourceType", filters=f"video=={vid}", metrics="views,averageViewPercentage,averageViewDuration", startDate="2026-12-20")
+        rep(f"day_{vid}", dimensions="day", filters=f"video=={vid}", metrics="views,averageViewPercentage", startDate="2026-12-20")
+        rep(f"country_{vid}", dimensions="country", filters=f"video=={vid}", metrics="views", startDate="2026-12-20", sort="-views", maxResults=5)
+    for vid in OLD:
+        rep(f"oldsrc_{vid}", dimensions="insightTrafficSourceType", filters=f"video=={vid}", metrics="views,averageViewPercentage", startDate="2025-07-01")
+        rep(f"oldday_{vid}", dimensions="day", filters=f"video=={vid}", metrics="views", startDate="2025-07-01", endDate="2025-09-30")
+    rep("new_by_video", dimensions="video", metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,subscribersGained", filters="video==" + ",".join(NEW), startDate="2026-12-20")
+    out["playlists_mine"] = [(i["id"], i["snippet"]["title"], i["status"]["privacyStatus"], i["contentDetails"]["itemCount"]) for i in g("playlists", part="snippet,status,contentDetails", mine="true", maxResults=50).get("items", [])]
     rep("by_day", dimensions="day", metrics="views,estimatedMinutesWatched,subscribersGained")
     rep("by_video", dimensions="video", metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage", sort="-views", maxResults=50)
     rep("traffic", dimensions="insightTrafficSourceType", metrics="views")
     rep("impressions_by_video", dimensions="video", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views", sort="-views", maxResults=50)
     rep("impressions_by_day", dimensions="day", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate")
     rep("content_type", dimensions="creatorContentType", metrics="views")
-    rep("lifetime_by_month", dimensions="month", metrics="views,subscribersGained", startDate="2025-06-01")
+    rep("lifetime_by_month", dimensions="month", metrics="views,subscribersGained", startDate="2025-06-01", endDate="2026-11-30")
     # Channel-level public pages
     try:
         p = requests.get("https://www.youtube.com/@kahaniwala-nps/shorts", headers={"Accept-Language": "en-US", "User-Agent": "Mozilla/5.0"}, timeout=20).text
