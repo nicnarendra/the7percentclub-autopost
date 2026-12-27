@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-27T18:53:24.622457+05:30",
- "checked_at_ist": "27 Dec 18:53 IST",
+ "checked_at": "2026-12-27T19:09:38.483268+05:30",
+ "checked_at_ist": "27 Dec 19:09 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -85,25 +85,27 @@
    "item": "2026-12-27-1900-7-patterns-v2",
    "slot_ist": "27 Dec 19:00 IST",
    "slot": "2026-12-27T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled",
-    "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=D2mfRi6tcqw",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=D2mfRi6tcqw&format=json"
   },
   {
    "channel": "The 7% Club",
    "item": "2026-12-27-1900-hammer-confirm",
    "slot_ist": "27 Dec 19:00 IST",
    "slot": "2026-12-27T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -111,11 +113,13 @@
    "item": "2026-12-27-1900-story-sparrow-bridge",
    "slot_ist": "27 Dec 19:00 IST",
    "slot": "2026-12-27T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=O-gHyFSc0SU",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=O-gHyFSc0SU&format=json"
   },
   {
    "channel": "The Boring Rich Club",
