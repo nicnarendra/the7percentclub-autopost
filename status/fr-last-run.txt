@@ -1,20 +1,14 @@
-mode=post channel=fr at 2026-12-27T17:58:32Z
+mode=post channel=fr at 2026-12-27T22:40:25Z
 Channel: The Fileroom (fr)
-== 2026-12-27-1900-short-train-robbery-v2: scheduling now on youtube; they publish it themselves at 2026-12-27T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/rxtPAwCSqRA
-== 2026-12-28-1900-short-payet-helicopter-v2: scheduling now on youtube; they publish it themselves at 2026-12-28T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/spi84pJ2_Jk
-== 2026-12-27-1900-short-train-robbery: taken off the schedule, kept private (e678sUjXupo)
-== 2026-12-28-1900-short-payet-helicopter: taken off the schedule, kept private (7BXW3XdrPb4)
-== 2026-12-29-1900-short-baker-street: kept on schedule until 2026-12-29-1900-short-baker-street-v2 is uploaded
+== 2026-12-29-1900-short-baker-street-v2: scheduling now on youtube; they publish it themselves at 2026-12-29T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/oy94ydbnkg4
+== 2026-12-29-1900-short-baker-street: taken off the schedule, kept private (6bNrw7wqwNE)
 == 2026-12-30-1900-short-dannemora-escape: kept on schedule until 2026-12-30-1900-short-dannemora-escape-v2 is uploaded
 == 2026-12-31-1900-short-fortaleza-tunnel: kept on schedule until 2026-12-31-1900-short-fortaleza-tunnel-v2 is uploaded
 == 2027-01-01-1900-short-dunbar-inside-job: kept on schedule until 2027-01-01-1900-short-dunbar-inside-job-v2 is uploaded
 == 2027-01-02-1900-short-dillinger-wooden-gun: kept on schedule until 2027-01-02-1900-short-dillinger-wooden-gun-v2 is uploaded
 Channel profile is managed by hand in Studio; skipped
-2026-12-27-1900-short-train-robbery-v2: title/description/tags updated
-2026-12-27-1900-short-train-robbery-v2: added to playlist 'Case Files in 60 Seconds'
-2026-12-28-1900-short-payet-helicopter-v2: title/description/tags updated
-2026-12-28-1900-short-payet-helicopter-v2: added to playlist 'Case Files in 60 Seconds'
+2026-12-29-1900-short-baker-street-v2: title/description/tags updated
+2026-12-29-1900-short-baker-street-v2: added to playlist 'Case Files in 60 Seconds'
 Profile picture saved to status/fr-avatar.jpg; subscribers 11, videos 27, views 8106
-Analytics saved to status/analytics-fr.json: 24 videos with data
+Analytics saved to status/analytics-fr.json: 25 videos with data

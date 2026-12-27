@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:58:43.075652+00:00",
+ "generated_at": "2026-12-27T22:40:30.565951+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -74,6 +74,21 @@
     "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
+    "video": "EEgeCMVEy3w",
+    "views": 1091,
+    "estimatedMinutesWatched": 420,
+    "averageViewDuration": 35,
+    "averageViewPercentage": 63.78,
+    "subscribersGained": 2,
+    "likes": 13,
+    "comments": 0,
+    "shares": 0,
+    "title": "The theories that never closed the case (Part 3) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-25T19:00:00-05:00"
+   },
+   {
     "video": "2TbHn4tm1jY",
     "views": 749,
     "estimatedMinutesWatched": 255,
@@ -120,10 +135,10 @@
    },
    {
     "video": "f-gYFOdStmc",
-    "views": 251,
+    "views": 252,
     "estimatedMinutesWatched": 78,
     "averageViewDuration": 32,
-    "averageViewPercentage": 58.4,
+    "averageViewPercentage": 58.08,
     "subscribersGained": 0,
     "likes": 3,
     "comments": 0,
@@ -240,10 +255,10 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 38,
-    "estimatedMinutesWatched": 250,
-    "averageViewDuration": 440,
-    "averageViewPercentage": 58.39,
+    "views": 40,
+    "estimatedMinutesWatched": 273,
+    "averageViewDuration": 454,
+    "averageViewPercentage": 60.31999999999999,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -252,6 +267,21 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-14T19:00:00-05:00"
+   },
+   {
+    "video": "5XmYL1ifp7M",
+    "views": 21,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 58.62,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "He walked into a parking lot and vanished (Part 1) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
     "video": "ZQb5edYnJIk",
@@ -282,21 +312,6 @@
     "format": "long",
     "playlist": "cracked",
     "publish_at": "2026-12-11T15:00:00-05:00"
-   },
-   {
-    "video": "5XmYL1ifp7M",
-    "views": 18,
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 33,
-    "averageViewPercentage": 60.17,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 2,
-    "shares": 0,
-    "title": "He walked into a parking lot and vanished (Part 1) #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
     "video": "DzfKjxp97Vs",
@@ -330,10 +345,10 @@
    },
    {
     "video": "wG25S6oC8i8",
-    "views": 8,
-    "estimatedMinutesWatched": 41,
-    "averageViewDuration": 356,
-    "averageViewPercentage": 44.24,
+    "views": 10,
+    "estimatedMinutesWatched": 55,
+    "averageViewDuration": 366,
+    "averageViewPercentage": 45.55,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -377,19 +392,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    6604
+    7679
    ],
    [
     "YT_SEARCH",
-    149
+    157
    ],
    [
     "RELATED_VIDEO",
-    124
+    128
    ],
    [
     "YT_OTHER_PAGE",
-    60
+    72
    ],
    [
     "YT_CHANNEL",
@@ -748,7 +763,7 @@
    "format": "short",
    "title": "A radio ham heard a bank robbery as it happened #shorts",
    "publish_at": "2026-12-29T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "oy94ydbnkg4",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
