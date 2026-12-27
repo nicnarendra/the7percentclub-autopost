@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T03:05:44.514841+05:30",
- "checked_at_ist": "28 Dec 03:05 IST",
+ "checked_at": "2026-12-28T04:17:32.319915+05:30",
+ "checked_at_ist": "28 Dec 04:17 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -215,6 +215,28 @@
     "youtube": "scheduled",
     "facebook": "scheduled",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-29-1900-short-mcdonalds-rent",
+   "slot_ist": "30 Dec 05:30 IST",
+   "slot": "2026-12-29T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-29-1900-short-baker-street-v2",
+   "slot_ist": "30 Dec 05:30 IST",
+   "slot": "2026-12-29T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
