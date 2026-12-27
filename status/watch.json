@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-27T16:46:45.064135+05:30",
- "checked_at_ist": "27 Dec 16:46 IST",
+ "checked_at": "2026-12-27T18:53:24.622457+05:30",
+ "checked_at_ist": "27 Dec 18:53 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-25-1900-short-toysrus-interest",
-   "slot_ist": "26 Dec 05:30 IST",
-   "slot": "2026-12-25T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=3NExztQSwI8",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=3NExztQSwI8&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-25-1900-short-hoffa-part3",
-   "slot_ist": "26 Dec 05:30 IST",
-   "slot": "2026-12-25T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The Fileroom",
    "item": "2026-12-26-1500-antwerp-diamond-heist",
@@ -209,6 +185,32 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-29-1900-rsi-range-shift",
+   "slot_ist": "29 Dec 19:00 IST",
+   "slot": "2026-12-29T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-29-1900-volume-breakout-v2",
+   "slot_ist": "29 Dec 19:00 IST",
+   "slot": "2026-12-29T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
    }
   }
  ]
