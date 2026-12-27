@@ -1,33 +1,18 @@
 {
- "generated_at": "2026-12-26T22:27:25.428932+00:00",
+ "generated_at": "2026-12-27T00:04:14.159837+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-28",
-   "2026-12-26"
+   "2026-11-29",
+   "2026-12-27"
   ],
   "channel": {
    "viewCount": "6421",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "36"
+   "videoCount": "38"
   },
   "videos": [
-   {
-    "video": "VvToIG0KthA",
-    "views": 1310,
-    "estimatedMinutesWatched": 302,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 59.93999999999999,
-    "subscribersGained": 2,
-    "likes": 17,
-    "comments": 1,
-    "shares": 2,
-    "title": "Got a Raise? Watch Where It Goes in 6 Months #Shorts",
-    "format": "short",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-11-28T19:00:00-05:00"
-   },
    {
     "video": "oFRYAAgUP90",
     "views": 1004,
@@ -149,21 +134,6 @@
     "publish_at": "2026-12-16T19:00:00-05:00"
    },
    {
-    "video": "0IvmkH6LG2E",
-    "views": 90,
-    "estimatedMinutesWatched": 24,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 67.22,
-    "subscribersGained": 0,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "title": "How Much House Can You Really Afford? #Shorts",
-    "format": "short",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-11-27T19:00:00-05:00"
-   },
-   {
     "video": "TlbHKWS2pLQ",
     "views": 89,
     "estimatedMinutesWatched": 13,
@@ -210,10 +180,10 @@
    },
    {
     "video": "Q5nNQ5tdafo",
-    "views": 69,
-    "estimatedMinutesWatched": 97,
-    "averageViewDuration": 207,
-    "averageViewPercentage": 54.98,
+    "views": 60,
+    "estimatedMinutesWatched": 89,
+    "averageViewDuration": 222,
+    "averageViewPercentage": 59.07,
     "subscribersGained": 1,
     "likes": 1,
     "comments": 1,
@@ -299,6 +269,21 @@
     "publish_at": "2026-12-24T19:00:00-05:00"
    },
    {
+    "video": "0IvmkH6LG2E",
+    "views": 42,
+    "estimatedMinutesWatched": 10,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 68.41,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "How Much House Can You Really Afford? #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-27T19:00:00-05:00"
+   },
+   {
     "video": "JDSeJEy4AsU",
     "views": 28,
     "estimatedMinutesWatched": 78,
@@ -312,6 +297,21 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-12-05T15:00:00-05:00"
+   },
+   {
+    "video": "VvToIG0KthA",
+    "views": 27,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 71.06,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Got a Raise? Watch Where It Goes in 6 Months #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-28T19:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
@@ -404,36 +404,6 @@
     "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
-    "video": "Z7XTPkqhdO8",
-    "views": 10,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 71.47,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Are You Actually Behind? What the Typical American Has #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-11-26T19:00:00-05:00"
-   },
-   {
-    "video": "BqnUYXPTCLE",
-    "views": 6,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 112,
-    "averageViewPercentage": 32.99,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "The #1 Wealth Killer No One Talks About: Lifestyle Creep",
-    "format": "long",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-11-28T15:00:00-05:00"
-   },
-   {
     "video": "w-0Z_aLKtfg",
     "views": 6,
     "estimatedMinutesWatched": 13,
@@ -447,21 +417,6 @@
     "format": "long",
     "playlist": "retirement",
     "publish_at": "2026-12-03T15:00:00-05:00"
-   },
-   {
-    "video": "YH2SlorNmJY",
-    "views": 5,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 47,
-    "averageViewPercentage": 121.6,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 1,
-    "title": "Starting From $0? Do These 7 Money Steps in This Order #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-11-25T19:00:00-05:00"
    },
    {
     "video": "Zdw4nS8B1sI",
@@ -494,34 +449,19 @@
     "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
-    "video": "JVgEUH2Jd70",
-    "views": 4,
-    "estimatedMinutesWatched": 15,
-    "averageViewDuration": 230,
-    "averageViewPercentage": 65.97,
+    "video": "BqnUYXPTCLE",
+    "views": 3,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 170,
+    "averageViewPercentage": 49.82,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "title": "You're Not Behind: What the Average American Actually Has (2025 Fed Data)",
+    "title": "The #1 Wealth Killer No One Talks About: Lifestyle Creep",
     "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-11-26T15:00:00-05:00"
-   },
-   {
-    "video": "9t64sSYmMOg",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "If I Had to Start Investing From $0 in 2026, I'd Do This",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-11-25T15:00:00-05:00"
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-28T15:00:00-05:00"
    },
    {
     "video": "AALGLsbIaac",
@@ -552,36 +492,66 @@
     "format": "long",
     "playlist": "index-funds",
     "publish_at": "2026-12-04T15:00:00-05:00"
+   },
+   {
+    "video": "YH2SlorNmJY",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Starting From $0? Do These 7 Money Steps in This Order #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-11-25T19:00:00-05:00"
+   },
+   {
+    "video": "Z7XTPkqhdO8",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Are You Actually Behind? What the Typical American Has #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-11-26T19:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    4943
+    3664
    ],
    [
     "YT_SEARCH",
-    161
+    145
    ],
    [
     "YT_OTHER_PAGE",
-    111
+    71
    ],
    [
     "SUBSCRIBER",
-    43
+    35
    ],
    [
     "RELATED_VIDEO",
-    30
-   ],
-   [
-    "YT_CHANNEL",
-    13
+    22
    ],
    [
     "EXT_URL",
     5
+   ],
+   [
+    "YT_CHANNEL",
+    3
    ],
    [
     "NOTIFICATION",
