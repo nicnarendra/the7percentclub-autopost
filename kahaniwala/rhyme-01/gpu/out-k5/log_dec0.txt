@@ -1,0 +1,8 @@
+23:31:54 [dec0] 08_t29_laugh_s3 saved 48 s untiled 78.52264029713834
+23:32:41 [dec0] 08_t30_wheel_s3 saved 47 s untiled 76.9771665149972
+23:33:30 [dec0] 09_k01_stop_s3 saved 48 s untiled 67.57805188162288
+23:34:19 [dec0] 10_b01_promise_s3 saved 49 s untiled 82.43067762429284
+23:35:07 [dec0] 10_b10_spring_s3 saved 47 s untiled 84.82211489394982
+23:35:54 [dec0] 10_b10_spring_s4 saved 47 s untiled 85.52512559306628
+23:36:39 [dec0] 10_b11_hug_s4 saved 45 s untiled 88.71354845140955
+23:36:39 [dec0] decoder done 7

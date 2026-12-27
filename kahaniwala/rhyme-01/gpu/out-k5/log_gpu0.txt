@@ -1,0 +1,69 @@
+23:11:27 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+23:12:14 [gpu0] 08_t01_stopped_s3 latents 47 ok
+23:12:14 [gpu0] 08_t01_stopped_s3 queued
+23:12:51 [gpu0] 08_t01_stopped_s4 latents 37 ok
+23:12:51 [gpu0] 08_t01_stopped_s4 queued
+23:13:25 [gpu0] 08_t02_intro_s3 latents 34 ok
+23:13:25 [gpu0] 08_t02_intro_s3 queued
+23:13:59 [gpu0] 08_t02_intro_s4 latents 34 ok
+23:13:59 [gpu0] 08_t02_intro_s4 queued
+23:14:32 [gpu0] 08_t03_chug_s3 latents 33 ok
+23:14:32 [gpu0] 08_t03_chug_s3 queued
+23:15:05 [gpu0] 08_t03_chug_s4 latents 33 ok
+23:15:05 [gpu0] 08_t03_chug_s4 queued
+23:15:37 [gpu0] 08_t04_passengers_s3 latents 33 ok
+23:15:37 [gpu0] 08_t04_passengers_s3 queued
+23:16:10 [gpu0] 08_t04_passengers_s4 latents 33 ok
+23:16:10 [gpu0] 08_t04_passengers_s4 queued
+23:16:44 [gpu0] 08_t05_brake_s3 latents 34 ok
+23:16:44 [gpu0] 08_t05_brake_s3 queued
+23:17:17 [gpu0] 08_t05_brake_s4 latents 33 ok
+23:17:17 [gpu0] 08_t05_brake_s4 queued
+23:17:50 [gpu0] 08_t10_worried_s3 latents 33 ok
+23:17:50 [gpu0] 08_t10_worried_s3 queued
+23:18:23 [gpu0] 08_t10_worried_s4 latents 33 ok
+23:18:23 [gpu0] 08_t10_worried_s4 queued
+23:18:57 [gpu0] 08_t11_push_s3 latents 33 ok
+23:18:57 [gpu0] 08_t11_push_s3 queued
+23:19:29 [gpu0] 08_t11_push_s4 latents 33 ok
+23:19:29 [gpu0] 08_t11_push_s4 queued
+23:20:02 [gpu0] 08_t14_golu_s3 latents 33 ok
+23:20:02 [gpu0] 08_t14_golu_s3 queued
+23:20:35 [gpu0] 08_t14_golu_s4 latents 33 ok
+23:20:35 [gpu0] 08_t14_golu_s4 queued
+23:21:09 [gpu0] 08_t17_ask_s3 latents 34 ok
+23:21:09 [gpu0] 08_t17_ask_s3 queued
+23:21:42 [gpu0] 08_t17_ask_s4 latents 33 ok
+23:21:42 [gpu0] 08_t17_ask_s4 queued
+23:22:15 [gpu0] 08_t22_lift_s3 latents 33 ok
+23:22:15 [gpu0] 08_t22_lift_s3 queued
+23:22:48 [gpu0] 08_t22_lift_s4 latents 33 ok
+23:22:48 [gpu0] 08_t22_lift_s4 queued
+23:23:22 [gpu0] 08_t24_go_s3 latents 34 ok
+23:23:22 [gpu0] 08_t24_go_s3 queued
+23:23:55 [gpu0] 08_t24_go_s4 latents 33 ok
+23:23:55 [gpu0] 08_t24_go_s4 queued
+23:24:27 [gpu0] 08_t29_laugh_s3 latents 33 ok
+23:24:27 [gpu0] 08_t29_laugh_s3 queued
+23:25:00 [gpu0] 08_t29_laugh_s4 latents 33 ok
+23:25:00 [gpu0] 08_t29_laugh_s4 queued
+23:25:34 [gpu0] 08_t30_wheel_s3 latents 34 ok
+23:25:34 [gpu0] 08_t30_wheel_s3 queued
+23:26:07 [gpu0] 08_t30_wheel_s4 latents 33 ok
+23:26:07 [gpu0] 08_t30_wheel_s4 queued
+23:26:40 [gpu0] 09_k01_stop_s3 latents 33 ok
+23:26:40 [gpu0] 09_k01_stop_s3 queued
+23:27:13 [gpu0] 09_k01_stop_s4 latents 33 ok
+23:27:13 [gpu0] 09_k01_stop_s4 queued
+23:27:46 [gpu0] 10_b01_promise_s3 latents 33 ok
+23:27:46 [gpu0] 10_b01_promise_s3 queued
+23:28:19 [gpu0] 10_b01_promise_s4 latents 33 ok
+23:28:19 [gpu0] 10_b01_promise_s4 queued
+23:28:52 [gpu0] 10_b10_spring_s3 latents 33 ok
+23:28:52 [gpu0] 10_b10_spring_s3 queued
+23:29:25 [gpu0] 10_b10_spring_s4 latents 33 ok
+23:29:25 [gpu0] 10_b10_spring_s4 queued
+23:29:58 [gpu0] 10_b11_hug_s3 latents 33 ok
+23:29:58 [gpu0] 10_b11_hug_s3 queued
+23:30:31 [gpu0] 10_b11_hug_s4 latents 33 ok
+23:30:31 [gpu0] 10_b11_hug_s4 queued

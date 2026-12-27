@@ -1,0 +1,281 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t01_stopped",
+     "img": "/kaggle/working/out/08_t01_stopped_1.jpg",
+     "prompt": "the train stands still with steam puffing, the animals lean out of the windows looking confused.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t02_intro",
+     "img": "/kaggle/working/out/08_t02_intro_1.jpg",
+     "prompt": "the train chugs along, the bear driver waves happily, smoke puffs from the chimney.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t03_chug",
+     "img": "/kaggle/working/out/08_t03_chug_1.jpg",
+     "prompt": "the train chugs fast, the wheels turn, smoke puffs, the animals wave from the windows.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t04_passengers",
+     "img": "/kaggle/working/out/08_t04_passengers_1.jpg",
+     "prompt": "the passengers sway with the moving train, the giraffe's neck bobs, the baby elephant waves his trunk.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t05_brake",
+     "img": "/kaggle/working/out/08_t05_brake_1.jpg",
+     "prompt": "the train brakes hard, sparks fly from the wheels, the passengers lurch forward.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t10_worried",
+     "img": "/kaggle/working/out/08_t10_worried_1.jpg",
+     "prompt": "the animals scratch their heads and shrug at each other.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t11_push",
+     "img": "/kaggle/working/out/08_t11_push_1.jpg",
+     "prompt": "the animals push hard against the carriage, straining and grunting.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t14_golu",
+     "img": "/kaggle/working/out/08_t14_golu_1.jpg",
+     "prompt": "the baby elephant walks slowly forward and lowers his trunk to the track.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t17_ask",
+     "img": "/kaggle/working/out/08_t17_ask_1.jpg",
+     "prompt": "the baby elephant tilts his head and gently asks the snail.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t22_lift",
+     "img": "/kaggle/working/out/08_t22_lift_1.jpg",
+     "prompt": "the baby elephant gently lifts a snail with his trunk and places it on the seat.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t24_go",
+     "img": "/kaggle/working/out/08_t24_go_1.jpg",
+     "prompt": "the train chugs forward happily, smoke puffs, everyone waves.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t29_laugh",
+     "img": "/kaggle/working/out/08_t29_laugh_1.jpg",
+     "prompt": "the lion laughs holding his belly, everyone laughs together.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "08_t30_wheel",
+     "img": "/kaggle/working/out/08_t30_wheel_1.jpg",
+     "prompt": "the giant wheel turns slowly, the lights twinkle, the baby snail cheers.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "09_k01_stop",
+     "img": "/kaggle/working/out/09_k01_stop_1.jpg",
+     "prompt": "the two clock hands tremble and stop, the brick clock tower stays exactly the same, the villagers below gasp and point up at it.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "10_b01_promise",
+     "img": "/kaggle/working/out/10_b01_promise_1.jpg",
+     "prompt": "the bear raises his paw high and thumps his chest proudly, nodding.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "10_b10_spring",
+     "img": "/kaggle/working/out/10_b10_spring_1.jpg",
+     "prompt": "the bear blinks awake, the friends jump and cheer holding up the cake.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "name": "10_b11_hug",
+     "img": "/kaggle/working/out/10_b11_hug_1.jpg",
+     "prompt": "the bear hugs all his friends, everyone laughs together.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}
