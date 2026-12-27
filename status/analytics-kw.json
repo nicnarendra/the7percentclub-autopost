@@ -1,18 +1,33 @@
 {
- "generated_at": "2026-12-26T13:34:17.543522+00:00",
+ "generated_at": "2026-12-27T13:35:02.740730+00:00",
  "channel": "Kahani Wala",
  "youtube": {
   "window": [
-   "2026-11-28",
-   "2026-12-26"
+   "2026-11-29",
+   "2026-12-27"
   ],
   "channel": {
-   "viewCount": "8156",
+   "viewCount": "8165",
    "subscriberCount": "26",
    "hiddenSubscriberCount": false,
-   "videoCount": "40"
+   "videoCount": "41"
   },
   "videos": [
+   {
+    "video": "4sWK-xgmaVI",
+    "views": 3,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 4,
+    "averageViewPercentage": 8.27,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "भैंस उड़ गई आसमान में! 🎈 Bhains Rani ki Kahani | Funny Hindi Story #shorts",
+    "format": "short",
+    "playlist": null,
+    "publish_at": "2026-12-24T19:00:00+05:30"
+   },
    {
     "video": "iK71m4GxmD8",
     "views": 1,
@@ -45,6 +60,10 @@
    }
   ],
   "traffic_sources": [
+   [
+    "YT_SEARCH",
+    3
+   ],
    [
     "YT_CHANNEL",
     2
