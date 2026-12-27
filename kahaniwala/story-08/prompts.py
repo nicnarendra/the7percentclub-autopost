@@ -5,8 +5,8 @@ LION = "Sher Raja, a big friendly cartoon lion king with a fluffy golden mane an
 BEAR = "Bhalu Chacha, a big brown cartoon bear train driver with a blue-and-white striped driver cap and a red neck scarf"
 CH = "Chintu, a small cute brown cartoon monkey with a cream face, big round amber eyes and a curly tail, wearing a little red cap and a blue cloth shoulder bag"
 GIR = "Giraffe Didi, a tall cartoon giraffe with orange-and-brown patches, long eyelashes and a pink scarf"
-GOLU = "Golu, a tiny cute baby elephant, light grey with big pink ears and a small yellow cap"
-TRAIN = "a cute toy-like cartoon steam train with a red and gold engine and colourful wooden carriages in blue, yellow and green with open windows"
+GOLU = "Golu, a tiny cute baby elephant, light grey with small rounded ears and an orange-and-green striped bandana around his neck"
+TRAIN = "a cute toy-like cartoon steam train with a red and gold engine and colourful wooden carriages in blue, yellow and green with open windows, the engine is a plain machine with no face, no eyes and no mouth, its round black front has one brass headlamp"
 TRACK = "a narrow railway track winding through a lush green cartoon jungle with tall trees, vines, ferns and flowers"
 SNAILS = "a line of tiny cute cartoon snails with swirly orange-and-cream shells and big eyes on stalks"
 SD = "Ghongha Dadi, a cute old cartoon snail grandma with a big swirly purple shell, tiny round glasses and a white shawl"
@@ -30,7 +30,7 @@ P = {
  "t14_golu": STY + f"Medium shot. {GOLU} walks slowly to the front of the red engine, lowers his trunk to the rails and peers closely at the track.",
  "t15_snails": STY + f"Low close-up at track level. {SNAILS} slowly crawl across a shiny steel rail one behind another, the huge red train wheel in the background.",
  "t16_grandma": STY + f"Close-up at track level. {SD} crawls across the rail with {SB} riding on top of her shell.",
- "t17_ask": STY + f"Close-up at track level. {GOLU} kneels down nose to nose with {SD}, gently asking her, his big ears forward.",
+ "t17_ask": STY + f"Close-up at track level. {GOLU} kneels down nose to nose with {SD}, gently asking her, his trunk curled softly.",
  "t18_slow": STY + f"Medium close-up. {SD} sighs sadly, the long railway track behind her stretches far into the distance.",
  "t19_cry": STY + f"Close-up. {SB} cries big tears sitting on its grandma's purple shell.",
  "t20_lion": STY + f"Medium shot. {LION} walks forward slowly toward the snails, the other animals step back nervously. {TRACK}.",

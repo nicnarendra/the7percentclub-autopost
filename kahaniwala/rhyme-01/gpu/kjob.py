@@ -7,9 +7,15 @@ def sh(c, tail=2500):
     print("$", c, flush=True); r = subprocess.run(c, shell=True, capture_output=True, text=True); print((r.stdout + r.stderr)[-tail:], flush=True); return r.returncode
 JOBS = {"k1": dict(stories=["story-07", "story-08"], songs=[]),
         "k2": dict(stories=["story-09", "story-10", "story-11"], songs=[]),
-        "k3": dict(stories=[], songs=["rhyme-02", "rhyme-03"])}
+        "k3": dict(stories=[], songs=["rhyme-02", "rhyme-03"]),
+        # k5: redo bad shots only (no narration). keep = reuse the k1/k2 still, only re-animate.
+        "k5": dict(stories=["story-08", "story-09", "story-10"], songs=[], fseed=7, seeds=[3, 4],
+                   only=["08_t01_stopped", "08_t02_intro", "08_t03_chug", "08_t05_brake", "08_t24_go", "08_t04_passengers", "08_t10_worried", "08_t11_push",
+                         "08_t14_golu", "08_t17_ask", "08_t22_lift", "08_t29_laugh", "08_t30_wheel", "09_k01_stop", "10_b01_promise", "10_b10_spring", "10_b11_hug"],
+                   keep={"09_k01_stop": "out-k2", "10_b10_spring": "out-k2", "10_b11_hug": "out-k2"},
+                   amot={"09_k01_stop": "the two clock hands tremble and stop, the brick clock tower stays exactly the same, the villagers below gasp and point up at it."})}
 JOBN = os.environ.get("KJOB") or (sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in JOBS else "k1")
-CF = JOBS[JOBN]; STORIES, SONGS = CF["stories"], CF["songs"]
+CF = JOBS[JOBN]; STORIES, SONGS = CF["stories"], CF["songs"]; ONLY = CF.get("only"); KEEP = CF.get("keep", {})
 O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); W0 = "/kaggle/working"; R = "/tmp/repo"; K = R + "/kahaniwala/"; G = K + "rhyme-01/gpu/"
 ME = G + "kjob.py"
 MID_PAT = ["model_index.json","scheduler/*","text_encoder/*","text_encoder_2/*","tokenizer/*","tokenizer_2/*","transformer/*","vae/*"]
@@ -18,7 +24,9 @@ def units():  # (key, still prompt, motion prompt, wide)
     out = []
     for st in STORIES + SONGS:
         g = {}; exec(open(K + st + "/prompts.py", encoding="utf-8").read(), g); tag = st.replace("story-", "").replace("rhyme-", "r")
-        for k in g["P"]: out.append((tag + "_" + k, g["P"][k], g["A"][k], g["WIDE"]))
+        for k in g["P"]:
+            if ONLY and tag + "_" + k not in ONLY: continue
+            out.append((tag + "_" + k, g["P"][k], g["A"][k], g["WIDE"]))
     return out
 
 def worker(gi, keys):
@@ -37,7 +45,7 @@ def worker(gi, keys):
         pe, pp = E[k]; Wd, Hd = (1344, 768) if S[k] else (768, 1344); t0 = time.time()
         try:
             lat = pipe(prompt_embeds=pe.to(dev), pooled_prompt_embeds=pp.to(dev), guidance_scale=0.0, num_inference_steps=4, height=Hd, width=Wd,
-                       generator=torch.Generator(dev).manual_seed(1), output_type="latent").images
+                       generator=torch.Generator(dev).manual_seed(CF.get("fseed", 1)), output_type="latent").images
             lat = pipe._unpack_latents(lat, Hd, Wd, pipe.vae_scale_factor)
             lat = (lat.float() / vae.config.scaling_factor) + vae.config.shift_factor
             with torch.no_grad(): img = vae.decode(lat.to(dev), return_dict=False)[0]
@@ -53,7 +61,7 @@ sh("nvidia-smi --query-gpu=name,memory.total --format=csv; free -g; nproc; df -h
 print("JOB", JOBN, STORIES, SONGS, flush=True)
 PV = None
 # ---- A1. narration in its own venv on GPU0, in the background
-if STORIES:
+if STORIES and not ONLY:
     us = []
     for st in STORIES:
         v = json.load(open(K + st + "/voice.json", encoding="utf-8"))
@@ -154,6 +162,9 @@ from huggingface_hub import snapshot_download
 MID = snapshot_download("unsloth/FLUX.1-schnell", allow_patterns=MID_PAT); print("downloaded", MID, flush=True)
 from diffusers import FluxPipeline
 SH = units(); E = {}
+for k, src in KEEP.items():
+    sh(f"cp {G}{src}/{k}_1.jpg {O}/{k}_1.jpg")
+SH = [u for u in SH if u[0] not in KEEP]
 try:
     from transformers import T5EncoderModel, BitsAndBytesConfig as TBB
     te2 = T5EncoderModel.from_pretrained(MID, subfolder="text_encoder_2", quantization_config=TBB(load_in_8bit=True), device_map={"": 1})
@@ -207,7 +218,8 @@ for st in STORIES:
         tot = sum(len(l) for l in lines)
         for l in lines:
             d = D * len(l) / tot + 0.4; key = ks[li]; li += 1; nm = f"{st[-2:]}_{key}"
-            chains.append(dict(seeds=[1, 2] if d > 5.8 else [1], shots=[dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=g["A"][key], nf=81)],
+            if ONLY and nm not in ONLY: continue
+            chains.append(dict(seeds=CF.get("seeds") or ([1, 2] if d > 5.8 else [1]), shots=[dict(name=nm, img=f"{O}/{nm}_1.jpg", prompt=CF.get("amot", {}).get(nm, g["A"][key]), nf=81)],
                                W=832 if wide else 480, H=480 if wide else 832))
 for r in SONGS:
     g = {}; exec(open(K + r + "/prompts.py", encoding="utf-8").read(), g); tag = r.replace("rhyme-", "r")
