@@ -13,7 +13,13 @@ JOBS = {"k1": dict(stories=["story-07", "story-08"], songs=[]),
                    only=["08_t01_stopped", "08_t02_intro", "08_t03_chug", "08_t05_brake", "08_t24_go", "08_t04_passengers", "08_t10_worried", "08_t11_push",
                          "08_t14_golu", "08_t17_ask", "08_t22_lift", "08_t29_laugh", "08_t30_wheel", "09_k01_stop", "10_b01_promise", "10_b10_spring", "10_b11_hug"],
                    keep={"09_k01_stop": "out-k2", "10_b10_spring": "out-k2", "10_b11_hug": "out-k2"},
-                   amot={"09_k01_stop": "the two clock hands tremble and stop, the brick clock tower stays exactly the same, the villagers below gasp and point up at it."})}
+                   amot={"09_k01_stop": "the two clock hands tremble and stop, the brick clock tower stays exactly the same, the villagers below gasp and point up at it."}),
+        # k6: train shots with no engine in frame (the video model kept adding faces to engines)
+        "k6": dict(stories=["story-08"], songs=[], fseed=11, seeds=[5, 6, 7], only=["08_t03_chug", "08_t05_brake"],
+                   sp={"08_t03_chug": "3D animated children's film still, high quality render, rich bright colours, cute expressive cartoon animals with big shiny eyes, clean composition, wide cinematic frame, no text, no letters. Wide side shot of a row of colourful toy-like wooden railway carriages in blue, yellow and green racing along a narrow track through a lush green cartoon jungle, happy cartoon animals (a lion with a crown, a giraffe with a pink scarf, a little monkey in a red cap) waving from the open windows, white smoke drifting over the carriage roofs, no engine in the frame, motion blur on the ferns.",
+                       "08_t05_brake": "3D animated children's film still, high quality render, rich bright colours, cute expressive cartoon animals with big shiny eyes, clean composition, wide cinematic frame, no text, no letters. Low close shot of the iron wheels of a colourful wooden toy-like railway carriage screeching on the rails with bright orange sparks flying, above them through the open carriage windows surprised cartoon animals (a lion with a crown, a giraffe with a pink scarf, a little monkey in a red cap) lurch forward with wide eyes, lush green cartoon jungle behind, no engine in the frame."},
+                   amot={"08_t03_chug": "the carriages race along the track from left to right, the wheels turn fast, smoke drifts over the roofs, the animals wave and cheer.",
+                         "08_t05_brake": "the wheels lock and screech, bright sparks spray from the rails, the animals inside lurch forward in surprise and grab the window frames."})}
 JOBN = os.environ.get("KJOB") or (sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in JOBS else "k1")
 CF = JOBS[JOBN]; STORIES, SONGS = CF["stories"], CF["songs"]; ONLY = CF.get("only"); KEEP = CF.get("keep", {})
 O = "/kaggle/working/out"; os.makedirs(O, exist_ok=True); W0 = "/kaggle/working"; R = "/tmp/repo"; K = R + "/kahaniwala/"; G = K + "rhyme-01/gpu/"
@@ -26,7 +32,7 @@ def units():  # (key, still prompt, motion prompt, wide)
         g = {}; exec(open(K + st + "/prompts.py", encoding="utf-8").read(), g); tag = st.replace("story-", "").replace("rhyme-", "r")
         for k in g["P"]:
             if ONLY and tag + "_" + k not in ONLY: continue
-            out.append((tag + "_" + k, g["P"][k], g["A"][k], g["WIDE"]))
+            out.append((tag + "_" + k, CF.get("sp", {}).get(tag + "_" + k, g["P"][k]), g["A"][k], g["WIDE"]))
     return out
 
 def worker(gi, keys):
