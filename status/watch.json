@@ -1,27 +1,14 @@
 {
- "checked_at": "2026-12-23T16:25:34.839893+05:30",
- "checked_at_ist": "23 Dec 16:25 IST",
+ "checked_at": "2026-12-27T23:05:58.551638+05:30",
+ "checked_at_ist": "27 Dec 23:05 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
   {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-21-1900-short-arizona-99-cents",
-   "slot_ist": "22 Dec 05:30 IST",
-   "slot": "2026-12-21T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=-d4xU_VVg2M",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-d4xU_VVg2M&format=json"
-  },
-  {
    "channel": "The Fileroom",
-   "item": "2026-12-21-1900-short-antwerp-part2",
-   "slot_ist": "22 Dec 05:30 IST",
-   "slot": "2026-12-21T19:00:00-05:00",
+   "item": "2026-12-26-1500-antwerp-diamond-heist",
+   "slot_ist": "27 Dec 01:30 IST",
+   "slot": "2026-12-26T15:00:00-05:00",
    "slot_passed": true,
    "state": "live",
    "platforms": {
@@ -30,9 +17,9 @@
   },
   {
    "channel": "The 7% Club",
-   "item": "2026-12-22-1900-flash-crash-v2",
-   "slot_ist": "22 Dec 19:00 IST",
-   "slot": "2026-12-22T19:00:00+05:30",
+   "item": "2026-12-26-1900-ema-9-21-v2",
+   "slot_ist": "26 Dec 19:00 IST",
+   "slot": "2026-12-26T19:00:00+05:30",
    "slot_passed": true,
    "state": "live",
    "platforms": {
@@ -40,40 +27,53 @@
     "facebook": "live",
     "instagram": "live"
    },
-   "youtube_url": "https://www.youtube.com/watch?v=THGXgQejgkk",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=THGXgQejgkk&format=json"
+   "youtube_url": "https://www.youtube.com/watch?v=8x-olZIY7NY",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8x-olZIY7NY&format=json"
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-26-1900-turtle-20-10",
+   "slot_ist": "26 Dec 19:00 IST",
+   "slot": "2026-12-26T19:00:00+05:30",
+   "slot_passed": true,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "not_posted"
+   }
   },
   {
    "channel": "Kahani Wala",
-   "item": "2026-12-22-1900-story-monkey-postman",
-   "slot_ist": "22 Dec 19:00 IST",
-   "slot": "2026-12-22T19:00:00+05:30",
+   "item": "2026-12-26-1900-story-socks",
+   "slot_ist": "26 Dec 19:00 IST",
+   "slot": "2026-12-26T19:00:00+05:30",
    "slot_passed": true,
    "state": "live",
    "platforms": {
     "youtube": "live"
    },
-   "youtube_url": "https://www.youtube.com/watch?v=5dNTWm5RBjU",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=5dNTWm5RBjU&format=json"
+   "youtube_url": "https://www.youtube.com/watch?v=emAhWzQWgSA",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=emAhWzQWgSA&format=json"
   },
   {
    "channel": "The Boring Rich Club",
-   "item": "2026-12-22-1900-short-kodak-digital-camera",
-   "slot_ist": "23 Dec 05:30 IST",
-   "slot": "2026-12-22T19:00:00-05:00",
+   "item": "2026-12-26-1900-short-ford-logo",
+   "slot_ist": "27 Dec 05:30 IST",
+   "slot": "2026-12-26T19:00:00-05:00",
    "slot_passed": true,
    "state": "live",
    "platforms": {
     "youtube": "live"
    },
-   "youtube_url": "https://www.youtube.com/watch?v=Kr9sdTIt6f8",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Kr9sdTIt6f8&format=json"
+   "youtube_url": "https://www.youtube.com/watch?v=peWPCe47ETk",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=peWPCe47ETk&format=json"
   },
   {
    "channel": "The Fileroom",
-   "item": "2026-12-22-1900-short-antwerp-part3",
-   "slot_ist": "23 Dec 05:30 IST",
-   "slot": "2026-12-22T19:00:00-05:00",
+   "item": "2026-12-26-1900-short-antwerp-recap",
+   "slot_ist": "27 Dec 05:30 IST",
+   "slot": "2026-12-26T19:00:00-05:00",
    "slot_passed": true,
    "state": "live",
    "platforms": {
@@ -82,9 +82,72 @@
   },
   {
    "channel": "The 7% Club",
-   "item": "2026-12-23-1900-opening-range-v2",
-   "slot_ist": "23 Dec 19:00 IST",
-   "slot": "2026-12-23T19:00:00+05:30",
+   "item": "2026-12-27-1900-7-patterns-v2",
+   "slot_ist": "27 Dec 19:00 IST",
+   "slot": "2026-12-27T19:00:00+05:30",
+   "slot_passed": true,
+   "state": "live",
+   "platforms": {
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=D2mfRi6tcqw",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=D2mfRi6tcqw&format=json"
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-27-1900-hammer-confirm",
+   "slot_ist": "27 Dec 19:00 IST",
+   "slot": "2026-12-27T19:00:00+05:30",
+   "slot_passed": true,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "not_posted"
+   }
+  },
+  {
+   "channel": "Kahani Wala",
+   "item": "2026-12-27-1900-story-sparrow-bridge",
+   "slot_ist": "27 Dec 19:00 IST",
+   "slot": "2026-12-27T19:00:00+05:30",
+   "slot_passed": true,
+   "state": "live",
+   "platforms": {
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=O-gHyFSc0SU",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=O-gHyFSc0SU&format=json"
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-27-1900-short-card-minimum",
+   "slot_ist": "28 Dec 05:30 IST",
+   "slot": "2026-12-27T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-27-1900-short-train-robbery",
+   "slot_ist": "28 Dec 05:30 IST",
+   "slot": "2026-12-27T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-28-1900-fibonacci-v2",
+   "slot_ist": "28 Dec 19:00 IST",
+   "slot": "2026-12-28T19:00:00+05:30",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
@@ -95,9 +158,9 @@
   },
   {
    "channel": "The 7% Club",
-   "item": "2026-12-23-1900-weinstein-stages",
-   "slot_ist": "23 Dec 19:00 IST",
-   "slot": "2026-12-23T19:00:00+05:30",
+   "item": "2026-12-28-1900-opening-range",
+   "slot_ist": "28 Dec 19:00 IST",
+   "slot": "2026-12-28T19:00:00+05:30",
    "slot_passed": false,
    "state": "on_hold",
    "platforms": {
@@ -107,21 +170,10 @@
    }
   },
   {
-   "channel": "Kahani Wala",
-   "item": "2026-12-23-1900-story-moon-court",
-   "slot_ist": "23 Dec 19:00 IST",
-   "slot": "2026-12-23T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
-   "platforms": {
-    "youtube": "scheduled"
-   }
-  },
-  {
    "channel": "The Boring Rich Club",
-   "item": "2026-12-23-1900-short-gift-card",
-   "slot_ist": "24 Dec 05:30 IST",
-   "slot": "2026-12-23T19:00:00-05:00",
+   "item": "2026-12-28-1900-short-hershey-nickel",
+   "slot_ist": "29 Dec 05:30 IST",
+   "slot": "2026-12-28T19:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
@@ -130,9 +182,9 @@
   },
   {
    "channel": "The Fileroom",
-   "item": "2026-12-23-1900-short-hoffa-part1",
-   "slot_ist": "24 Dec 05:30 IST",
-   "slot": "2026-12-23T19:00:00-05:00",
+   "item": "2026-12-28-1900-short-payet-helicopter",
+   "slot_ist": "29 Dec 05:30 IST",
+   "slot": "2026-12-28T19:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
@@ -141,9 +193,9 @@
   },
   {
    "channel": "The 7% Club",
-   "item": "2026-12-24-1900-livermore-pivot",
-   "slot_ist": "24 Dec 19:00 IST",
-   "slot": "2026-12-24T19:00:00+05:30",
+   "item": "2026-12-29-1900-rsi-range-shift",
+   "slot_ist": "29 Dec 19:00 IST",
+   "slot": "2026-12-29T19:00:00+05:30",
    "slot_passed": false,
    "state": "on_hold",
    "platforms": {
@@ -154,48 +206,15 @@
   },
   {
    "channel": "The 7% Club",
-   "item": "2026-12-24-1900-stop-hunt-v2",
-   "slot_ist": "24 Dec 19:00 IST",
-   "slot": "2026-12-24T19:00:00+05:30",
+   "item": "2026-12-29-1900-volume-breakout-v2",
+   "slot_ist": "29 Dec 19:00 IST",
+   "slot": "2026-12-29T19:00:00+05:30",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
     "instagram": "posts_at_slot"
-   }
-  },
-  {
-   "channel": "Kahani Wala",
-   "item": "2026-12-24-1900-story-flying-buffalo",
-   "slot_ist": "24 Dec 19:00 IST",
-   "slot": "2026-12-24T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
-   "platforms": {
-    "youtube": "scheduled"
-   }
-  },
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-24-1900-short-buffett-house",
-   "slot_ist": "25 Dec 05:30 IST",
-   "slot": "2026-12-24T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
-   "platforms": {
-    "youtube": "scheduled"
-   }
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-24-1900-short-hoffa-part2",
-   "slot_ist": "25 Dec 05:30 IST",
-   "slot": "2026-12-24T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
-   "platforms": {
-    "youtube": "scheduled"
    }
   }
  ]

@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-22T13:37:02.683604+00:00",
+ "generated_at": "2026-12-27T13:40:40.116958+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-11-24",
-   "2026-12-22"
+   "2026-11-29",
+   "2026-12-27"
   ],
   "channel": {
-   "viewCount": "1825",
-   "subscriberCount": "5",
+   "viewCount": "2140",
+   "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "32"
+   "videoCount": "39"
   },
   "videos": [
    {
     "video": "NQ3SbPlTn8g",
-    "views": 388,
-    "estimatedMinutesWatched": 89,
+    "views": 337,
+    "estimatedMinutesWatched": 79,
     "averageViewDuration": 35,
-    "averageViewPercentage": 64.01,
-    "subscribersGained": 3,
+    "averageViewPercentage": 64.23,
+    "subscribersGained": 2,
     "likes": 7,
-    "comments": 1,
+    "comments": 0,
     "shares": 2,
     "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
     "format": "short",
@@ -44,19 +44,49 @@
     "publish_at": "2026-12-02T19:00:00+05:30"
    },
    {
-    "video": "MySh2kVoCZM",
-    "views": 113,
-    "estimatedMinutesWatched": 17,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 49.54,
-    "subscribersGained": 1,
-    "likes": 3,
-    "comments": 1,
+    "video": "XsH0kzf2D0c",
+    "views": 112,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 66.13,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 2,
     "shares": 0,
-    "title": "93% of F&O Traders Lose Money: SEBI Study Explained #Shorts",
+    "title": "Scalper Ho? Trade Se Pehle Yeh 1 Kaam Karo | Elder Triple Screen #Scalping #Shorts",
     "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-11-24T20:55:00+05:30"
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-20T19:00:00+05:30"
+   },
+   {
+    "video": "7ITENQE7fMI",
+    "views": 98,
+    "estimatedMinutesWatched": 31,
+    "averageViewDuration": 46,
+    "averageViewPercentage": 63.17,
+    "subscribersGained": 1,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-24T19:00:00+05:30"
+   },
+   {
+    "video": "v_M2bSF92pE",
+    "views": 94,
+    "estimatedMinutesWatched": 30,
+    "averageViewDuration": 44,
+    "averageViewPercentage": 60.83,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 2,
+    "shares": 0,
+    "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-23T19:00:00+05:30"
    },
    {
     "video": "qB7XMJ_vUkI",
@@ -74,26 +104,11 @@
     "publish_at": "2026-12-17T19:00:00+05:30"
    },
    {
-    "video": "nKWz_rqt6Pw",
-    "views": 84,
-    "estimatedMinutesWatched": 19,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 46.23,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 1,
-    "shares": 0,
-    "title": "Credit Card Ka 'Minimum Due': Sabse Mehenga Button #Shorts",
-    "format": "short",
-    "playlist": "money-traps",
-    "publish_at": "2026-11-27T19:30:00+05:30"
-   },
-   {
     "video": "hPSYvc7XsXs",
-    "views": 70,
-    "estimatedMinutesWatched": 24,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 61.15999999999999,
+    "views": 87,
+    "estimatedMinutesWatched": 26,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 57.34,
     "subscribersGained": 1,
     "likes": 2,
     "comments": 1,
@@ -104,8 +119,38 @@
     "publish_at": "2026-12-07T19:00:00+05:30"
    },
    {
+    "video": "42eqHPEd2_8",
+    "views": 81,
+    "estimatedMinutesWatched": 18,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 68.43,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Stop Loss Hit, Phir Share Upar? Yeh Hai Wyckoff Spring Trap #Trading #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-19T19:00:00+05:30"
+   },
+   {
+    "video": "YF5Z38KLjrc",
+    "views": 79,
+    "estimatedMinutesWatched": 23,
+    "averageViewDuration": 48,
+    "averageViewPercentage": 58.599999999999994,
+    "subscribersGained": 0,
+    "likes": 5,
+    "comments": 1,
+    "shares": 1,
+    "title": "Sirf 10 Candle Pehchaan Lo, Chart Padhna Aa Jayega #Candlestick #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-21T19:00:00+05:30"
+   },
+   {
     "video": "i2fugX2E_l0",
-    "views": 68,
+    "views": 70,
     "estimatedMinutesWatched": 10,
     "averageViewDuration": 25,
     "averageViewPercentage": 42.55,
@@ -134,56 +179,11 @@
     "publish_at": "2026-12-04T19:00:00+05:30"
    },
    {
-    "video": "BlZJoG1wXTI",
-    "views": 62,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 43.95,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹1 Lakh, 2 Log: Ek Ne Udaaya, Ek Ne Badhaaya #Shorts",
-    "format": "short",
-    "playlist": "investing-india",
-    "publish_at": "2026-11-28T19:30:00+05:30"
-   },
-   {
-    "video": "jE_brQQ6bo8",
-    "views": 62,
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 46.68,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹5,000 SIP se ₹50 Lakh? Phir Itna Slow Kyun Lagta Hai #Shorts",
-    "format": "short",
-    "playlist": "investing-india",
-    "publish_at": "2026-11-25T19:30:00+05:30"
-   },
-   {
-    "video": "42eqHPEd2_8",
-    "views": 48,
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 71.29,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Stop Loss Hit, Phir Share Upar? Yeh Hai Wyckoff Spring Trap #Trading #Shorts",
-    "format": "short",
-    "playlist": "trading-lessons",
-    "publish_at": "2026-12-19T19:00:00+05:30"
-   },
-   {
     "video": "k9SVHdHbaXI",
-    "views": 46,
+    "views": 47,
     "estimatedMinutesWatched": 6,
     "averageViewDuration": 22,
-    "averageViewPercentage": 49.56,
+    "averageViewPercentage": 49.9,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -195,13 +195,13 @@
    },
    {
     "video": "lIhuryNmpmo",
-    "views": 45,
+    "views": 46,
     "estimatedMinutesWatched": 5,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 58.31000000000001,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 55.279999999999994,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "₹1,640 Se ₹2,494! NSE Share Ki Asli Kamaai Kahan Se? #NSE #StockMarket #Shorts",
     "format": "short",
@@ -210,7 +210,7 @@
    },
    {
     "video": "bxWI4B5MJpU",
-    "views": 41,
+    "views": 42,
     "estimatedMinutesWatched": 8,
     "averageViewDuration": 28,
     "averageViewPercentage": 44.41,
@@ -239,21 +239,6 @@
     "publish_at": "2026-12-01T19:00:00+05:30"
    },
    {
-    "video": "dnXtKPymzTw",
-    "views": 35,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 32.36,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
-    "format": "short",
-    "playlist": "scams",
-    "publish_at": "2026-11-28T08:30:00+05:30"
-   },
-   {
     "video": "s5OIGHQqS2c",
     "views": 35,
     "estimatedMinutesWatched": 7,
@@ -267,6 +252,21 @@
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-12-15T19:00:00+05:30"
+   },
+   {
+    "video": "BlZJoG1wXTI",
+    "views": 34,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 48.63,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "₹1 Lakh, 2 Log: Ek Ne Udaaya, Ek Ne Badhaaya #Shorts",
+    "format": "short",
+    "playlist": "investing-india",
+    "publish_at": "2026-11-28T19:30:00+05:30"
    },
    {
     "video": "_owPjELZqVU",
@@ -299,19 +299,19 @@
     "publish_at": "2026-11-29T19:00:00+05:30"
    },
    {
-    "video": "O_-YWOlgSxU",
+    "video": "SLgtFDjZqPM",
     "views": 27,
-    "estimatedMinutesWatched": 5,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 53.349999999999994,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 32.36,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "title": "Option Khareeda, Market Upar Gaya, Phir Bhi Loss? Theta Samjho #Shorts",
+    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
     "format": "short",
-    "playlist": "options-basics",
-    "publish_at": "2026-11-26T08:30:00+05:30"
+    "playlist": "tax",
+    "publish_at": "2026-12-14T19:00:00+05:30"
    },
    {
     "video": "GEuxg73dPQQ",
@@ -329,36 +329,6 @@
     "publish_at": "2026-12-11T19:00:00+05:30"
    },
    {
-    "video": "SLgtFDjZqPM",
-    "views": 23,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 12,
-    "averageViewPercentage": 26.31,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹15 Lakh Salary Pe Kitna Tax? New Regime Ka Asli Hisaab #Shorts",
-    "format": "short",
-    "playlist": "tax",
-    "publish_at": "2026-12-14T19:00:00+05:30"
-   },
-   {
-    "video": "o_2GKI1PA9k",
-    "views": 23,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 49.85,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 1,
-    "shares": 0,
-    "title": "Loss Ke Baad Bada Trade? Revenge Trading Account Kha Jaata Hai #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-11-27T09:14:18+05:30"
-   },
-   {
     "video": "ncW4qYTamhY",
     "views": 20,
     "estimatedMinutesWatched": 1,
@@ -372,6 +342,36 @@
     "format": "short",
     "playlist": "money-traps",
     "publish_at": "2026-12-03T19:00:00+05:30"
+   },
+   {
+    "video": "dnXtKPymzTw",
+    "views": 19,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 27.62,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
+    "format": "short",
+    "playlist": "scams",
+    "publish_at": "2026-11-28T08:30:00+05:30"
+   },
+   {
+    "video": "nKWz_rqt6Pw",
+    "views": 18,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 33.9,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Credit Card Ka 'Minimum Due': Sabse Mehenga Button #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-11-27T19:30:00+05:30"
    },
    {
     "video": "vX7UGKhP_x4",
@@ -404,6 +404,36 @@
     "publish_at": "2026-12-09T19:00:00+05:30"
    },
    {
+    "video": "MySh2kVoCZM",
+    "views": 7,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 52.89,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "93% of F&O Traders Lose Money: SEBI Study Explained #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-24T20:55:00+05:30"
+   },
+   {
+    "video": "THGXgQejgkk",
+    "views": 5,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 79,
+    "averageViewPercentage": 118.21,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "London Ke Ek Ladke Ne Ghar Se Wall Street Hila Diya #FlashCrash #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-22T19:00:00+05:30"
+   },
+   {
     "video": "igkruz9QEVc",
     "views": 4,
     "estimatedMinutesWatched": 0,
@@ -419,19 +449,34 @@
     "publish_at": "2026-12-10T19:00:00+05:30"
    },
    {
-    "video": "pTaT5miPq5k",
-    "views": 4,
+    "video": "o_2GKI1PA9k",
+    "views": 2,
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 31.319999999999997,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 54.08,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Loss Ke Baad Bada Trade? Revenge Trading Account Kha Jaata Hai #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-27T09:14:18+05:30"
+   },
+   {
+    "video": "jE_brQQ6bo8",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
-    "title": "₹500 SIP se Crorepati? Sach Jaano (Step-up Trick) #Shorts",
+    "title": "₹5,000 SIP se ₹50 Lakh? Phir Itna Slow Kyun Lagta Hai #Shorts",
     "format": "short",
     "playlist": "investing-india",
-    "publish_at": "2026-11-26T19:30:00+05:30"
+    "publish_at": "2026-11-25T19:30:00+05:30"
    },
    {
     "video": "xr2HhTtVeWc",
@@ -452,19 +497,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1242
+    1282
    ],
    [
     "YT_SEARCH",
-    353
+    386
    ],
    [
     "YT_CHANNEL",
-    14
-   ],
-   [
-    "YT_OTHER_PAGE",
-    11
+    12
    ],
    [
     "EXT_URL",
@@ -472,7 +513,11 @@
    ],
    [
     "NOTIFICATION",
-    5
+    8
+   ],
+   [
+    "YT_OTHER_PAGE",
+    4
    ],
    [
     "SUBSCRIBER",
@@ -1005,8 +1050,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-20T13:35:36+0000",
     "insights": {
-     "reach": 105,
-     "views": 122,
+     "reach": 106,
+     "views": 123,
      "saved": 0,
      "shares": 1
     }
@@ -1020,8 +1065,8 @@
     "media_product_type": "REELS",
     "timestamp": "2026-12-21T13:37:40+0000",
     "insights": {
-     "reach": 97,
-     "views": 124,
+     "reach": 98,
+     "views": 127,
      "saved": 4,
      "shares": 6
     }
@@ -1034,6 +1079,81 @@
     "like_count": 0,
     "media_product_type": "REELS",
     "timestamp": "2026-12-22T13:36:52+0000",
+    "insights": {
+     "reach": 110,
+     "views": 127,
+     "saved": 0,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-12-23-1900-opening-range-v2",
+    "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
+    "id": "18045560159907255",
+    "comments_count": 0,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-23T13:37:07+0000",
+    "insights": {
+     "reach": 100,
+     "views": 113,
+     "saved": 3,
+     "shares": 1
+    }
+   },
+   {
+    "dir": "2026-12-24-1900-stop-hunt-v2",
+    "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
+    "id": "18038851211673162",
+    "comments_count": 0,
+    "like_count": 20,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-24T13:35:46+0000",
+    "insights": {
+     "reach": 798,
+     "views": 921,
+     "saved": 6,
+     "shares": 9
+    }
+   },
+   {
+    "dir": "2026-12-25-1900-harshad-1992-v2",
+    "title": "1992: 3 Mahine Mein ₹200 Se ₹9,000. Paisa Kahan Se Aaya? #HarshadMehta #Shorts",
+    "id": "18094227251275940",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-25T13:36:06+0000",
+    "insights": {
+     "reach": 140,
+     "views": 165,
+     "saved": 1,
+     "shares": 6
+    }
+   },
+   {
+    "dir": "2026-12-26-1900-ema-9-21-v2",
+    "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
+    "id": "18103828886395829",
+    "comments_count": 0,
+    "like_count": 1,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-26T13:39:27+0000",
+    "insights": {
+     "reach": 103,
+     "views": 125,
+     "saved": 1,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2026-12-27-1900-7-patterns-v2",
+    "title": "Ye 7 Chart Pattern Pehchaan Lo, Badi Chaal Se Pehle Taiyaar #ChartPatterns #Shorts",
+    "id": "17999574945069362",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2026-12-27T13:40:30+0000",
     "insights": {
      "reach": 0,
      "views": 0,
@@ -1287,11 +1407,46 @@
     "dir": "2026-12-23-1900-opening-range-v2",
     "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
     "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
     "post_video_followers": 0
    },
    {
     "dir": "2026-12-24-1900-stop-hunt-v2",
     "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
+    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-25-1900-harshad-1992-v2",
+    "title": "1992: 3 Mahine Mein ₹200 Se ₹9,000. Paisa Kahan Se Aaya? #HarshadMehta #Shorts",
+    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-26-1900-ema-9-21-v2",
+    "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
+    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-27-1900-7-patterns-v2",
+    "title": "Ye 7 Chart Pattern Pehchaan Lo, Badi Chaal Se Pehle Taiyaar #ChartPatterns #Shorts",
+    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-28-1900-fibonacci-v2",
+    "title": "Trend Mein Bhaav Kitna Peechhe Aayega? Fibonacci Retracement #Fibonacci #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2026-12-29-1900-volume-breakout-v2",
+    "title": "Breakout Pe Khareeda, Agle Din Bhaav Neeche? Volume Dekha Tha? #Breakout #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -1302,8 +1457,8 @@
   },
   "instagram_account": {
    "id": "17841424590391387",
-   "followers_count": 1,
-   "media_count": 47
+   "followers_count": 2,
+   "media_count": 57
   }
  },
  "queue": [
@@ -1883,7 +2038,7 @@
    "title": "9:15 Ki Pehli Candle Pe Trade? Yahin Log Phaste Hain #Intraday #Shorts",
    "publish_at": "2026-12-23T19:00:00+05:30",
    "youtube_id": "v_M2bSF92pE",
-   "instagram_id": null,
+   "instagram_id": "18045560159907255",
    "facebook_id": "2271770447077679",
    "playlist": "trading-lessons"
   },
@@ -1913,7 +2068,7 @@
    "title": "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga? Ye Ittefaq Nahi #Trading #Shorts",
    "publish_at": "2026-12-24T19:00:00+05:30",
    "youtube_id": "7ITENQE7fMI",
-   "instagram_id": null,
+   "instagram_id": "18038851211673162",
    "facebook_id": "1357002889867977",
    "playlist": "trading-lessons"
   },
@@ -1922,9 +2077,9 @@
    "format": "short",
    "title": "1992: 3 Mahine Mein ₹200 Se ₹9,000. Paisa Kahan Se Aaya? #HarshadMehta #Shorts",
    "publish_at": "2026-12-25T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "5PZh0fVS98g",
+   "instagram_id": "18094227251275940",
+   "facebook_id": "2251084938807391",
    "playlist": "trading-lessons"
   },
   {
@@ -1942,9 +2097,9 @@
    "format": "short",
    "title": "Sirf 2 Line Aur Trend Saaf: 9 Aur 21 EMA #EMA #Shorts",
    "publish_at": "2026-12-26T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "8x-olZIY7NY",
+   "instagram_id": "18103828886395829",
+   "facebook_id": "1509605931388741",
    "playlist": "trading-lessons"
   },
   {
@@ -1962,9 +2117,9 @@
    "format": "short",
    "title": "Ye 7 Chart Pattern Pehchaan Lo, Badi Chaal Se Pehle Taiyaar #ChartPatterns #Shorts",
    "publish_at": "2026-12-27T19:00:00+05:30",
-   "youtube_id": null,
-   "instagram_id": null,
-   "facebook_id": null,
+   "youtube_id": "D2mfRi6tcqw",
+   "instagram_id": "17999574945069362",
+   "facebook_id": "1168409232747067",
    "playlist": "trading-lessons"
   },
   {
@@ -1982,9 +2137,9 @@
    "format": "short",
    "title": "Trend Mein Bhaav Kitna Peechhe Aayega? Fibonacci Retracement #Fibonacci #Shorts",
    "publish_at": "2026-12-28T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "M0GZ9TWGDM0",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "1170696212357466",
    "playlist": "trading-lessons"
   },
   {
@@ -2012,9 +2167,9 @@
    "format": "short",
    "title": "Breakout Pe Khareeda, Agle Din Bhaav Neeche? Volume Dekha Tha? #Breakout #Shorts",
    "publish_at": "2026-12-29T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "wmV3-Uc2gsY",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "1764457208379715",
    "playlist": "trading-lessons"
   },
   {

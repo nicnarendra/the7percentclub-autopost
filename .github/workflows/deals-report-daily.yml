@@ -1,54 +1,64 @@
 name: Institutional bulk and block deals daily (timer; runs the report kept on branch claude/project-thread-15rmy3)
 on:
-  # NSE posts the day's bulk/block deals and closing prices in the evening. GitHub starts this
-  # repo's timed runs late or not at all (17 Dec ran at 11:50 PM, 18 Dec not by 8:30 PM), so the
-  # report also rides on other workflows that finish here (posting runs happen many times each
-  # evening). Every start checks the clock: it runs only on weekdays from 6:30 PM to midnight IST,
-  # once per day; all other starts stop within seconds.
+  # Three NSE reports each trading day (IST): ~9:01 AM block deals from the 8:45-9:00 window,
+  # 3:00 PM block deals from both windows with the price now, ~6:40 PM the full bulk + block report.
+  # GitHub rarely starts this repo's timed runs, so the job also starts after other workflows here
+  # (posting runs happen many times a day). deals-report/watch.py then sleeps until the next report
+  # that is due today, makes it, and before the job's time runs out starts a fresh run of this
+  # workflow to carry on. It stops after the evening report, at weekends and on NSE holidays;
+  # starts with nothing due stop within seconds.
   schedule:
-    - cron: "10,20,30,40,50 13 * * 1-5"
-    - cron: "0,10,20,30,40,50 14 * * 1-5"
-    - cron: "0,15,30,45 15 * * 1-5"
+    - cron: "7,27,47 0-3 * * 1-5"
+    - cron: "37 8,9 * * 1-5"
+    - cron: "17,47 12,13 * * 1-5"
   workflow_run:
-    workflows: ["Post due videos", "pages build and deployment", "pages-build-deployment"]
+    workflows: ["Post due videos", "pages build and deployment", "pages-build-deployment",
+                "India RSI screen daily (timer; runs the screen kept on branch claude/project-thread-3b0mfm)"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      carry_on: {description: "Set by the previous run when it hands over", default: "0"}
+      only: {description: "Make one report now: morning, day or evening (blank = follow the clock)", default: ""}
 concurrency: {group: deals-report, cancel-in-progress: false}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 jobs:
   report:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with: {ref: claude/project-thread-15rmy3}
-      - name: Skip if today's report is already saved
+      - name: Anything due today?
         id: gate
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, datetime as dt
           now = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
-          try:
-              s = json.load(open("deals-report/results/latest-summary.json"))
-              done = bool(s.get("complete_for_today")) and s["data_date"] == now.strftime("%Y-%m-%d")
-          except Exception:
-              done = False
-          out_of_window = now.weekday() >= 5 or now.strftime("%H:%M") < "18:30"
+          d, hm = now.strftime("%Y-%m-%d"), now.strftime("%H:%M")
+          def j(n):
+              try: return json.load(open("deals-report/results/" + n))
+              except Exception: return {}
+          ev = j("latest-summary.json"); done_ev = ev.get("data_date") == d and ev.get("complete_for_today")
           manual = "${{ github.event_name }}" == "workflow_dispatch"
-          print("done=" + ("0" if manual else "1" if (done or out_of_window) else "0"))
+          # overnight starts before 3:15 AM can't reach 9 AM within one job; weekends have nothing
+          idle = now.weekday() >= 5 or done_ev or hm < "03:15" or hm > "23:30"
+          print("go=" + ("1" if manual or not idle else "0"))
           PY
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.done != '1'
+        if: steps.gate.outputs.go == '1'
         with: {python-version: "3.12"}
       - run: pip install -q pandas requests lxml
-        if: steps.gate.outputs.done != '1'
-      - run: python deals-report/deals.py --out deals-report/results
-        if: steps.gate.outputs.done != '1'
-      - name: Save results on the report branch
-        if: steps.gate.outputs.done != '1'
+        if: steps.gate.outputs.go == '1'
+      - name: Make today's reports on the clock
+        if: steps.gate.outputs.go == '1'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKFLOW_FILE: deals-report-daily.yml
         run: |
           git config user.name "deals-report-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deals-report/results
-          git commit -m "Deals report $(date -u +%F)" || exit 0
-          git pull --rebase -q origin claude/project-thread-15rmy3 && git push -q origin HEAD:claude/project-thread-15rmy3
+          if [ -n "${{ inputs.only }}" ]; then
+            python deals-report/watch.py --only "${{ inputs.only }}"
+          else
+            python deals-report/watch.py --budget-min 340
+          fi

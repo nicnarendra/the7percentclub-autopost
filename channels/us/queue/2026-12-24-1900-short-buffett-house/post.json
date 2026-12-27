@@ -32,14 +32,16 @@
     "youtube": {
       "id": "SAy5RoI6Fds",
       "url": "https://youtube.com/shorts/SAy5RoI6Fds",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-24T19:00:00-05:00",
       "posted_at": "2026-12-23T03:53:13.714769+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "index-funds"
-      }
+        "playlist": "index-funds",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-25T05:34:02.503518+05:30"
     }
   }
 }

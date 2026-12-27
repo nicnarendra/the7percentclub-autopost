@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23T00:04:02.771945+00:00",
+ "generated_at": "2026-12-27T00:04:13.756350+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-11-25",
-   "2026-12-23"
+   "2026-11-29",
+   "2026-12-27"
   ],
   "channel": {
-   "viewCount": "6642",
-   "subscriberCount": "9",
+   "viewCount": "7017",
+   "subscriberCount": "11",
    "hiddenSubscriberCount": false,
-   "videoCount": "22"
+   "videoCount": "27"
   },
   "videos": [
    {
@@ -30,7 +30,7 @@
    },
    {
     "video": "u4-kEjMicXM",
-    "views": 1179,
+    "views": 1178,
     "estimatedMinutesWatched": 518,
     "averageViewDuration": 50,
     "averageViewPercentage": 96.09,
@@ -42,6 +42,21 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-16T19:00:00-05:00"
+   },
+   {
+    "video": "b54MzhxUqi0",
+    "views": 1171,
+    "estimatedMinutesWatched": 477,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 60.24,
+    "subscribersGained": 0,
+    "likes": 5,
+    "comments": 1,
+    "shares": 0,
+    "title": "How DNA from one hair finally named him (Part 3) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-19T19:00:00-05:00"
    },
    {
     "video": "WLI6XSZ3SqM",
@@ -59,26 +74,11 @@
     "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
-    "video": "b54MzhxUqi0",
-    "views": 1135,
-    "estimatedMinutesWatched": 464,
-    "averageViewDuration": 32,
-    "averageViewPercentage": 60.34,
-    "subscribersGained": 0,
-    "likes": 5,
-    "comments": 0,
-    "shares": 0,
-    "title": "How DNA from one hair finally named him (Part 3) #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-19T19:00:00-05:00"
-   },
-   {
     "video": "2TbHn4tm1jY",
-    "views": 750,
-    "estimatedMinutesWatched": 256,
+    "views": 749,
+    "estimatedMinutesWatched": 255,
     "averageViewDuration": 30,
-    "averageViewPercentage": 55.27000000000001,
+    "averageViewPercentage": 55.19,
     "subscribersGained": 1,
     "likes": 5,
     "comments": 2,
@@ -119,19 +119,49 @@
     "publish_at": "2026-12-10T21:30:00+05:30"
    },
    {
+    "video": "f-gYFOdStmc",
+    "views": 251,
+    "estimatedMinutesWatched": 78,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 58.4,
+    "subscribersGained": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "title": "Every place they searched for him (Part 2) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-24T19:00:00-05:00"
+   },
+   {
     "video": "XnbiAR8bPFo",
-    "views": 221,
+    "views": 219,
     "estimatedMinutesWatched": 189,
     "averageViewDuration": 93,
-    "averageViewPercentage": 177.34,
+    "averageViewPercentage": 176.24,
     "subscribersGained": 0,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "The scrap of paper hidden in his trousers (Part 2) #shorts",
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-18T19:00:00-05:00"
+   },
+   {
+    "video": "CdKvWaFfF98",
+    "views": 86,
+    "estimatedMinutesWatched": 35,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 57.66,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "Caught by a half-eaten sandwich (Part 3) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-22T19:00:00-05:00"
    },
    {
     "video": "eud_W7ovaYo",
@@ -147,6 +177,21 @@
     "format": null,
     "playlist": null,
     "publish_at": null
+   },
+   {
+    "video": "vRqm0GLPfXo",
+    "views": 81,
+    "estimatedMinutesWatched": 22,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 51.910000000000004,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "The vault with 100 million combinations (Part 1) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-20T19:00:00-05:00"
    },
    {
     "video": "Bca89blPdhI",
@@ -194,26 +239,26 @@
     "publish_at": "2026-12-09T21:30:00+05:30"
    },
    {
-    "video": "vRqm0GLPfXo",
-    "views": 45,
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 46.42,
+    "video": "oVxpY0n5zJU",
+    "views": 38,
+    "estimatedMinutesWatched": 250,
+    "averageViewDuration": 440,
+    "averageViewPercentage": 58.39,
     "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
+    "likes": 1,
+    "comments": 1,
     "shares": 0,
-    "title": "The vault with 100 million combinations (Part 1) #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-20T19:00:00-05:00"
+    "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
+    "format": "long",
+    "playlist": "heists",
+    "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
     "video": "ZQb5edYnJIk",
     "views": 21,
-    "estimatedMinutesWatched": 74,
-    "averageViewDuration": 222,
-    "averageViewPercentage": 40.31,
+    "estimatedMinutesWatched": 66,
+    "averageViewDuration": 199,
+    "averageViewPercentage": 36,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -224,26 +269,11 @@
     "publish_at": "2026-12-05T22:25:30+05:30"
    },
    {
-    "video": "oVxpY0n5zJU",
-    "views": 21,
-    "estimatedMinutesWatched": 128,
-    "averageViewDuration": 398,
-    "averageViewPercentage": 52.87,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "The Lufthansa Heist: Why Almost Everyone Involved Died",
-    "format": "long",
-    "playlist": "heists",
-    "publish_at": "2026-12-14T19:00:00-05:00"
-   },
-   {
     "video": "6788HzCJGBs",
-    "views": 18,
-    "estimatedMinutesWatched": 31,
-    "averageViewDuration": 156,
-    "averageViewPercentage": 22.02,
+    "views": 19,
+    "estimatedMinutesWatched": 37,
+    "averageViewDuration": 174,
+    "averageViewPercentage": 24.6,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -254,11 +284,41 @@
     "publish_at": "2026-12-11T15:00:00-05:00"
    },
    {
+    "video": "5XmYL1ifp7M",
+    "views": 18,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 60.17,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "He walked into a parking lot and vanished (Part 1) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-23T19:00:00-05:00"
+   },
+   {
+    "video": "DzfKjxp97Vs",
+    "views": 17,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 50.09,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "How they beat 10 layers of security (Part 2) #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-21T19:00:00-05:00"
+   },
+   {
     "video": "Sx4e0YdhkX4",
-    "views": 8,
-    "estimatedMinutesWatched": 40,
-    "averageViewDuration": 346,
-    "averageViewPercentage": 81.81,
+    "views": 10,
+    "estimatedMinutesWatched": 54,
+    "averageViewDuration": 356,
+    "averageViewPercentage": 84.39,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -267,6 +327,21 @@
     "format": "long",
     "playlist": "heists",
     "publish_at": "2026-12-08T20:30:00+05:30"
+   },
+   {
+    "video": "wG25S6oC8i8",
+    "views": 8,
+    "estimatedMinutesWatched": 41,
+    "averageViewDuration": 356,
+    "averageViewPercentage": 44.24,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "The Somerton Man: A Name After 74 Years",
+    "format": "long",
+    "playlist": "cracked",
+    "publish_at": "2026-12-19T15:00:00-05:00"
    },
    {
     "video": "dVfZ4Dfli1o",
@@ -297,43 +372,28 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-13T19:00:00-05:00"
-   },
-   {
-    "video": "wG25S6oC8i8",
-    "views": 3,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 216,
-    "averageViewPercentage": 26.93,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "The Somerton Man: A Name After 74 Years",
-    "format": "long",
-    "playlist": "cracked",
-    "publish_at": "2026-12-19T15:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    6176
+    6604
    ],
    [
     "YT_SEARCH",
-    146
+    149
    ],
    [
     "RELATED_VIDEO",
-    100
+    124
    ],
    [
     "YT_OTHER_PAGE",
-    49
+    60
    ],
    [
     "YT_CHANNEL",
-    36
+    39
    ],
    [
     "SUBSCRIBER",

@@ -29,12 +29,13 @@
     "youtube": {
       "id": "4sWK-xgmaVI",
       "url": "https://youtube.com/shorts/4sWK-xgmaVI",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-24T19:00:00+05:30",
       "posted_at": "2026-12-21T09:32:29.421690+05:30",
       "seo": {
         "metadata": true
-      }
+      },
+      "live_confirmed": "2026-12-24T19:04:07.198587+05:30"
     }
   }
 }

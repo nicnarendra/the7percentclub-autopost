@@ -41,5 +41,33 @@
   "approved": true,
   "hold": false,
   "approved_note": "Owner said \"All videos are fine post them for schedule for both channels\" in the app on 21 Dec 2026, 9:23 AM IST, after watching all 12 previews with matched music (page '7% Club: 12 Shorts for 21 Dec to 1 Jan').",
-  "source_build": "branch claude/project-thread-qvxdrz remakes/build/ema-9-21"
+  "source_build": "branch claude/project-thread-qvxdrz remakes/build/ema-9-21",
+  "results": {
+    "youtube": {
+      "id": "8x-olZIY7NY",
+      "url": "https://youtube.com/shorts/8x-olZIY7NY",
+      "privacy": "public",
+      "scheduled_for": "2026-12-26T19:00:00+05:30",
+      "posted_at": "2026-12-24T19:05:57.421274+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "trading-lessons",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-26T19:09:34.324542+05:30"
+    },
+    "facebook": {
+      "id": "1509605931388741",
+      "url": "https://www.facebook.com/reel/1509605931388741",
+      "reused": "scheduled",
+      "scheduled_for": "2026-12-26T19:00:00+05:30",
+      "posted_at": "2026-12-24T19:05:57.950129+05:30",
+      "live_confirmed": "2026-12-26T19:09:34.703952+05:30"
+    },
+    "instagram": {
+      "id": "18103828886395829",
+      "url": "https://www.instagram.com/reel/DhaepathMgy/",
+      "posted_at": "2026-12-26T19:09:34.062928+05:30"
+    }
+  }
 }
