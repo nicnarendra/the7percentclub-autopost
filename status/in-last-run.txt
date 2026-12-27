@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-27T13:31:12Z
+mode=post channel=in at 2026-12-27T13:39:43Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -25,7 +25,7 @@ Channel: The 7% Club (in)
 == 2026-12-25-1900-minervini-vcp: waiting for owner approval, skipped
 == 2026-12-26-1900-turtle-20-10: waiting for owner approval, skipped
 == 2026-12-27-1900-7-patterns-v2: due 2026-12-27T19:00:00+05:30, posting to instagram
-   instagram: OK https://www.instagram.com/reel/DhdClUUB1uY/
+   instagram: OK https://www.instagram.com/reel/DhdDjxSBWH6/
 == 2026-12-27-1900-hammer-confirm: waiting for owner approval, skipped
 == 2026-12-28-1900-opening-range: waiting for owner approval, skipped
 == 2026-12-29-1900-rsi-range-shift: waiting for owner approval, skipped
