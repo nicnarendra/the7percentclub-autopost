@@ -13,9 +13,9 @@ def b(say, v, cap=None, **k):
     x.update(k); return x
 
 s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "LOS ANGELES · 1997", "l1": "NO GUNS FIRED", "l2": "$18.9 MILLION GONE"}, "beats": [
- b("Nobody fired a shot. Nobody forced a lock. And eighteen point nine million dollars vanished from a cash depot in Los Angeles.",
-   [A("i_vault"), A("realmap", map="dn_la", zoom=1.3, at=[960, 520], pins={"la": "DUNBAR DEPOT · DOWNTOWN LA"}, dt=3.6)],
-   cap="Nobody fired a shot. Nobody forced a lock. And $18.9 million vanished from a cash depot in Los Angeles."),
+ # 27 Dec 2026: opening rewritten so the shock lands in the first sentence (under 3 s).
+ b("Eighteen point nine million dollars vanished. Nobody fired a shot. Nobody forced a lock, at this cash depot in Los Angeles.",
+   [A('i_vault'), A('realmap', map="dn_la", zoom=1.3, at=[960, 520], pins={"la": "DUNBAR DEPOT · DOWNTOWN LA"}, dt=4.64)], cap="$18.9 million vanished. Nobody fired a shot. Nobody forced a lock, at this cash depot in Los Angeles."),
  b("The man behind it was Allen Pace, a safety inspector for Dunbar Armored.", A("i_depot", mode="who")),
  b("His job let him walk the whole building. He took photos, and learned where every camera pointed.",
    [A("i_depot"), A("i_plan", dt=2.2)]),

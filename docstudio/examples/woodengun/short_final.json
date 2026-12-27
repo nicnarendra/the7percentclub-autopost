@@ -1,0 +1,355 @@
+{
+ "voice": "am_michael",
+ "speed": 1.03,
+ "head": {
+  "kicker": "INDIANA · 1934",
+  "l1": "HE BROKE OUT OF JAIL",
+  "l2": "WITH A WOODEN GUN"
+ },
+ "kind": "short",
+ "turns": [
+  4.31,
+  6.57,
+  15.11,
+  22.52,
+  24.72,
+  30.0,
+  34.01,
+  39.57,
+  44.04,
+  46.8,
+  51.41,
+  53.92
+ ],
+ "score": [
+  {
+   "track": "Unseen Horrors",
+   "from": 0.0,
+   "to": 6.4,
+   "offset": 6,
+   "level": 0.04,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "tense",
+   "story": "out of the strongest jail in Indiana, with a gun made of wood"
+  },
+  {
+   "track": "Investigations",
+   "from": 6.4,
+   "to": 19.4,
+   "offset": 4,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "who Dillinger was, and the pistol he carved in his cell"
+  },
+  {
+   "track": "Intended Force",
+   "from": 19.4,
+   "to": 34.0,
+   "offset": 6,
+   "level": 0.03,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "action",
+   "story": "the bluff works: hands up, five doors, two machine guns, the sheriff's Ford"
+  },
+  {
+   "track": "Night Vigil",
+   "from": 34.0,
+   "to": 46.6,
+   "offset": 8,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "tense",
+   "story": "the drive into Illinois with hostages, and the federal crime it made"
+  },
+  {
+   "track": "Dark Times",
+   "from": 46.6,
+   "to": 51.3,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.6,
+   "mood": "sad",
+   "story": "four months later, shot dead outside the Biograph"
+  },
+  {
+   "track": "Ether Vox",
+   "from": 51.3,
+   "to": 58.4,
+   "offset": 6,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "was the gun really wood?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.3,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 4.33,
+   "vol": 0.4,
+   "why": "reveal"
+  },
+  {
+   "name": "tick",
+   "at": 6.59,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 9.99,
+   "vol": 0.25,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 15.13,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 22.54,
+   "vol": 0.45,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 24.74,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 27.54,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "whoosh",
+   "at": 30.02,
+   "vol": 0.2,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 34.03,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "wind",
+   "at": 34.2,
+   "vol": 0.08,
+   "why": "ambience",
+   "dur": 4.0,
+   "fade": 1.0
+  },
+  {
+   "name": "thud",
+   "at": 39.59,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 44.06,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 46.82,
+   "vol": 0.45,
+   "why": "reveal"
+  },
+  {
+   "name": "tick",
+   "at": 51.43,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 53.94,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ],
+ "beats": [
+  {
+   "v": [
+    {
+     "t": "w_gun"
+    },
+    {
+     "t": "photo",
+     "img": "W01",
+     "tag": "LAKE COUNTY JAIL · CROWN POINT",
+     "at": 1
+    }
+   ],
+   "say": "He broke out of jail with a gun carved from wood. The papers called it the strongest jail in Indiana."
+  },
+  {
+   "v": [
+    {
+     "t": "photo",
+     "img": "W02F",
+     "tag": "JOHN DILLINGER · FBI PHOTO",
+     "kb": [
+      1.0,
+      1.06,
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "realmap",
+     "map": "jd_crownpoint",
+     "zoom": 1.3,
+     "at": [
+      1060,
+      600
+     ],
+     "pins": {
+      "jail": "CROWN POINT JAIL"
+     },
+     "dt": 3.4
+    }
+   ],
+   "say": "This was John Dillinger, the most famous bank robber in America, locked up in Crown Point in March 1934."
+  },
+  {
+   "v": [
+    {
+     "t": "w_carve"
+    }
+   ],
+   "say": "Days earlier, in his cell, he had carved a fake pistol out of wood."
+  },
+  {
+   "v": [
+    {
+     "t": "w_hands"
+    }
+   ],
+   "say": "On a Saturday morning, he pushed it at a guard. The deputies put their hands up."
+  },
+  {
+   "v": [
+    {
+     "t": "w_doors"
+    },
+    {
+     "t": "w_lock",
+     "dt": 2.8
+    }
+   ],
+   "cap": "He made it through 5 locked doors, and shut guards and prisoners in behind him.",
+   "say": "He made it through five locked doors, and shut guards and prisoners in behind him."
+  },
+  {
+   "v": [
+    {
+     "t": "w_car",
+     "mode": "take"
+    }
+   ],
+   "say": "He grabbed two machine guns, and took the sheriff's own Ford."
+  },
+  {
+   "v": [
+    {
+     "t": "w_car",
+     "mode": "west"
+    },
+    {
+     "t": "realmap",
+     "map": "jd_crownpoint",
+     "zoom": 1.2,
+     "at": [
+      980,
+      520
+     ],
+     "pins": {
+      "chicago": "ILLINOIS"
+     },
+     "dt": 2.2
+    },
+    {
+     "t": "w_car",
+     "mode": "free",
+     "dt": 3.6
+    }
+   ],
+   "cap": "With 2 hostages, he drove west into Illinois, then let them go unharmed.",
+   "say": "With two hostages, he drove west into Illinois, then let them go unharmed."
+  },
+  {
+   "v": [
+    {
+     "t": "photo",
+     "img": "W03",
+     "tag": "WANTED NOTICE · 12 MARCH 1934",
+     "kb": [
+      1.05,
+      1.35,
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       70
+      ]
+     ]
+    }
+   ],
+   "say": "But driving a stolen car over a state line was a federal crime. Now federal agents were after him."
+  },
+  {
+   "v": [
+    {
+     "t": "w_cinema"
+    }
+   ],
+   "cap": "4 months later, agents shot him dead outside a Chicago cinema.",
+   "say": "Four months later, agents shot him dead outside a Chicago cinema."
+  },
+  {
+   "v": [
+    {
+     "t": "photo",
+     "img": "W04",
+     "tag": "THE OLD JAIL TODAY"
+    },
+    {
+     "t": "w_gun",
+     "mode": "ask",
+     "at": 1
+    }
+   ],
+   "say": "Some say a real gun was smuggled in. So was it really wood? What do you think?"
+  }
+ ]
+}

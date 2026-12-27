@@ -12,8 +12,10 @@ def b(say, v, cap=None, **k):
     if cap: x["cap"] = cap
     x.update(k); return x
 
-s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "LONDON · 1971", "l1": "THEY DUG UNDER A BANK", "l2": "A RADIO HAM HEARD IT"}, "beats": [
- b("One night in 1971, a man in London switched on his radio, and heard a bank robbery happening live.", A("b_radio", mode="listen"), pause=0.4),
+s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "LONDON · 1971", "l1": "THEY DUG UNDER A BANK", "l2": "A MAN HEARD IT LIVE"}, "beats": [
+ # 27 Dec 2026: opening rewritten so the shock lands in the first sentence (under 3 s).
+ b("He heard a bank robbery live, on his radio. It was one night in London, in 1971.",
+   [A('b_radio', mode="listen")], pause=0.4),
  b("A gang had rented a leather shop on Baker Street, two doors from Lloyds Bank.",
    [A("realmap", map="bs_street", zoom=1.4, at=[960, 540], pins={"bank": "LLOYDS BANK"}), A("b_street", dt=2.0)]),
  b("Over weekends, they dug a tunnel about forty feet long, under the restaurant in between.", A("b_tunnel"),

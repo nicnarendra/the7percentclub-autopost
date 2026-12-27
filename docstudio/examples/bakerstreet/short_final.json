@@ -1,0 +1,171 @@
+{
+ "voice": "am_michael",
+ "speed": 1.03,
+ "head": {
+  "kicker": "LONDON · 1971",
+  "l1": "THEY DUG UNDER A BANK",
+  "l2": "A MAN HEARD IT LIVE"
+ },
+ "kind": "short",
+ "beats": [
+  {
+   "v": [
+    {
+     "t": "b_radio",
+     "mode": "listen"
+    }
+   ],
+   "pause": 0.4,
+   "say": "He heard a bank robbery live, on his radio. It was one night in London, in 1971."
+  },
+  {
+   "v": [
+    {
+     "t": "realmap",
+     "map": "bs_street",
+     "zoom": 1.4,
+     "at": [
+      960,
+      540
+     ],
+     "pins": {
+      "bank": "LLOYDS BANK"
+     }
+    },
+    {
+     "t": "b_street",
+     "dt": 2.0
+    }
+   ],
+   "say": "A gang had rented a leather shop on Baker Street, two doors from Lloyds Bank."
+  },
+  {
+   "v": [
+    {
+     "t": "b_tunnel"
+    }
+   ],
+   "cap": "Over weekends, they dug a tunnel about 40 feet long, under the restaurant in between.",
+   "say": "Over weekends, they dug a tunnel about forty feet long, under the restaurant in between."
+  },
+  {
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "break"
+    }
+   ],
+   "cap": "On the night of September 11, they broke up through the vault floor.",
+   "say": "On the night of September eleventh, they broke up through the vault floor."
+  },
+  {
+   "v": [
+    {
+     "t": "b_roof"
+    }
+   ],
+   "say": "A lookout on a rooftop talked to them by walkie-talkie."
+  },
+  {
+   "v": [
+    {
+     "t": "realmap",
+     "map": "bs_street",
+     "zoom": 1.4,
+     "at": [
+      900,
+      540
+     ],
+     "pins": {
+      "radio": "WIMPOLE STREET",
+      "bank": "THE BANK"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "B01",
+     "tag": "WIMPOLE STREET TODAY",
+     "dt": 2.0
+    },
+    {
+     "t": "b_radio",
+     "mode": "call",
+     "at": 1
+    }
+   ],
+   "say": "A few streets away, radio ham Robert Rowlands heard every word. He recorded it, and called the police."
+  },
+  {
+   "v": [
+    {
+     "t": "b_police",
+     "mode": "search"
+    },
+    {
+     "t": "b_police",
+     "mode": "door",
+     "at": 1
+    }
+   ],
+   "cap": "Police checked 750 banks. They even came to this one. But the vault door looked untouched, so they left.",
+   "pause": 0.4,
+   "say": "Police checked seven hundred and fifty banks. They even came to this one. But the vault door looked untouched, so they left."
+  },
+  {
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "break"
+    },
+    {
+     "t": "b_vault",
+     "mode": "empty",
+     "at": 1
+    }
+   ],
+   "cap": "On Monday morning, staff opened the vault. 268 boxes had been emptied.",
+   "say": "On Monday morning, staff opened the vault. Two hundred and sixty-eight boxes had been emptied."
+  },
+  {
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "cash"
+    },
+    {
+     "t": "num",
+     "value": 231000,
+     "prefix": "£",
+     "caption": "ALL THAT WAS EVER FOUND",
+     "bg": {
+      "t": "b_vault",
+      "mode": "cash"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "At least £1.5 million was gone. Only about £230,000 was ever found.",
+   "say": "At least one and a half million pounds was gone. Only about two hundred and thirty thousand was ever found."
+  },
+  {
+   "v": [
+    {
+     "t": "b_vault",
+     "mode": "empty"
+    },
+    {
+     "t": "big",
+     "text": "WHAT WAS IN",
+     "text2": "THOSE BOXES?",
+     "bg": {
+      "t": "b_vault",
+      "mode": "empty"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "4 men went to prison. So what was really in those boxes?",
+   "say": "Four men went to prison. So what was really in those boxes?"
+  }
+ ]
+}

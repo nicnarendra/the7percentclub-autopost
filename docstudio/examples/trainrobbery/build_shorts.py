@@ -12,9 +12,9 @@ def b(say, v, cap=None, **k):
     x.update(k); return x
 
 s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "ENGLAND · 1963", "l1": "15 MEN STOPPED A TRAIN", "l2": "AND TOOK £2.6 MILLION"}, "beats": [
- b("Just after three in the morning, a mail train stopped at a red signal. The signal was a trap.",
-   [A("t_signal", mode="approach"), A("photo", img="T02", tag="SEARS CROSSING SIGNAL", dt=2.2), A("t_cab", mode="brake", at=1)],
-   cap="Just after 3 in the morning, a mail train stopped at a red signal. The signal was a trap.", pause=0.5),
+ # 27 Dec 2026: opening rewritten so the shock lands in the first sentence (under 3 s).
+ b("This red light was a fake. It stopped a mail train full of cash. It was just after three in the morning, in England.",
+   [A('t_signal', mode="approach"), A('t_cab', mode="brake", at=1), A('photo', img="T02", tag="SEARS CROSSING SIGNAL", at=2)], cap="This red light was a fake. It stopped a mail train full of cash. It was just after 3 in the morning, in England.", pause=0.5),
  b("A glove covered the green light. A battery lit the red one.", [A("t_signal", mode="glove"), A("t_signal", mode="battery", at=1)]),
  b("A gang of fifteen, led by Bruce Reynolds, came out of the dark.", A("t_train", mode="stop"), cap="A gang of 15, led by Bruce Reynolds, came out of the dark."),
  b("The driver, Jack Mills, was hit over the head. He never fully recovered.",

@@ -1,0 +1,208 @@
+{
+ "voice": "am_michael",
+ "speed": 1.03,
+ "head": {
+  "kicker": "ENGLAND · 1963",
+  "l1": "15 MEN STOPPED A TRAIN",
+  "l2": "AND TOOK £2.6 MILLION"
+ },
+ "kind": "short",
+ "beats": [
+  {
+   "v": [
+    {
+     "t": "t_signal",
+     "mode": "approach"
+    },
+    {
+     "t": "t_cab",
+     "mode": "brake",
+     "at": 1
+    },
+    {
+     "t": "photo",
+     "img": "T02",
+     "tag": "SEARS CROSSING SIGNAL",
+     "at": 2
+    }
+   ],
+   "cap": "This red light was a fake. It stopped a mail train full of cash. It was just after 3 in the morning, in England.",
+   "pause": 0.5,
+   "say": "This red light was a fake. It stopped a mail train full of cash. It was just after three in the morning, in England."
+  },
+  {
+   "v": [
+    {
+     "t": "t_signal",
+     "mode": "glove"
+    },
+    {
+     "t": "t_signal",
+     "mode": "battery",
+     "at": 1
+    }
+   ],
+   "say": "A glove covered the green light. A battery lit the red one."
+  },
+  {
+   "v": [
+    {
+     "t": "t_train",
+     "mode": "stop"
+    }
+   ],
+   "cap": "A gang of 15, led by Bruce Reynolds, came out of the dark.",
+   "say": "A gang of fifteen, led by Bruce Reynolds, came out of the dark."
+  },
+  {
+   "v": [
+    {
+     "t": "t_cab",
+     "mode": "hurt"
+    },
+    {
+     "t": "archive",
+     "img": "T03",
+     "tag": "MEMORIAL TO DRIVER JACK MILLS",
+     "at": 1
+    }
+   ],
+   "say": "The driver, Jack Mills, was hit over the head. He never fully recovered."
+  },
+  {
+   "v": [
+    {
+     "t": "realmap",
+     "map": "gt_route",
+     "zoom": 1.3,
+     "at": [
+      960,
+      560
+     ],
+     "pins": {
+      "bridge": "BRIDEGO BRIDGE"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "T01",
+     "tag": "THE BRIDGE TODAY",
+     "dt": 2.0
+    }
+   ],
+   "say": "They moved the train to Bridego Bridge, near Ledburn."
+  },
+  {
+   "v": [
+    {
+     "t": "t_train",
+     "mode": "bridge"
+    },
+    {
+     "t": "t_chain",
+     "dt": 1.6
+    }
+   ],
+   "cap": "Then a human chain passed 120 mailbags into a lorry, in about 30 minutes.",
+   "say": "Then a human chain passed a hundred and twenty mailbags into a lorry, in about thirty minutes."
+  },
+  {
+   "v": [
+    {
+     "t": "t_cash"
+    },
+    {
+     "t": "num",
+     "value": 50,
+     "prefix": "£",
+     "suffix": "M",
+     "caption": "IN TODAY'S MONEY",
+     "bg": {
+      "t": "t_cash"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "Inside, £2.6 million. About £50 million today.",
+   "say": "Inside, two point six million pounds. About fifty million today."
+  },
+  {
+   "v": [
+    {
+     "t": "realmap",
+     "map": "gt_route",
+     "zoom": 1.15,
+     "at": [
+      960,
+      540
+     ],
+     "route": [
+      "bridge",
+      "farm"
+     ],
+     "pins": {
+      "bridge": "BRIDGE",
+      "farm": "LEATHERSLADE FARM"
+     }
+    },
+    {
+     "t": "t_farm",
+     "mode": "hide",
+     "dt": 1.8
+    },
+    {
+     "t": "t_farm",
+     "mode": "monopoly",
+     "dt": 3.0
+    }
+   ],
+   "say": "They hid at Leatherslade Farm, and played Monopoly with real cash."
+  },
+  {
+   "v": [
+    {
+     "t": "t_farm",
+     "mode": "wipe"
+    },
+    {
+     "t": "t_farm",
+     "mode": "prints",
+     "at": 1
+    }
+   ],
+   "pause": 0.4,
+   "say": "The farm was meant to be wiped clean. It wasn't. Police found prints on the Monopoly board, and a ketchup bottle."
+  },
+  {
+   "v": [
+    {
+     "t": "t_court"
+    },
+    {
+     "t": "t_wall",
+     "at": 1
+    }
+   ],
+   "cap": "The leaders got 30 years. Ronnie Biggs went over the prison wall, and ran.",
+   "say": "The leaders got thirty years. Ronnie Biggs went over the prison wall, and ran."
+  },
+  {
+   "v": [
+    {
+     "t": "t_cash"
+    },
+    {
+     "t": "big",
+     "text": "WHERE DID",
+     "text2": "THE REST GO?",
+     "bg": {
+      "t": "t_cash"
+     },
+     "at": 1
+    }
+   ],
+   "cap": "Less than £400,000 was ever found. So where did the rest go?",
+   "say": "Less than four hundred thousand pounds was ever found. So where did the rest go?"
+  }
+ ]
+}

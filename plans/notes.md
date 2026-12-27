@@ -65,6 +65,9 @@ Do more: heists and escapes, one per Short. Each Short is a whole story with its
   27 Dec plan rows on. Cases already approved (Antwerp 20-22 Dec, Hoffa 23-25 Dec) stay as they are.
 Do less: long episodes. 26 Dec Antwerp is the last one planned; the next long episode only when a case's Short passes
   ~1,000 views, and then on that case.
+Hook rule (27 Dec, owner OK "Yes do it"): the four best Shorts all stopped near 1,170 views, so the opening is the limit.
+  Line 1 is the shock itself (under 10 words, spoken in under 3 s, from 0.2 s), e.g. "This red light was a fake."
+  Frame 1 shows the most striking picture of the story. Date and place come after, never first. No scene-setting opener.
 
 ## Topic ideas that follow the winners
 India: Franklin Templeton debt funds 2020 | PMC Bank withdrawal cap 2019 | "Guaranteed 2% a month" Ponzi pattern (SEBI warnings) |

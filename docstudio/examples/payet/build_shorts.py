@@ -13,8 +13,9 @@ def b(say, v, cap=None, **k):
     x.update(k); return x
 
 s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "FRANCE · 2007", "l1": "HE ESCAPED BY HELICOPTER", "l2": "NOT ONCE. TWICE."}, "beats": [
- b("On Bastille Day, 2007, a helicopter landed on a French prison roof. Minutes later, it was gone, with one prisoner.",
-   [A("p_heli", mode="roof"), A("p_heli", mode="away", at=1)], pause=0.4),
+ # 27 Dec 2026: opening rewritten so the shock lands in the first sentence (under 3 s).
+ b("A helicopter landed on a prison roof. Minutes later, it flew off with a killer. It was Bastille Day, 2007, in France.",
+   [A('p_heli', mode="roof"), A('p_heli', mode="away", at=1)], pause=0.4),
  b("His name was Pascal Payet. He was serving thirty years for murder.",
    [A("photo", img="P01", tag="PASCAL PAYET · 2019"), A("p_cell", mode="base", at=1)], cap="His name was Pascal Payet. He was serving 30 years for murder."),
  b("And it wasn't his first escape.", A("big", text="NOT HIS", text2="FIRST ESCAPE", bg=A("p_cell", mode="base")), pause=0.4),

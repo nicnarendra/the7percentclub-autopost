@@ -16,8 +16,9 @@ def b(say, v, cap=None, **k):
     x.update(k); return x
 
 s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "INDIANA · 1934", "l1": "HE BROKE OUT OF JAIL", "l2": "WITH A WOODEN GUN"}, "beats": [
- b("He walked out of what the papers called the strongest jail in Indiana. His gun was carved from wood.",
-   [A("photo", img="W01", tag="LAKE COUNTY JAIL · CROWN POINT"), A("w_gun", dt=4.1)]),
+ # 27 Dec 2026: opening rewritten so the shock lands in the first sentence (under 3 s).
+ b("He broke out of jail with a gun carved from wood. The papers called it the strongest jail in Indiana.",
+   [A('w_gun'), A('photo', img="W01", tag="LAKE COUNTY JAIL · CROWN POINT", at=1)]),
  b("This was John Dillinger, the most famous bank robber in America, locked up in Crown Point in March 1934.",
    [A("photo", img="W02F", tag="JOHN DILLINGER · FBI PHOTO", kb=[1.0, 1.06, [0, 0], [0, 2]]),
     A("realmap", map="jd_crownpoint", zoom=1.3, at=[1060, 600], pins={"jail": "CROWN POINT JAIL"}, dt=3.4)]),

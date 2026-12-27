@@ -1,0 +1,324 @@
+{
+ "voice": "am_michael",
+ "speed": 1.03,
+ "head": {
+  "kicker": "BRAZIL · 2005",
+  "l1": "THEY DUG 78 METRES",
+  "l2": "INTO A CENTRAL BANK"
+ },
+ "kind": "short",
+ "turns": [
+  9.38,
+  15.02,
+  17.74,
+  22.59,
+  26.48,
+  32.34,
+  37.34,
+  39.78,
+  43.28,
+  45.55,
+  49.0,
+  51.92
+ ],
+ "score": [
+  {
+   "track": "Gathering Darkness",
+   "from": 0.0,
+   "to": 9.2,
+   "offset": 5,
+   "level": 0.036,
+   "fade_in": 0.2,
+   "fade_out": 1.0,
+   "mood": "suspense",
+   "story": "Monday morning: a hole in the floor of the Central Bank's vault"
+  },
+  {
+   "track": "Investigations",
+   "from": 9.2,
+   "to": 26.3,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "curious",
+   "story": "the artificial-grass shop, the 78-metre tunnel with lights and air conditioning"
+  },
+  {
+   "track": "Intended Force",
+   "from": 26.3,
+   "to": 39.6,
+   "offset": 12,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "mood": "action",
+   "story": "one weekend: the vault, the bags, R$165 million in R$50 notes"
+  },
+  {
+   "track": "The Descent",
+   "from": 39.6,
+   "to": 48.8,
+   "offset": 10,
+   "level": 0.036,
+   "fade_in": 0.5,
+   "fade_out": 0.4,
+   "mood": "tense",
+   "story": "the biggest bank robbery in Brazil; police and 119 convictions"
+  },
+  {
+   "track": "Ether Vox",
+   "from": 48.9,
+   "to": 56.0,
+   "offset": 6,
+   "level": 0.04,
+   "fade_in": 0.3,
+   "fade_out": 1.0,
+   "mood": "eerie",
+   "story": "only a third came back; where is the rest?"
+  }
+ ],
+ "fx": [
+  {
+   "name": "tick",
+   "at": 0.3,
+   "vol": 0.3,
+   "why": "hit"
+  },
+  {
+   "name": "boom",
+   "at": 7.6,
+   "vol": 0.4,
+   "why": "reveal"
+  },
+  {
+   "name": "whoosh",
+   "at": 9.4,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 15.04,
+   "vol": 0.35,
+   "why": "hit"
+  },
+  {
+   "name": "tick",
+   "at": 17.76,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "tick",
+   "at": 22.61,
+   "vol": 0.3,
+   "why": "turn"
+  },
+  {
+   "name": "riser",
+   "at": 25.0,
+   "vol": 0.18,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 26.5,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 32.36,
+   "vol": 0.5,
+   "why": "reveal"
+  },
+  {
+   "name": "thud",
+   "at": 37.36,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "thud",
+   "at": 39.8,
+   "vol": 0.45,
+   "why": "turn"
+  },
+  {
+   "name": "whoosh",
+   "at": 43.3,
+   "vol": 0.22,
+   "why": "turn"
+  },
+  {
+   "name": "thud",
+   "at": 45.57,
+   "vol": 0.4,
+   "why": "hit"
+  },
+  {
+   "name": "drone",
+   "at": 49.05,
+   "vol": 0.12,
+   "why": "ambience",
+   "dur": 3.0,
+   "fade": 1.0
+  },
+  {
+   "name": "thud",
+   "at": 49.02,
+   "vol": 0.4,
+   "why": "turn"
+  },
+  {
+   "name": "boom",
+   "at": 51.94,
+   "vol": 0.5,
+   "why": "reveal"
+  }
+ ],
+ "beats": [
+  {
+   "v": [
+    {
+     "t": "f_vault",
+     "mode": "hole"
+    }
+   ],
+   "pause": 0.5,
+   "say": "They opened the vault and found a tunnel. This was Brazil's Central Bank in Fortaleza, on a Monday morning in 2005."
+  },
+  {
+   "v": [
+    {
+     "t": "realmap",
+     "map": "fz_bank",
+     "zoom": 1.4,
+     "at": [
+      960,
+      540
+     ],
+     "pins": {
+      "bank": "BANCO CENTRAL"
+     }
+    },
+    {
+     "t": "photo",
+     "img": "F03",
+     "tag": "CENTRO, FORTALEZA",
+     "dt": 1.6
+    },
+    {
+     "t": "f_shop",
+     "dt": 3.4
+    }
+   ],
+   "say": "Three months earlier, a new shop had opened down the street, selling artificial grass."
+  },
+  {
+   "v": [
+    {
+     "t": "f_dig"
+    }
+   ],
+   "say": "Behind its door, a gang was digging."
+  },
+  {
+   "v": [
+    {
+     "t": "f_section",
+     "mode": "plain"
+    }
+   ],
+   "cap": "Their tunnel ran 78 metres, 4 metres down, under the streets.",
+   "say": "Their tunnel ran seventy-eight metres, four metres down, under the streets."
+  },
+  {
+   "v": [
+    {
+     "t": "f_section",
+     "mode": "detail"
+    }
+   ],
+   "say": "It had lights, wooden supports, and even air conditioning."
+  },
+  {
+   "v": [
+    {
+     "t": "f_vault",
+     "mode": "break"
+    }
+   ],
+   "say": "One weekend in August, they broke into the vault, and carried the cash out, bag by bag."
+  },
+  {
+   "v": [
+    {
+     "t": "num",
+     "value": 165,
+     "prefix": "R$",
+     "suffix": "M",
+     "caption": "ALMOST, IN R$50 NOTES",
+     "bg": {
+      "t": "f_cash"
+     }
+    },
+    {
+     "t": "f_cash",
+     "at": 1
+    }
+   ],
+   "cap": "Almost R$165 million, all in R$50 notes. About 3.5 tonnes of money.",
+   "say": "Almost a hundred and sixty-five million ray-ice, all in fifty-real notes. About three and a half tonnes of money."
+  },
+  {
+   "v": [
+    {
+     "t": "photo",
+     "img": "F01",
+     "tag": "BANCO CENTRAL DO BRASIL · FORTALEZA"
+    },
+    {
+     "t": "photo",
+     "img": "F02",
+     "tag": "THE SAME BUILDING",
+     "dt": 2.0
+    }
+   ],
+   "say": "It was the biggest bank robbery in Brazil's history."
+  },
+  {
+   "v": [
+    {
+     "t": "f_court"
+    },
+    {
+     "t": "f_court",
+     "at": 1
+    }
+   ],
+   "cap": "Police tracked many of them down. Courts handed out 119 convictions.",
+   "say": "Police tracked many of them down. Courts handed out a hundred and nineteen convictions."
+  },
+  {
+   "v": [
+    {
+     "t": "f_cash",
+     "mode": "empty"
+    },
+    {
+     "t": "big",
+     "text": "WHERE IS",
+     "text2": "THE REST?",
+     "bg": {
+      "t": "f_cash",
+      "mode": "empty"
+     },
+     "at": 1
+    }
+   ],
+   "say": "But only about a third of the money came back. So where is the rest?"
+  }
+ ]
+}

@@ -12,8 +12,9 @@ def b(say, v, cap=None, **k):
     x.update(k); return x
 
 s = {"voice": "am_michael", "speed": 1.03, "head": {"kicker": "BRAZIL · 2005", "l1": "THEY DUG 78 METRES", "l2": "INTO A CENTRAL BANK"}, "beats": [
- b("On a Monday morning in 2005, staff at Brazil's Central Bank in Fortaleza opened the vault, and found a hole in the floor.",
-   A("f_vault", mode="hole"), pause=0.5),
+ # 27 Dec 2026: opening rewritten so the shock lands in the first sentence (under 3 s).
+ b("They opened the vault and found a tunnel. This was Brazil's Central Bank in Fortaleza, on a Monday morning in 2005.",
+   [A('f_vault', mode="hole")], pause=0.5),
  b("Three months earlier, a new shop had opened down the street, selling artificial grass.",
    [A("realmap", map="fz_bank", zoom=1.4, at=[960, 540], pins={"bank": "BANCO CENTRAL"}), A("photo", img="F03", tag="CENTRO, FORTALEZA", dt=1.6), A("f_shop", dt=3.4)]),
  b("Behind its door, a gang was digging.", A("f_dig")),
