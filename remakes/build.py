@@ -5,8 +5,17 @@ day, ex, slug = sys.argv[1:4]
 D = f"remakes/{day}/out"; M = json.load(open(f"{D}/measure.json", encoding="utf-8"))
 cap = json.load(open(f"{ex}/display.json", encoding="utf-8"))
 def score(m): return m["speaker_sim_min"] * 100 - 0.5 * m["pitch_spread_pct"] - 0.5 * m["pace_spread_pct"]
-ok = {k: v for k, v in M.items() if v["dur"] <= 100 and len(v["lines"]) == len(cap)}
-if not ok: sys.exit("no take with all lines")
+import difflib
+def _w(t): t = re.sub(r"[^\u0900-\u097F ]", " ", t); t = re.sub("[\u093c\u0901\u0902]", "", t); return t.replace("\u0949", "\u094b").split()
+REF = _w(" ".join(json.load(open(f"remakes/{day}/lines.json", encoding="utf-8"))["voice"]))
+def gap(m):  # longest run of script words missing from what whisper heard: a dropped sentence shows as 12+ words
+    sm = difflib.SequenceMatcher(None, REF, _w(m.get("heard", "")), autojunk=False); last = g = 0
+    for b in sm.get_matching_blocks(): g = max(g, b.a - last); last = b.a + b.size
+    return g
+for k, v in M.items(): v["gap"] = gap(v)
+print("missing-word runs per take:", {k: v["gap"] for k, v in M.items()})
+ok = {k: v for k, v in M.items() if v["dur"] <= 100 and len(v["lines"]) == len(cap) and v["gap"] < 12}
+if not ok: sys.exit("no take with every sentence spoken")
 best = os.environ.get("TAKE") or max(ok, key=lambda k: score(ok[k])); m = ok[best]
 print("picked", best, {k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct")})
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/{best}", "-ar", "48000", "-ac", "1", f"{ex}/voice.wav"], check=True)
@@ -60,7 +69,7 @@ shutil.copy(f"{ex}/final.mp4", f"{O}/video.mp4"); shutil.copy(f"{ex}/sound.json"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{ex}/final.mp4", "-vf", "scale=540:-2", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast",
                 "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", f"{O}/preview.mp4"], check=True)
 open(f"{O}/sound_check.txt", "w").write(r.stdout + r.stderr)
-json.dump({"take": best, "score": round(score(m), 1), **{k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct", "heard")},
+json.dump({"take": best, "score": round(score(m), 1), **{k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct", "gap", "heard")},
            "all": {k: round(score(v), 1) for k, v in M.items()}}, open(f"{O}/pick.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 subprocess.run(["node", f"{ex}/scene.mjs", "--stills", "2", "10", "20", "30", "45", "60"], check=True)
 for f in os.listdir(ex):
