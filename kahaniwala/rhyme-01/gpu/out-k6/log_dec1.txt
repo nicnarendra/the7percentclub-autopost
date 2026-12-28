@@ -1,0 +1,6 @@
+00:00:47 [dec1] 08_t03_chug_s5 saved 44 s untiled 87.95416405377676
+00:01:33 [dec1] 08_t03_chug_s6 saved 45 s untiled 88.76878785070072
+00:02:18 [dec1] 08_t03_chug_s7 saved 45 s untiled 90.19237740359507
+00:03:06 [dec1] 08_t05_brake_s5 saved 47 s untiled 84.37383197962218
+00:03:55 [dec1] 08_t05_brake_s6 saved 49 s untiled 88.02753289854611
+00:03:55 [dec1] decoder done 5

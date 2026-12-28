@@ -1,0 +1,13 @@
+23:59:15 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+00:00:01 [gpu0] 08_t03_chug_s5 latents 46 ok
+00:00:01 [gpu0] 08_t03_chug_s5 queued
+00:00:40 [gpu0] 08_t03_chug_s6 latents 38 ok
+00:00:40 [gpu0] 08_t03_chug_s6 queued
+00:01:16 [gpu0] 08_t03_chug_s7 latents 36 ok
+00:01:16 [gpu0] 08_t03_chug_s7 queued
+00:01:50 [gpu0] 08_t05_brake_s5 latents 35 ok
+00:01:50 [gpu0] 08_t05_brake_s5 queued
+00:02:24 [gpu0] 08_t05_brake_s6 latents 34 ok
+00:02:24 [gpu0] 08_t05_brake_s6 queued
+00:02:58 [gpu0] 08_t05_brake_s7 latents 34 ok
+00:02:58 [gpu0] 08_t05_brake_s7 queued

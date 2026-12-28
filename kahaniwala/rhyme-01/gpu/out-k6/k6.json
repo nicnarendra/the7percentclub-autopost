@@ -1,0 +1,43 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    5,
+    6,
+    7
+   ],
+   "shots": [
+    {
+     "name": "08_t03_chug",
+     "img": "/kaggle/working/out/08_t03_chug_1.jpg",
+     "prompt": "the carriages race along the track from left to right, the wheels turn fast, smoke drifts over the roofs, the animals wave and cheer.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    5,
+    6,
+    7
+   ],
+   "shots": [
+    {
+     "name": "08_t05_brake",
+     "img": "/kaggle/working/out/08_t05_brake_1.jpg",
+     "prompt": "the wheels lock and screech, bright sparks spray from the rails, the animals inside lurch forward in surprise and grab the window frames.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  }
+ ]
+}
