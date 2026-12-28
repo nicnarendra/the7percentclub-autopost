@@ -1,0 +1,31 @@
+{
+  "day": 39,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-02T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Jeff Bezos's Parents Put $245,000 Into Amazon in 1995 #Shorts",
+    "description": "In 1995, Jeff Bezos's parents put $245,573, a large part of their life savings, into a website that sold books, after their son warned them how risky it was and put his own odds of success at about 30%. It worked. Here's the boring version anyone can copy: $245 a month into an index fund for 30 years.\n\nNumbers in this video:\n• $245,573 invested in 1995; \"a 'large fraction' of their life savings\"; Bezos: \"I want you to know how risky this is\"; his odds of success \"about 30%\"; Fortune's estimate of $51.7 billion if every original share were kept, and that their current holdings are unclear: Fortune, 22 Sep 2026: https://fortune.com/2026/09/22/jeff-bezos-parents-amazon-investment-retirement-savings-jackie-mike-bezos-billionaire-shares-worth-today/\n• Same $245,573 / 1995 figure: Bloomberg, 31 Jul 2018: https://www.bloomberg.com/news/articles/2018-07-31/a-hidden-amazon-fortune-bezos-parents-could-be-worth-billions\n• \"70% chance they'd never see that money again\": AOL, reporting Bloomberg, 2018: https://www.aol.com/article/finance/2018/07/31/jeff-bezos-parents-invested-dollar245573-in-amazon-in-1995-now-they-could-be-worth-dollar30-billion/23493344\n• Our maths: $245 a month for 360 months at an assumed 7% a year, compounded monthly = about $298,900 (you put in $88,200). 7% is an assumption, not a guarantee; index funds can lose money, especially over short periods.\n\nWould you have written that cheque? 👇\n\nDrawn illustration; no brand artwork or logos used. Not affiliated with Amazon.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Hidden Agenda\", \"Inspired\", \"Deliberate Thought\", \"Wholesome\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #jeffbezos #amazon #indexfunds #personalfinance",
+    "tags": [
+      "jeff bezos",
+      "amazon",
+      "bezos parents",
+      "index funds",
+      "investing for beginners",
+      "compound interest",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "index-funds",
+    "synthetic": false
+  },
+  "question": "Would you have written that cheque?",
+  "script": "plans/scripts/scripts-us-2026-12-28.md",
+  "script_approved": "Owner approved script 28 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5 (cheque, odds pie, survivorship cheques / storefront stamps, shelf compare, flipping own-brand boxes, cans, cart); no brand logo drawn; voice am_michael; sound_check OK, -14.4 LUFS; synthetic false; sources: Fortune Sep 2026; Bloomberg Jul 2018; AOL/Bloomberg 2018; own maths (7% assumption on screen)",
+  "approved": false
+}

@@ -1,0 +1,597 @@
+[
+{
+"text": "Trader",
+"start": 0.0,
+"end": 0.467
+},
+{
+"text": "Joe's",
+"start": 0.507,
+"end": 0.857
+},
+{
+"text": "has",
+"start": 0.887,
+"end": 1.179
+},
+{
+"text": "no",
+"start": 1.204,
+"end": 1.438
+},
+{
+"text": "sales,",
+"start": 1.458,
+"end": 1.866
+},
+{
+"text": "no",
+"start": 1.902,
+"end": 2.135
+},
+{
+"text": "coupons,",
+"start": 2.155,
+"end": 2.68
+},
+{
+"text": "and",
+"start": 2.726,
+"end": 3.017
+},
+{
+"text": "no",
+"start": 3.043,
+"end": 3.276
+},
+{
+"text": "loyalty",
+"start": 3.296,
+"end": 3.821
+},
+{
+"text": "card.",
+"start": 3.867,
+"end": 4.217
+},
+{
+"text": "On",
+"start": 4.247,
+"end": 4.48
+},
+{
+"text": "purpose.",
+"start": 4.501,
+"end": 5.026
+},
+{
+"text": "And",
+"start": 5.351,
+"end": 5.565
+},
+{
+"text": "it",
+"start": 5.584,
+"end": 5.755
+},
+{
+"text": "sells",
+"start": 5.77,
+"end": 6.07
+},
+{
+"text": "nearly",
+"start": 6.096,
+"end": 6.438
+},
+{
+"text": "twice",
+"start": 6.468,
+"end": 6.768
+},
+{
+"text": "as",
+"start": 6.794,
+"end": 6.965
+},
+{
+"text": "much",
+"start": 6.98,
+"end": 7.237
+},
+{
+"text": "per",
+"start": 7.259,
+"end": 7.473
+},
+{
+"text": "square",
+"start": 7.492,
+"end": 7.835
+},
+{
+"text": "foot",
+"start": 7.864,
+"end": 8.121
+},
+{
+"text": "as",
+"start": 8.144,
+"end": 8.315
+},
+{
+"text": "Whole",
+"start": 8.33,
+"end": 8.63
+},
+{
+"text": "Foods.",
+"start": 8.656,
+"end": 8.955
+},
+{
+"text": "So",
+"start": 9.261,
+"end": 9.553
+},
+{
+"text": "how?",
+"start": 9.578,
+"end": 9.943
+},
+{
+"text": "First,",
+"start": 10.255,
+"end": 10.684
+},
+{
+"text": "it",
+"start": 10.721,
+"end": 10.966
+},
+{
+"text": "carries",
+"start": 10.987,
+"end": 11.538
+},
+{
+"text": "under",
+"start": 11.586,
+"end": 12.015
+},
+{
+"text": "4,000",
+"start": 12.052,
+"end": 12.42
+},
+{
+"text": "products.",
+"start": 12.452,
+"end": 13.064
+},
+{
+"text": "A",
+"start": 13.117,
+"end": 13.301
+},
+{
+"text": "big",
+"start": 13.317,
+"end": 13.623
+},
+{
+"text": "supermarket",
+"start": 13.65,
+"end": 14.446
+},
+{
+"text": "can",
+"start": 14.515,
+"end": 14.821
+},
+{
+"text": "carry",
+"start": 14.848,
+"end": 15.277
+},
+{
+"text": "30,000.",
+"start": 15.314,
+"end": 15.743
+},
+{
+"text": "Fewer",
+"start": 16.06,
+"end": 16.457
+},
+{
+"text": "choices.",
+"start": 16.491,
+"end": 17.001
+},
+{
+"text": "Faster",
+"start": 17.046,
+"end": 17.499
+},
+{
+"text": "trips.",
+"start": 17.538,
+"end": 17.935
+},
+{
+"text": "Second,",
+"start": 18.25,
+"end": 18.672
+},
+{
+"text": "about",
+"start": 18.709,
+"end": 19.079
+},
+{
+"text": "80%",
+"start": 19.111,
+"end": 19.322
+},
+{
+"text": "of",
+"start": 19.341,
+"end": 19.552
+},
+{
+"text": "what",
+"start": 19.57,
+"end": 19.887
+},
+{
+"text": "it",
+"start": 19.915,
+"end": 20.126
+},
+{
+"text": "sells",
+"start": 20.145,
+"end": 20.514
+},
+{
+"text": "is",
+"start": 20.546,
+"end": 20.758
+},
+{
+"text": "its",
+"start": 20.776,
+"end": 21.04
+},
+{
+"text": "own",
+"start": 21.063,
+"end": 21.327
+},
+{
+"text": "brand.",
+"start": 21.35,
+"end": 21.72
+},
+{
+"text": "No",
+"start": 22.032,
+"end": 22.25
+},
+{
+"text": "big-brand",
+"start": 22.269,
+"end": 22.814
+},
+{
+"text": "markup.",
+"start": 22.861,
+"end": 23.297
+},
+{
+"text": "So",
+"start": 23.335,
+"end": 23.553
+},
+{
+"text": "the",
+"start": 23.572,
+"end": 23.844
+},
+{
+"text": "price",
+"start": 23.868,
+"end": 24.249
+},
+{
+"text": "is",
+"start": 24.282,
+"end": 24.5
+},
+{
+"text": "low",
+"start": 24.519,
+"end": 24.791
+},
+{
+"text": "every",
+"start": 24.815,
+"end": 25.196
+},
+{
+"text": "day,",
+"start": 25.229,
+"end": 25.501
+},
+{
+"text": "not",
+"start": 25.525,
+"end": 25.797
+},
+{
+"text": "just",
+"start": 25.821,
+"end": 26.148
+},
+{
+"text": "on",
+"start": 26.176,
+"end": 26.394
+},
+{
+"text": "sale",
+"start": 26.413,
+"end": 26.74
+},
+{
+"text": "days.",
+"start": 26.768,
+"end": 27.095
+},
+{
+"text": "That's",
+"start": 27.403,
+"end": 27.666
+},
+{
+"text": "the",
+"start": 27.689,
+"end": 27.877
+},
+{
+"text": "trick.",
+"start": 27.893,
+"end": 28.156
+},
+{
+"text": "And",
+"start": 28.178,
+"end": 28.366
+},
+{
+"text": "you",
+"start": 28.382,
+"end": 28.57
+},
+{
+"text": "can",
+"start": 28.586,
+"end": 28.774
+},
+{
+"text": "copy",
+"start": 28.79,
+"end": 29.016
+},
+{
+"text": "it.",
+"start": 29.035,
+"end": 29.185
+},
+{
+"text": "The",
+"start": 29.478,
+"end": 29.8
+},
+{
+"text": "average",
+"start": 29.828,
+"end": 30.406
+},
+{
+"text": "household",
+"start": 30.456,
+"end": 31.163
+},
+{
+"text": "spends",
+"start": 31.225,
+"end": 31.739
+},
+{
+"text": "$6,500",
+"start": 31.784,
+"end": 32.169
+},
+{
+"text": "a",
+"start": 32.203,
+"end": 32.395
+},
+{
+"text": "year",
+"start": 32.412,
+"end": 32.798
+},
+{
+"text": "on",
+"start": 32.831,
+"end": 33.088
+},
+{
+"text": "groceries.",
+"start": 33.111,
+"end": 33.818
+},
+{
+"text": "Store",
+"start": 34.159,
+"end": 34.576
+},
+{
+"text": "brands",
+"start": 34.612,
+"end": 35.089
+},
+{
+"text": "cost",
+"start": 35.13,
+"end": 35.487
+},
+{
+"text": "about",
+"start": 35.518,
+"end": 35.935
+},
+{
+"text": "14%",
+"start": 35.971,
+"end": 36.21
+},
+{
+"text": "less.",
+"start": 36.23,
+"end": 36.588
+},
+{
+"text": "Swap",
+"start": 36.899,
+"end": 37.349
+},
+{
+"text": "half",
+"start": 37.388,
+"end": 37.839
+},
+{
+"text": "your",
+"start": 37.878,
+"end": 38.328
+},
+{
+"text": "cart,",
+"start": 38.368,
+"end": 38.818
+},
+{
+"text": "and",
+"start": 38.857,
+"end": 39.233
+},
+{
+"text": "that's",
+"start": 39.265,
+"end": 39.791
+},
+{
+"text": "about",
+"start": 39.837,
+"end": 40.362
+},
+{
+"text": "$450",
+"start": 40.408,
+"end": 40.783
+},
+{
+"text": "a",
+"start": 40.816,
+"end": 41.041
+},
+{
+"text": "year.",
+"start": 41.061,
+"end": 41.511
+},
+{
+"text": "$4,500",
+"start": 41.55,
+"end": 42.001
+},
+{
+"text": "over",
+"start": 42.04,
+"end": 42.49
+},
+{
+"text": "ten",
+"start": 42.53,
+"end": 42.905
+},
+{
+"text": "years.",
+"start": 42.938,
+"end": 43.463
+},
+{
+"text": "Which",
+"start": 43.789,
+"end": 44.071
+},
+{
+"text": "store",
+"start": 44.096,
+"end": 44.378
+},
+{
+"text": "brand",
+"start": 44.403,
+"end": 44.685
+},
+{
+"text": "is",
+"start": 44.71,
+"end": 44.871
+},
+{
+"text": "better",
+"start": 44.885,
+"end": 45.208
+},
+{
+"text": "than",
+"start": 45.236,
+"end": 45.478
+},
+{
+"text": "the",
+"start": 45.499,
+"end": 45.701
+},
+{
+"text": "real",
+"start": 45.719,
+"end": 45.961
+},
+{
+"text": "thing?",
+"start": 45.982,
+"end": 46.264
+},
+{
+"text": "Tell",
+"start": 46.289,
+"end": 46.531
+},
+{
+"text": "me",
+"start": 46.552,
+"end": 46.713
+},
+{
+"text": "below.",
+"start": 46.727,
+"end": 47.01
+}
+]

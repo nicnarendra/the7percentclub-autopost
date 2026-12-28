@@ -1,0 +1,632 @@
+[
+{
+"text": "In",
+"start": 0.0,
+"end": 0.35
+},
+{
+"text": "1995,",
+"start": 0.381,
+"end": 0.906
+},
+{
+"text": "Jeff",
+"start": 0.952,
+"end": 1.478
+},
+{
+"text": "Bezos's",
+"start": 1.523,
+"end": 2.224
+},
+{
+"text": "parents",
+"start": 2.285,
+"end": 3.073
+},
+{
+"text": "gave",
+"start": 3.142,
+"end": 3.667
+},
+{
+"text": "him",
+"start": 3.713,
+"end": 4.151
+},
+{
+"text": "$245,000.",
+"start": 4.189,
+"end": 4.89
+},
+{
+"text": "For",
+"start": 4.951,
+"end": 5.389
+},
+{
+"text": "a",
+"start": 5.427,
+"end": 5.69
+},
+{
+"text": "website",
+"start": 5.713,
+"end": 6.501
+},
+{
+"text": "that",
+"start": 6.569,
+"end": 7.095
+},
+{
+"text": "sold",
+"start": 7.141,
+"end": 7.666
+},
+{
+"text": "books.",
+"start": 7.712,
+"end": 8.325
+},
+{
+"text": "It",
+"start": 8.658,
+"end": 8.814
+},
+{
+"text": "was",
+"start": 8.828,
+"end": 9.023
+},
+{
+"text": "a",
+"start": 9.04,
+"end": 9.157
+},
+{
+"text": "large",
+"start": 9.167,
+"end": 9.44
+},
+{
+"text": "part",
+"start": 9.464,
+"end": 9.698
+},
+{
+"text": "of",
+"start": 9.718,
+"end": 9.874
+},
+{
+"text": "their",
+"start": 9.887,
+"end": 10.16
+},
+{
+"text": "life",
+"start": 10.184,
+"end": 10.418
+},
+{
+"text": "savings.",
+"start": 10.438,
+"end": 10.789
+},
+{
+"text": "And",
+"start": 11.1,
+"end": 11.289
+},
+{
+"text": "their",
+"start": 11.305,
+"end": 11.57
+},
+{
+"text": "son",
+"start": 11.593,
+"end": 11.782
+},
+{
+"text": "told",
+"start": 11.799,
+"end": 12.026
+},
+{
+"text": "them",
+"start": 12.045,
+"end": 12.272
+},
+{
+"text": "not",
+"start": 12.292,
+"end": 12.481
+},
+{
+"text": "to",
+"start": 12.498,
+"end": 12.649
+},
+{
+"text": "count",
+"start": 12.662,
+"end": 12.927
+},
+{
+"text": "on",
+"start": 12.95,
+"end": 13.101
+},
+{
+"text": "getting",
+"start": 13.114,
+"end": 13.455
+},
+{
+"text": "it",
+"start": 13.484,
+"end": 13.636
+},
+{
+"text": "back.",
+"start": 13.649,
+"end": 13.876
+},
+{
+"text": "He",
+"start": 14.175,
+"end": 14.386
+},
+{
+"text": "put",
+"start": 14.404,
+"end": 14.667
+},
+{
+"text": "his",
+"start": 14.69,
+"end": 14.952
+},
+{
+"text": "own",
+"start": 14.975,
+"end": 15.238
+},
+{
+"text": "odds",
+"start": 15.261,
+"end": 15.576
+},
+{
+"text": "of",
+"start": 15.603,
+"end": 15.814
+},
+{
+"text": "success",
+"start": 15.832,
+"end": 16.305
+},
+{
+"text": "at",
+"start": 16.346,
+"end": 16.556
+},
+{
+"text": "about",
+"start": 16.575,
+"end": 16.942
+},
+{
+"text": "30%.",
+"start": 16.974,
+"end": 17.185
+},
+{
+"text": "So",
+"start": 17.483,
+"end": 17.703
+},
+{
+"text": "a",
+"start": 17.723,
+"end": 17.888
+},
+{
+"text": "70%",
+"start": 17.902,
+"end": 18.123
+},
+{
+"text": "chance",
+"start": 18.142,
+"end": 18.583
+},
+{
+"text": "their",
+"start": 18.622,
+"end": 19.008
+},
+{
+"text": "money",
+"start": 19.041,
+"end": 19.427
+},
+{
+"text": "went",
+"start": 19.461,
+"end": 19.792
+},
+{
+"text": "to",
+"start": 19.821,
+"end": 20.041
+},
+{
+"text": "zero.",
+"start": 20.061,
+"end": 20.391
+},
+{
+"text": "It",
+"start": 20.7,
+"end": 20.916
+},
+{
+"text": "didn't.",
+"start": 20.935,
+"end": 21.313
+},
+{
+"text": "Fortune",
+"start": 21.346,
+"end": 21.832
+},
+{
+"text": "estimates",
+"start": 21.875,
+"end": 22.469
+},
+{
+"text": "their",
+"start": 22.521,
+"end": 22.899
+},
+{
+"text": "original",
+"start": 22.932,
+"end": 23.472
+},
+{
+"text": "shares",
+"start": 23.519,
+"end": 23.951
+},
+{
+"text": "would",
+"start": 23.989,
+"end": 24.367
+},
+{
+"text": "be",
+"start": 24.4,
+"end": 24.616
+},
+{
+"text": "worth",
+"start": 24.634,
+"end": 25.013
+},
+{
+"text": "about",
+"start": 25.045,
+"end": 25.424
+},
+{
+"text": "$50",
+"start": 25.457,
+"end": 25.673
+},
+{
+"text": "billion",
+"start": 25.691,
+"end": 26.178
+},
+{
+"text": "today.",
+"start": 26.22,
+"end": 26.598
+},
+{
+"text": "But",
+"start": 26.911,
+"end": 27.16
+},
+{
+"text": "most",
+"start": 27.182,
+"end": 27.48
+},
+{
+"text": "bets",
+"start": 27.506,
+"end": 27.805
+},
+{
+"text": "like",
+"start": 27.831,
+"end": 28.13
+},
+{
+"text": "that",
+"start": 28.156,
+"end": 28.455
+},
+{
+"text": "are",
+"start": 28.481,
+"end": 28.729
+},
+{
+"text": "the",
+"start": 28.751,
+"end": 29.0
+},
+{
+"text": "70%.",
+"start": 29.022,
+"end": 29.221
+},
+{
+"text": "You",
+"start": 29.238,
+"end": 29.487
+},
+{
+"text": "just",
+"start": 29.509,
+"end": 29.808
+},
+{
+"text": "never",
+"start": 29.834,
+"end": 30.182
+},
+{
+"text": "hear",
+"start": 30.213,
+"end": 30.511
+},
+{
+"text": "about",
+"start": 30.537,
+"end": 30.886
+},
+{
+"text": "them.",
+"start": 30.916,
+"end": 31.215
+},
+{
+"text": "Here's",
+"start": 31.521,
+"end": 31.832
+},
+{
+"text": "the",
+"start": 31.859,
+"end": 32.082
+},
+{
+"text": "boring",
+"start": 32.101,
+"end": 32.457
+},
+{
+"text": "version",
+"start": 32.488,
+"end": 32.889
+},
+{
+"text": "anyone",
+"start": 32.923,
+"end": 33.279
+},
+{
+"text": "can",
+"start": 33.31,
+"end": 33.533
+},
+{
+"text": "do.",
+"start": 33.552,
+"end": 33.73
+},
+{
+"text": "$245",
+"start": 34.026,
+"end": 34.457
+},
+{
+"text": "a",
+"start": 34.495,
+"end": 34.754
+},
+{
+"text": "month.",
+"start": 34.776,
+"end": 35.381
+},
+{
+"text": "Into",
+"start": 35.433,
+"end": 35.951
+},
+{
+"text": "an",
+"start": 35.996,
+"end": 36.341
+},
+{
+"text": "index",
+"start": 36.371,
+"end": 36.976
+},
+{
+"text": "fund.",
+"start": 37.028,
+"end": 37.546
+},
+{
+"text": "For",
+"start": 37.591,
+"end": 38.023
+},
+{
+"text": "30",
+"start": 38.06,
+"end": 38.406
+},
+{
+"text": "years.",
+"start": 38.436,
+"end": 39.04
+},
+{
+"text": "At",
+"start": 39.373,
+"end": 39.651
+},
+{
+"text": "7%",
+"start": 39.676,
+"end": 39.885
+},
+{
+"text": "a",
+"start": 39.903,
+"end": 40.112
+},
+{
+"text": "year,",
+"start": 40.13,
+"end": 40.549
+},
+{
+"text": "that's",
+"start": 40.585,
+"end": 41.073
+},
+{
+"text": "about",
+"start": 41.115,
+"end": 41.603
+},
+{
+"text": "$300,000.",
+"start": 41.646,
+"end": 42.203
+},
+{
+"text": "More",
+"start": 42.252,
+"end": 42.67
+},
+{
+"text": "than",
+"start": 42.707,
+"end": 43.125
+},
+{
+"text": "their",
+"start": 43.161,
+"end": 43.649
+},
+{
+"text": "whole",
+"start": 43.692,
+"end": 44.18
+},
+{
+"text": "cheque.",
+"start": 44.222,
+"end": 44.78
+},
+{
+"text": "And",
+"start": 45.108,
+"end": 45.419
+},
+{
+"text": "no",
+"start": 45.446,
+"end": 45.695
+},
+{
+"text": "70%",
+"start": 45.717,
+"end": 45.966
+},
+{
+"text": "chance",
+"start": 45.987,
+"end": 46.485
+},
+{
+"text": "of",
+"start": 46.528,
+"end": 46.777
+},
+{
+"text": "zero.",
+"start": 46.798,
+"end": 47.172
+},
+{
+"text": "Would",
+"start": 47.484,
+"end": 47.722
+},
+{
+"text": "you",
+"start": 47.743,
+"end": 47.913
+},
+{
+"text": "have",
+"start": 47.927,
+"end": 48.131
+},
+{
+"text": "written",
+"start": 48.149,
+"end": 48.455
+},
+{
+"text": "that",
+"start": 48.482,
+"end": 48.686
+},
+{
+"text": "cheque?",
+"start": 48.703,
+"end": 48.975
+},
+{
+"text": "Tell",
+"start": 48.999,
+"end": 49.203
+},
+{
+"text": "me",
+"start": 49.221,
+"end": 49.357
+},
+{
+"text": "below.",
+"start": 49.369,
+"end": 49.607
+}
+]

@@ -1,0 +1,31 @@
+{
+  "day": 40,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-03T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Trader Joe's Has No Sales, No Coupons, No Loyalty Card. On Purpose #Shorts",
+    "description": "Trader Joe's has no sales, no coupons and no loyalty card, on purpose, and it has been estimated to sell nearly twice as much per square foot as Whole Foods. The trick is fewer products and mostly its own brand. Here's how to copy it at your own grocery store: swap half your cart to store brands and save about $450 a year.\n\nNumbers in this video:\n• No sales, no coupons, no loyalty programs: The Robin Report, 16 Nov 2021: https://therobinreport.com/the-joe-behind-trader-joes/ . Trader Joe's About Us, as quoted by Tasting Table: https://www.tastingtable.com/1669760/why-trader-joes-doesnt-run-sales . Trader Joe's marketing team on its own podcast, as quoted by Chowhound: https://www.chowhound.com/1732789/why-no-discounts-trader-joes/\n• $1,723 sales per square foot vs Whole Foods $973 (Packaged Facts estimates), under 4,000 products, about 80% own brand: FoodNavigator, 15 Apr 2014: https://www.foodnavigator.com/Article/2014/04/15/Quirky-cult-like-aspirational-affordable-The-rise-of-Trader-Joe-s/ . A large supermarket can carry up to 30,000 products and 80% private label: The Robin Report, 2021 (link above).\n• $6,491 spent on food at home per household in 2025: BLS, The Economics Daily, 20 Nov 2026: https://www.bls.gov/opub/ted/2026/households-spent-an-average-of-10633-on-food-in-2025.htm\n• Store brands average $4.14 per unit vs $4.79 for national brands, 14% less (PLMA analysis of Circana data, first half of 2026): The Shelby Report, 30 Nov 2026: https://theshelbyreport.com/2026/11/30/store-brand-unit-share-hits-record-23-7-percent-as-national-brands-slip/\n• Our maths: $6,491 x 50% x 14% = about $450 a year; about $4,500 over ten years, before inflation. Your savings depend on what you buy.\n\nWhich store brand is better than the real thing? 👇\n\nDrawn illustration; no brand artwork or logos used. Not affiliated with Trader Joe's or Whole Foods.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"One Sly Move\", \"Funky Chunk\", \"Carefree\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #traderjoes #grocery #savemoney #personalfinance",
+    "tags": [
+      "trader joes",
+      "grocery savings",
+      "store brands",
+      "save money on groceries",
+      "business model",
+      "budgeting",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Which store brand is better than the real thing?",
+  "script": "plans/scripts/scripts-us-2026-12-28.md",
+  "script_approved": "Owner approved script 28 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5 (cheque, odds pie, survivorship cheques / storefront stamps, shelf compare, flipping own-brand boxes, cans, cart); no brand logo drawn; voice am_michael; sound_check OK, -14.4 LUFS; synthetic false; sources: Robin Report 2021; Tasting Table 2024; Chowhound 2024; FoodNavigator/Packaged Facts 2014; BLS Nov 2026; PLMA/Circana via Shelby Report Nov 2026; own maths",
+  "approved": false
+}
