@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T18:48:25.153301+05:30",
- "checked_at_ist": "28 Dec 18:48 IST",
+ "checked_at": "2026-12-28T19:01:52.901024+05:30",
+ "checked_at_ist": "28 Dec 19:01 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -74,25 +74,27 @@
    "item": "2026-12-28-1900-fibonacci-v2",
    "slot_ist": "28 Dec 19:00 IST",
    "slot": "2026-12-28T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "pending",
    "platforms": {
     "youtube": "scheduled",
     "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "instagram": "not_posted"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=M0GZ9TWGDM0",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=M0GZ9TWGDM0&format=json"
   },
   {
    "channel": "The 7% Club",
    "item": "2026-12-28-1900-opening-range",
    "slot_ist": "28 Dec 19:00 IST",
    "slot": "2026-12-28T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -100,11 +102,13 @@
    "item": "2026-12-28-1900-story-pinky-roti",
    "slot_ist": "28 Dec 19:00 IST",
    "slot": "2026-12-28T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=WKdnrvY_DCM",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=WKdnrvY_DCM&format=json"
   },
   {
    "channel": "The Boring Rich Club",
