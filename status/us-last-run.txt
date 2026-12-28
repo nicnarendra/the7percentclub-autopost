@@ -1,7 +1,13 @@
-mode=post channel=us at 2026-12-28T00:04:26Z
+mode=post channel=us at 2026-12-28T13:45:09Z
 Channel: The Boring Rich Club (us)
-== 2026-12-27-1900-short-card-minimum: live on time (YouTube scheduled publish worked)
+== 2026-12-29-1500-costco-hotdog: scheduling now on youtube; they publish it themselves at 2026-12-29T15:00:00-05:00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/us-2026-12-29-1500-costco-hotdog/part00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/us-2026-12-29-1500-costco-hotdog/part01
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/us-2026-12-29-1500-costco-hotdog/part02
+   youtube: OK https://youtube.com/watch?v=6L5AWwfvI8E
 Channel description, keywords, country and language updated
-2026-12-27-1900-short-card-minimum: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 39, views 6435
+2026-12-29-1500-costco-hotdog: title/description/tags updated
+2026-12-29-1500-costco-hotdog: English captions uploaded
+2026-12-29-1500-costco-hotdog: added to playlist 'Money Mistakes That Keep You Broke'
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 38, views 6678
 Analytics saved to status/analytics-us.json: 35 videos with data

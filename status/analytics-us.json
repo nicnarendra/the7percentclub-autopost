@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:04:28.885983+00:00",
+ "generated_at": "2026-12-28T13:45:20.537007+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-28"
   ],
   "channel": {
-   "viewCount": "6435",
+   "viewCount": "6678",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "39"
+   "videoCount": "38"
   },
   "videos": [
    {
@@ -542,7 +542,7 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3492
+    3491
    ],
    [
     "YT_SEARCH",
@@ -985,6 +985,16 @@
    "playlist": "money-mistakes"
   },
   {
+   "dir": "2026-12-29-1500-costco-hotdog",
+   "format": "long",
+   "title": "Costco's Founder Threatened to Kill His CEO Over a $1.50 Hot Dog. Here's Why",
+   "publish_at": "2026-12-29T15:00:00-05:00",
+   "youtube_id": "6L5AWwfvI8E",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
    "dir": "2026-12-29-1900-short-mcdonalds-rent",
    "format": "short",
    "title": "McDonald's Sells Burgers. It Makes More From Rent ($10.4 Billion) #Shorts",
@@ -1019,6 +1029,26 @@
    "format": "short",
    "title": "Planet Fitness Has 7,000 Members Per Gym. The Gym Holds About 300 #Shorts",
    "publish_at": "2027-01-01T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2027-01-02-1900-short-bezos-parents-245k",
+   "format": "short",
+   "title": "Jeff Bezos's Parents Put $245,000 Into Amazon in 1995 #Shorts",
+   "publish_at": "2027-01-02T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "index-funds"
+  },
+  {
+   "dir": "2027-01-03-1900-short-trader-joes-no-sales",
+   "format": "short",
+   "title": "Trader Joe's Has No Sales, No Coupons, No Loyalty Card. On Purpose #Shorts",
+   "publish_at": "2027-01-03T19:00:00-05:00",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
