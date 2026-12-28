@@ -1,0 +1,41 @@
+{
+  "slot": "long",
+  "format": "long",
+  "publish_at": "2026-12-29T15:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Costco's Founder Threatened to Kill His CEO Over a $1.50 Hot Dog. Here's Why",
+    "description": "Costco's co-founder told his CEO he would kill him if he raised the price of the $1.50 hot dog. Here's why one cheap hot dog is worth billions to Costco, and what it means for your own money.\n\nCostco has sold its hot dog and soda for $1.50 since the 1980s. In fiscal 2025 it sold more than 245 million of them. But the hot dog was never the product. In this video: the leftover 1984 Olympic carts, the promise every Costco boss has kept, how Costco made its own hot dogs to hold the price, the $4.99 rotisserie chicken at the back of the store, and the membership fees that make up nearly two thirds of Costco's profit. Then the boring math: when the $130 Executive card pays for itself, and when the $65 Gold Star card wins.\n\nChapters\n0:00 The threat\n1:02 The leftover Olympic carts\n2:04 The promise\n3:13 Figure it out\n4:15 The $4.99 chicken\n5:33 The real product\n6:55 Your move\n\nWould you still pay $65 a year if the hot dog were the only reason? Tell me in the comments.\n\nSources (checked December 2026)\n- 425Business interview with Craig Jelinek, April 2018, as reported by NPR (June 2024) and Fortune\n- The Seattle Times, November 15, 2009 (Jim Sinegal: \"That I'm dead\")\n- NPR and CNN, May 2024 (Gary Millerchip: \"The $1.50 hot dog price is safe\")\n- CFO Dive and Fortune, September 2025 (fiscal 2025 hot dog and rotisserie chicken counts)\n- The Ringer, July 2026 (Price Club, 1984 Olympic carts, Hebrew National)\n- CBS News, 2019 and March 2024 (rotisserie chicken price, Fremont plant, food court membership check)\n- Costco fiscal 2026 results, September 2026, and Q4 fiscal 2026 earnings call (net sales, membership fees, net income, paid members, renewal rate)\n- Costco fiscal 2025 Form 10-K (number of items, membership fees, Executive 2% reward)\n- US Bureau of Labor Statistics CPI (value of $1.50 from 1985 today)\n- Motley Fool, December 2025 (reported markup caps)\n\nDrawn scenes are illustrations. This video is for education and entertainment, not financial advice. The Boring Rich Club has no connection to Costco.\n\nPhotos (free licences, Wikimedia Commons)\n- Jim Sinegal, Costco co-founder, 2013: US Department of Labor, Public domain, via Wikimedia Commons\n- Craig Jelinek, then Costco CEO, 2013: US Department of Labor, Public domain, via Wikimedia Commons\n- Jelinek, US Labor Secretary Tom Perez and Sinegal at a Costco, 2013: US Department of Labor, Public domain, via Wikimedia Commons\n- The $1.50 hot dog combo, Costco Queens, 2023: Deans Charbal, CC BY-SA 4.0, via Wikimedia Commons\n- Costco food court menu board, Queens: Deans Charbal, CC BY-SA 4.0, via Wikimedia Commons\n- Olympic torch at the Los Angeles Coliseum, 28 July 1984: unknown, U.S. Air Force, Public domain, via Wikimedia Commons\n- Costco hot dog with a Pepsi, 2013: bob walker from London, UK, CC BY-SA 2.0, via Wikimedia Commons\n- Pepsi fountain at a Costco food court, 2022: Curlyrnd, CC BY-SA 4.0, via Wikimedia Commons\n- Coca-Cola machines back at Costco, October 2025: Nielsoncaetanosalmeron, CC BY 4.0, via Wikimedia Commons\n- Costco food court self-serve kiosks, 2025: Nielsoncaetanosalmeron, CC BY 4.0, via Wikimedia Commons\n- Entrance with membership card scanners, 2024: Nielsoncaetanosalmeron, CC BY 4.0, via Wikimedia Commons\n- A Costco warehouse aisle, 2022: Curlyrnd, CC BY-SA 4.0, via Wikimedia Commons\n- Inside a Costco warehouse, Taichung, 2021: Alika113, CC BY-SA 4.0, via Wikimedia Commons\n- Costco South San Francisco, 2008: BrokenSphere, CC BY-SA 3.0, via Wikimedia Commons\n- Checkout line at Costco, Baton Rouge, 2024: Paul Lowry, CC BY 2.0, via Wikimedia Commons\n- Self checkout at Costco: thekirbster, CC BY 2.0, via Wikimedia Commons\n- A Costco membership card: Drumstick21, CC BY-SA 4.0, via Wikimedia Commons\n- A Costco warehouse: Jacob Blanck, CC BY-SA 4.0, via Wikimedia Commons\n- Costco Brampton, Ontario, 2025: Sikander, CC BY-SA 4.0, via Wikimedia Commons\n- Costco headquarters, Issaquah, Washington: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons\n- Food court line, Costco Mountain View, 2018: RightCowLeftCoast, CC BY-SA 4.0, via Wikimedia Commons\n\nMaps: © OpenStreetMap contributors, ODbL\n\nMusic by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\n- Movement Proposition\n- Pamgaea\n- Sneaky Snitch\n- Funky Chunk\n- Wallpaper\n- Covert Affair\n- Deliberate Thought\n- Inspired\n\n#Costco #CostcoHotDog #PersonalFinance #MoneyTips #LossLeader #BusinessStory #TheBoringRichClub",
+    "tags": [
+      "costco hot dog",
+      "costco",
+      "costco business model",
+      "loss leader",
+      "costco membership",
+      "jim sinegal",
+      "costco rotisserie chicken",
+      "business story",
+      "personal finance",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Would you still pay $65 a year if the hot dog were the only reason?",
+  "script": "plans/scripts/scripts-us-2026-12-23-costco-hotdog-long.md",
+  "voice": "kokoro am_michael",
+  "checks": "follows the Costco hot dog Short (1,004 views); voice QA sherpa whisper 4 name-only flags; sound_check OK 8 tracks, -14.1 LUFS; repeat_check OK; 21 free-licence Commons photos credited; OSM maps credited; synthetic false",
+  "approved": true,
+  "approved_note": "Owner approved the video (\"Costco video is fine post it\", 28 Dec 2026)",
+  "video_branch": "media/us-2026-12-29-1500-costco-hotdog",
+  "video_parts": [
+    "part00",
+    "part01",
+    "part02"
+  ],
+  "video_bytes": 129288437
+}
