@@ -1,0 +1,11 @@
+00:10:34 [dec1] 09_k03_stuck_s8 saved 47 s untiled 87.75981370760682
+00:11:23 [dec1] 09_k03_stuck_s9 saved 48 s untiled 88.85211354653403
+00:12:11 [dec1] 09_k05_climb_s8 saved 48 s untiled 80.13251625656072
+00:13:00 [dec1] 09_k05_climb_s9 saved 48 s untiled 79.82247498784969
+00:13:48 [dec1] 09_k06_nest_s8 saved 48 s untiled 74.22286121399523
+00:14:36 [dec1] 09_k06_nest_s9 saved 47 s untiled 74.42476417955109
+00:15:23 [dec1] 09_k07_kind_s8 saved 47 s untiled 86.5511330462378
+00:16:11 [dec1] 09_k07_kind_s9 saved 48 s untiled 87.35008376518032
+00:17:00 [dec1] 10_b06_gather_s8 saved 48 s untiled 84.24023023834187
+00:17:49 [dec1] 10_b11_hug_s8 saved 48 s untiled 87.09281132392684
+00:17:49 [dec1] decoder done 10

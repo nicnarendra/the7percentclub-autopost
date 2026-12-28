@@ -1,0 +1,105 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    8,
+    9
+   ],
+   "shots": [
+    {
+     "name": "09_k03_stuck",
+     "img": "/kaggle/working/out/09_k03_stuck_1.jpg",
+     "prompt": "the long minute hand shakes but stays stuck just before the top, the cartoon eyes squeeze and strain, the tower does not move.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    8,
+    9
+   ],
+   "shots": [
+    {
+     "name": "09_k05_climb",
+     "img": "/kaggle/working/out/09_k05_climb_1.jpg",
+     "prompt": "the boy climbs the wooden stairs step by step, the lantern swings, shadows move on the gears.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    8,
+    9
+   ],
+   "shots": [
+    {
+     "name": "09_k06_nest",
+     "img": "/kaggle/working/out/09_k06_nest_1.jpg",
+     "prompt": "the mother myna flaps her wings worriedly over the egg and looks around, the lantern light flickers, the gears stay still.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    8,
+    9
+   ],
+   "shots": [
+    {
+     "name": "09_k07_kind",
+     "img": "/kaggle/working/out/09_k07_kind_1.jpg",
+     "prompt": "the clock's eyes look down softly and blink slowly, the moustache lifts in a gentle smile, the clock hands stay still.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    8,
+    9
+   ],
+   "shots": [
+    {
+     "name": "10_b06_gather",
+     "img": "/kaggle/working/out/10_b06_gather_1.jpg",
+     "prompt": "the friends tiptoe around the sleeping bear and whisper to each other worriedly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    8,
+    9
+   ],
+   "shots": [
+    {
+     "name": "10_b11_hug",
+     "img": "/kaggle/working/out/10_b11_hug_1.jpg",
+     "prompt": "the bear hugs all his friends, everyone laughs together.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}

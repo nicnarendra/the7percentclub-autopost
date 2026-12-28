@@ -1,0 +1,25 @@
+00:08:57 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+00:09:46 [gpu0] 09_k03_stuck_s8 latents 50 ok
+00:09:46 [gpu0] 09_k03_stuck_s8 queued
+00:10:25 [gpu0] 09_k03_stuck_s9 latents 39 ok
+00:10:25 [gpu0] 09_k03_stuck_s9 queued
+00:11:02 [gpu0] 09_k05_climb_s8 latents 37 ok
+00:11:02 [gpu0] 09_k05_climb_s8 queued
+00:11:37 [gpu0] 09_k05_climb_s9 latents 35 ok
+00:11:37 [gpu0] 09_k05_climb_s9 queued
+00:12:13 [gpu0] 09_k06_nest_s8 latents 36 ok
+00:12:13 [gpu0] 09_k06_nest_s8 queued
+00:12:48 [gpu0] 09_k06_nest_s9 latents 35 ok
+00:12:48 [gpu0] 09_k06_nest_s9 queued
+00:13:22 [gpu0] 09_k07_kind_s8 latents 34 ok
+00:13:22 [gpu0] 09_k07_kind_s8 queued
+00:13:56 [gpu0] 09_k07_kind_s9 latents 34 ok
+00:13:56 [gpu0] 09_k07_kind_s9 queued
+00:14:30 [gpu0] 10_b06_gather_s8 latents 34 ok
+00:14:30 [gpu0] 10_b06_gather_s8 queued
+00:15:05 [gpu0] 10_b06_gather_s9 latents 35 ok
+00:15:05 [gpu0] 10_b06_gather_s9 queued
+00:15:39 [gpu0] 10_b11_hug_s8 latents 34 ok
+00:15:39 [gpu0] 10_b11_hug_s8 queued
+00:16:14 [gpu0] 10_b11_hug_s9 latents 35 ok
+00:16:14 [gpu0] 10_b11_hug_s9 queued
