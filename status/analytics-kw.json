@@ -1,18 +1,33 @@
 {
- "generated_at": "2026-12-27T13:35:02.740730+00:00",
+ "generated_at": "2026-12-28T10:36:35.813198+00:00",
  "channel": "Kahani Wala",
  "youtube": {
   "window": [
-   "2026-11-29",
-   "2026-12-27"
+   "2026-11-30",
+   "2026-12-28"
   ],
   "channel": {
-   "viewCount": "8165",
-   "subscriberCount": "26",
+   "viewCount": "8168",
+   "subscriberCount": "27",
    "hiddenSubscriberCount": false,
    "videoCount": "41"
   },
   "videos": [
+   {
+    "video": "Q1k0FhWcp0A",
+    "views": 18,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 41,
+    "averageViewPercentage": 77.46,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "सांता जंगल में फँस गया! 🎅 हाथी ने बचाया | Christmas Story in Hindi #shorts",
+    "format": "short",
+    "playlist": null,
+    "publish_at": "2026-12-25T19:00:00+05:30"
+   },
    {
     "video": "4sWK-xgmaVI",
     "views": 3,
@@ -62,7 +77,7 @@
   "traffic_sources": [
    [
     "YT_SEARCH",
-    3
+    21
    ],
    [
     "YT_CHANNEL",
@@ -142,6 +157,76 @@
    "title": "चींटियाँ फँस गईं बारिश में! 🐜 गौरैया ने क्या किया? | Hindi Kahani #shorts",
    "publish_at": "2026-12-27T19:00:00+05:30",
    "youtube_id": "O-gHyFSc0SU",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2026-12-28-1900-story-pinky-roti",
+   "format": "short",
+   "title": "रोटी बन गई भारत का नक्शा! 🫓 Pinky ki Roti | Funny Hindi Kahani #shorts",
+   "publish_at": "2026-12-28T19:00:00+05:30",
+   "youtube_id": "WKdnrvY_DCM",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2026-12-29-1900-rhyme-thandi-aayi",
+   "format": "short",
+   "title": "ठंडी आई, ठंडी आई! 🥶 Thandi Aayi | New Hindi Rhymes for Kids #shorts",
+   "publish_at": "2026-12-29T19:00:00+05:30",
+   "youtube_id": "G4Qso90-YwA",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2026-12-30-1900-story-jungle-express",
+   "format": "long",
+   "title": "जंगल एक्सप्रेस रुक गई! 🚂 पटरी पर कौन था? | Jungle Train Story in Hindi for Kids",
+   "publish_at": "2026-12-30T19:00:00+05:30",
+   "youtube_id": "N-wGMV0XqSE",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2026-12-31-1900-story-clock-nest",
+   "format": "short",
+   "title": "12 बजने से पहले घड़ी रुक गई! 🕛 New Year Story in Hindi for Kids #shorts",
+   "publish_at": "2026-12-31T19:00:00+05:30",
+   "youtube_id": "7IAgdgMUJKc",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2027-01-01-1900-story-bholu-promise",
+   "format": "short",
+   "title": "भालू ने खाई कसम, नहीं सोऊँगा! 🐻 New Year Hindi Kahani for Kids #shorts",
+   "publish_at": "2027-01-01T19:00:00+05:30",
+   "youtube_id": "b-kGratE9Ns",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2027-01-02-1900-story-court-sun",
+   "format": "long",
+   "title": "सूरज देर से क्यों उगा? ☀️ जंगल की अदालत केस 2 | Hindi Moral Story for Kids",
+   "publish_at": "2027-01-02T19:00:00+05:30",
+   "youtube_id": "ShgEKtrw57k",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": null
+  },
+  {
+   "dir": "2027-01-03-1900-rhyme-brush-song",
+   "format": "short",
+   "title": "ऊपर नीचे गोल गोल! 🪥 Brush Karo Song | Hindi Rhymes for Kids #shorts",
+   "publish_at": "2027-01-03T19:00:00+05:30",
+   "youtube_id": "XlYi0pgZFag",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": null
