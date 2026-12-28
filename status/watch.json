@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-29T03:22:07.778754+05:30",
- "checked_at_ist": "29 Dec 03:22 IST",
+ "checked_at": "2026-12-29T04:38:36.318600+05:30",
+ "checked_at_ist": "29 Dec 04:38 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -233,6 +233,28 @@
    "item": "2026-12-30-1900-story-jungle-express",
    "slot_ist": "30 Dec 19:00 IST",
    "slot": "2026-12-30T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-30-1900-short-new-car-6400",
+   "slot_ist": "31 Dec 05:30 IST",
+   "slot": "2026-12-30T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-30-1900-short-dannemora-escape-v2",
+   "slot_ist": "31 Dec 05:30 IST",
+   "slot": "2026-12-30T19:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
