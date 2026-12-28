@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T19:05:13.627278+05:30",
- "checked_at_ist": "28 Dec 19:05 IST",
+ "checked_at": "2026-12-28T19:12:12.454293+05:30",
+ "checked_at_ist": "28 Dec 19:12 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -103,9 +103,9 @@
    "slot_ist": "28 Dec 19:00 IST",
    "slot": "2026-12-28T19:00:00+05:30",
    "slot_passed": true,
-   "state": "scheduled",
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
+    "youtube": "live"
    },
    "youtube_url": "https://www.youtube.com/watch?v=WKdnrvY_DCM",
    "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=WKdnrvY_DCM&format=json"
@@ -130,6 +130,17 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-29-1500-costco-hotdog",
+   "slot_ist": "30 Dec 01:30 IST",
+   "slot": "2026-12-29T15:00:00-05:00",
+   "slot_passed": false,
+   "state": "pending",
+   "platforms": {
+    "youtube": "not_posted"
    }
   },
   {
