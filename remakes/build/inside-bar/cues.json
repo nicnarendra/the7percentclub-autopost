@@ -1,43 +1,43 @@
 [
  {
-  "t": 5.897,
+  "t": 6.036,
   "sfx": "drop",
   "gain": 0.5,
   "why": "turn"
  },
  {
-  "t": 20.024,
+  "t": 20.651,
   "sfx": "drop",
   "gain": 0.5,
   "why": "hit"
  },
  {
-  "t": 25.938,
+  "t": 27.162,
   "sfx": "pop",
   "gain": 0.45,
   "why": "turn"
  },
  {
-  "t": 25.998,
+  "t": 27.222,
   "sfx": true,
   "gain": 0.5,
   "why": "hit"
  },
  {
-  "t": 52.32,
+  "t": 54.811,
   "sfx": "drop",
   "gain": 0.5,
   "why": "hit"
  },
  {
-  "t": 53.49,
+  "t": 55.89,
   "sfx": "drop",
   "gain": 0.5,
   "why": "turn",
   "cut": 0.7
  },
  {
-  "t": 61.651,
+  "t": 64.601,
   "sfx": "pop",
   "gain": 0.35,
   "why": "hit"
