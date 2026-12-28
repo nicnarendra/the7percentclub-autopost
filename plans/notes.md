@@ -1,83 +1,59 @@
-# Growth notes (weekly review 21 Dec 2026, week 4). Full report: reports/weekly-2026-12-21.md
-Still EARLY SIGNALS: only 3 videos (all US) have passed 400 views. YouTube analytics lag 2-3 days
-(India 19-21 Dec and US 19-21 Dec have no YouTube data yet).
+# Growth notes (weekly review 28 Dec 2026, week 5). Full report: reports/weekly-2026-12-28.md
+EARLY SIGNALS only (India 6 subs, US 9). YT data lags 2-3 days. Judge 7% Club on YT views/retention + IG saves/shares, never Facebook.
 
 ## Owner directions in force (do not change)
-- Publishing needs the owner's yes per video; make it one tap. Vary scene layouts (3+ new vs the last 5 videos); never reuse a
-  script skeleton with new numbers. Monetisation checks: PLAYBOOK.md.
-- India: trend-led rules (16 Dec, PLAYBOOK "Trend-led Shorts"), 28-40 s, hook within 1.5 s, series badge, no teaser ending.
-  21 Dec: owner approved 12 matched-music Shorts (trading lessons, chart how-tos, market stories) for 21 Dec-1 Jan; those
-  slots are full. Planned plan rows now start 2 Jan. AM rows are backups only. Backlog rows stay in backlog.
-- US (9 Dec): ONE Short a day at 7 PM ET, true money stories (famous brand or person + shock $ + held-back ending + one lesson +
-  comment question). Long-form STOPPED. Every third Short is a life moment with a $ number; "MONEY MISTAKES #N" badge on
-  mistake-type Shorts. No "median by age" videos. Queue ends 26 Dec: rows for 27 Dec-2 Jan need the owner's yes.
+- Every video needs the owner's yes; make it one tap. 3+ new scene layouts vs the last 5 videos; never re-render an old script.
+- India: PLAYBOOK "Trend-led Shorts" + series badges; Kaise-style search titles for lessons (21 Dec). The 12 approved trading-lesson
+  Shorts run to 1 Jan. Plan rows 2-9 Jan are Planned and need his yes. Length rule in PLAYBOOK is 28-40 s (max 45 s); the approved
+  lessons run 57-81 s. Do not go over 45 s on new rows unless he says so (asked in this week's report).
+- US (9 Dec + 21 Dec): one Short a day 7 PM ET; famous brand or person + $ in line 1; every third Short a life moment;
+  MONEY MISTAKES badge on mistake Shorts; no "median by age". Long-form only as a longer version of a Short past ~1,000 views.
 
-- 21 Dec owner OK on the channel performance review ("Suggestions are good, implement that"):
-  - US: every story Short opens on a famous brand or person + a $ amount in line 1 (as below). Long-form comes back only as
-    a longer version of a Short that has passed ~1,000 views.
-  - India: word every trading-lesson / chart title as the question a trader types into YouTube search
-    ("Candlestick Kaise Padhein?", "Support Resistance Kaise Pehchanein?"); search is 22% of views. Facebook stays on, but
-    expect ~0 there until the Page has followers: never judge a video by its Facebook plays.
-  - Fileroom: see the Fileroom section below (heists and escapes first; standalone Shorts; long episodes only on proof).
 ## The 7% Club (India)
 Working:
-- "Safe product, hidden risk, real ₹ loss": Yes Bank AT1 "'Super FD' bola, ₹8,415 crore zero" = 1,275 IG views, 7 saves,
-  11 likes (best reel ever). Same idea as the earlier winners: the viewer's own money at stake in line 1.
-- Searchable "Kaise" chart how-to on YouTube: Candlestick 388 views, 3 of 5 subs. Search is now 22% of YT views (346, +109).
-- Your-own-₹ questions on IG: SIP ₹50 lakh 1,043, CTC in-hand 713. Trading-book lesson Wyckoff spring: 3 saves (week's best).
+- Trading lessons that start from the viewer's own mistake. Stop Hunt "Stop Loss Hit, Phir Bhaav Aapki Taraf Bhaaga?" (24 Dec):
+  921 IG views, 20 likes, 6 saves, 9 shares (most engaged reel ever) + 98 YT views, 63%, 1 sub. Same shape: Wyckoff Spring
+  "Stop Loss Hit, Phir Share Upar?" 81 YT/68%, 3 saves; "9:15 Ki Pehli Candle Pe Trade?" 94 YT/61%, 3 saves; "Scalper Ho?" 112 YT/66%.
+- Lessons 19-24 Dec held 58-68% on YouTube; the trend-led week before held 14-55%. Search still 22% of YT views (386).
+- Yes Bank AT1 "'Super FD' bola" still the top reel (1,275): safe product + hidden ₹ loss works on IG.
 Weaker:
-- "₹15 Lakh Salary Pe Kitna Tax?" (14 Dec): 18 YT views, 14% avg view = people left in the first seconds. Salary/tax is used up.
-- Trend pegs with no viewer stake: IPL auction, wedding cost, NSE share = 109-134 IG, 42-64 YT. Fine, not breakouts.
-- Facebook Reels ~0 plays; Instagram carousels still 0 reach; IG followers: 1.
+- Trader stories with no viewer mistake in line 1: Flash Crash "London ke ek ladke ne..." 5 YT views, 127 IG. Harshad 1992: 165 IG
+  (6 shares) but wait for YT data. Wedding ₹41 lakh 36% avg view; ₹15 lakh tax 32%. Salary/tax and no-stake trends stay retired.
+- Facebook 12 plays across 42 reels; IG carousels 0 reach on all 6. Don't spend effort there.
 Do more:
-- One "safe-looking product that wasn't" story a week (debt funds 2020, co-op bank caps, "guaranteed" schemes), told from the
-  viewer's ₹ side, with the source on screen. Plan row 2 Jan follows this.
-- Chart Seekho with a "Kaise ...?" title (RSI 3 Jan, trendline 6 Jan). One how-to per week minimum: it is our search engine.
-Do less: salary/CTC/tax slab maths, trend stories where the viewer has nothing at stake, anything over 40 s.
+- "Stop loss / entry / breakout galti" lessons: name the loss the trader just felt, then the concept (ATR stop 3 Jan, gap-up 4 Jan).
+- One Kaise how-to every week for search (RSI 5 Jan, trendline 7 Jan). One safe-product-hidden-risk story a week (debt funds 2 Jan).
+Do less: biographies or market legends as the hook (use the legend inside the lesson, not in line 1), salary/tax maths, > 45 s.
 Hooks/titles (India):
-- Line 1 = a ₹ loss or saving the viewer feels, under 1.5 s ("'Super FD' bola, ₹8,415 crore zero"). Quote the sales line, then the ₹.
-- Title: Roman Hinglish; a quoted promise + ₹ figure, or "X Kaise ...?". Don't reuse a hook shape from the last 7 days.
-- Caption: save line ("Video save kar lo") + A-or-B question. Saves are the only IG signal moving.
+- Line 1 = the moment the viewer lost money: "Stop loss hit hua, phir...", "Breakout pe khareeda, agle din...". Under 1.5 s.
+- Title = that moment as a question, or "X Kaise ...?" with the concept named. Caption opens on the same moment and asks about
+  the viewer's own experience ("Aapka stop loss kitni baar aise kata hai?"); add "Video save kar lo" on how-tos.
 
 ## The Boring Rich Club (US)
 Working:
-- Costco $1.50 hot dog = 1,004 views, 61%, 15 likes (still growing). Raise life moment 1,310, 2 subs. Apple $800 242, 61%.
-- Blockbuster/Netflix held 83% and Madoff 70%: people who stay, stay. The problem is the first second, not the story.
+- Costco twice: $1.50 hot dog 1,004 views (passed 1k), $4.99 chicken "On Purpose" 637 views, 83% avg view, 1 sub (best hold on a
+  50 s Short). Buffett $31,500 house 256 in 4 days (61%). Bonus "$5,000 -> $3,500" 261, 70%, 2 shares. Arizona 99 cents 121, 69%.
+- Pattern: a brand or person everyone knows + a price everyone knows + "on purpose / how?" twist. Life moments with a $ gap.
 Weaker:
-- Story Shorts 12-18 Dec mostly 15-95 views: secretary $180 (21), Madoff (15), Bitcoin pizza (59, 39%). Unknown people
-  and old finance names don't stop the scroll; a brand people buy every week does.
-- Explainer + stat Shorts (credit score, savings, index funds) 12-48 views.
-Do more: brands everyone touches weekly + a price they know (Costco, Hershey, McDonald's, Starbucks, Arizona); life moments in
-  season (January card bill, new car, gym, tax refund in Feb). Rows 27 Dec-2 Jan follow this.
-Do less: obscure people, stories older than people's memory with no brand, three "then it went bankrupt" endings in a row
-  (Kodak 22, Toys R Us 25, Ford 26 Dec are already queued; vary the twist: comeback, on purpose, hidden business model).
+- Kodak "Then It Went Bankrupt" 17 views (held 67%, no reach); gift card "43% of Americans" 13. Collapse endings and survey
+  stats don't get pushed. Toys R Us (25 Dec) / Ford (26 Dec): no data yet.
+- Shorts feed nothing: long videos 90 views/28 d, related-video 21. Fix = long Costco version (row 9 Jan, needs owner yes).
+Do more: grocery/fast-food/tech brands people use weekly (Trader Joe's 3 Jan, Google-Apple 5 Jan, Dollar Tree 6 Jan, Netflix 8 Jan);
+  January life moments (401(k) match 4 Jan, tax refund 7 Jan). Twist = a smart choice or hidden business model, not bankruptcy.
+Do less: collapse/bankruptcy endings (max one a week), "X% of Americans" survey hooks, people nobody knows.
 Hooks/titles (US):
-- First frame = brand + $ in big text while line 1 is spoken; no establishing shot. Line 1 = the shock fact.
-- Title = brand or "Got a X?" + a $ figure + a twist ("On Purpose", "It Makes Its Money From Rent").
-- Hold the payoff for the last 10 s; one lesson; a comment question people argue about. Keep 38-45 s.
-
-## The Fileroom (added 21 Dec from the channel performance review; owner OK 21 Dec)
-Working (YouTube, 28 days to 18 Dec): Alcatraz fake heads 1,179 views (68%, 3 subs); real heist behind Goodfellas 1,170 (96%);
-  Lufthansa $5M in 64 minutes 1,169 (61%, 5 subs). Heists and prison escapes are the top three. Subs 3 -> 9 in a week.
-Weaker: long episodes 6-17 views each (Lufthansa long 6, art heist long 8, Zodiac long 14); Part 2 of a split case keeps about
-  1 in 5 viewers (Somerton Part 1 463, Part 2 100); Zodiac amateurs Short 6.
-Do more: heists and escapes, one per Short. Each Short is a whole story with its own payoff, no "(Part N)" label, from the
-  27 Dec plan rows on. Cases already approved (Antwerp 20-22 Dec, Hoffa 23-25 Dec) stay as they are.
-Do less: long episodes. 26 Dec Antwerp is the last one planned; the next long episode only when a case's Short passes
-  ~1,000 views, and then on that case.
-Standing rule (owner, 21 Dec 6:10 PM IST, his words: "whichever video gets views more than 1k plan long video as well
-  for same"): every Fileroom Short that passes 1,000 YouTube views gets a long episode planned on that same story. Check
-  every day: when a Short crosses 1,000, add a long row (3 PM ET slot, status Planned, note "long version of <short slug>,
-  passed 1k on <date>") to plans/fileroom.csv. Build it, then show the owner an in-app preview; it is queued only after his
-  yes for that episode. 27 Dec-2 Jan Shorts queued 21 Dec (owner approved all 7).
+- First frame = brand + $ in big text while line 1 is spoken. Line 1 = the shock fact, no setup.
+- Title = brand + price + twist ("On Purpose", "How?", "It Makes More From Rent"). Payoff in the last 10 s; one lesson; a
+  comment question people argue about. Keep 38-50 s (the 44 s average view on Costco chicken shows people stay that long).
 
 ## Topic ideas that follow the winners
-India: Franklin Templeton debt funds 2020 | PMC Bank withdrawal cap 2019 | "Guaranteed 2% a month" Ponzi pattern (SEBI warnings) |
-  RSI Kaise | Trendline Kaise | Gap up/gap down Kaise Padhein | Budget 1 Feb 2027 trend Shorts (when announced) |
-  F&O loss data if SEBI publishes a new study.
-US: Southwest bag fees 2025 | IKEA's food business | Dollar Tree going over $1 | Got a tax refund? (Feb) | Got a 401(k) match? (Jan) |
-  Netflix password sharing | Trader Joe's no-sales model | Apple paying Google to be Safari's search engine.
-Fileroom: Great Train Robbery 1963 | Pascal Payet helicopter escapes | Baker Street tunnel 1971 | Dannemora 2015 |
-  Fortaleza central bank tunnel 2005 | Dunbar Armored 1997 | Dillinger's wooden gun 1934.
-
+India: Trailing stop kaise lagayein | Breakout fail / fakeout kaise pehchanein | Averaging down ka trap (stop-loss ki jagah) |
+  Position size kaise nikaalein (₹ example) | Franklin Templeton 2020 | PMC Bank cap 2019 | "2% a month guaranteed" Ponzi (SEBI) |
+  Budget 1 Feb 2027 Shorts once announced.
+US: Southwest bag fees | IKEA food business | Starbucks app as a bank (follow-up only if 18 Dec grows) | Chick-fil-A closed Sundays |
+  In-N-Out never franchised | Got a raise in January? (401(k) step-up) | Amazon Prime $139 math | Costco gas station.
+## The Fileroom (unchanged from 21 Dec, owner OK 21 Dec)
+- Heists and escapes, one whole story per Short, no "(Part N)". Long episode only when a Short passes 1,000 YT views: then add a
+  3 PM ET long row (Planned, "long version of <slug>, passed 1k on <date>") to plans/fileroom.csv, build, show the owner a preview,
+  queue only after his yes. Ideas: Great Train Robbery 1963 | Pascal Payet | Baker Street 1971 | Dannemora 2015 | Fortaleza 2005.
 All PLAYBOOK.md rules still apply: verify every number on the day, state assumptions on screen, no tips, no guarantees.
