@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-27T22:40:30.247146+00:00",
+ "generated_at": "2026-12-28T00:04:28.885983+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-11-29",
-   "2026-12-27"
+   "2026-11-30",
+   "2026-12-28"
   ],
   "channel": {
    "viewCount": "6435",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "37"
+   "videoCount": "39"
   },
   "videos": [
    {
@@ -57,21 +57,6 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-12-02T19:00:00-05:00"
-   },
-   {
-    "video": "48dZwfxvAFY",
-    "views": 397,
-    "estimatedMinutesWatched": 97,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 65.9,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 2,
-    "shares": 1,
-    "title": "Roth IRA or 401(k)? One Question Decides It #Shorts",
-    "format": "short",
-    "playlist": "retirement",
-    "publish_at": "2026-11-29T19:00:00-05:00"
    },
    {
     "video": "VnYUBcb6HgU",
@@ -194,21 +179,6 @@
     "publish_at": "2026-12-03T19:00:00-05:00"
    },
    {
-    "video": "Q5nNQ5tdafo",
-    "views": 60,
-    "estimatedMinutesWatched": 89,
-    "averageViewDuration": 222,
-    "averageViewPercentage": 59.07,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "How Much House Can You Really Afford? ($60K, $100K, $150K)",
-    "format": "long",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-11-27T15:00:00-05:00"
-   },
-   {
     "video": "eP8xH8Y5JRc",
     "views": 59,
     "estimatedMinutesWatched": 8,
@@ -254,6 +224,21 @@
     "publish_at": "2026-12-17T19:00:00-05:00"
    },
    {
+    "video": "48dZwfxvAFY",
+    "views": 48,
+    "estimatedMinutesWatched": 14,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 71.35,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Roth IRA or 401(k)? One Question Decides It #Shorts",
+    "format": "short",
+    "playlist": "retirement",
+    "publish_at": "2026-11-29T19:00:00-05:00"
+   },
+   {
     "video": "m2WiM33Cc_4",
     "views": 48,
     "estimatedMinutesWatched": 4,
@@ -269,19 +254,19 @@
     "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
-    "video": "0IvmkH6LG2E",
-    "views": 42,
-    "estimatedMinutesWatched": 10,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 68.41,
-    "subscribersGained": 0,
+    "video": "Q5nNQ5tdafo",
+    "views": 40,
+    "estimatedMinutesWatched": 52,
+    "averageViewDuration": 192,
+    "averageViewPercentage": 51.09,
+    "subscribersGained": 1,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
-    "title": "How Much House Can You Really Afford? #Shorts",
-    "format": "short",
+    "title": "How Much House Can You Really Afford? ($60K, $100K, $150K)",
+    "format": "long",
     "playlist": "money-mistakes",
-    "publish_at": "2026-11-27T19:00:00-05:00"
+    "publish_at": "2026-11-27T15:00:00-05:00"
    },
    {
     "video": "JDSeJEy4AsU",
@@ -297,21 +282,6 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-12-05T15:00:00-05:00"
-   },
-   {
-    "video": "VvToIG0KthA",
-    "views": 27,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 71.06,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Got a Raise? Watch Where It Goes in 6 Months #Shorts",
-    "format": "short",
-    "playlist": "money-mistakes",
-    "publish_at": "2026-11-28T19:00:00-05:00"
    },
    {
     "video": "YgyqUB4Ve38",
@@ -404,6 +374,21 @@
     "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
+    "video": "VvToIG0KthA",
+    "views": 10,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 71.33,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Got a Raise? Watch Where It Goes in 6 Months #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-11-28T19:00:00-05:00"
+   },
+   {
     "video": "3NExztQSwI8",
     "views": 7,
     "estimatedMinutesWatched": 2,
@@ -434,21 +419,6 @@
     "publish_at": "2026-12-03T15:00:00-05:00"
    },
    {
-    "video": "Zdw4nS8B1sI",
-    "views": 5,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 72,
-    "averageViewPercentage": 21.22,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Roth IRA vs 401(k): Which Should You Fund First?",
-    "format": "long",
-    "playlist": "retirement",
-    "publish_at": "2026-11-29T15:00:00-05:00"
-   },
-   {
     "video": "fqwyaz-Bo1I",
     "views": 5,
     "estimatedMinutesWatched": 7,
@@ -462,6 +432,21 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-12-02T15:00:00-05:00"
+   },
+   {
+    "video": "Zdw4nS8B1sI",
+    "views": 4,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 9.54,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Roth IRA vs 401(k): Which Should You Fund First?",
+    "format": "long",
+    "playlist": "retirement",
+    "publish_at": "2026-11-29T15:00:00-05:00"
    },
    {
     "video": "BqnUYXPTCLE",
@@ -557,35 +542,35 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3873
+    3492
    ],
    [
     "YT_SEARCH",
-    150
+    135
    ],
    [
     "YT_OTHER_PAGE",
-    75
-   ],
-   [
-    "SUBSCRIBER",
-    35
+    65
    ],
    [
     "RELATED_VIDEO",
-    22
+    21
+   ],
+   [
+    "SUBSCRIBER",
+    16
    ],
    [
     "EXT_URL",
-    5
-   ],
-   [
-    "YT_CHANNEL",
     4
    ],
    [
     "NOTIFICATION",
     3
+   ],
+   [
+    "YT_CHANNEL",
+    2
    ],
    [
     "PLAYLIST",
