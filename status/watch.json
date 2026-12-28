@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T06:11:27.701901+05:30",
- "checked_at_ist": "28 Dec 06:11 IST",
+ "checked_at": "2026-12-28T07:13:27.277160+05:30",
+ "checked_at_ist": "28 Dec 07:13 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -14,47 +14,6 @@
    "platforms": {
     "youtube": "live"
    }
-  },
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-26-1900-ema-9-21-v2",
-   "slot_ist": "26 Dec 19:00 IST",
-   "slot": "2026-12-26T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=8x-olZIY7NY",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8x-olZIY7NY&format=json"
-  },
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-26-1900-turtle-20-10",
-   "slot_ist": "26 Dec 19:00 IST",
-   "slot": "2026-12-26T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "on_hold",
-   "platforms": {
-    "youtube": "not_posted",
-    "facebook": "not_posted",
-    "instagram": "not_posted"
-   }
-  },
-  {
-   "channel": "Kahani Wala",
-   "item": "2026-12-26-1900-story-socks",
-   "slot_ist": "26 Dec 19:00 IST",
-   "slot": "2026-12-26T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=emAhWzQWgSA",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=emAhWzQWgSA&format=json"
   },
   {
    "channel": "The Boring Rich Club",
