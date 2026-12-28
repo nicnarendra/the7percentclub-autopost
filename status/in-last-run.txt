@@ -1,5 +1,6 @@
-mode=post channel=in at 2026-12-27T13:39:43Z
+mode=post channel=in at 2026-12-28T11:04:30Z
 Channel: The 7% Club (in)
+Early start: waiting 145.6 min to post at 2026-12-28T19:00:00+05:30
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
 == 2026-12-01-1300-carousel-sip-for-child: waiting for owner approval, skipped
@@ -24,14 +25,17 @@ Channel: The 7% Club (in)
 == 2026-12-24-1900-livermore-pivot: waiting for owner approval, skipped
 == 2026-12-25-1900-minervini-vcp: waiting for owner approval, skipped
 == 2026-12-26-1900-turtle-20-10: waiting for owner approval, skipped
-== 2026-12-27-1900-7-patterns-v2: due 2026-12-27T19:00:00+05:30, posting to instagram
-   instagram: OK https://www.instagram.com/reel/DhdDjxSBWH6/
 == 2026-12-27-1900-hammer-confirm: waiting for owner approval, skipped
+== 2026-12-28-1900-fibonacci-v2: due 2026-12-28T19:00:00+05:30, posting to instagram
+   instagram: OK https://www.instagram.com/reel/DhfnQAOB0_4/
 == 2026-12-28-1900-opening-range: waiting for owner approval, skipped
 == 2026-12-29-1900-rsi-range-shift: waiting for owner approval, skipped
-== 2026-12-27-1900-7-patterns-v2: live on time (YouTube scheduled publish worked)
-== 2026-12-27-1900-7-patterns-v2: live on Facebook on time (scheduled publish worked)
+== 2026-12-30-1900-holy-grail: waiting for owner approval, skipped
+== 2026-12-30-1900-jhunjhunwala-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-30T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/YQTajGxoMjk
+   facebook: OK https://www.facebook.com/reel/1521282229958030
 Channel description, keywords, country and language updated
-2026-12-27-1900-7-patterns-v2: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 39, views 2140
-Analytics saved to status/analytics-in.json: 32 videos with data
+2026-12-30-1900-jhunjhunwala-v2: title/description/tags updated
+2026-12-30-1900-jhunjhunwala-v2: added to playlist 'Trading Lessons from Famous Books'
+Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 40, views 2205
+Analytics saved to status/analytics-in.json: 31 videos with data
