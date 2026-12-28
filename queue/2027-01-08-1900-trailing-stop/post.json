@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-08T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Trailing Stop Loss Kaise Lagaayein? Munaafe Ko Bhaagne Do #TrailingStop #Shorts",
+    "description": "Aap 10% munaafa lekar nikle, aur share 40% chala gaya? Iska ilaaj hai, trailing stop.\n\n• Munaafe mein darr se jaldi nikalna, loss mein ummeed par baithna: ulta kaam\n• Shuru mein stop pichhle swing low ke neeche\n• Har naye higher low ke saath stop upar khiskao; sirf upar, kabhi neeche nahi\n• Aakhri higher low toote to stop hit: top nahi milega, par beech ki badi chaal aapki\n\nConcept: trailing stop under swing lows. Charts are illustrations.\n\nAap munaafa kaise book karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Inspired\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#TrailingStop #StopLoss #SwingTrading #Trading #the7percentclub",
+    "tags": [
+      "trailing stop loss hindi",
+      "trailing stop kaise lagaye",
+      "profit booking kaise kare",
+      "swing trading hindi",
+      "risk management trading",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Aap 10% munaafa lekar nikle, aur share 40% chala gaya? Iska ilaaj hai, trailing stop.\n\n• Munaafe mein darr se jaldi nikalna, loss mein ummeed par baithna: ulta kaam\n• Shuru mein stop pichhle swing low ke neeche\n• Har naye higher low ke saath stop upar khiskao; sirf upar, kabhi neeche nahi\n• Aakhri higher low toote to stop hit: top nahi milega, par beech ki badi chaal aapki\n\nAap munaafa kaise book karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: trailing stop under swing lows. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Inspired\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#TrailingStop #StopLoss #SwingTrading #Trading #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 4 whole-script takes: maya_Abhay_3.wav; speaker similarity 0.923)",
+  "question": "Aap munaafa kaise book karte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Nov-Dec 2026 (searched 24 Dec), own script and drawings",
+    "sound_check": "OK",
+    "length": "55.8 s voice"
+  },
+  "approved": true,
+  "hold": false,
+  "approved_note": "Owner said \"Schedule all six\" in the app on 28 Dec 2026, 4:08 PM IST, after watching the six previews (page \"7% Club: 7 Shorts for 2 to 8 Jan\")",
+  "source_build": "branch claude/project-thread-k81sto remakes/build/trailing-stop"
+}
