@@ -37,15 +37,15 @@ if W.get("commons"):
              "iiprop": "url|size|extmetadata", "iiurlwidth": 400, "format": "json"}
         try: pages = json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))).get("query", {}).get("pages", {})
         except Exception as e: print("search failed", q, e); continue
-        res = []
+        res = []; rej = []
         for pg in sorted(pages.values(), key=lambda x: x.get("index", 0)):
             ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
             lic = md.get("LicenseShortName", {}).get("value", ""); art = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", ""))[:80]
-            if not ii.get("thumburl") or not OK.search(lic) or BAD.search(lic.replace("CC BY", "")): continue
+            if not ii.get("thumburl") or not OK.search(lic) or BAD.search(lic.replace("CC BY", "")): rej.append(lic or "none"); continue
             res.append({"title": pg["title"], "licence": lic, "artist": art, "w": ii.get("width"), "h": ii.get("height"), "thumb": ii["thumburl"],
                         "date": re.sub("<[^>]+>", "", md.get("DateTimeOriginal", {}).get("value", ""))[:30],
                         "desc": re.sub("<[^>]+>", "", md.get("ImageDescription", {}).get("value", ""))[:200]})
-        json.dump(res, open(f"{OUT}/commons/{slug}.json", "w"), indent=1); sheet(res, f"{OUT}/commons/{slug}.jpg"); print(q, len(res)); time.sleep(2)
+        json.dump(res, open(f"{OUT}/commons/{slug}.json", "w"), indent=1); sheet(res, f"{OUT}/commons/{slug}.jpg"); print(q, len(pages), "found", len(res), "kept; refused licences:", sorted(set(rej))); time.sleep(6)
 # ---- OSM maps
 def deg2px(lat, lon, z):
     n = 256 * 2 ** z; x = (lon + 180) / 360 * n; y = (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n; return x, y

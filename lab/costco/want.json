@@ -1,14 +1,94 @@
 {
- "commons": ["Costco food court", "Costco hot dog", "Costco rotisserie chicken", "Jim Sinegal", "Costco warehouse exterior",
-  "Costco warehouse interior", "Costco headquarters Issaquah", "Price Club", "Kirkland Signature", "Costco membership card",
-  "Hebrew National hot dog", "Los Angeles Memorial Coliseum 1984", "1984 Summer Olympics Los Angeles", "Costco shopping cart",
-  "Costco Tracy California", "Lincoln Premium Poultry Fremont", "San Diego 1980s", "Costco checkout", "Costco pallets aisle",
-  "Costco gas station", "Costco Pepsi"],
+ "commons": [
+  "Costco",
+  "Costco Wholesale store",
+  "Costco food",
+  "Costco interior",
+  "Costco rotisserie",
+  "Costco hot dog stand",
+  "Kirkland Signature",
+  "Jim Sinegal",
+  "Craig Jelinek",
+  "Price Club",
+  "Costco Issaquah",
+  "Los Angeles Memorial Coliseum",
+  "Tracy California",
+  "Fremont Nebraska",
+  "Morris Illinois",
+  "Costco gasoline",
+  "Costco shopping carts",
+  "Costco membership",
+  "Costco pallets",
+  "Costco checkout lanes"
+ ],
  "maps": [
-  {"id": "brc_usa", "zoom": 5, "lat": 39.5, "lon": -101.0, "pins": {"sandiego": [32.7157, -117.1611], "la": [34.0141, -118.2879],
-   "tracy": [37.7397, -121.4252], "morris": [41.3573, -88.4212], "fremont": [41.4333, -96.4981], "seattle": [47.6062, -122.3321],
-   "issaquah": [47.5301, -122.0326]}},
-  {"id": "brc_socal", "zoom": 8, "lat": 33.45, "lon": -117.75, "pins": {"sandiego": [32.7157, -117.1611], "la": [34.0141, -118.2879]}},
-  {"id": "brc_fremont", "zoom": 9, "lat": 41.35, "lon": -96.2, "pins": {"fremont": [41.4333, -96.4981], "omaha": [41.2565, -95.9345]}}
+  {
+   "id": "brc_usa",
+   "zoom": 5,
+   "lat": 39.5,
+   "lon": -101.0,
+   "pins": {
+    "sandiego": [
+     32.7157,
+     -117.1611
+    ],
+    "la": [
+     34.0141,
+     -118.2879
+    ],
+    "tracy": [
+     37.7397,
+     -121.4252
+    ],
+    "morris": [
+     41.3573,
+     -88.4212
+    ],
+    "fremont": [
+     41.4333,
+     -96.4981
+    ],
+    "seattle": [
+     47.6062,
+     -122.3321
+    ],
+    "issaquah": [
+     47.5301,
+     -122.0326
+    ]
+   }
+  },
+  {
+   "id": "brc_socal",
+   "zoom": 8,
+   "lat": 33.45,
+   "lon": -117.75,
+   "pins": {
+    "sandiego": [
+     32.7157,
+     -117.1611
+    ],
+    "la": [
+     34.0141,
+     -118.2879
+    ]
+   }
+  },
+  {
+   "id": "brc_fremont",
+   "zoom": 9,
+   "lat": 41.35,
+   "lon": -96.2,
+   "pins": {
+    "fremont": [
+     41.4333,
+     -96.4981
+    ],
+    "omaha": [
+     41.2565,
+     -95.9345
+    ]
+   }
+  }
  ]
 }
