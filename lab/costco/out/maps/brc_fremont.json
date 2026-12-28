@@ -1,0 +1,19 @@
+{
+ "id": "brc_fremont",
+ "zoom": 9,
+ "center": [
+  41.35,
+  -96.2
+ ],
+ "pins_px": {
+  "fremont": [
+   851.5,
+   499.6
+  ],
+  "omaha": [
+   1056.7,
+   585.3
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
