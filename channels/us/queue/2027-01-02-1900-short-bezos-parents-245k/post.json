@@ -27,5 +27,6 @@
   "script": "plans/scripts/scripts-us-2026-12-28.md",
   "script_approved": "Owner approved script 28 Dec 2026 (\"Approved\")",
   "checks": "originality ok (new story, own maths); layouts new vs last 5 (cheque, odds pie, survivorship cheques / storefront stamps, shelf compare, flipping own-brand boxes, cans, cart); no brand logo drawn; voice am_michael; sound_check OK, -14.4 LUFS; synthetic false; sources: Fortune Sep 2026; Bloomberg Jul 2018; AOL/Bloomberg 2018; own maths (7% assumption on screen)",
-  "approved": false
+  "approved": true,
+  "approved_note": "Owner approved the video (\"Approved\", 28 Dec 2026)"
 }
