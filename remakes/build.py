@@ -16,7 +16,7 @@ for k, v in M.items(): v["gap"] = gap(v)
 print("missing-word runs per take:", {k: v["gap"] for k, v in M.items()})
 ok = {k: v for k, v in M.items() if v["dur"] <= 100 and len(v["lines"]) == len(cap) and v["gap"] < 12}
 if not ok: sys.exit("no take with every sentence spoken")
-best = os.environ.get("TAKE") or max(ok, key=lambda k: score(ok[k])); m = ok[best]
+_tf = f"remakes/{day}/take.txt"; best = os.environ.get("TAKE") or (open(_tf).read().strip() if os.path.exists(_tf) else None) or max(ok, key=lambda k: score(ok[k])); m = ok[best]
 print("picked", best, {k: m[k] for k in ("dur", "speaker_sim_min", "pitch_spread_pct", "pace_spread_pct")})
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/{best}", "-ar", "48000", "-ac", "1", f"{ex}/voice.wav"], check=True)
 fx = f"remakes/{day}/fix.json"  # hand-checked line starts (from the line-by-line voice check)
