@@ -38,7 +38,7 @@ If it holds at a dollar fifty, they assume everything else in the building is a 
 One price sets the tone for nearly four thousand others.
 Every leader since has made the same pledge.
 In 2024, finance chief Gary Millerchip told investors: "The $1.50 hot dog price is safe."
-In March 2026, CEO Ron Vachris ate one on Costco's Instagram and said, "The hot dog price will not change as long as I'm around."
+In March 2026, CEO Ron Vachris ate a hot dog on Costco's Instagram and said, "The hot dog price will not change as long as I'm around."
 That clip pulled millions of views within hours.
 But beef, buns and soda don't care about promises.
 So when Sinegal said "figure it out," Costco had to get creative.

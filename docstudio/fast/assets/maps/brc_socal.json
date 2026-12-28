@@ -1,0 +1,19 @@
+{
+ "id": "brc_socal",
+ "zoom": 8,
+ "center": [
+  33.45,
+  -117.75
+ ],
+ "pins_px": {
+  "sandiego": [
+   1067.2,
+   699.5
+  ],
+  "la": [
+   862.1,
+   416.5
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

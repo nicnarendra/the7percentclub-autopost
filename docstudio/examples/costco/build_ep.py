@@ -6,6 +6,7 @@ import json, os
 B = []
 A = lambda t, **k: dict(t=t, **k)
 def b(say, v, cap=None, **k):
+    if "Sinegal" in say: cap = cap or say; say = say.replace("Sinegal", "Sinnegal")  # Kokoro says "Sigh-ngal" otherwise; captions keep the real spelling
     x = {"say": say, "v": v if isinstance(v, list) else [v]}
     if cap: x["cap"] = cap
     x.update(k); B.append(x)
@@ -65,8 +66,8 @@ b("One price sets the tone for nearly four thousand others.", A("c_memory", mode
 b("Every leader since has made the same pledge.", A("c_pledge", mode="relay"))
 b('In twenty twenty-four, finance chief Gary Millerchip told investors: "The dollar fifty hot dog price is safe."',
   A("c_pledge", mode="investors"), cap='In 2024, finance chief Gary Millerchip told investors: "The $1.50 hot dog price is safe."')
-b('In March twenty twenty-six, CEO Ron Vachris ate one on Costco\'s Instagram and said, "The hot dog price will not change as long as I\'m around."',
-  A("c_pledge", mode="phone"), cap='In March 2026, CEO Ron Vachris ate one on Costco\'s Instagram and said, "The hot dog price will not change as long as I\'m around."')
+b('In March twenty twenty-six, CEO Ron Vachris ate a hot dog on Costco\'s Instagram and said, "The hot dog price will not change as long as I\'m around."',
+  A("c_pledge", mode="phone"), cap='In March 2026, CEO Ron Vachris ate a hot dog on Costco\'s Instagram and said, "The hot dog price will not change as long as I\'m around."')
 b("That clip pulled millions of views within hours.", A("c_pledge", mode="views"))
 b("But beef, buns and soda don't care about promises.", A("c_costs"))
 b('So when Sinegal said "figure it out," Costco had to get creative.', A("c_office", mode="figure2"), pause=0.8)
@@ -97,7 +98,7 @@ b("And then Costco ran the same play again, this time with a chicken.", A("c_chi
 ch(4, "The $4.99 Chicken", "Wallpaper", "playful")
 b("Costco's rotisserie chicken has cost four ninety-nine since two thousand nine.", A("c_chicken", mode="oven"),
   cap="Costco's rotisserie chicken has cost $4.99 since 2009.")
-b("When rivals moved theirs to five ninety-nine, Costco held.", A("c_chicken", mode="rivals"), cap="When rivals moved theirs to $5.99, Costco held.")
+b("When rivals raised theirs to five ninety-nine, Costco held its price.", A("c_chicken", mode="rivals"), cap="When rivals raised theirs to $5.99, Costco held its price.")
 b("In twenty fifteen, then finance chief Richard Galanti said Costco was willing to give up thirty to forty million dollars a year in margin to keep it there.",
   A("c_chicken", mode="cfo"), cap="In 2015, then finance chief Richard Galanti said Costco was willing to give up $30 to $40 million a year in margin to keep it there.")
 b("Then it went further.", A("c_chicken", mode="further"))
@@ -160,6 +161,35 @@ b("You can keep one rule with your money too.", A("c_rule", mode="yours"), pause
 b("So here's my question: would you still pay sixty-five dollars a year if the hot dog were the only reason? Tell me in the comments.",
   A("c_rule", mode="ask"), cap="So here's my question: would you still pay $65 a year if the hot dog were the only reason? Tell me in the comments.")
 b("I'm The Boring Rich Club. Subscribe for more boring money moves that quietly make you rich.", A("end"))
+
+# ---------------- REAL PHOTOS (free-licence Wikimedia Commons, photos.json; credits in the description) ----------------
+WHAT = {x["id"]: x["what"] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos.json")))["photos"]}
+P = lambda img, **k: A("photo", img=img, label=WHAT[img].upper(), **k)
+def ph(key, how):  # how(old visuals) -> new visuals; key is a unique piece of the line
+    m = [x for x in B if key in x.get("say", "")]; assert len(m) == 1, key; m[0]["v"] = how(m[0]["v"])
+def keep(o, **k): return {**{a: b for a, b in o.items() if a not in ("at", "dt")}, **k}
+ph("Costco's co-founder", lambda v: [P("C01", kb=[1.0, 1.06, [0, 80], [0, 74]]), keep(v[0], dt=2.6)])
+ph("The man was Craig", lambda v: [P("C02"), keep(v[0], dt=2.0)])
+ph("Today, the hot dog and soda", lambda v: [P("C05"), keep(v[0], dt=1.8)])
+ph("They bought hot dog carts", lambda v: [v[0], P("C08", dt=2.4), keep(v[1], dt=3.9)])
+ph("never walk into a Costco", lambda v: [P("C23"), keep(v[0], dt=2.6)])
+ph("But everybody remembers", lambda v: [P("C06", focus=[0.5, 0.3, 0.12])])
+ph("nearly four thousand others", lambda v: [v[0], P("C18", dt=1.8)])
+ph("Every leader since", lambda v: [P("C03")])
+ph("Gary Millerchip", lambda v: [P("C25"), keep(v[0], at=1)])
+ph("switched its food courts", lambda v: [v[0], P("C12", dt=3.8)])
+ph("Coke came back", lambda v: [v[0], P("C13", dt=1.8)])
+ph("kept the plate generous", lambda v: [P("C10"), keep(v[0], at=1)])
+ph("you walk past TVs", lambda v: [v[0], P("C17", dt=3.4)])
+ph("You came for dinner", lambda v: [v[0], P("C20", at=1)])
+ph("two hundred ninety-seven billion", lambda v: [v[0], P("C24", dt=4.5)])
+ph("eighty-four million paid", lambda v: [v[0], P("C22", dt=2.4)])
+ph("That's why the hot dog matters", lambda v: [P("C26")])
+ph("started asking for a membership", lambda v: [P("C15"), keep(v[0], dt=2.4)])
+ph("stopped being a deal", lambda v: [v[0], P("C16", at=1)])
+ph("Now flip it around", lambda v: [P("C19"), keep(v[0], at=1)])
+ph("with a list, a number", lambda v: [v[0], P("C21", dt=4.6)])
+USED_PHOTOS = sorted({v["img"] for x in B for v in x.get("v", []) if v["t"] == "photo"})
 
 ep = {"voice": "am_michael", "speed": 1.0, "beats": B, "intro_music": "Movement Proposition", "intro_mood": "curious"}
 if __name__ == "__main__":

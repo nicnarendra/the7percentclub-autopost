@@ -1,0 +1,39 @@
+{
+ "id": "brc_usa",
+ "zoom": 5,
+ "center": [
+  39.5,
+  -101.0
+ ],
+ "pins_px": {
+  "sandiego": [
+   592.2,
+   731.3
+  ],
+  "la": [
+   566.6,
+   695.9
+  ],
+  "tracy": [
+   495.2,
+   591.3
+  ],
+  "morris": [
+   1246.2,
+   484.5
+  ],
+  "fremont": [
+   1062.4,
+   482.2
+  ],
+  "seattle": [
+   474.6,
+   284.9
+  ],
+  "issaquah": [
+   481.4,
+   287.4
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
