@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:45:20.537007+00:00",
+ "generated_at": "2026-12-28T23:00:11.830416+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-28"
   ],
   "channel": {
-   "viewCount": "6678",
+   "viewCount": "6694",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "38"
@@ -75,10 +75,10 @@
    },
    {
     "video": "SAy5RoI6Fds",
-    "views": 256,
-    "estimatedMinutesWatched": 80,
+    "views": 259,
+    "estimatedMinutesWatched": 81,
     "averageViewDuration": 32,
-    "averageViewPercentage": 61.06,
+    "averageViewPercentage": 61.15999999999999,
     "subscribersGained": 0,
     "likes": 6,
     "comments": 1,
@@ -117,6 +117,21 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-12-21T19:00:00-05:00"
+   },
+   {
+    "video": "peWPCe47ETk",
+    "views": 102,
+    "estimatedMinutesWatched": 43,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 75.44,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Ford Pawned Its Own Logo for $23.5 Billion. Then the Crash Came #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-26T19:00:00-05:00"
    },
    {
     "video": "TEn8_O-Dtr0",
@@ -374,6 +389,21 @@
     "publish_at": "2026-12-04T19:00:00-05:00"
    },
    {
+    "video": "3NExztQSwI8",
+    "views": 11,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 44,
+    "averageViewPercentage": 88.16,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Toys R Us Paid $400 Million a Year in Interest. Then Came Its Last Christmas #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-25T19:00:00-05:00"
+   },
+   {
     "video": "VvToIG0KthA",
     "views": 10,
     "estimatedMinutesWatched": 2,
@@ -387,21 +417,6 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-11-28T19:00:00-05:00"
-   },
-   {
-    "video": "3NExztQSwI8",
-    "views": 7,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 42,
-    "averageViewPercentage": 85.54,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Toys R Us Paid $400 Million a Year in Interest. Then Came Its Last Christmas #Shorts",
-    "format": "short",
-    "playlist": "debt",
-    "publish_at": "2026-12-25T19:00:00-05:00"
    },
    {
     "video": "w-0Z_aLKtfg",
@@ -542,15 +557,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3491
+    3597
    ],
    [
     "YT_SEARCH",
-    135
+    136
    ],
    [
     "YT_OTHER_PAGE",
-    65
+    67
    ],
    [
     "RELATED_VIDEO",
@@ -1009,7 +1024,7 @@
    "format": "short",
    "title": "Got a New Car? It Loses About $6,400 in Year One #Shorts",
    "publish_at": "2026-12-30T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "E_4cfxPfUWg",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
