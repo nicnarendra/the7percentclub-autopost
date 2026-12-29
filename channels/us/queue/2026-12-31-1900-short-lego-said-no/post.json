@@ -29,5 +29,19 @@
   "script_approved": "Owner approved script 24 Dec 2026 (\"Approved\")",
   "checks": "originality ok (new story, own maths); layouts new vs last 5; no brand logo drawn; voice am_michael; sound_check OK; synthetic false; sources: Wharton Knowledge (Brick by Brick); Roland Berger Think:Act; LEGO 2025 results; Mattel and Hasbro FY2025 releases; Fed SHED 2025",
   "approved": true,
-  "approved_note": "Owner approved the video (\"Approved\", 24 Dec 2026)"
+  "approved_note": "Owner approved the video (\"Approved\", 24 Dec 2026)",
+  "results": {
+    "youtube": {
+      "id": "01vwmMtEIQM",
+      "url": "https://youtube.com/shorts/01vwmMtEIQM",
+      "privacy": "private",
+      "scheduled_for": "2026-12-31T19:00:00-05:00",
+      "posted_at": "2026-12-30T04:48:00.205408+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }

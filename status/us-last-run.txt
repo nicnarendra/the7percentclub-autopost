@@ -1,7 +1,10 @@
-mode=post channel=us at 2026-12-29T20:02:04Z
+mode=post channel=us at 2026-12-29T23:17:56Z
 Channel: The Boring Rich Club (us)
-== 2026-12-29-1500-costco-hotdog: live on time (YouTube scheduled publish worked)
+== 2026-12-31-1900-short-lego-said-no: scheduling now on youtube; they publish it themselves at 2026-12-31T19:00:00-05:00
+   youtube: OK https://youtube.com/shorts/01vwmMtEIQM
 Channel description, keywords, country and language updated
-2026-12-29-1500-costco-hotdog: link comment posted (pin it in Studio for best results)
+2026-12-31-1900-short-lego-said-no: title/description/tags updated
+2026-12-31-1900-short-lego-said-no: English captions uploaded
+2026-12-31-1900-short-lego-said-no: added to playlist 'Money Mistakes That Keep You Broke'
 Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 42, views 6725
 Analytics saved to status/analytics-us.json: 36 videos with data
