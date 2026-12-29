@@ -1,50 +1,9 @@
 {
- "checked_at": "2026-12-29T05:56:17.957126+05:30",
- "checked_at_ist": "29 Dec 05:56 IST",
+ "checked_at": "2026-12-29T07:20:58.998848+05:30",
+ "checked_at_ist": "29 Dec 07:20 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-27-1900-7-patterns-v2",
-   "slot_ist": "27 Dec 19:00 IST",
-   "slot": "2026-12-27T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=D2mfRi6tcqw",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=D2mfRi6tcqw&format=json"
-  },
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-27-1900-hammer-confirm",
-   "slot_ist": "27 Dec 19:00 IST",
-   "slot": "2026-12-27T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "on_hold",
-   "platforms": {
-    "youtube": "not_posted",
-    "facebook": "not_posted",
-    "instagram": "not_posted"
-   }
-  },
-  {
-   "channel": "Kahani Wala",
-   "item": "2026-12-27-1900-story-sparrow-bridge",
-   "slot_ist": "27 Dec 19:00 IST",
-   "slot": "2026-12-27T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=O-gHyFSc0SU",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=O-gHyFSc0SU&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-27-1900-short-card-minimum",
