@@ -1,4 +1,4 @@
-mode=post channel=in at 2026-12-29T11:48:19Z
+mode=post channel=in at 2026-12-29T13:33:06Z
 Channel: The 7% Club (in)
 == 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
 == 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
@@ -27,13 +27,13 @@ Channel: The 7% Club (in)
 == 2026-12-27-1900-hammer-confirm: waiting for owner approval, skipped
 == 2026-12-28-1900-opening-range: waiting for owner approval, skipped
 == 2026-12-29-1900-rsi-range-shift: waiting for owner approval, skipped
+== 2026-12-29-1900-volume-breakout-v2: due 2026-12-29T19:00:00+05:30, posting to instagram
+   instagram: OK https://www.instagram.com/reel/DhiMZOUPZgI/
 == 2026-12-30-1900-holy-grail: waiting for owner approval, skipped
 == 2026-12-31-1900-douglas-20-trades: waiting for owner approval, skipped
-== 2026-12-31-1900-one-percent-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-31T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/VLCdySHgE6k
-   facebook: OK https://www.facebook.com/reel/2200664981325547
+== 2026-12-29-1900-volume-breakout-v2: live on time (YouTube scheduled publish worked)
+== 2026-12-29-1900-volume-breakout-v2: live on Facebook on time (scheduled publish worked)
 Channel description, keywords, country and language updated
-2026-12-31-1900-one-percent-v2: title/description/tags updated
-2026-12-31-1900-one-percent-v2: added to playlist 'Trading Lessons from Famous Books'
-Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 40, views 2263
+2026-12-29-1900-volume-breakout-v2: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 41, views 2263
 Analytics saved to status/analytics-in.json: 32 videos with data
