@@ -1,44 +1,39 @@
-mode=igdupes channel=in at 2026-12-29T11:41:15Z
-Checked 52 recent posts
-DUPLICATE: Ye saat chart pattern pehchaan lo, aur badi chaal se pehle h
-   kept (first) 2026-12-27T13:32:18+0000 https://www.instagram.com/reel/DhdClUUB1uY/
-   extra copy   2026-12-27T13:40:30+0000 https://www.instagram.com/reel/DhdDjxSBWH6/
-DUPLICATE: Sirf do line, aur chart par trend saaf dikhne lagega. 9 aur 
-   kept (first) 2026-12-26T13:31:52+0000 https://www.instagram.com/reel/DhadxxPTJ9z/
-   extra copy   2026-12-26T13:39:27+0000 https://www.instagram.com/reel/DhaepathMgy/
-DUPLICATE: 1992. Ek share, sirf teen mahine mein, lagbhag ?200 se ?9,00
-   kept (first) 2026-12-25T13:30:50+0000 https://www.instagram.com/reel/DhX43UVtS-H/
-   extra copy   2026-12-25T13:36:06+0000 https://www.instagram.com/reel/DhX5cnjhFJH/
-DUPLICATE: Aapka stop loss hit hua, aur theek uske baad bhaav aapki dis
-   kept (first) 2026-12-24T13:30:51+0000 https://www.instagram.com/reel/DhVUEi3B2tt/
-   extra copy   2026-12-24T13:35:46+0000 https://www.instagram.com/reel/DhVUorgxmtA/
-DUPLICATE: Subah 9:15, pehli candle badi hari bani, aur aapne turant kh
-   kept (first) 2026-12-23T13:32:43+0000 https://www.instagram.com/reel/DhSvfWGstEQ/
-   extra copy   2026-12-23T13:37:07+0000 https://www.instagram.com/reel/DhSv-XNBzfv/
-DUPLICATE: London ke ek aam ladke ne, apne ghar ke kamre se, Wall Stree
-   kept (first) 2026-12-22T13:32:04+0000 https://www.instagram.com/reel/DhQKn5XRVmb/
-   extra copy   2026-12-22T13:36:52+0000 https://www.instagram.com/reel/DhQLJsvPi4h/
-DUPLICATE: Sirf 10 candle pehchaan lo, aur chart padhna aa jayega. Vide
-   kept (first) 2026-12-21T13:31:37+0000 https://www.instagram.com/reel/DhNlxuZNpTk/
-   extra copy   2026-12-21T13:37:40+0000 https://www.instagram.com/reel/DhNmdkshX0X/
-DUPLICATE: Scalper ho? 5 minute ka chart kholne se pehle, usse lagbhag 
-   kept (first) 2026-12-20T13:31:00+0000 https://www.instagram.com/reel/DhLA8Yxh3z_/
-   extra copy   2026-12-20T13:35:36+0000 https://www.instagram.com/reel/DhLBdQvv6cn/
-DUPLICATE: Chart pe yeh 2 lines dikh gayi, toh aadha khel samajh aa gay
-   kept (first) 2026-12-15T13:30:50+0000 https://www.instagram.com/reel/Dg-I6mSTl52/
-   extra copy   2026-12-15T13:33:34+0000 https://www.instagram.com/reel/Dg-JPtkTXpQ/
-DUPLICATE: Minimum due = sabse mehenga button ? 3.75% mahina = ~45% saa
-   kept (first) 2026-11-27T11:56:37+0000 https://www.instagram.com/p/DgPn4yGDQ3B/
-   extra copy   2026-11-27T14:34:05+0000 https://www.instagram.com/reel/DgP52PaheTV/
-DUPLICATE: ?500 SIP se crorepati? ? Haan, par slow: 10 saal ? ~?1.16L 3
-   kept (first) 2026-11-26T08:06:11+0000 https://www.instagram.com/p/DgMou__l3Yl/
-   extra copy   2026-11-26T16:40:40+0000 https://www.instagram.com/reel/DgNjjlrBc2H/
-DUPLICATE: ?5,000 ka monthly SIP = ?50 lakh? ? Toh phir SIP itna bekaar
-   kept (first) 2026-11-25T10:22:05+0000 https://www.instagram.com/p/DgKTe1MF3UV/
-   extra copy   2026-11-25T15:00:58+0000 https://www.instagram.com/reel/DgKzVPpBBpv/
-TEST 2026-12-26-1900-ema-9-21-v2 found https://www.instagram.com/reel/DhaepathMgy/
-TEST 2026-12-26-1900-turtle-20-10 NOT FOUND None
-TEST 2026-12-27-1900-7-patterns-v2 found https://www.instagram.com/reel/DhdDjxSBWH6/
-TEST 2026-12-27-1900-hammer-confirm NOT FOUND None
-TEST 2026-12-28-1900-fibonacci-v2 found https://www.instagram.com/reel/DhfnQAOB0_4/
-TEST 2026-12-28-1900-opening-range NOT FOUND None
+mode=post channel=in at 2026-12-29T11:48:19Z
+Channel: The 7% Club (in)
+== 2026-11-30-1900-sip-for-child: waiting for owner approval, skipped
+== 2026-12-01-0830-stop-loss: waiting for owner approval, skipped
+== 2026-12-01-1300-carousel-sip-for-child: waiting for owner approval, skipped
+== 2026-12-01-1900-rule-of-72: waiting for owner approval, skipped
+== 2026-12-02-0830-fake-profit-screenshot: waiting for owner approval, skipped
+== 2026-12-02-1300-carousel-rule-of-72: waiting for owner approval, skipped
+== 2026-12-02-1900-genz-cant-save: waiting for owner approval, skipped
+== 2026-12-03-1300-carousel-fake-profit-screenshot: waiting for owner approval, skipped
+== 2026-12-08-1900-jane-street: waiting for owner approval, skipped
+== 2026-12-16-1900-salary-double-saving-zero: waiting for owner approval, skipped
+== 2026-12-17-1900-cibil-score-kaise-badhaye: waiting for owner approval, skipped
+== 2026-12-18-1900-paytm-ipo-sabak: waiting for owner approval, skipped
+== 2026-12-18-1900-phone-price-hike: waiting for owner approval, skipped
+== 2026-12-19-1900-fno-loss-117k: waiting for owner approval, skipped
+== 2026-12-19-1900-nifty-golden-cross: waiting for owner approval, skipped
+== 2026-12-20-1900-employer-nps-tax: waiting for owner approval, skipped
+== 2026-12-20-1900-silver-crash-64: waiting for owner approval, skipped
+== 2026-12-21-1900-ctc-20-lakh-in-hand: waiting for owner approval, skipped
+== 2026-12-21-1900-darvas-box: waiting for owner approval, skipped
+== 2026-12-22-1900-brooks-second-entry: waiting for owner approval, skipped
+== 2026-12-23-1900-weinstein-stages: waiting for owner approval, skipped
+== 2026-12-24-1900-livermore-pivot: waiting for owner approval, skipped
+== 2026-12-25-1900-minervini-vcp: waiting for owner approval, skipped
+== 2026-12-26-1900-turtle-20-10: waiting for owner approval, skipped
+== 2026-12-27-1900-hammer-confirm: waiting for owner approval, skipped
+== 2026-12-28-1900-opening-range: waiting for owner approval, skipped
+== 2026-12-29-1900-rsi-range-shift: waiting for owner approval, skipped
+== 2026-12-30-1900-holy-grail: waiting for owner approval, skipped
+== 2026-12-31-1900-douglas-20-trades: waiting for owner approval, skipped
+== 2026-12-31-1900-one-percent-v2: scheduling now on youtube, facebook; they publish it themselves at 2026-12-31T19:00:00+05:30
+   youtube: OK https://youtube.com/shorts/VLCdySHgE6k
+   facebook: OK https://www.facebook.com/reel/2200664981325547
+Channel description, keywords, country and language updated
+2026-12-31-1900-one-percent-v2: title/description/tags updated
+2026-12-31-1900-one-percent-v2: added to playlist 'Trading Lessons from Famous Books'
+Profile picture saved to status/in-avatar.jpg; subscribers 6, videos 40, views 2263
+Analytics saved to status/analytics-in.json: 32 videos with data
