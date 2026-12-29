@@ -26,5 +26,18 @@
   "replaces": "2026-12-31-1900-short-fortaleza-tunnel",
   "notes": [
     "2026-12-27: new opening (shock line first, under 3 s, hook visual in frame 1); Narendra approved the hook rework."
-  ]
+  ],
+  "results": {
+    "youtube": {
+      "id": "bj7JyYpXSbY",
+      "url": "https://youtube.com/shorts/bj7JyYpXSbY",
+      "privacy": "private",
+      "scheduled_for": "2026-12-31T19:00:00-05:00",
+      "posted_at": "2026-12-30T04:47:47.056203+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

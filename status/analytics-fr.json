@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:05:49.132364+00:00",
+ "generated_at": "2026-12-29T23:17:51.123862+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,12 +7,27 @@
    "2026-12-29"
   ],
   "channel": {
-   "viewCount": "9792",
-   "subscriberCount": "12",
+   "viewCount": "10875",
+   "subscriberCount": "13",
    "hiddenSubscriberCount": false,
    "videoCount": "29"
   },
   "videos": [
+   {
+    "video": "rxtPAwCSqRA",
+    "views": 1311,
+    "estimatedMinutesWatched": 393,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 48.29,
+    "subscribersGained": 1,
+    "likes": 14,
+    "comments": 0,
+    "shares": 0,
+    "title": "15 men stopped a train with a glove and a battery #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-27T19:00:00-05:00"
+   },
    {
     "video": "NICK10_aay4",
     "views": 1179,
@@ -75,10 +90,10 @@
    },
    {
     "video": "EEgeCMVEy3w",
-    "views": 1096,
-    "estimatedMinutesWatched": 422,
+    "views": 1097,
+    "estimatedMinutesWatched": 423,
     "averageViewDuration": 35,
-    "averageViewPercentage": 63.81,
+    "averageViewPercentage": 63.84000000000001,
     "subscribersGained": 2,
     "likes": 13,
     "comments": 0,
@@ -105,12 +120,12 @@
    },
    {
     "video": "LhgPJj1TH2I",
-    "views": 335,
-    "estimatedMinutesWatched": 150,
-    "averageViewDuration": 46,
-    "averageViewPercentage": 88.11,
+    "views": 381,
+    "estimatedMinutesWatched": 173,
+    "averageViewDuration": 48,
+    "averageViewPercentage": 90.88,
     "subscribersGained": 0,
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "shares": 0,
     "title": "The one mistake that undid the perfect heist",
@@ -153,7 +168,7 @@
     "views": 245,
     "estimatedMinutesWatched": 76,
     "averageViewDuration": 32,
-    "averageViewPercentage": 58.08,
+    "averageViewPercentage": 57.8,
     "subscribersGained": 0,
     "likes": 3,
     "comments": 1,
@@ -270,10 +285,10 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 41,
-    "estimatedMinutesWatched": 286,
-    "averageViewDuration": 463,
-    "averageViewPercentage": 61.46,
+    "views": 43,
+    "estimatedMinutesWatched": 311,
+    "averageViewDuration": 471,
+    "averageViewPercentage": 62.529999999999994,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -287,8 +302,8 @@
     "video": "5XmYL1ifp7M",
     "views": 21,
     "estimatedMinutesWatched": 8,
-    "averageViewDuration": 32,
-    "averageViewPercentage": 58.62,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 56.45,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 2,
@@ -407,19 +422,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    8005
+    9324
    ],
    [
     "YT_SEARCH",
-    160
+    176
    ],
    [
     "RELATED_VIDEO",
-    131
+    133
    ],
    [
     "YT_OTHER_PAGE",
-    77
+    89
    ],
    [
     "YT_CHANNEL",
@@ -818,7 +833,7 @@
    "format": "short",
    "title": "They dug a 78-metre tunnel into a central bank #shorts",
    "publish_at": "2026-12-31T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "bj7JyYpXSbY",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
