@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-29T16:13:13.482248+05:30",
- "checked_at_ist": "29 Dec 16:13 IST",
+ "checked_at": "2026-12-29T17:10:53.735229+05:30",
+ "checked_at_ist": "29 Dec 17:10 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -216,6 +216,43 @@
    "item": "2026-12-30-1900-short-dannemora-escape-v2",
    "slot_ist": "31 Dec 05:30 IST",
    "slot": "2026-12-30T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-31-1900-douglas-20-trades",
+   "slot_ist": "31 Dec 19:00 IST",
+   "slot": "2026-12-31T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "on_hold",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2026-12-31-1900-one-percent-v2",
+   "slot_ist": "31 Dec 19:00 IST",
+   "slot": "2026-12-31T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "pending",
+   "platforms": {
+    "youtube": "not_posted",
+    "facebook": "not_posted",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "Kahani Wala",
+   "item": "2026-12-31-1900-story-clock-nest",
+   "slot_ist": "31 Dec 19:00 IST",
+   "slot": "2026-12-31T19:00:00+05:30",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
