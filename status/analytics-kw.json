@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-28T13:35:01.683697+00:00",
+ "generated_at": "2026-12-29T13:32:44.257087+00:00",
  "channel": "Kahani Wala",
  "youtube": {
   "window": [
-   "2026-11-30",
-   "2026-12-28"
+   "2026-12-01",
+   "2026-12-29"
   ],
   "channel": {
-   "viewCount": "8168",
+   "viewCount": "8169",
    "subscriberCount": "27",
    "hiddenSubscriberCount": false,
-   "videoCount": "42"
+   "videoCount": "43"
   },
   "videos": [
    {
     "video": "Q1k0FhWcp0A",
-    "views": 18,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 41,
-    "averageViewPercentage": 77.46,
+    "views": 21,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 35,
+    "averageViewPercentage": 67.89,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -30,10 +30,10 @@
    },
    {
     "video": "4sWK-xgmaVI",
-    "views": 3,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 4,
-    "averageViewPercentage": 8.27,
+    "views": 5,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 24.62,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -42,46 +42,12 @@
     "format": "short",
     "playlist": null,
     "publish_at": "2026-12-24T19:00:00+05:30"
-   },
-   {
-    "video": "iK71m4GxmD8",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 8,
-    "averageViewPercentage": 25.14,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": null,
-    "format": null,
-    "playlist": null,
-    "publish_at": null
-   },
-   {
-    "video": "v66mbhljjOo",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 39,
-    "averageViewPercentage": 14.96,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": null,
-    "format": null,
-    "playlist": null,
-    "publish_at": null
    }
   ],
   "traffic_sources": [
    [
     "YT_SEARCH",
-    21
-   ],
-   [
-    "YT_CHANNEL",
-    2
+    26
    ],
    [
     "NO_LINK_OTHER",
