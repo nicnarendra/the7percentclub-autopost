@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-30T00:52:26.045722+05:30",
- "checked_at_ist": "30 Dec 00:52 IST",
+ "checked_at": "2026-12-30T01:39:10.260408+05:30",
+ "checked_at_ist": "30 Dec 01:39 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -74,11 +74,13 @@
    "item": "2026-12-29-1500-costco-hotdog",
    "slot_ist": "30 Dec 01:30 IST",
    "slot": "2026-12-29T15:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=6L5AWwfvI8E",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=6L5AWwfvI8E&format=json"
   },
   {
    "channel": "The 7% Club",
