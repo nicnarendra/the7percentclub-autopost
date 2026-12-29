@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-30T02:49:34.695113+05:30",
- "checked_at_ist": "30 Dec 02:49 IST",
+ "checked_at": "2026-12-30T03:32:08.189995+05:30",
+ "checked_at_ist": "30 Dec 03:32 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -239,6 +239,28 @@
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Boring Rich Club",
+   "item": "2026-12-31-1900-short-lego-said-no",
+   "slot_ist": "01 Jan 05:30 IST",
+   "slot": "2026-12-31T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "pending",
+   "platforms": {
+    "youtube": "not_posted"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2026-12-31-1900-short-fortaleza-tunnel-v2",
+   "slot_ist": "01 Jan 05:30 IST",
+   "slot": "2026-12-31T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "pending",
+   "platforms": {
+    "youtube": "not_posted"
    }
   }
  ]
