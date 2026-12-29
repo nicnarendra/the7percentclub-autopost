@@ -1,4 +1,4 @@
-mode=igdupes channel=in at 2026-12-29T11:34:17Z
+mode=igdupes channel=in at 2026-12-29T11:41:15Z
 Checked 52 recent posts
 DUPLICATE: Ye saat chart pattern pehchaan lo, aur badi chaal se pehle h
    kept (first) 2026-12-27T13:32:18+0000 https://www.instagram.com/reel/DhdClUUB1uY/
@@ -36,3 +36,9 @@ DUPLICATE: ?500 SIP se crorepati? ? Haan, par slow: 10 saal ? ~?1.16L 3
 DUPLICATE: ?5,000 ka monthly SIP = ?50 lakh? ? Toh phir SIP itna bekaar
    kept (first) 2026-11-25T10:22:05+0000 https://www.instagram.com/p/DgKTe1MF3UV/
    extra copy   2026-11-25T15:00:58+0000 https://www.instagram.com/reel/DgKzVPpBBpv/
+TEST 2026-12-26-1900-ema-9-21-v2 found https://www.instagram.com/reel/DhaepathMgy/
+TEST 2026-12-26-1900-turtle-20-10 NOT FOUND None
+TEST 2026-12-27-1900-7-patterns-v2 found https://www.instagram.com/reel/DhdDjxSBWH6/
+TEST 2026-12-27-1900-hammer-confirm NOT FOUND None
+TEST 2026-12-28-1900-fibonacci-v2 found https://www.instagram.com/reel/DhfnQAOB0_4/
+TEST 2026-12-28-1900-opening-range NOT FOUND None
