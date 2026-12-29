@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:12:50.796127+00:00",
+ "generated_at": "2026-12-29T20:02:07.455973+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,10 +7,10 @@
    "2026-12-29"
   ],
   "channel": {
-   "viewCount": "6694",
+   "viewCount": "6725",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "41"
+   "videoCount": "42"
   },
   "videos": [
    {
@@ -75,7 +75,7 @@
    },
    {
     "video": "SAy5RoI6Fds",
-    "views": 258,
+    "views": 259,
     "estimatedMinutesWatched": 81,
     "averageViewDuration": 32,
     "averageViewPercentage": 61.15999999999999,
@@ -87,6 +87,21 @@
     "format": "short",
     "playlist": "index-funds",
     "publish_at": "2026-12-24T19:00:00-05:00"
+   },
+   {
+    "video": "peWPCe47ETk",
+    "views": 244,
+    "estimatedMinutesWatched": 91,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 68.31,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Ford Pawned Its Own Logo for $23.5 Billion. Then the Crash Came #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-26T19:00:00-05:00"
    },
    {
     "video": "RCSRsHlBFG8",
@@ -117,21 +132,6 @@
     "format": "short",
     "playlist": "money-mistakes",
     "publish_at": "2026-12-21T19:00:00-05:00"
-   },
-   {
-    "video": "peWPCe47ETk",
-    "views": 102,
-    "estimatedMinutesWatched": 43,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 75.44,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Ford Pawned Its Own Logo for $23.5 Billion. Then the Crash Came #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-26T19:00:00-05:00"
    },
    {
     "video": "TEn8_O-Dtr0",
@@ -374,6 +374,21 @@
     "publish_at": "2026-11-29T19:00:00-05:00"
    },
    {
+    "video": "JkJ8i6JLEmI",
+    "views": 12,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 41.5,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-27T19:00:00-05:00"
+   },
+   {
     "video": "v7iHDkJ7QN8",
     "views": 12,
     "estimatedMinutesWatched": 1,
@@ -405,10 +420,10 @@
    },
    {
     "video": "w-0Z_aLKtfg",
-    "views": 7,
-    "estimatedMinutesWatched": 19,
-    "averageViewDuration": 234,
-    "averageViewPercentage": 62.46000000000001,
+    "views": 8,
+    "estimatedMinutesWatched": 22,
+    "averageViewDuration": 222,
+    "averageViewPercentage": 59.31999999999999,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 1,
@@ -542,15 +557,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3560
+    3706
    ],
    [
     "YT_SEARCH",
-    133
+    141
    ],
    [
     "YT_OTHER_PAGE",
-    64
+    66
    ],
    [
     "RELATED_VIDEO",
