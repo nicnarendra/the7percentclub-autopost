@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-29T18:14:44.115508+05:30",
- "checked_at_ist": "29 Dec 18:14 IST",
+ "checked_at": "2026-12-29T19:15:50.141517+05:30",
+ "checked_at_ist": "29 Dec 19:15 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -85,12 +85,12 @@
    "item": "2026-12-29-1900-rsi-range-shift",
    "slot_ist": "29 Dec 19:00 IST",
    "slot": "2026-12-29T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -98,24 +98,28 @@
    "item": "2026-12-29-1900-volume-breakout-v2",
    "slot_ist": "29 Dec 19:00 IST",
    "slot": "2026-12-29T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled",
-    "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=wmV3-Uc2gsY",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=wmV3-Uc2gsY&format=json"
   },
   {
    "channel": "Kahani Wala",
    "item": "2026-12-29-1900-rhyme-thandi-aayi",
    "slot_ist": "29 Dec 19:00 IST",
    "slot": "2026-12-29T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=G4Qso90-YwA",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=G4Qso90-YwA&format=json"
   },
   {
    "channel": "The Boring Rich Club",
