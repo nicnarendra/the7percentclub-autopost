@@ -26,9 +26,9 @@ for cap, ms in groups.items():
         for k, m in enumerate(ms):
             print(f"   {'kept (first)' if k == 0 else 'extra copy  '} {m['timestamp']} {m.get('permalink')}")
 now = dt.datetime.now(dt.timezone.utc)
-for pj in sorted(post.QUEUE.glob("*/post.json"))[-12:]:
+for pj in sorted(post.QUEUE.glob("*/post.json")):
     it = json.loads(pj.read_text())
-    if "instagram" not in it.get("platforms", []): continue
+    if "instagram" not in it.get("platforms", post.PLATFORMS): continue
     due = dt.datetime.fromisoformat(it["publish_at"])
     if not (now - dt.timedelta(days=3) <= due <= now): continue
     found = post.ig_already_posted(it)
