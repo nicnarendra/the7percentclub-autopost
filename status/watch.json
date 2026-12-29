@@ -1,33 +1,9 @@
 {
- "checked_at": "2026-12-29T17:26:32.230424+05:30",
- "checked_at_ist": "29 Dec 17:26 IST",
+ "checked_at": "2026-12-29T18:14:44.115508+05:30",
+ "checked_at_ist": "29 Dec 18:14 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-27-1900-short-card-minimum",
-   "slot_ist": "28 Dec 05:30 IST",
-   "slot": "2026-12-27T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=JkJ8i6JLEmI",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=JkJ8i6JLEmI&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-27-1900-short-train-robbery-v2",
-   "slot_ist": "28 Dec 05:30 IST",
-   "slot": "2026-12-27T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   }
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-28-1900-fibonacci-v2",
