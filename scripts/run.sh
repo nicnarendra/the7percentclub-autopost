@@ -10,6 +10,7 @@ LOG="status/${CHANNEL}-last-run.txt"
     scopes) python scripts/seo.py --scopes ;;
     seo) python scripts/seo.py ;;
     analytics) python scripts/analytics.py ;;
+    igdupes) python scripts/ig_dupes.py ;;
     *) python scripts/post.py; S=$?
        # Nothing was due: skip SEO/analytics so frequent retry runs stay quiet
        if [ "$S" = "3" ]; then exit 3; fi

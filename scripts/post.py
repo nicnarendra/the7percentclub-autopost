@@ -297,13 +297,51 @@ def _post_instagram_once(item, video, by_url=False):
 
 
 
+def _ig_norm(text):
+    return re.sub(r"\s+", " ", str(text or "")).strip()[:200]
+
+
+def ig_already_posted(item):
+    """Return the Reel already on the account with this item's caption, posted in the last 3 days, or None.
+    Two posting runs can overlap or start from an older copy of the repo; on 21-27 Dec both runs uploaded
+    the same Short. Instagram itself is the record, so ask it before uploading."""
+    tok, ig = env("META_PAGE_TOKEN"), env("IG_USER_ID")
+    want = _ig_norm(item.get("caption"))
+    if not want:
+        return None
+    r = requests.get(f"{GRAPH}/{ig}/media", params={"fields": "id,caption,permalink,timestamp,media_product_type",
+                                                     "limit": 25, "access_token": tok}, timeout=30)
+    if r.status_code != 200:
+        raise RuntimeError(f"Instagram recent-posts check failed: {r.status_code} {r.text[:300]}")
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)
+    for m in r.json().get("data", []):
+        try:
+            ts = dt.datetime.strptime(m.get("timestamp", ""), "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if ts >= since and _ig_norm(m.get("caption")) == want:
+            return {"id": m["id"], "url": m.get("permalink"), "found_existing": True}
+    return None
+
+
 def post_instagram(item, video):
+    # Never upload a Short that is already on the account (overlapping runs posted twice on 21-27 Dec).
+    # If the check itself fails, don't upload blind: fail so the next run (or the alert) handles it.
+    done = ig_already_posted(item)
+    if done:
+        log(f"   instagram: already on the account ({done.get('url')}), not uploading again")
+        return done
     # Instagram sometimes rejects an upload with a one-off processing error; try once more.
     try:
         return _post_instagram_once(item, video, by_url=True)
     except RuntimeError as e:
         log(f"   instagram: link upload failed ({str(e)[:160]}), retrying with direct upload in 20s")
         time.sleep(20)
+        # The failed try may still have published (Instagram can report an error after publishing).
+        done = ig_already_posted(item)
+        if done:
+            log(f"   instagram: the first try did publish ({done.get('url')}), not uploading again")
+            return done
         return _post_instagram_once(item, video)
 
 

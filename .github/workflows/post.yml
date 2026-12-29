@@ -31,7 +31,7 @@ on:
       mode:
         description: "What to run"
         type: choice
-        options: [post, check, dry-run, seo, scopes, analytics]
+        options: [post, check, dry-run, seo, scopes, analytics, igdupes]
         default: post
       channel:
         description: "Which channel"
@@ -51,6 +51,10 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Start from the newest copy, not the copy from when the run was started: a run queued behind
+          # another one would otherwise miss what that run just posted and post it again (21-27 Dec).
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -97,6 +101,10 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Start from the newest copy, not the copy from when the run was started: a run queued behind
+          # another one would otherwise miss what that run just posted and post it again (21-27 Dec).
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -138,6 +146,10 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Start from the newest copy, not the copy from when the run was started: a run queued behind
+          # another one would otherwise miss what that run just posted and post it again (21-27 Dec).
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
