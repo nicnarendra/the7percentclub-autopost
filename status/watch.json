@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-29T17:19:17.811667+05:30",
- "checked_at_ist": "29 Dec 17:19 IST",
+ "checked_at": "2026-12-29T17:26:32.230424+05:30",
+ "checked_at_ist": "29 Dec 17:26 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -241,10 +241,10 @@
    "slot_ist": "31 Dec 19:00 IST",
    "slot": "2026-12-31T19:00:00+05:30",
    "slot_passed": false,
-   "state": "pending",
+   "state": "scheduled",
    "platforms": {
-    "youtube": "not_posted",
-    "facebook": "not_posted",
+    "youtube": "scheduled",
+    "facebook": "scheduled",
     "instagram": "posts_at_slot"
    }
   },
