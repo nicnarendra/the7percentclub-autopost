@@ -26,5 +26,7 @@
   "question": "Did you get your Amazon refund?",
   "script": "plans/scripts/scripts-us-2026-12-30-v2.md #1",
   "script_approved": "Owner approved script 30 Dec 2026 (\"Approved\")",
-  "checks": "originality ok (new story, own maths); layouts new vs last 5 (delivery box, JOIN conveyor, cancel maze, fine/refund split to courthouse and mailbox, 60-day calendar, monthly vs annual tags, switch button); no brand logo drawn; voice am_michael, whisper QA ok; sound_check OK, -14.3 LUFS; synthetic false; sources: FTC refunds page Nov 2026; Fortune Nov 2026; DealNews Dec 2026; own maths"
+  "checks": "originality ok (new story, own maths); layouts new vs last 5 (delivery box, JOIN conveyor, cancel maze, fine/refund split to courthouse and mailbox, 60-day calendar, monthly vs annual tags, switch button); no brand logo drawn; voice am_michael, whisper QA ok; sound_check OK, -14.3 LUFS; synthetic false; sources: FTC refunds page Nov 2026; Fortune Nov 2026; DealNews Dec 2026; own maths",
+  "approved": true,
+  "approved_note": "Owner approved the video (\"Approved\", 30 Dec 2026)"
 }
