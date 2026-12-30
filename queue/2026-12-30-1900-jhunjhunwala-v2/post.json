@@ -46,19 +46,27 @@
     "youtube": {
       "id": "YQTajGxoMjk",
       "url": "https://youtube.com/shorts/YQTajGxoMjk",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-30T19:00:00+05:30",
       "posted_at": "2026-12-28T19:00:59.695552+05:30",
       "seo": {
         "metadata": true,
-        "playlist": "trading-lessons"
-      }
+        "playlist": "trading-lessons",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-30T19:03:30.941879+05:30"
     },
     "facebook": {
       "id": "1521282229958030",
       "url": "https://www.facebook.com/reel/1521282229958030",
       "scheduled_for": "2026-12-30T19:00:00+05:30",
-      "posted_at": "2026-12-28T19:01:07.848676+05:30"
+      "posted_at": "2026-12-28T19:01:07.848676+05:30",
+      "live_confirmed": "2026-12-30T19:03:31.364114+05:30"
+    },
+    "instagram": {
+      "id": "18589183657079884",
+      "url": "https://www.instagram.com/reel/DhkxE4Iie0F/",
+      "posted_at": "2026-12-30T19:03:30.714917+05:30"
     }
   }
 }
