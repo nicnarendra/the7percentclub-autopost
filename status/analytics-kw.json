@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-29T13:32:44.257087+00:00",
+ "generated_at": "2026-12-30T13:37:20.559911+00:00",
  "channel": "Kahani Wala",
  "youtube": {
   "window": [
-   "2026-12-01",
-   "2026-12-29"
+   "2026-12-02",
+   "2026-12-30"
   ],
   "channel": {
    "viewCount": "8169",
    "subscriberCount": "27",
    "hiddenSubscriberCount": false,
-   "videoCount": "43"
+   "videoCount": "44"
   },
   "videos": [
    {
@@ -42,12 +42,31 @@
     "format": "short",
     "playlist": null,
     "publish_at": "2026-12-24T19:00:00+05:30"
+   },
+   {
+    "video": "O-gHyFSc0SU",
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 53,
+    "averageViewPercentage": 100.38,
+    "subscribersGained": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "चींटियाँ फँस गईं बारिश में! 🐜 गौरैया ने क्या किया? | Hindi Kahani #shorts",
+    "format": "short",
+    "playlist": null,
+    "publish_at": "2026-12-27T19:00:00+05:30"
    }
   ],
   "traffic_sources": [
    [
     "YT_SEARCH",
-    26
+    25
+   ],
+   [
+    "SHORTS",
+    3
    ],
    [
     "NO_LINK_OTHER",
