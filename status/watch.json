@@ -1,50 +1,9 @@
 {
- "checked_at": "2026-12-30T06:46:59.444906+05:30",
- "checked_at_ist": "30 Dec 06:46 IST",
+ "checked_at": "2026-12-30T07:31:43.999826+05:30",
+ "checked_at_ist": "30 Dec 07:31 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-28-1900-fibonacci-v2",
-   "slot_ist": "28 Dec 19:00 IST",
-   "slot": "2026-12-28T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=M0GZ9TWGDM0",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=M0GZ9TWGDM0&format=json"
-  },
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-28-1900-opening-range",
-   "slot_ist": "28 Dec 19:00 IST",
-   "slot": "2026-12-28T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "on_hold",
-   "platforms": {
-    "youtube": "not_posted",
-    "facebook": "not_posted",
-    "instagram": "not_posted"
-   }
-  },
-  {
-   "channel": "Kahani Wala",
-   "item": "2026-12-28-1900-story-pinky-roti",
-   "slot_ist": "28 Dec 19:00 IST",
-   "slot": "2026-12-28T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=WKdnrvY_DCM",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=WKdnrvY_DCM&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-28-1900-short-hershey-nickel",
