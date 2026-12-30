@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T13:34:04.309147+00:00",
+ "generated_at": "2026-12-30T12:00:34.494072+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-12-01",
-   "2026-12-29"
+   "2026-12-02",
+   "2026-12-30"
   ],
   "channel": {
-   "viewCount": "2263",
-   "subscriberCount": "6",
+   "viewCount": "2348",
+   "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "41"
   },
@@ -74,6 +74,21 @@
     "publish_at": "2026-12-23T19:00:00+05:30"
    },
    {
+    "video": "hPSYvc7XsXs",
+    "views": 92,
+    "estimatedMinutesWatched": 27,
+    "averageViewDuration": 35,
+    "averageViewPercentage": 57.68,
+    "subscribersGained": 1,
+    "likes": 3,
+    "comments": 1,
+    "shares": 1,
+    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
+    "format": "short",
+    "playlist": "options-basics",
+    "publish_at": "2026-12-07T19:00:00+05:30"
+   },
+   {
     "video": "qB7XMJ_vUkI",
     "views": 92,
     "estimatedMinutesWatched": 6,
@@ -87,21 +102,6 @@
     "format": "short",
     "playlist": "investing-india",
     "publish_at": "2026-12-17T19:00:00+05:30"
-   },
-   {
-    "video": "hPSYvc7XsXs",
-    "views": 90,
-    "estimatedMinutesWatched": 27,
-    "averageViewDuration": 35,
-    "averageViewPercentage": 57.68,
-    "subscribersGained": 1,
-    "likes": 3,
-    "comments": 1,
-    "shares": 1,
-    "title": "Aaj Se Market Ka Closing Badla: 3:30 Ke Baad Kya Hota Hai? #Shorts",
-    "format": "short",
-    "playlist": "options-basics",
-    "publish_at": "2026-12-07T19:00:00+05:30"
    },
    {
     "video": "42eqHPEd2_8",
@@ -164,6 +164,21 @@
     "publish_at": "2026-12-04T19:00:00+05:30"
    },
    {
+    "video": "YlZ60TSCaGI",
+    "views": 53,
+    "estimatedMinutesWatched": 14,
+    "averageViewDuration": 39,
+    "averageViewPercentage": 55.50000000000001,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   },
+   {
     "video": "k9SVHdHbaXI",
     "views": 47,
     "estimatedMinutesWatched": 6,
@@ -209,21 +224,6 @@
     "publish_at": "2026-12-12T19:00:00+05:30"
    },
    {
-    "video": "akzZSGTSRsk",
-    "views": 40,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 35.08,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-12-01T19:00:00+05:30"
-   },
-   {
     "video": "s5OIGHQqS2c",
     "views": 35,
     "estimatedMinutesWatched": 7,
@@ -240,7 +240,7 @@
    },
    {
     "video": "F5FCpGgX6z4",
-    "views": 30,
+    "views": 32,
     "estimatedMinutesWatched": 6,
     "averageViewDuration": 26,
     "averageViewPercentage": 39,
@@ -267,6 +267,21 @@
     "format": "short",
     "playlist": "tax",
     "publish_at": "2026-12-14T19:00:00+05:30"
+   },
+   {
+    "video": "akzZSGTSRsk",
+    "views": 26,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 36.2,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-12-01T19:00:00+05:30"
    },
    {
     "video": "GEuxg73dPQQ",
@@ -314,23 +329,8 @@
     "publish_at": "2026-12-05T19:00:00+05:30"
    },
    {
-    "video": "NQ3SbPlTn8g",
-    "views": 16,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 41,
-    "averageViewPercentage": 75.17,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 1,
-    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-11-29T08:30:00+05:30"
-   },
-   {
     "video": "5PZh0fVS98g",
-    "views": 13,
+    "views": 14,
     "estimatedMinutesWatched": 6,
     "averageViewDuration": 101,
     "averageViewPercentage": 129.05,
@@ -359,26 +359,26 @@
     "publish_at": "2026-12-09T19:00:00+05:30"
    },
    {
-    "video": "_owPjELZqVU",
-    "views": 11,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 55.33,
+    "video": "NQ3SbPlTn8g",
+    "views": 13,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 48,
+    "averageViewPercentage": 88.92,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "shares": 0,
-    "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
+    "shares": 1,
+    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
     "format": "short",
-    "playlist": "money-traps",
-    "publish_at": "2026-11-30T19:00:00+05:30"
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-29T08:30:00+05:30"
    },
    {
     "video": "THGXgQejgkk",
-    "views": 7,
+    "views": 9,
     "estimatedMinutesWatched": 2,
-    "averageViewDuration": 73,
-    "averageViewPercentage": 109.78000000000002,
+    "averageViewDuration": 55,
+    "averageViewPercentage": 82.32,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 2,
@@ -387,21 +387,6 @@
     "format": "short",
     "playlist": "trading-lessons",
     "publish_at": "2026-12-22T19:00:00+05:30"
-   },
-   {
-    "video": "dnXtKPymzTw",
-    "views": 6,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 4,
-    "averageViewPercentage": 8.63,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
-    "format": "short",
-    "playlist": "scams",
-    "publish_at": "2026-11-28T08:30:00+05:30"
    },
    {
     "video": "8x-olZIY7NY",
@@ -419,6 +404,21 @@
     "publish_at": "2026-12-26T19:00:00+05:30"
    },
    {
+    "video": "D2mfRi6tcqw",
+    "views": 5,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 62,
+    "averageViewPercentage": 87.29,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "Ye 7 Chart Pattern Pehchaan Lo, Badi Chaal Se Pehle Taiyaar #ChartPatterns #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-27T19:00:00+05:30"
+   },
+   {
     "video": "MySh2kVoCZM",
     "views": 4,
     "estimatedMinutesWatched": 0,
@@ -434,6 +434,36 @@
     "publish_at": "2026-11-24T20:55:00+05:30"
    },
    {
+    "video": "_owPjELZqVU",
+    "views": 4,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 55.33,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "2 Loan, ₹1 Lakh Extra: Pehle Kaun Sa Chukayein? #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-11-30T19:00:00+05:30"
+   },
+   {
+    "video": "dnXtKPymzTw",
+    "views": 4,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 8,
+    "averageViewPercentage": 14.980000000000002,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Free Telegram Tip? Exit Aap Ho: Pump and Dump ka Khel #Shorts",
+    "format": "short",
+    "playlist": "scams",
+    "publish_at": "2026-11-28T08:30:00+05:30"
+   },
+   {
     "video": "igkruz9QEVc",
     "views": 4,
     "estimatedMinutesWatched": 0,
@@ -447,21 +477,6 @@
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-12-10T19:00:00+05:30"
-   },
-   {
-    "video": "nKWz_rqt6Pw",
-    "views": 2,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Credit Card Ka 'Minimum Due': Sabse Mehenga Button #Shorts",
-    "format": "short",
-    "playlist": "money-traps",
-    "publish_at": "2026-11-27T19:30:00+05:30"
    },
    {
     "video": "LGuXwMTNeqA",
@@ -497,18 +512,22 @@
   "traffic_sources": [
    [
     "SHORTS",
-    994
+    1026
    ],
    [
     "YT_SEARCH",
-    320
+    324
    ],
    [
     "NOTIFICATION",
-    6
+    5
    ],
    [
     "YT_OTHER_PAGE",
+    3
+   ],
+   [
+    "YT_CHANNEL",
     2
    ],
    [
@@ -517,10 +536,6 @@
    ],
    [
     "SUBSCRIBER",
-    1
-   ],
-   [
-    "YT_CHANNEL",
     1
    ],
    [
@@ -1181,12 +1196,12 @@
     "title": "Breakout Pe Khareeda, Agle Din Bhaav Neeche? Volume Dekha Tha? #Breakout #Shorts",
     "id": "18122652548024444",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 3,
     "media_product_type": "REELS",
     "timestamp": "2026-12-29T13:33:53+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
+     "reach": 99,
+     "views": 118,
      "saved": 0,
      "shares": 0
     }
@@ -1491,6 +1506,12 @@
    {
     "dir": "2026-12-31-1900-one-percent-v2",
     "title": "Trade Se Pehle Ye Ek Hisaab Zaroor Karo: 1% Rule #RiskManagement #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2027-01-01-1900-vwap-v2",
+    "title": "Intraday Mein Bade Khilaadi Ye Ek Line Dekhte Hain: VWAP #VWAP #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -2271,9 +2292,9 @@
    "format": "short",
    "title": "Intraday Mein Bade Khilaadi Ye Ek Line Dekhte Hain: VWAP #VWAP #Shorts",
    "publish_at": "2027-01-01T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "XHhfc-wyRGQ",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "1165934069647986",
    "playlist": "trading-lessons"
   },
   {
