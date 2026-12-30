@@ -36,6 +36,12 @@
    "case": "diamonds",
    "look": "cutout",
    "prefix": "d_"
+  },
+  {
+   "date": "2027-01-03",
+   "case": "hoffa",
+   "look": "sketch",
+   "prefix": "h_"
   }
  ]
 }

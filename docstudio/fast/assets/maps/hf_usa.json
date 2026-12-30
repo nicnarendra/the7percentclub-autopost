@@ -13,6 +13,26 @@
   "jersey": [
    1184.0,
    526.3
+  ],
+  "brazil": [
+   590.2,
+   598.0
+  ],
+  "lewisburg": [
+   1056.3,
+   512.1
+  ],
+  "washington": [
+   1049.3,
+   634.2
+  ],
+  "nashville": [
+   605.9,
+   791.8
+  ],
+  "chicago": [
+   567.2,
+   456.7
   ]
  },
  "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"

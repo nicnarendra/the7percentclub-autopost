@@ -1,9 +1,82 @@
-{"photos":[
- {"id":"H01","what":"Jimmy Hoffa, 1965 (New York World-Telegram & Sun collection)","commons":"File:Jimmy Hoffa.jpg"},
- {"id":"H02","what":"Jimmy Hoffa waves after his arraignment, 1962","commons":"File:Jimmy Hoffa waves after arraignment 1962.jpg"},
- {"id":"H03","what":"Jimmy Hoffa with his son James P. Hoffa, 1965","commons":"File:James R. Hoffa and James P. Hoffa NYWTS.jpg"},
- {"id":"H04","what":"Giants Stadium, East Rutherford, New Jersey, aerial view, 2006","commons":"File:Giants Stadium aerial.jpg"},
- {"id":"H05","what":"Lake Orion, Michigan, 2016","commons":"File:Lake Orion.jpg"},
- {"id":"H06","what":"Giants Stadium beside the new stadium, 2008","commons":"File:Giant's Stadium Old and New.jpg"},
- {"id":"H07","what":"Jimmy Hoffa (New York World-Telegram & Sun collection), cropped","commons":"File:James R. Hoffa NYWTS (cropped).jpg"}
-]}
+{
+ "photos": [
+  {
+   "id": "H01",
+   "what": "Jimmy Hoffa, 1965 (New York World-Telegram & Sun collection)",
+   "commons": "File:Jimmy Hoffa.jpg"
+  },
+  {
+   "id": "H02",
+   "what": "Jimmy Hoffa waves after his arraignment, 1962",
+   "commons": "File:Jimmy Hoffa waves after arraignment 1962.jpg"
+  },
+  {
+   "id": "H03",
+   "what": "Jimmy Hoffa with his son James P. Hoffa, 1965",
+   "commons": "File:James R. Hoffa and James P. Hoffa NYWTS.jpg"
+  },
+  {
+   "id": "H04",
+   "what": "Giants Stadium, East Rutherford, New Jersey, aerial view, 2006",
+   "commons": "File:Giants Stadium aerial.jpg"
+  },
+  {
+   "id": "H06",
+   "what": "Giants Stadium beside the new stadium, 2008",
+   "commons": "File:Giant's Stadium Old and New.jpg"
+  },
+  {
+   "id": "H07",
+   "what": "Jimmy Hoffa (New York World-Telegram & Sun collection), cropped",
+   "commons": "File:James R. Hoffa NYWTS (cropped).jpg"
+  },
+  {
+   "id": "L1",
+   "what": "Jimmy Hoffa at the Senate Rackets Committee, August 1957",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51700/51768v.jpg",
+   "licence": "No known restrictions on publication.",
+   "credit": "Library of Congress, Prints & Photographs Division",
+   "source": "https://www.loc.gov/pictures/item/2017657582/"
+  },
+  {
+   "id": "L2",
+   "what": "Jimmy Hoffa faces reporters after testifying before Congress, Washington, D.C., 1 February 1963 (U.S. News & World Report)",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72800/72884v.jpg",
+   "licence": "No known restrictions on publication (U.S. News & World Report Magazine Collection)",
+   "credit": "Library of Congress, Prints & Photographs Division",
+   "source": "https://www.loc.gov/pictures/item/2022632583/"
+  },
+  {
+   "id": "L3",
+   "what": "Jimmy Hoffa at a press conference, 6 November 1963 (U.S. News & World Report)",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73000/73007v.jpg",
+   "licence": "No known restrictions on publication (U.S. News & World Report Magazine Collection)",
+   "credit": "Library of Congress, Prints & Photographs Division",
+   "source": "https://www.loc.gov/pictures/item/2022643045/"
+  },
+  {
+   "id": "L5",
+   "what": "Jimmy Hoffa sworn in before the Senate Select Committee on Improper Activities in Labor and Management, 24 January 1961 (U.S. News & World Report)",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/99900/99977v.jpg",
+   "licence": "No known restrictions on publication (U.S. News & World Report Magazine Collection)",
+   "credit": "Library of Congress, Prints & Photographs Division",
+   "source": "https://www.loc.gov/pictures/item/2026160448/"
+  },
+  {
+   "id": "L6",
+   "what": "Jimmy Hoffa at a Teamsters bargaining session with truck operators, 17 January 1967 (U.S. News & World Report)",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/89300/89332v.jpg",
+   "licence": "No known restrictions on publication (U.S. News & World Report Magazine Collection)",
+   "credit": "Library of Congress, Prints & Photographs Division",
+   "source": "https://www.loc.gov/pictures/item/2024639754/"
+  },
+  {
+   "id": "L4",
+   "what": "James P. Hoffa with his father James R. Hoffa at a testimonial dinner, 1965 (New York World-Telegram & Sun)",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c17000/3c17400/3c17434v.jpg",
+   "licence": "No known restrictions on publication for NYWT&S staff photographs.",
+   "credit": "Library of Congress, New York World-Telegram & Sun Collection",
+   "source": "https://www.loc.gov/pictures/item/96523221/"
+  }
+ ]
+}
