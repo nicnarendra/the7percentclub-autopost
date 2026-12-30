@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-30T17:38:51.444076+05:30",
- "checked_at_ist": "30 Dec 17:38 IST",
+ "checked_at": "2026-12-30T19:11:41.235970+05:30",
+ "checked_at_ist": "30 Dec 19:11 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -87,12 +87,12 @@
    "item": "2026-12-30-1900-holy-grail",
    "slot_ist": "30 Dec 19:00 IST",
    "slot": "2026-12-30T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -100,24 +100,28 @@
    "item": "2026-12-30-1900-jhunjhunwala-v2",
    "slot_ist": "30 Dec 19:00 IST",
    "slot": "2026-12-30T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled",
-    "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=YQTajGxoMjk",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=YQTajGxoMjk&format=json"
   },
   {
    "channel": "Kahani Wala",
    "item": "2026-12-30-1900-story-jungle-express",
    "slot_ist": "30 Dec 19:00 IST",
    "slot": "2026-12-30T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=N-wGMV0XqSE",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=N-wGMV0XqSE&format=json"
   },
   {
    "channel": "The Boring Rich Club",
