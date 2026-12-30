@@ -26,5 +26,18 @@
   "replaces": "2027-01-01-1900-short-dunbar-inside-job",
   "notes": [
     "2026-12-27: new opening (shock line first, under 3 s, hook visual in frame 1); Narendra approved the hook rework."
-  ]
+  ],
+  "results": {
+    "youtube": {
+      "id": "ywDxzSmqwJo",
+      "url": "https://youtube.com/shorts/ywDxzSmqwJo",
+      "privacy": "private",
+      "scheduled_for": "2027-01-01T19:00:00-05:00",
+      "posted_at": "2026-12-31T04:21:22.968788+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "shorts"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:06:20.349985+00:00",
+ "generated_at": "2026-12-30T22:51:26.686900+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-30"
   ],
   "channel": {
-   "viewCount": "10875",
+   "viewCount": "11019",
    "subscriberCount": "13",
    "hiddenSubscriberCount": false,
    "videoCount": "30"
@@ -15,18 +15,33 @@
   "videos": [
    {
     "video": "rxtPAwCSqRA",
-    "views": 1311,
-    "estimatedMinutesWatched": 393,
+    "views": 1335,
+    "estimatedMinutesWatched": 398,
     "averageViewDuration": 29,
-    "averageViewPercentage": 48.29,
+    "averageViewPercentage": 48.06,
     "subscribersGained": 1,
-    "likes": 14,
+    "likes": 15,
     "comments": 0,
     "shares": 0,
     "title": "15 men stopped a train with a glove and a battery #shorts",
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-27T19:00:00-05:00"
+   },
+   {
+    "video": "u4-kEjMicXM",
+    "views": 1180,
+    "estimatedMinutesWatched": 519,
+    "averageViewDuration": 50,
+    "averageViewPercentage": 96.1,
+    "subscribersGained": 1,
+    "likes": 24,
+    "comments": 1,
+    "shares": 0,
+    "title": "The real heist behind Goodfellas #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-16T19:00:00-05:00"
    },
    {
     "video": "NICK10_aay4",
@@ -44,26 +59,11 @@
     "publish_at": "2026-12-06T21:30:00+05:30"
    },
    {
-    "video": "u4-kEjMicXM",
-    "views": 1178,
-    "estimatedMinutesWatched": 518,
-    "averageViewDuration": 50,
-    "averageViewPercentage": 96.09,
-    "subscribersGained": 1,
-    "likes": 24,
-    "comments": 1,
-    "shares": 0,
-    "title": "The real heist behind Goodfellas #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-16T19:00:00-05:00"
-   },
-   {
     "video": "WLI6XSZ3SqM",
-    "views": 1171,
+    "views": 1172,
     "estimatedMinutesWatched": 416,
     "averageViewDuration": 33,
-    "averageViewPercentage": 61.22,
+    "averageViewPercentage": 61.14999999999999,
     "subscribersGained": 5,
     "likes": 18,
     "comments": 3,
@@ -75,10 +75,10 @@
    },
    {
     "video": "b54MzhxUqi0",
-    "views": 1171,
+    "views": 1172,
     "estimatedMinutesWatched": 477,
     "averageViewDuration": 32,
-    "averageViewPercentage": 60.24,
+    "averageViewPercentage": 60.18,
     "subscribersGained": 0,
     "likes": 5,
     "comments": 1,
@@ -90,13 +90,13 @@
    },
    {
     "video": "EEgeCMVEy3w",
-    "views": 1097,
-    "estimatedMinutesWatched": 423,
+    "views": 1086,
+    "estimatedMinutesWatched": 420,
     "averageViewDuration": 35,
-    "averageViewPercentage": 63.84000000000001,
+    "averageViewPercentage": 63.739999999999995,
     "subscribersGained": 2,
     "likes": 13,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "The theories that never closed the case (Part 3) #shorts",
     "format": "short",
@@ -104,11 +104,26 @@
     "publish_at": "2026-12-25T19:00:00-05:00"
    },
    {
+    "video": "spi84pJ2_Jk",
+    "views": 1030,
+    "estimatedMinutesWatched": 442,
+    "averageViewDuration": 40,
+    "averageViewPercentage": 68.98,
+    "subscribersGained": 1,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "title": "He escaped prison by helicopter. Then did it again #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-28T19:00:00-05:00"
+   },
+   {
     "video": "2TbHn4tm1jY",
-    "views": 749,
-    "estimatedMinutesWatched": 255,
+    "views": 751,
+    "estimatedMinutesWatched": 256,
     "averageViewDuration": 30,
-    "averageViewPercentage": 55.19,
+    "averageViewPercentage": 55.34,
     "subscribersGained": 1,
     "likes": 5,
     "comments": 2,
@@ -120,12 +135,12 @@
    },
    {
     "video": "LhgPJj1TH2I",
-    "views": 381,
-    "estimatedMinutesWatched": 173,
-    "averageViewDuration": 48,
-    "averageViewPercentage": 90.88,
+    "views": 393,
+    "estimatedMinutesWatched": 175,
+    "averageViewDuration": 47,
+    "averageViewPercentage": 88.8,
     "subscribersGained": 0,
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
     "shares": 0,
     "title": "The one mistake that undid the perfect heist",
@@ -180,10 +195,10 @@
    },
    {
     "video": "XnbiAR8bPFo",
-    "views": 219,
-    "estimatedMinutesWatched": 189,
+    "views": 220,
+    "estimatedMinutesWatched": 190,
     "averageViewDuration": 93,
-    "averageViewPercentage": 176.24,
+    "averageViewPercentage": 175.56,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -390,10 +405,10 @@
    },
    {
     "video": "oPA7XoQBY_I",
-    "views": 6,
+    "views": 7,
     "estimatedMinutesWatched": 2,
-    "averageViewDuration": 72,
-    "averageViewPercentage": 131.37,
+    "averageViewDuration": 50,
+    "averageViewPercentage": 92.32,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -422,11 +437,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    9320
+    10360
    ],
    [
     "YT_SEARCH",
-    176
+    189
    ],
    [
     "RELATED_VIDEO",
@@ -434,15 +449,15 @@
    ],
    [
     "YT_OTHER_PAGE",
-    89
+    95
    ],
    [
     "YT_CHANNEL",
-    38
+    45
    ],
    [
     "SUBSCRIBER",
-    22
+    23
    ],
    [
     "NO_LINK_OTHER",
@@ -853,7 +868,7 @@
    "format": "short",
    "title": "$18.9 million gone, and not one shot fired #shorts",
    "publish_at": "2027-01-01T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "ywDxzSmqwJo",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
@@ -877,6 +892,16 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "shorts"
+  },
+  {
+   "dir": "2027-01-03-1500-hoffa",
+   "format": "long",
+   "title": "Jimmy Hoffa: The Man Who Vanished From a Parking Lot",
+   "publish_at": "2027-01-03T15:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "unsolved"
   }
  ]
 }
