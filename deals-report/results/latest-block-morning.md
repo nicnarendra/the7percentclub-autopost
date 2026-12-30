@@ -1,4 +1,4 @@
-# NSE block deals, 29 Dec 2026, 8:45 to 9:00 AM window
+# NSE block deals, 30 Dec 2026, 8:45 to 9:00 AM window
 
 No block deals on NSE in the 8:45 to 9:00 AM window today (NSE block deal watch, -).
 
