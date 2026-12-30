@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:05:35.469078+00:00",
+ "generated_at": "2026-12-30T22:50:35.357176+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-30"
   ],
   "channel": {
-   "viewCount": "6725",
+   "viewCount": "6819",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "43"
@@ -90,10 +90,10 @@
    },
    {
     "video": "peWPCe47ETk",
-    "views": 244,
+    "views": 249,
     "estimatedMinutesWatched": 91,
-    "averageViewDuration": 34,
-    "averageViewPercentage": 68.31,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 67.68,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -314,6 +314,36 @@
     "publish_at": "2026-12-14T19:00:00-05:00"
    },
    {
+    "video": "JkJ8i6JLEmI",
+    "views": 20,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 39.16,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
+    "format": "short",
+    "playlist": "debt",
+    "publish_at": "2026-12-27T19:00:00-05:00"
+   },
+   {
+    "video": "n5ugfkn8MVA",
+    "views": 20,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 64.4,
+    "subscribersGained": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   },
+   {
     "video": "Kr9sdTIt6f8",
     "views": 17,
     "estimatedMinutesWatched": 5,
@@ -359,21 +389,6 @@
     "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
-    "video": "JkJ8i6JLEmI",
-    "views": 12,
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 41.5,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
-    "format": "short",
-    "playlist": "debt",
-    "publish_at": "2026-12-27T19:00:00-05:00"
-   },
-   {
     "video": "v7iHDkJ7QN8",
     "views": 12,
     "estimatedMinutesWatched": 1,
@@ -396,7 +411,7 @@
     "averageViewPercentage": 88.16,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Toys R Us Paid $400 Million a Year in Interest. Then Came Its Last Christmas #Shorts",
     "format": "short",
@@ -405,7 +420,7 @@
    },
    {
     "video": "w-0Z_aLKtfg",
-    "views": 8,
+    "views": 9,
     "estimatedMinutesWatched": 22,
     "averageViewDuration": 222,
     "averageViewPercentage": 59.31999999999999,
@@ -537,20 +552,35 @@
     "format": "short",
     "playlist": "start-here",
     "publish_at": "2026-11-26T19:00:00-05:00"
+   },
+   {
+    "video": "GiHf69Egeas",
+    "views": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "title": "Hershey's Bar Cost 5 Cents for 69 Years. The Bar Kept Shrinking #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-28T19:00:00-05:00"
    }
   ],
   "traffic_sources": [
    [
     "SHORTS",
-    3696
+    3728
    ],
    [
     "YT_SEARCH",
-    141
+    142
    ],
    [
     "YT_OTHER_PAGE",
-    66
+    67
    ],
    [
     "RELATED_VIDEO",
@@ -1025,7 +1055,7 @@
    "format": "short",
    "title": "Planet Fitness Has 7,000 Members Per Gym. The Gym Holds About 300 #Shorts",
    "publish_at": "2027-01-01T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "gmcEsCKUXDw",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"
@@ -1045,6 +1075,26 @@
    "format": "short",
    "title": "Trader Joe's Has No Sales, No Coupons, No Loyalty Card. On Purpose #Shorts",
    "publish_at": "2027-01-03T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2027-01-04-1900-short-amazon-prime-refund",
+   "format": "short",
+   "title": "Amazon Paid $2.5 Billion Over Prime. You Might Be Owed Up to $200 #Shorts",
+   "publish_at": "2027-01-04T19:00:00-05:00",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "money-mistakes"
+  },
+  {
+   "dir": "2027-01-05-1900-short-chickfila-sundays",
+   "format": "short",
+   "title": "Chick-fil-A Closes Every Sunday. It Still Made $23.9 Billion. How? #Shorts",
+   "publish_at": "2027-01-05T19:00:00-05:00",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
