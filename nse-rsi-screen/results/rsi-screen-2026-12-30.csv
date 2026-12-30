@@ -1,0 +1,4 @@
+exchange,symbol,name,isin,monthly_rsi,weekly_rsi,daily_rsi,close,last_date
+BSE,APPL,Aptus Pharma Limited,INE15XJ01010,91.5,65.7,40.6,443.5,2026-12-30
+NSE,FREDUN,Fredun Pharmaceuticals Limited,INE194R01017,83.3,63.2,41.7,1636.0,2026-12-30
+NSE,SHYAMMETL,Shyam Metalics and Energy Limited,INE810G01011,69.4,60.6,42.0,1254.3,2026-12-30
