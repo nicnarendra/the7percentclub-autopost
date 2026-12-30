@@ -1,0 +1,727 @@
+[
+{
+"text": "Chick-fil-A",
+"start": 0.0,
+"end": 0.541
+},
+{
+"text": "is",
+"start": 0.589,
+"end": 0.785
+},
+{
+"text": "closed",
+"start": 0.803,
+"end": 1.196
+},
+{
+"text": "every",
+"start": 1.231,
+"end": 1.575
+},
+{
+"text": "Sunday.",
+"start": 1.605,
+"end": 1.999
+},
+{
+"text": "It",
+"start": 2.033,
+"end": 2.23
+},
+{
+"text": "still",
+"start": 2.247,
+"end": 2.592
+},
+{
+"text": "sold",
+"start": 2.622,
+"end": 2.917
+},
+{
+"text": "twenty-three",
+"start": 2.943,
+"end": 3.583
+},
+{
+"text": "point",
+"start": 3.638,
+"end": 3.983
+},
+{
+"text": "nine",
+"start": 4.013,
+"end": 4.308
+},
+{
+"text": "billion",
+"start": 4.334,
+"end": 4.777
+},
+{
+"text": "dollars",
+"start": 4.815,
+"end": 5.258
+},
+{
+"text": "last",
+"start": 5.297,
+"end": 5.592
+},
+{
+"text": "year.",
+"start": 5.618,
+"end": 5.913
+},
+{
+"text": "Six",
+"start": 6.199,
+"end": 6.465
+},
+{
+"text": "days",
+"start": 6.488,
+"end": 6.807
+},
+{
+"text": "a",
+"start": 6.835,
+"end": 6.994
+},
+{
+"text": "week.",
+"start": 7.008,
+"end": 7.327
+},
+{
+"text": "And",
+"start": 7.615,
+"end": 7.839
+},
+{
+"text": "the",
+"start": 7.858,
+"end": 8.082
+},
+{
+"text": "average",
+"start": 8.102,
+"end": 8.504
+},
+{
+"text": "restaurant",
+"start": 8.539,
+"end": 9.077
+},
+{
+"text": "sells",
+"start": 9.123,
+"end": 9.437
+},
+{
+"text": "nearly",
+"start": 9.464,
+"end": 9.822
+},
+{
+"text": "twice",
+"start": 9.853,
+"end": 10.167
+},
+{
+"text": "as",
+"start": 10.194,
+"end": 10.373
+},
+{
+"text": "much",
+"start": 10.389,
+"end": 10.657
+},
+{
+"text": "as",
+"start": 10.681,
+"end": 10.86
+},
+{
+"text": "a",
+"start": 10.875,
+"end": 11.01
+},
+{
+"text": "McDonald's.",
+"start": 11.021,
+"end": 11.514
+},
+{
+"text": "Its",
+"start": 11.816,
+"end": 12.046
+},
+{
+"text": "CEO",
+"start": 12.066,
+"end": 12.295
+},
+{
+"text": "was",
+"start": 12.315,
+"end": 12.545
+},
+{
+"text": "asked",
+"start": 12.565,
+"end": 12.886
+},
+{
+"text": "how",
+"start": 12.914,
+"end": 13.144
+},
+{
+"text": "much",
+"start": 13.164,
+"end": 13.439
+},
+{
+"text": "the",
+"start": 13.463,
+"end": 13.693
+},
+{
+"text": "closed",
+"start": 13.713,
+"end": 14.08
+},
+{
+"text": "day",
+"start": 14.112,
+"end": 14.341
+},
+{
+"text": "costs.",
+"start": 14.361,
+"end": 14.683
+},
+{
+"text": "He",
+"start": 14.971,
+"end": 15.143
+},
+{
+"text": "said",
+"start": 15.158,
+"end": 15.418
+},
+{
+"text": "he's",
+"start": 15.44,
+"end": 15.656
+},
+{
+"text": "never",
+"start": 15.675,
+"end": 15.978
+},
+{
+"text": "even",
+"start": 16.004,
+"end": 16.263
+},
+{
+"text": "worked",
+"start": 16.286,
+"end": 16.632
+},
+{
+"text": "it",
+"start": 16.662,
+"end": 16.835
+},
+{
+"text": "out.",
+"start": 16.85,
+"end": 17.066
+},
+{
+"text": "The",
+"start": 17.345,
+"end": 17.582
+},
+{
+"text": "founder",
+"start": 17.602,
+"end": 18.029
+},
+{
+"text": "started",
+"start": 18.067,
+"end": 18.494
+},
+{
+"text": "closing",
+"start": 18.531,
+"end": 18.958
+},
+{
+"text": "on",
+"start": 18.995,
+"end": 19.185
+},
+{
+"text": "Sundays",
+"start": 19.201,
+"end": 19.628
+},
+{
+"text": "in",
+"start": 19.666,
+"end": 19.855
+},
+{
+"text": "nineteen",
+"start": 19.872,
+"end": 20.346
+},
+{
+"text": "forty-six.",
+"start": 20.388,
+"end": 20.862
+},
+{
+"text": "A",
+"start": 20.904,
+"end": 21.046
+},
+{
+"text": "day",
+"start": 21.058,
+"end": 21.296
+},
+{
+"text": "off",
+"start": 21.316,
+"end": 21.553
+},
+{
+"text": "for",
+"start": 21.574,
+"end": 21.811
+},
+{
+"text": "him",
+"start": 21.832,
+"end": 22.069
+},
+{
+"text": "and",
+"start": 22.09,
+"end": 22.327
+},
+{
+"text": "his",
+"start": 22.348,
+"end": 22.585
+},
+{
+"text": "staff.",
+"start": 22.606,
+"end": 22.938
+},
+{
+"text": "So",
+"start": 23.227,
+"end": 23.397
+},
+{
+"text": "how",
+"start": 23.412,
+"end": 23.625
+},
+{
+"text": "does",
+"start": 23.643,
+"end": 23.898
+},
+{
+"text": "it",
+"start": 23.921,
+"end": 24.091
+},
+{
+"text": "work?",
+"start": 24.106,
+"end": 24.361
+},
+{
+"text": "Workers",
+"start": 24.643,
+"end": 25.047
+},
+{
+"text": "who",
+"start": 25.082,
+"end": 25.306
+},
+{
+"text": "know",
+"start": 25.326,
+"end": 25.595
+},
+{
+"text": "they",
+"start": 25.618,
+"end": 25.887
+},
+{
+"text": "get",
+"start": 25.911,
+"end": 26.135
+},
+{
+"text": "the",
+"start": 26.154,
+"end": 26.378
+},
+{
+"text": "weekend",
+"start": 26.398,
+"end": 26.802
+},
+{
+"text": "day",
+"start": 26.837,
+"end": 27.061
+},
+{
+"text": "stay.",
+"start": 27.08,
+"end": 27.349
+},
+{
+"text": "Customers",
+"start": 27.373,
+"end": 27.866
+},
+{
+"text": "come",
+"start": 27.909,
+"end": 28.178
+},
+{
+"text": "back",
+"start": 28.202,
+"end": 28.471
+},
+{
+"text": "on",
+"start": 28.494,
+"end": 28.673
+},
+{
+"text": "Monday.",
+"start": 28.689,
+"end": 29.048
+},
+{
+"text": "The",
+"start": 29.339,
+"end": 29.537
+},
+{
+"text": "closed",
+"start": 29.555,
+"end": 29.872
+},
+{
+"text": "day",
+"start": 29.9,
+"end": 30.098
+},
+{
+"text": "is",
+"start": 30.115,
+"end": 30.274
+},
+{
+"text": "part",
+"start": 30.288,
+"end": 30.526
+},
+{
+"text": "of",
+"start": 30.547,
+"end": 30.705
+},
+{
+"text": "the",
+"start": 30.719,
+"end": 30.918
+},
+{
+"text": "business,",
+"start": 30.935,
+"end": 31.332
+},
+{
+"text": "not",
+"start": 31.366,
+"end": 31.565
+},
+{
+"text": "a",
+"start": 31.582,
+"end": 31.701
+},
+{
+"text": "hole",
+"start": 31.711,
+"end": 31.949
+},
+{
+"text": "in",
+"start": 31.97,
+"end": 32.129
+},
+{
+"text": "it.",
+"start": 32.143,
+"end": 32.301
+},
+{
+"text": "You",
+"start": 32.575,
+"end": 32.806
+},
+{
+"text": "can",
+"start": 32.826,
+"end": 33.057
+},
+{
+"text": "copy",
+"start": 33.077,
+"end": 33.354
+},
+{
+"text": "it.",
+"start": 33.378,
+"end": 33.563
+},
+{
+"text": "The",
+"start": 33.579,
+"end": 33.809
+},
+{
+"text": "average",
+"start": 33.83,
+"end": 34.245
+},
+{
+"text": "household",
+"start": 34.281,
+"end": 34.789
+},
+{
+"text": "spends",
+"start": 34.833,
+"end": 35.202
+},
+{
+"text": "about",
+"start": 35.234,
+"end": 35.558
+},
+{
+"text": "forty-one",
+"start": 35.586,
+"end": 36.047
+},
+{
+"text": "hundred",
+"start": 36.087,
+"end": 36.503
+},
+{
+"text": "dollars",
+"start": 36.539,
+"end": 36.954
+},
+{
+"text": "a",
+"start": 36.99,
+"end": 37.129
+},
+{
+"text": "year",
+"start": 37.141,
+"end": 37.418
+},
+{
+"text": "eating",
+"start": 37.442,
+"end": 37.811
+},
+{
+"text": "out.",
+"start": 37.843,
+"end": 38.074
+},
+{
+"text": "Close",
+"start": 38.354,
+"end": 38.668
+},
+{
+"text": "your",
+"start": 38.695,
+"end": 38.965
+},
+{
+"text": "wallet",
+"start": 38.988,
+"end": 39.347
+},
+{
+"text": "to",
+"start": 39.378,
+"end": 39.557
+},
+{
+"text": "eating",
+"start": 39.573,
+"end": 39.932
+},
+{
+"text": "out",
+"start": 39.963,
+"end": 40.187
+},
+{
+"text": "one",
+"start": 40.207,
+"end": 40.431
+},
+{
+"text": "day",
+"start": 40.45,
+"end": 40.675
+},
+{
+"text": "a",
+"start": 40.694,
+"end": 40.829
+},
+{
+"text": "week.",
+"start": 40.84,
+"end": 41.109
+},
+{
+"text": "That's",
+"start": 41.133,
+"end": 41.447
+},
+{
+"text": "about",
+"start": 41.474,
+"end": 41.788
+},
+{
+"text": "five",
+"start": 41.815,
+"end": 42.084
+},
+{
+"text": "hundred",
+"start": 42.108,
+"end": 42.511
+},
+{
+"text": "ninety",
+"start": 42.546,
+"end": 42.905
+},
+{
+"text": "dollars",
+"start": 42.936,
+"end": 43.34
+},
+{
+"text": "a",
+"start": 43.375,
+"end": 43.51
+},
+{
+"text": "year.",
+"start": 43.521,
+"end": 43.79
+},
+{
+"text": "Fifty-nine",
+"start": 44.074,
+"end": 44.616
+},
+{
+"text": "hundred",
+"start": 44.663,
+"end": 45.107
+},
+{
+"text": "over",
+"start": 45.145,
+"end": 45.441
+},
+{
+"text": "ten",
+"start": 45.467,
+"end": 45.713
+},
+{
+"text": "years.",
+"start": 45.735,
+"end": 46.08
+},
+{
+"text": "Should",
+"start": 46.37,
+"end": 46.759
+},
+{
+"text": "Chick-fil-A",
+"start": 46.793,
+"end": 47.329
+},
+{
+"text": "open",
+"start": 47.375,
+"end": 47.668
+},
+{
+"text": "on",
+"start": 47.693,
+"end": 47.888
+},
+{
+"text": "Sundays?",
+"start": 47.905,
+"end": 48.343
+},
+{
+"text": "Tell",
+"start": 48.381,
+"end": 48.673
+},
+{
+"text": "me",
+"start": 48.699,
+"end": 48.894
+},
+{
+"text": "below.",
+"start": 48.911,
+"end": 49.252
+}
+]

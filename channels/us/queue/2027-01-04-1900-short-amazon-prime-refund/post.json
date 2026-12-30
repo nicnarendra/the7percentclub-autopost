@@ -1,0 +1,30 @@
+{
+  "day": 41,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-04T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Amazon Paid $2.5 Billion Over Prime. You Might Be Owed Up to $200 #Shorts",
+    "description": "Amazon agreed to a $2.5 billion FTC settlement over how it signed people up for Prime and how hard it was to cancel. $1.5 billion goes back to customers, up to $200 each, paid automatically through April 2027, and each payment expires 60 days after it's sent. Here's how to make sure you don't miss yours, plus the one click that saves about $41 a year on Prime.\n\nNumbers in this video:\n• $2.5 billion settlement: $1.5 billion for refunds and a $1 billion civil penalty; FTC allegations that Amazon enrolled tens of millions of customers without their knowledge or consent and made cancelling difficult; payments up to $51 plus up to $149 more, up to $200 in total; no claim needed; paid by check, PayPal or Venmo; payments expire 60 days after they are issued; refunds continue through April 2027; eligibility: joined through the challenged sign-up flow or tried to cancel online between 23 Jun 2019 and 23 Jun 2025, and used no more than 20 Prime benefits in any 12 months. FTC refunds page: https://www.ftc.gov/enforcement/refunds/amazon-refunds\n• Settlement announced 25 Sep 2025; the claim window closed 27 Jul 2026; the extra $149 depends on how many payments are accepted. Fortune, 30 Nov 2026: https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/\n• Prime costs $139 a year or $14.99 a month in the US (DealNews, Dec 2026): https://www.dealnews.com/features/amazon-prime/cost/\n• Our maths: $14.99 x 12 = $179.88; minus $139 = $40.88 a year.\n\nDid you get your Amazon refund? 👇\n\nDrawn illustration; no brand artwork or logos used. Not affiliated with Amazon. Amazon settled the FTC case; the claims in this video are the FTC's allegations.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Hidden Agenda\", \"Sneaky Snitch\", \"Funky Chunk\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #amazon #amazonprime #refund #personalfinance",
+    "tags": [
+      "amazon prime",
+      "amazon refund",
+      "ftc settlement",
+      "amazon prime settlement",
+      "subscriptions",
+      "save money",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Did you get your Amazon refund?",
+  "script": "plans/scripts/scripts-us-2026-12-30-v2.md #1",
+  "script_approved": "Owner approved script 30 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5 (delivery box, JOIN conveyor, cancel maze, fine/refund split to courthouse and mailbox, 60-day calendar, monthly vs annual tags, switch button); no brand logo drawn; voice am_michael, whisper QA ok; sound_check OK, -14.3 LUFS; synthetic false; sources: FTC refunds page Nov 2026; Fortune Nov 2026; DealNews Dec 2026; own maths"
+}

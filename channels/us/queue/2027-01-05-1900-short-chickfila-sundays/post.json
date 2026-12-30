@@ -1,0 +1,30 @@
+{
+  "day": 42,
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-05T19:00:00-05:00",
+  "platforms": [
+    "youtube"
+  ],
+  "youtube": {
+    "title": "Chick-fil-A Closes Every Sunday. It Still Made $23.9 Billion. How? #Shorts",
+    "description": "Chick-fil-A has been closed every Sunday since 1946, and it still sold $23.9 billion in the US in 2025, with its average restaurant selling nearly twice as much as a McDonald's. Its CEO says he has never even worked out what Sundays cost. Here's why the closed day works, and how to copy it: one day a week with no eating out is about $590 a year.\n\nNumbers in this video:\n• $23.9 billion in 2025 sales while closed every Sunday; CEO Andrew Cathy on NBC's Today (14 Oct 2026), asked if he had calculated the lost Sunday sales: \"I never have because it's never something that we're entertaining\"; Truett Cathy started closing on Sundays in 1946 to give himself and his staff a day of rest. Fortune, 22 Oct 2026: https://fortune.com/2026/10/22/chick-fil-a-ceo-andrew-cathy-sunday-closures-lost-sales/\n• US systemwide sales up 5.2% to nearly $24 billion in 2025, 3,287 US locations (franchise disclosure document). AJC, 9 Apr 2026: https://www.ajc.com/business/2026/04/chick-fil-a-grew-us-sales-to-nearly-24b-last-year\n• Average sales per US restaurant, year-end 2025: Chick-fil-A $7.7 million (QSR estimate), McDonald's $4.1 million. QSR Magazine, Aug 2026: https://www.qsrmagazine.com/story/these-20-fast-food-chains-earn-the-most-per-restaurant/\n• US households spent $10,633 on food in 2025, $6,491 of it at home, so $4,142 away from home. BLS, The Economics Daily, 20 Nov 2026: https://www.bls.gov/opub/ted/2026/households-spent-an-average-of-10633-on-food-in-2025.htm\n• Our maths: $4,142 / 7 = $592 a year; x 10 = $5,920, before inflation. Your number depends on your spending.\n\nShould Chick-fil-A open on Sundays? 👇\n\nDrawn illustration; no brand artwork or logos used. Not affiliated with Chick-fil-A or McDonald's.\n\nMusic (Kevin MacLeod, incompetech.com, CC BY 4.0):\n\"Sneaky Snitch\", \"Easy Lemon\", \"Funky Chunk\"\n\n📌 Educational content only, not financial advice.\n\n#shorts #chickfila #fastfood #savemoney #personalfinance",
+    "tags": [
+      "chick-fil-a",
+      "closed on sunday",
+      "fast food",
+      "business model",
+      "eating out",
+      "save money",
+      "the boring rich club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "money-mistakes",
+    "synthetic": false
+  },
+  "question": "Should Chick-fil-A open on Sundays?",
+  "script": "plans/scripts/scripts-us-2026-12-30-v2.md #2",
+  "script_approved": "Owner approved script 30 Dec 2026 (\"Approved\")",
+  "checks": "originality ok (new story, own maths); layouts new vs last 5 (closed restaurant, week strip, per-store bars, interview with mic stand, 1946 sepia, Monday car line, takeout bags, coin stacks); no brand logo drawn; voice am_michael, whisper QA ok; sound_check OK, -14.0 LUFS; synthetic false; sources: Fortune Oct 2026; AJC Apr 2026; QSR Magazine Aug 2026; BLS Nov 2026; own maths"
+}
