@@ -1,11 +1,39 @@
 {
- "run_at_ist": "2026-12-29 15:00",
- "data_date": "2026-12-29",
+ "run_at_ist": "2026-12-30 15:00",
+ "data_date": "2026-12-30",
  "report": "day",
- "trades": 0,
- "value_cr": 0,
+ "trades": 3,
+ "value_cr": 650.71,
  "names_published": false,
- "prices_found": 0,
- "nse_stamp": "-",
- "rows": []
+ "prices_found": 3,
+ "nse_stamp": "30-Dec-2026 14:08:46",
+ "rows": [
+  {
+   "session": "Session 2",
+   "symbol": "GMRAIRPORT",
+   "price": 90.9,
+   "prev_close": 92.59,
+   "qty": 34000000.0,
+   "value_cr": 309.06,
+   "time": "14:05"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "MPIMANIPAL",
+   "price": 274.15,
+   "prev_close": 270.75,
+   "qty": 9000000.0,
+   "value_cr": 246.735,
+   "time": "14:05"
+  },
+  {
+   "session": "Session 2",
+   "symbol": "DIVISLAB",
+   "price": 12655.97,
+   "prev_close": 13253.0,
+   "qty": 75000.0,
+   "value_cr": 94.919775,
+   "time": "14:08"
+  }
+ ]
 }
