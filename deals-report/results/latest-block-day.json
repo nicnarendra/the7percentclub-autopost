@@ -1,39 +1,30 @@
 {
- "run_at_ist": "2026-12-30 15:00",
- "data_date": "2026-12-30",
+ "run_at_ist": "2026-12-31 15:00",
+ "data_date": "2026-12-31",
  "report": "day",
- "trades": 3,
- "value_cr": 650.71,
+ "trades": 2,
+ "value_cr": 133.75,
  "names_published": false,
- "prices_found": 3,
- "nse_stamp": "30-Dec-2026 14:08:46",
+ "prices_found": 2,
+ "nse_stamp": "31-Dec-2026 14:05:17",
  "rows": [
   {
    "session": "Session 2",
-   "symbol": "GMRAIRPORT",
-   "price": 90.9,
-   "prev_close": 92.59,
-   "qty": 34000000.0,
-   "value_cr": 309.06,
-   "time": "14:05"
-  },
-  {
-   "session": "Session 2",
-   "symbol": "MPIMANIPAL",
-   "price": 274.15,
-   "prev_close": 270.75,
-   "qty": 9000000.0,
-   "value_cr": 246.735,
-   "time": "14:05"
-  },
-  {
-   "session": "Session 2",
    "symbol": "DIVISLAB",
-   "price": 12655.97,
-   "prev_close": 13253.0,
-   "qty": 75000.0,
-   "value_cr": 94.919775,
-   "time": "14:08"
+   "price": 12575.47,
+   "prev_close": 13290.0,
+   "qty": 65000.0,
+   "value_cr": 81.740555,
+   "time": "14:05"
+  },
+  {
+   "session": "Session 1",
+   "symbol": "SHADOWFAX",
+   "price": 325.05,
+   "prev_close": 335.1,
+   "qty": 1600000.0,
+   "value_cr": 52.008,
+   "time": "08:45"
   }
  ]
 }
