@@ -203,12 +203,20 @@ def slot_board(now):
                      "live" if plats and all(v == "live" for v in plats.values()) else
                      "partly_live" if any(v == "live" for v in plats.values()) else
                      "scheduled" if plats and all(v in ("scheduled", "live", "posts_at_slot") for v in plats.values()) else "pending")
+            # Just after a slot the robot has not run its live check yet (it runs 3 min after the slot and the
+            # result is saved a few minutes later). On 31 Dec the 05:40 check read "scheduled" for two Shorts
+            # that were already public. Say plainly that the check is still to come.
+            if passed and state == "scheduled" and now - due < dt.timedelta(minutes=20):
+                state = "confirming"
+            elif passed and state == "scheduled":
+                state = "not_confirmed"
             row = {"channel": ch["name"], "item": d.name, "slot_ist": ist(due), "slot": due.isoformat(),
                    "slot_passed": passed, "state": state, "platforms": plats}
-            if passed and res.get("youtube", {}).get("id") and not cfg.get("youtube_embeds_off"):
+            if passed and res.get("youtube", {}).get("id"):
                 v = res["youtube"]["id"]
                 row["youtube_url"] = f"https://www.youtube.com/watch?v={v}"
-                row["youtube_check_url"] = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={v}&format=json"
+                if not cfg.get("youtube_embeds_off"):  # oEmbed answers 401 for videos with embedding off
+                    row["youtube_check_url"] = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={v}&format=json"
             out.append(row)
     return sorted(out, key=lambda r: r["slot"])
 
@@ -230,7 +238,10 @@ def main():
     if os.environ.get("PUBLIC_STATUS"):  # status/watch.json, readable at raw.githubusercontent.com with no login
         board = {"checked_at": now.isoformat(), "checked_at_ist": ist(now),
                  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). "
-                         "Older than 4 hours means the robots are not running.",
+                         "Older than 4 hours means the robots are not running. State 'confirming' means the slot "
+                         "passed under 20 minutes ago and the live check is still running: not a problem. "
+                         "'not_confirmed' means 20+ minutes past the slot with no live check: a problem. "
+                         "Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
                  "problems": [re.sub(r"[*`]", "", p["text"]) for p in problems], "slots": slot_board(now)}
         (ROOT / "status" / "watch.json").write_text(json.dumps(board, indent=1, ensure_ascii=False) + "\n")
 
