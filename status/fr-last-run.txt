@@ -1,11 +1,8 @@
-mode=post channel=fr at 2026-12-30T22:51:20Z
+mode=post channel=fr at 2026-12-31T00:02:35Z
 Channel: The Fileroom (fr)
-== 2027-01-01-1900-short-dunbar-inside-job-v2: scheduling now on youtube; they publish it themselves at 2027-01-01T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/ywDxzSmqwJo
-== 2027-01-01-1900-short-dunbar-inside-job: taken off the schedule, kept private (PwCs6b5T3Xc)
 == 2027-01-02-1900-short-dillinger-wooden-gun: kept on schedule until 2027-01-02-1900-short-dillinger-wooden-gun-v2 is uploaded
+== 2026-12-30-1900-short-dannemora-escape-v2: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2027-01-01-1900-short-dunbar-inside-job-v2: title/description/tags updated
-2027-01-01-1900-short-dunbar-inside-job-v2: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 13, videos 30, views 11019
+2026-12-30-1900-short-dannemora-escape-v2: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 13, videos 31, views 11019
 Analytics saved to status/analytics-fr.json: 28 videos with data
