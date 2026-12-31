@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:03:15.001795+00:00",
+ "generated_at": "2026-12-31T23:07:09.738321+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2026-12-31"
   ],
   "channel": {
-   "viewCount": "6819",
+   "viewCount": "7260",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "44"
@@ -81,7 +81,7 @@
     "averageViewPercentage": 67.68,
     "subscribersGained": 0,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Ford Pawned Its Own Logo for $23.5 Billion. Then the Crash Came #Shorts",
     "format": "short",
@@ -179,6 +179,21 @@
     "publish_at": "2026-12-03T19:00:00-05:00"
    },
    {
+    "video": "n5ugfkn8MVA",
+    "views": 69,
+    "estimatedMinutesWatched": 25,
+    "averageViewDuration": 39,
+    "averageViewPercentage": 66.36,
+    "subscribersGained": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   },
+   {
     "video": "eP8xH8Y5JRc",
     "views": 59,
     "estimatedMinutesWatched": 8,
@@ -239,8 +254,23 @@
     "publish_at": "2026-12-05T19:00:00-05:00"
    },
    {
+    "video": "uKNhkyFyu3k",
+    "views": 42,
+    "estimatedMinutesWatched": 10,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 49.56,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "McDonald's Sells Burgers. It Makes More From Rent ($10.4 Billion) #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-29T19:00:00-05:00"
+   },
+   {
     "video": "JDSeJEy4AsU",
-    "views": 28,
+    "views": 30,
     "estimatedMinutesWatched": 78,
     "averageViewDuration": 274,
     "averageViewPercentage": 73.83,
@@ -327,21 +357,6 @@
     "format": "short",
     "playlist": "debt",
     "publish_at": "2026-12-27T19:00:00-05:00"
-   },
-   {
-    "video": "n5ugfkn8MVA",
-    "views": 20,
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 64.4,
-    "subscribersGained": 0,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "title": null,
-    "format": null,
-    "playlist": null,
-    "publish_at": null
    },
    {
     "video": "Kr9sdTIt6f8",
@@ -449,6 +464,21 @@
     "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
+    "video": "6L5AWwfvI8E",
+    "views": 3,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 314,
+    "averageViewPercentage": 63.39,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Costco's Founder Threatened to Kill His CEO Over a $1.50 Hot Dog. Here's Why",
+    "format": "long",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-29T15:00:00-05:00"
+   },
+   {
     "video": "Zdw4nS8B1sI",
     "views": 3,
     "estimatedMinutesWatched": 0,
@@ -479,6 +509,21 @@
     "publish_at": "2026-11-29T19:00:00-05:00"
    },
    {
+    "video": "AALGLsbIaac",
+    "views": 2,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 243,
+    "averageViewPercentage": 60.83,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 1,
+    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
+    "format": "long",
+    "playlist": "debt",
+    "publish_at": "2026-12-06T15:00:00-05:00"
+   },
+   {
     "video": "9t64sSYmMOg",
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -492,21 +537,6 @@
     "format": "long",
     "playlist": "start-here",
     "publish_at": "2026-11-25T15:00:00-05:00"
-   },
-   {
-    "video": "AALGLsbIaac",
-    "views": 1,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 399,
-    "averageViewPercentage": 99.88,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Credit Score Explained: The $8,000 Difference on One Car Loan",
-    "format": "long",
-    "playlist": "debt",
-    "publish_at": "2026-12-06T15:00:00-05:00"
    },
    {
     "video": "SLDtafE160w",
@@ -572,19 +602,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3362
+    3448
    ],
    [
     "YT_SEARCH",
-    140
+    143
    ],
    [
     "YT_OTHER_PAGE",
-    58
+    59
    ],
    [
     "RELATED_VIDEO",
-    18
+    19
    ],
    [
     "EXT_URL",
@@ -595,16 +625,16 @@
     3
    ],
    [
+    "NO_LINK_OTHER",
+    2
+   ],
+   [
     "YT_CHANNEL",
     2
    ],
    [
     "PLAYLIST",
     2
-   ],
-   [
-    "NO_LINK_OTHER",
-    1
    ]
   ]
  },
@@ -1065,7 +1095,7 @@
    "format": "short",
    "title": "Jeff Bezos's Parents Put $245,000 Into Amazon in 1995 #Shorts",
    "publish_at": "2027-01-02T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "VtlliXOlTDk",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "index-funds"
