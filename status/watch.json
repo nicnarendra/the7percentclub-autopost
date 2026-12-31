@@ -1,34 +1,9 @@
 {
- "checked_at": "2026-12-31T16:38:42.412401+05:30",
- "checked_at_ist": "31 Dec 16:38 IST",
+ "checked_at": "2026-12-31T18:06:35.260271+05:30",
+ "checked_at_ist": "31 Dec 18:06 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-29-1900-short-mcdonalds-rent",
-   "slot_ist": "30 Dec 05:30 IST",
-   "slot": "2026-12-29T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=uKNhkyFyu3k",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=uKNhkyFyu3k&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-29-1900-short-baker-street-v2",
-   "slot_ist": "30 Dec 05:30 IST",
-   "slot": "2026-12-29T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=oy94ydbnkg4"
-  },
   {
    "channel": "The 7% Club",
    "item": "2026-12-30-1900-holy-grail",
@@ -207,6 +182,30 @@
    "item": "2027-01-01-1900-short-dunbar-inside-job-v2",
    "slot_ist": "02 Jan 05:30 IST",
    "slot": "2027-01-01T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The 7% Club",
+   "item": "2027-01-02-1900-buyer-seller",
+   "slot_ist": "02 Jan 19:00 IST",
+   "slot": "2027-01-02T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled",
+    "facebook": "scheduled",
+    "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "Kahani Wala",
+   "item": "2027-01-02-1900-story-court-sun",
+   "slot_ist": "02 Jan 19:00 IST",
+   "slot": "2027-01-02T19:00:00+05:30",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
