@@ -33,14 +33,16 @@
     "youtube": {
       "id": "E_4cfxPfUWg",
       "url": "https://youtube.com/shorts/E_4cfxPfUWg",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2026-12-30T19:00:00-05:00",
       "posted_at": "2026-12-29T04:30:07.194413+05:30",
       "seo": {
         "metadata": true,
         "captions": true,
-        "playlist": "money-mistakes"
-      }
+        "playlist": "money-mistakes",
+        "comment": true
+      },
+      "live_confirmed": "2026-12-31T05:33:12.316160+05:30"
     }
   }
 }
