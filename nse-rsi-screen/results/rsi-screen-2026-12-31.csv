@@ -1,0 +1,5 @@
+exchange,symbol,name,isin,monthly_rsi,weekly_rsi,daily_rsi,close,last_date
+BSE,APPL,Aptus Pharma Limited,INE15XJ01010,90.8,64.6,39.1,440.0,2026-12-31
+BSE,SHRINIWAS,Shri Niwas Leasing and Finance,INE201F01015,84.4,60.7,41.2,36.6,2026-12-31
+BSE,PERVASIVE,Pervasive Commodities Limited,INE443P01038,90.4,63.9,42.7,27.11,2026-12-31
+BSE,YAANENT,YAAN ENTERPRISES LIMITED,INE969E01010,80.2,66.4,42.7,196.65,2026-12-31
