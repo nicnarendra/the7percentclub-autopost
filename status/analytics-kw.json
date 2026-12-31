@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T13:37:20.559911+00:00",
+ "generated_at": "2026-12-31T13:34:52.590534+00:00",
  "channel": "Kahani Wala",
  "youtube": {
   "window": [
-   "2026-12-02",
-   "2026-12-30"
+   "2026-12-03",
+   "2026-12-31"
   ],
   "channel": {
-   "viewCount": "8169",
+   "viewCount": "8171",
    "subscriberCount": "27",
    "hiddenSubscriberCount": false,
-   "videoCount": "44"
+   "videoCount": "45"
   },
   "videos": [
    {
@@ -57,6 +57,21 @@
     "format": "short",
     "playlist": null,
     "publish_at": "2026-12-27T19:00:00+05:30"
+   },
+   {
+    "video": "WKdnrvY_DCM",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "रोटी बन गई भारत का नक्शा! 🫓 Pinky ki Roti | Funny Hindi Kahani #shorts",
+    "format": "short",
+    "playlist": null,
+    "publish_at": "2026-12-28T19:00:00+05:30"
    }
   ],
   "traffic_sources": [
@@ -66,7 +81,7 @@
    ],
    [
     "SHORTS",
-    3
+    4
    ],
    [
     "NO_LINK_OTHER",
