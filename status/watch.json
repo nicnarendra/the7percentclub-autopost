@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-31T04:33:07.780106+05:30",
- "checked_at_ist": "31 Dec 04:33 IST",
+ "checked_at": "2026-12-31T05:32:37.974554+05:30",
+ "checked_at_ist": "31 Dec 05:32 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
  "problems": [],
  "slots": [
@@ -128,18 +128,20 @@
    "item": "2026-12-30-1900-short-new-car-6400",
    "slot_ist": "31 Dec 05:30 IST",
    "slot": "2026-12-30T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=E_4cfxPfUWg",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=E_4cfxPfUWg&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2026-12-30-1900-short-dannemora-escape-v2",
    "slot_ist": "31 Dec 05:30 IST",
    "slot": "2026-12-30T19:00:00-05:00",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "scheduled",
    "platforms": {
     "youtube": "scheduled"
