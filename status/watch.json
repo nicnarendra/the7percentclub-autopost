@@ -1,22 +1,9 @@
 {
- "checked_at": "2026-12-31T13:04:33.892995+05:30",
- "checked_at_ist": "31 Dec 13:04 IST",
- "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running.",
+ "checked_at": "2026-12-31T15:05:40.374954+05:30",
+ "checked_at_ist": "31 Dec 15:05 IST",
+ "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-29-1500-costco-hotdog",
-   "slot_ist": "30 Dec 01:30 IST",
-   "slot": "2026-12-29T15:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=6L5AWwfvI8E",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=6L5AWwfvI8E&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-29-1900-short-mcdonalds-rent",
@@ -39,7 +26,8 @@
    "state": "live",
    "platforms": {
     "youtube": "live"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=oy94ydbnkg4"
   },
   {
    "channel": "The 7% Club",
@@ -104,7 +92,8 @@
    "state": "live",
    "platforms": {
     "youtube": "live"
-   }
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=BDuKQELeF6c"
   },
   {
    "channel": "The 7% Club",
