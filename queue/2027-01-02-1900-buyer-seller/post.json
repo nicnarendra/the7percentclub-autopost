@@ -41,5 +41,24 @@
   "approved": true,
   "hold": false,
   "approved_note": "Owner said \"Schedule all six\" in the app on 28 Dec 2026, 4:08 PM IST, after watching the six previews (page \"7% Club: 7 Shorts for 2 to 8 Jan\")",
-  "source_build": "branch claude/project-thread-k81sto remakes/build/buyer-seller"
+  "source_build": "branch claude/project-thread-k81sto remakes/build/buyer-seller",
+  "results": {
+    "youtube": {
+      "id": "Oi2qfYTckV0",
+      "url": "https://youtube.com/shorts/Oi2qfYTckV0",
+      "privacy": "private",
+      "scheduled_for": "2027-01-02T19:00:00+05:30",
+      "posted_at": "2026-12-31T17:58:02.429392+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "trading-lessons"
+      }
+    },
+    "facebook": {
+      "id": "2284172482478889",
+      "url": "https://www.facebook.com/reel/2284172482478889",
+      "scheduled_for": "2027-01-02T19:00:00+05:30",
+      "posted_at": "2026-12-31T17:58:11.599211+05:30"
+    }
+  }
 }
