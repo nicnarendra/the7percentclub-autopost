@@ -1,7 +1,13 @@
-mode=post channel=fr at 2027-01-01T00:02:02Z
+mode=post channel=fr at 2027-01-01T18:31:18Z
 Channel: The Fileroom (fr)
-== 2026-12-31-1900-short-fortaleza-tunnel-v2: live on time (YouTube scheduled publish worked)
+== 2027-01-03-1500-hoffa: scheduling now on youtube; they publish it themselves at 2027-01-03T15:00:00-05:00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2027-01-03-1500-hoffa/part00
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2027-01-03-1500-hoffa/part01
+   downloading https://raw.githubusercontent.com/nicnarendra/the7percentclub-autopost/media/fr-2027-01-03-1500-hoffa/part02
+   youtube: OK https://youtube.com/watch?v=wmRc6fPIMnc
 Channel profile is managed by hand in Studio; skipped
-2026-12-31-1900-short-fortaleza-tunnel-v2: link comment posted (pin it in Studio for best results)
-Profile picture saved to status/fr-avatar.jpg; subscribers 13, videos 32, views 11298
+2027-01-03-1500-hoffa: title/description/tags updated
+2027-01-03-1500-hoffa: English captions uploaded
+2027-01-03-1500-hoffa: added to playlist 'Unsolved: Still Open'
+Profile picture saved to status/fr-avatar.jpg; subscribers 13, videos 32, views 11310
 Analytics saved to status/analytics-fr.json: 30 videos with data
