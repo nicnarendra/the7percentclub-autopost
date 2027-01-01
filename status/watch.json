@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-01T18:39:49.993202+05:30",
- "checked_at_ist": "01 Jan 18:39 IST",
+ "checked_at": "2027-01-01T19:14:49.505630+05:30",
+ "checked_at_ist": "01 Jan 19:14 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
@@ -75,12 +75,12 @@
    "item": "2027-01-01-1900-bollinger-tags",
    "slot_ist": "01 Jan 19:00 IST",
    "slot": "2027-01-01T19:00:00+05:30",
-   "slot_passed": false,
+   "slot_passed": true,
    "state": "on_hold",
    "platforms": {
     "youtube": "not_posted",
     "facebook": "not_posted",
-    "instagram": "posts_at_slot"
+    "instagram": "not_posted"
    }
   },
   {
@@ -88,24 +88,28 @@
    "item": "2027-01-01-1900-vwap-v2",
    "slot_ist": "01 Jan 19:00 IST",
    "slot": "2027-01-01T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled",
-    "facebook": "scheduled",
-    "instagram": "posts_at_slot"
-   }
+    "youtube": "live",
+    "facebook": "live",
+    "instagram": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=XHhfc-wyRGQ",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=XHhfc-wyRGQ&format=json"
   },
   {
    "channel": "Kahani Wala",
    "item": "2027-01-01-1900-story-bholu-promise",
    "slot_ist": "01 Jan 19:00 IST",
    "slot": "2027-01-01T19:00:00+05:30",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=b-kGratE9Ns",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=b-kGratE9Ns&format=json"
   },
   {
    "channel": "The Boring Rich Club",
