@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T23:07:09.738321+00:00",
+ "generated_at": "2027-01-01T00:02:08.978493+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-12-03",
-   "2026-12-31"
+   "2026-12-04",
+   "2027-01-01"
   ],
   "channel": {
    "viewCount": "7260",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "44"
+   "videoCount": "45"
   },
   "videos": [
    {
@@ -164,21 +164,6 @@
     "publish_at": "2026-12-15T19:00:00-05:00"
    },
    {
-    "video": "tsLnFrBlq_Y",
-    "views": 74,
-    "estimatedMinutesWatched": 23,
-    "averageViewDuration": 37,
-    "averageViewPercentage": 90.94,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
-    "format": "short",
-    "playlist": "retirement",
-    "publish_at": "2026-12-03T19:00:00-05:00"
-   },
-   {
     "video": "n5ugfkn8MVA",
     "views": 69,
     "estimatedMinutesWatched": 25,
@@ -299,21 +284,6 @@
     "publish_at": "2026-11-27T15:00:00-05:00"
    },
    {
-    "video": "_KSIlstwdG4",
-    "views": 25,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 68.35,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-02T19:00:00-05:00"
-   },
-   {
     "video": "YgyqUB4Ve38",
     "views": 23,
     "estimatedMinutesWatched": 2,
@@ -404,6 +374,21 @@
     "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
+    "video": "tsLnFrBlq_Y",
+    "views": 12,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 35,
+    "averageViewPercentage": 86.84,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
+    "format": "short",
+    "playlist": "retirement",
+    "publish_at": "2026-12-03T19:00:00-05:00"
+   },
+   {
     "video": "v7iHDkJ7QN8",
     "views": 12,
     "estimatedMinutesWatched": 1,
@@ -434,6 +419,21 @@
     "publish_at": "2026-12-25T19:00:00-05:00"
    },
    {
+    "video": "_KSIlstwdG4",
+    "views": 9,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 80.3,
+    "subscribersGained": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
+    "format": "short",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T19:00:00-05:00"
+   },
+   {
     "video": "w-0Z_aLKtfg",
     "views": 9,
     "estimatedMinutesWatched": 22,
@@ -441,27 +441,12 @@
     "averageViewPercentage": 59.31999999999999,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
     "title": "Are You Behind on Retirement? Median Savings by Age (2025 Fed Data)",
     "format": "long",
     "playlist": "retirement",
     "publish_at": "2026-12-03T15:00:00-05:00"
-   },
-   {
-    "video": "fqwyaz-Bo1I",
-    "views": 5,
-    "estimatedMinutesWatched": 7,
-    "averageViewDuration": 113,
-    "averageViewPercentage": 31.480000000000004,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
-    "format": "long",
-    "playlist": "start-here",
-    "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
     "video": "6L5AWwfvI8E",
@@ -522,6 +507,21 @@
     "format": "long",
     "playlist": "debt",
     "publish_at": "2026-12-06T15:00:00-05:00"
+   },
+   {
+    "video": "fqwyaz-Bo1I",
+    "views": 2,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 181,
+    "averageViewPercentage": 50.470000000000006,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
+    "format": "long",
+    "playlist": "start-here",
+    "publish_at": "2026-12-02T15:00:00-05:00"
    },
    {
     "video": "9t64sSYmMOg",
@@ -602,19 +602,19 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3448
+    3373
    ],
    [
     "YT_SEARCH",
-    143
+    140
    ],
    [
     "YT_OTHER_PAGE",
-    59
+    58
    ],
    [
     "RELATED_VIDEO",
-    19
+    17
    ],
    [
     "EXT_URL",

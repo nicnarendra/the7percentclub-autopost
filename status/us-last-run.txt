@@ -1,10 +1,7 @@
-mode=post channel=us at 2026-12-31T23:07:03Z
+mode=post channel=us at 2027-01-01T00:02:06Z
 Channel: The Boring Rich Club (us)
-== 2027-01-02-1900-short-bezos-parents-245k: scheduling now on youtube; they publish it themselves at 2027-01-02T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/VtlliXOlTDk
+== 2026-12-31-1900-short-lego-said-no: live on time (YouTube scheduled publish worked)
 Channel description, keywords, country and language updated
-2027-01-02-1900-short-bezos-parents-245k: title/description/tags updated
-2027-01-02-1900-short-bezos-parents-245k: English captions uploaded
-2027-01-02-1900-short-bezos-parents-245k: added to playlist 'Index Funds & ETFs for Beginners'
-Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 44, views 7260
+2026-12-31-1900-short-lego-said-no: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/us-avatar.jpg; subscribers 9, videos 45, views 7260
 Analytics saved to status/analytics-us.json: 39 videos with data
