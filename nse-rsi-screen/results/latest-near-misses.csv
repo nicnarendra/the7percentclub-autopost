@@ -1,4 +1,2 @@
 exchange,symbol,name,isin,monthly_rsi,weekly_rsi,daily_rsi,close,last_date
-BSE,GALXBRG,GALAXY BEARINGS LTD.,INE020S01012,62.9,65.9,43.1,1204.3,2026-12-31
-BSE,AERPACE,Aerpace Industries Limited,INE175N01023,67.7,66.6,43.5,68.23,2026-12-31
-NSE,ROSSTECH,Rossell Techsys Limited,INE0OJW01016,73.6,60.8,44.2,1535.8,2026-12-31
+NSE,ROSSTECH,Rossell Techsys Limited,INE0OJW01016,73.0,60.1,43.4,1525.4,2027-01-01
