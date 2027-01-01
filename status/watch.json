@@ -1,50 +1,9 @@
 {
- "checked_at": "2027-01-01T06:50:57.519928+05:30",
- "checked_at_ist": "01 Jan 06:50 IST",
+ "checked_at": "2027-01-01T07:28:42.235792+05:30",
+ "checked_at_ist": "01 Jan 07:28 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-30-1900-holy-grail",
-   "slot_ist": "30 Dec 19:00 IST",
-   "slot": "2026-12-30T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "on_hold",
-   "platforms": {
-    "youtube": "not_posted",
-    "facebook": "not_posted",
-    "instagram": "not_posted"
-   }
-  },
-  {
-   "channel": "The 7% Club",
-   "item": "2026-12-30-1900-jhunjhunwala-v2",
-   "slot_ist": "30 Dec 19:00 IST",
-   "slot": "2026-12-30T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live",
-    "facebook": "live",
-    "instagram": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=YQTajGxoMjk",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=YQTajGxoMjk&format=json"
-  },
-  {
-   "channel": "Kahani Wala",
-   "item": "2026-12-30-1900-story-jungle-express",
-   "slot_ist": "30 Dec 19:00 IST",
-   "slot": "2026-12-30T19:00:00+05:30",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=N-wGMV0XqSE",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=N-wGMV0XqSE&format=json"
-  },
   {
    "channel": "The Boring Rich Club",
    "item": "2026-12-30-1900-short-new-car-6400",
