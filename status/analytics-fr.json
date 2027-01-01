@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T23:06:50.212342+00:00",
+ "generated_at": "2027-01-01T00:02:04.933005+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-12-03",
-   "2026-12-31"
+   "2026-12-04",
+   "2027-01-01"
   ],
   "channel": {
    "viewCount": "11298",
    "subscriberCount": "13",
    "hiddenSubscriberCount": false,
-   "videoCount": "31"
+   "videoCount": "32"
   },
   "videos": [
    {
@@ -300,10 +300,10 @@
    },
    {
     "video": "eud_W7ovaYo",
-    "views": 35,
-    "estimatedMinutesWatched": 202,
-    "averageViewDuration": 533,
-    "averageViewPercentage": 57.34,
+    "views": 34,
+    "estimatedMinutesWatched": 196,
+    "averageViewDuration": 540,
+    "averageViewPercentage": 58.03,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
@@ -359,21 +359,6 @@
     "publish_at": "2026-12-05T22:25:30+05:30"
    },
    {
-    "video": "mgl6vX3Y-_k",
-    "views": 19,
-    "estimatedMinutesWatched": 151,
-    "averageViewDuration": 1509,
-    "averageViewPercentage": 3019.14,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "D.B. Cooper's parachute could never open #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-02T21:30:00+05:30"
-   },
-   {
     "video": "DzfKjxp97Vs",
     "views": 17,
     "estimatedMinutesWatched": 4,
@@ -419,6 +404,21 @@
     "publish_at": "2026-12-19T15:00:00-05:00"
    },
    {
+    "video": "mgl6vX3Y-_k",
+    "views": 8,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 63.47999999999999,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "D.B. Cooper's parachute could never open #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-02T21:30:00+05:30"
+   },
+   {
     "video": "oPA7XoQBY_I",
     "views": 7,
     "estimatedMinutesWatched": 2,
@@ -435,7 +435,7 @@
    },
    {
     "video": "dVfZ4Dfli1o",
-    "views": 3,
+    "views": 2,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 55,
     "averageViewPercentage": 109.27,
@@ -467,11 +467,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    10472
+    10461
    ],
    [
     "YT_SEARCH",
-    191
+    190
    ],
    [
     "RELATED_VIDEO",
@@ -487,7 +487,7 @@
    ],
    [
     "SUBSCRIBER",
-    22
+    21
    ],
    [
     "NO_LINK_OTHER",

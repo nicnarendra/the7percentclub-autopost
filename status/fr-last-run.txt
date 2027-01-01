@@ -1,10 +1,7 @@
-mode=post channel=fr at 2026-12-31T23:06:44Z
+mode=post channel=fr at 2027-01-01T00:02:02Z
 Channel: The Fileroom (fr)
-== 2027-01-02-1900-short-dillinger-wooden-gun-v2: scheduling now on youtube; they publish it themselves at 2027-01-02T19:00:00-05:00
-   youtube: OK https://youtube.com/shorts/Z5fQAnhQ64I
-== 2027-01-02-1900-short-dillinger-wooden-gun: taken off the schedule, kept private (5B1CoyGQB_k)
+== 2026-12-31-1900-short-fortaleza-tunnel-v2: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2027-01-02-1900-short-dillinger-wooden-gun-v2: title/description/tags updated
-2027-01-02-1900-short-dillinger-wooden-gun-v2: added to playlist 'Case Files in 60 Seconds'
-Profile picture saved to status/fr-avatar.jpg; subscribers 13, videos 31, views 11298
+2026-12-31-1900-short-fortaleza-tunnel-v2: link comment posted (pin it in Studio for best results)
+Profile picture saved to status/fr-avatar.jpg; subscribers 13, videos 32, views 11298
 Analytics saved to status/analytics-fr.json: 30 videos with data
