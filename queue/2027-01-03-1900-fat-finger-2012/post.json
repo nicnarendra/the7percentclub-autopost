@@ -41,5 +41,24 @@
   "approved": true,
   "hold": false,
   "approved_note": "Owner said \"Schedule all six\" in the app on 28 Dec 2026, 4:08 PM IST, after watching the six previews (page \"7% Club: 7 Shorts for 2 to 8 Jan\")",
-  "source_build": "branch claude/project-thread-k81sto remakes/build/fat-finger-2012"
+  "source_build": "branch claude/project-thread-k81sto remakes/build/fat-finger-2012",
+  "results": {
+    "youtube": {
+      "id": "bD0dVE_OV34",
+      "url": "https://youtube.com/shorts/bD0dVE_OV34",
+      "privacy": "private",
+      "scheduled_for": "2027-01-03T19:00:00+05:30",
+      "posted_at": "2027-01-01T18:28:06.420278+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "trading-lessons"
+      }
+    },
+    "facebook": {
+      "id": "1919090649286272",
+      "url": "https://www.facebook.com/reel/1919090649286272",
+      "scheduled_for": "2027-01-03T19:00:00+05:30",
+      "posted_at": "2027-01-01T18:28:16.117267+05:30"
+    }
+  }
 }
