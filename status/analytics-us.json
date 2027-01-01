@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:02:08.978493+00:00",
+ "generated_at": "2027-01-01T23:08:41.624322+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
@@ -7,7 +7,7 @@
    "2027-01-01"
   ],
   "channel": {
-   "viewCount": "7260",
+   "viewCount": "7451",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "45"
@@ -44,6 +44,21 @@
     "publish_at": "2026-12-19T19:00:00-05:00"
    },
    {
+    "video": "E_4cfxPfUWg",
+    "views": 388,
+    "estimatedMinutesWatched": 123,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 62.580000000000005,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "Got a New Car? It Loses About $6,400 in Year One #Shorts",
+    "format": "short",
+    "playlist": "money-mistakes",
+    "publish_at": "2026-12-30T19:00:00-05:00"
+   },
+   {
     "video": "VnYUBcb6HgU",
     "views": 261,
     "estimatedMinutesWatched": 97,
@@ -75,10 +90,10 @@
    },
    {
     "video": "peWPCe47ETk",
-    "views": 249,
-    "estimatedMinutesWatched": 91,
-    "averageViewDuration": 33,
-    "averageViewPercentage": 67.68,
+    "views": 247,
+    "estimatedMinutesWatched": 89,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 65.98,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -165,10 +180,10 @@
    },
    {
     "video": "n5ugfkn8MVA",
-    "views": 69,
-    "estimatedMinutesWatched": 25,
-    "averageViewDuration": 39,
-    "averageViewPercentage": 66.36,
+    "views": 81,
+    "estimatedMinutesWatched": 29,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 63.66,
     "subscribersGained": 0,
     "likes": 3,
     "comments": 0,
@@ -240,10 +255,10 @@
    },
    {
     "video": "uKNhkyFyu3k",
-    "views": 42,
-    "estimatedMinutesWatched": 10,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 49.56,
+    "views": 48,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 47.85,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -255,10 +270,10 @@
    },
    {
     "video": "JDSeJEy4AsU",
-    "views": 30,
+    "views": 31,
     "estimatedMinutesWatched": 78,
-    "averageViewDuration": 274,
-    "averageViewPercentage": 73.83,
+    "averageViewDuration": 260,
+    "averageViewPercentage": 69.99,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -321,7 +336,7 @@
     "averageViewPercentage": 39.16,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "shares": 0,
     "title": "Got a Credit Card Bill in January? Pay the Minimum and It Takes 7 Years #Shorts",
     "format": "short",
@@ -450,10 +465,10 @@
    },
    {
     "video": "6L5AWwfvI8E",
-    "views": 3,
+    "views": 7,
     "estimatedMinutesWatched": 5,
-    "averageViewDuration": 314,
-    "averageViewPercentage": 63.39,
+    "averageViewDuration": 111,
+    "averageViewPercentage": 22.47,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 0,
@@ -602,15 +617,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3373
+    3767
    ],
    [
     "YT_SEARCH",
-    140
+    150
    ],
    [
     "YT_OTHER_PAGE",
-    58
+    66
    ],
    [
     "RELATED_VIDEO",
@@ -618,15 +633,15 @@
    ],
    [
     "EXT_URL",
-    4
+    5
+   ],
+   [
+    "NO_LINK_OTHER",
+    3
    ],
    [
     "SUBSCRIBER",
     3
-   ],
-   [
-    "NO_LINK_OTHER",
-    2
    ],
    [
     "YT_CHANNEL",
@@ -1105,7 +1120,7 @@
    "format": "short",
    "title": "Trader Joe's Has No Sales, No Coupons, No Loyalty Card. On Purpose #Shorts",
    "publish_at": "2027-01-03T19:00:00-05:00",
-   "youtube_id": null,
+   "youtube_id": "W9s0e7UNcz4",
    "instagram_id": null,
    "facebook_id": null,
    "playlist": "money-mistakes"

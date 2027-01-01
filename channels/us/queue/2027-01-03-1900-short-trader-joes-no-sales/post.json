@@ -28,5 +28,19 @@
   "script_approved": "Owner approved script 28 Dec 2026 (\"Approved\")",
   "checks": "originality ok (new story, own maths); layouts new vs last 5 (cheque, odds pie, survivorship cheques / storefront stamps, shelf compare, flipping own-brand boxes, cans, cart); no brand logo drawn; voice am_michael; sound_check OK, -14.4 LUFS; synthetic false; sources: Robin Report 2021; Tasting Table 2024; Chowhound 2024; FoodNavigator/Packaged Facts 2014; BLS Nov 2026; PLMA/Circana via Shelby Report Nov 2026; own maths",
   "approved": true,
-  "approved_note": "Owner approved the video (\"Approved\", 28 Dec 2026)"
+  "approved_note": "Owner approved the video (\"Approved\", 28 Dec 2026)",
+  "results": {
+    "youtube": {
+      "id": "W9s0e7UNcz4",
+      "url": "https://youtube.com/shorts/W9s0e7UNcz4",
+      "privacy": "private",
+      "scheduled_for": "2027-01-03T19:00:00-05:00",
+      "posted_at": "2027-01-02T04:38:37.589094+05:30",
+      "seo": {
+        "metadata": true,
+        "captions": true,
+        "playlist": "money-mistakes"
+      }
+    }
+  }
 }
