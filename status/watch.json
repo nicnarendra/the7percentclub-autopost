@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-01T23:17:35.326210+05:30",
- "checked_at_ist": "01 Jan 23:17 IST",
+ "checked_at": "2027-01-02T00:10:38.305608+05:30",
+ "checked_at_ist": "02 Jan 00:10 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
@@ -173,6 +173,17 @@
    "item": "2027-01-02-1900-short-dillinger-wooden-gun-v2",
    "slot_ist": "03 Jan 05:30 IST",
    "slot": "2027-01-02T19:00:00-05:00",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
+   }
+  },
+  {
+   "channel": "The Fileroom",
+   "item": "2027-01-03-1500-hoffa",
+   "slot_ist": "04 Jan 01:30 IST",
+   "slot": "2027-01-03T15:00:00-05:00",
    "slot_passed": false,
    "state": "scheduled",
    "platforms": {
