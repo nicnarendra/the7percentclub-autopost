@@ -31,13 +31,15 @@
     "youtube": {
       "id": "ywDxzSmqwJo",
       "url": "https://youtube.com/shorts/ywDxzSmqwJo",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2027-01-01T19:00:00-05:00",
       "posted_at": "2026-12-31T04:21:22.968788+05:30",
       "seo": {
         "metadata": true,
-        "playlist": "shorts"
-      }
+        "playlist": "shorts",
+        "comment": true
+      },
+      "live_confirmed": "2027-01-02T05:36:16.290314+05:30"
     }
   }
 }

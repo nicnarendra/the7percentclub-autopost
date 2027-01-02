@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T18:31:37.427511+00:00",
+ "generated_at": "2027-01-02T00:06:18.055995+00:00",
  "channel": "The Fileroom",
  "youtube": {
   "window": [
-   "2026-12-04",
-   "2027-01-01"
+   "2026-12-05",
+   "2027-01-02"
   ],
   "channel": {
-   "viewCount": "11310",
+   "viewCount": "11351",
    "subscriberCount": "13",
    "hiddenSubscriberCount": false,
-   "videoCount": "32"
+   "videoCount": "33"
   },
   "videos": [
    {
@@ -30,7 +30,7 @@
    },
    {
     "video": "u4-kEjMicXM",
-    "views": 1180,
+    "views": 1181,
     "estimatedMinutesWatched": 519,
     "averageViewDuration": 50,
     "averageViewPercentage": 96.1,
@@ -90,13 +90,13 @@
    },
    {
     "video": "spi84pJ2_Jk",
-    "views": 1122,
-    "estimatedMinutesWatched": 479,
+    "views": 1141,
+    "estimatedMinutesWatched": 485,
     "averageViewDuration": 39,
-    "averageViewPercentage": 68.57,
+    "averageViewPercentage": 68.37,
     "subscribersGained": 1,
-    "likes": 10,
-    "comments": 0,
+    "likes": 11,
+    "comments": 1,
     "shares": 0,
     "title": "He escaped prison by helicopter. Then did it again #shorts",
     "format": "short",
@@ -135,7 +135,7 @@
    },
    {
     "video": "LhgPJj1TH2I",
-    "views": 386,
+    "views": 385,
     "estimatedMinutesWatched": 172,
     "averageViewDuration": 47,
     "averageViewPercentage": 88.72,
@@ -194,6 +194,21 @@
     "publish_at": "2026-12-24T19:00:00-05:00"
    },
    {
+    "video": "BDuKQELeF6c",
+    "views": 240,
+    "estimatedMinutesWatched": 69,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 58.42,
+    "subscribersGained": 0,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "title": "Two killers vanished from a maximum-security prison #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-30T19:00:00-05:00"
+   },
+   {
     "video": "XnbiAR8bPFo",
     "views": 220,
     "estimatedMinutesWatched": 190,
@@ -224,6 +239,21 @@
     "publish_at": "2026-12-22T19:00:00-05:00"
    },
    {
+    "video": "oy94ydbnkg4",
+    "views": 85,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 58.8,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "A radio ham heard a bank robbery as it happened #shorts",
+    "format": "short",
+    "playlist": "shorts",
+    "publish_at": "2026-12-29T19:00:00-05:00"
+   },
+   {
     "video": "vRqm0GLPfXo",
     "views": 81,
     "estimatedMinutesWatched": 22,
@@ -237,21 +267,6 @@
     "format": "short",
     "playlist": "shorts",
     "publish_at": "2026-12-20T19:00:00-05:00"
-   },
-   {
-    "video": "oy94ydbnkg4",
-    "views": 68,
-    "estimatedMinutesWatched": 26,
-    "averageViewDuration": 36,
-    "averageViewPercentage": 59.050000000000004,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "A radio ham heard a bank robbery as it happened #shorts",
-    "format": "short",
-    "playlist": "shorts",
-    "publish_at": "2026-12-29T19:00:00-05:00"
    },
    {
     "video": "Bca89blPdhI",
@@ -285,10 +300,10 @@
    },
    {
     "video": "oVxpY0n5zJU",
-    "views": 46,
-    "estimatedMinutesWatched": 320,
-    "averageViewDuration": 455,
-    "averageViewPercentage": 60.43999999999999,
+    "views": 49,
+    "estimatedMinutesWatched": 321,
+    "averageViewDuration": 444,
+    "averageViewPercentage": 58.92000000000001,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 1,
@@ -405,7 +420,7 @@
    },
    {
     "video": "mgl6vX3Y-_k",
-    "views": 8,
+    "views": 7,
     "estimatedMinutesWatched": 1,
     "averageViewDuration": 31,
     "averageViewPercentage": 63.47999999999999,
@@ -467,15 +482,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    10453
+    10728
    ],
    [
     "YT_SEARCH",
-    192
+    198
    ],
    [
     "RELATED_VIDEO",
-    94
+    97
    ],
    [
     "YT_OTHER_PAGE",
