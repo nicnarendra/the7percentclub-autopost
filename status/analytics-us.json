@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T23:08:41.624322+00:00",
+ "generated_at": "2027-01-02T00:05:41.008776+00:00",
  "channel": "The Boring Rich Club",
  "youtube": {
   "window": [
-   "2026-12-04",
-   "2027-01-01"
+   "2026-12-05",
+   "2027-01-02"
   ],
   "channel": {
    "viewCount": "7451",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "45"
+   "videoCount": "46"
   },
   "videos": [
    {
@@ -389,36 +389,6 @@
     "publish_at": "2026-12-23T19:00:00-05:00"
    },
    {
-    "video": "tsLnFrBlq_Y",
-    "views": 12,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 35,
-    "averageViewPercentage": 86.84,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
-    "format": "short",
-    "playlist": "retirement",
-    "publish_at": "2026-12-03T19:00:00-05:00"
-   },
-   {
-    "video": "v7iHDkJ7QN8",
-    "views": 12,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 30.7,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "Can a Fund That Does Nothing Beat the Pros? #Shorts",
-    "format": "short",
-    "playlist": "index-funds",
-    "publish_at": "2026-12-04T19:00:00-05:00"
-   },
-   {
     "video": "3NExztQSwI8",
     "views": 11,
     "estimatedMinutesWatched": 3,
@@ -434,21 +404,6 @@
     "publish_at": "2026-12-25T19:00:00-05:00"
    },
    {
-    "video": "_KSIlstwdG4",
-    "views": 9,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 31,
-    "averageViewPercentage": 80.3,
-    "subscribersGained": 1,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-12-02T19:00:00-05:00"
-   },
-   {
     "video": "w-0Z_aLKtfg",
     "views": 9,
     "estimatedMinutesWatched": 22,
@@ -462,6 +417,21 @@
     "format": "long",
     "playlist": "retirement",
     "publish_at": "2026-12-03T15:00:00-05:00"
+   },
+   {
+    "video": "tsLnFrBlq_Y",
+    "views": 8,
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 82.56,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Are You Behind on Retirement? The Real Median at Your Age #Shorts",
+    "format": "short",
+    "playlist": "retirement",
+    "publish_at": "2026-12-03T19:00:00-05:00"
    },
    {
     "video": "6L5AWwfvI8E",
@@ -524,19 +494,19 @@
     "publish_at": "2026-12-06T15:00:00-05:00"
    },
    {
-    "video": "fqwyaz-Bo1I",
+    "video": "_KSIlstwdG4",
     "views": 2,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 181,
-    "averageViewPercentage": 50.470000000000006,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 80.69,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "title": "Fix Your Finances in 90 Days: A Step-by-Step Plan",
-    "format": "long",
+    "title": "3 Money Moves This Week That Fix Most Money Problems #Shorts",
+    "format": "short",
     "playlist": "start-here",
-    "publish_at": "2026-12-02T15:00:00-05:00"
+    "publish_at": "2026-12-02T19:00:00-05:00"
    },
    {
     "video": "9t64sSYmMOg",
@@ -561,7 +531,7 @@
     "averageViewPercentage": 0,
     "subscribersGained": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
     "title": "Index Funds Explained: Why Boring Beats Brilliant",
     "format": "long",
@@ -584,21 +554,6 @@
     "publish_at": "2026-11-25T19:00:00-05:00"
    },
    {
-    "video": "Z7XTPkqhdO8",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Are You Actually Behind? What the Typical American Has #Shorts",
-    "format": "short",
-    "playlist": "start-here",
-    "publish_at": "2026-11-26T19:00:00-05:00"
-   },
-   {
     "video": "GiHf69Egeas",
     "views": 0,
     "estimatedMinutesWatched": 0,
@@ -617,15 +572,15 @@
   "traffic_sources": [
    [
     "SHORTS",
-    3767
+    3748
    ],
    [
     "YT_SEARCH",
-    150
+    147
    ],
    [
     "YT_OTHER_PAGE",
-    66
+    62
    ],
    [
     "RELATED_VIDEO",
