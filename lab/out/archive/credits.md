@@ -1,16 +1,15 @@
 | ID | What | Author | Licence | Source |
 |---|---|---|---|---|
-| D01 | Schupstraat, Antwerp, the street of the Diamond Center | Silver Dovelet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Schupstraat,_Antwerp.jpg |
-| D02 | Hoveniersstraat, Antwerp diamond district | Silver Dovelet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hoveniersstraat,_Antwerp.jpg |
-| D03 | Hoveniersstraat, Antwerp | Thorsten1997 | Public domain | https://commons.wikimedia.org/wiki/File:Antwerpen_Hoveniersstraat.JPG |
-| D04 | Diamond shops in Antwerp's diamond district, 2009 | Kristina D.C. Hoeppner | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Antwerp_diamond_district_-_shops.jpg |
-| D05 | Antwerp city centre, 2011 | Tyler Allen | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Antwerp_diamond_district_-_street_view.jpg |
-| D06 | Pelikaanstraat, Antwerp, at night, 2016 | Vasyatka1 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Night-view_of_Pelikaanstraat_in_Antwerp_(3).jpg |
-| D07 | Safe deposit boxes (a bank vault, not the Antwerp vault) | Noah Jeppson from San Francisco, United States | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Safe_Deposit_Boxes_(5588034454).jpg |
-| D08 | A safe key from a German vault (not the key in the case) | GeoTrinity | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tresorraum_Deutschland_1.jpg |
-| D09 | Antwerp Central Station, 2011 | Wim Bladt | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Centraal_Station_Antwerpen.jpg |
-| D10 | A diamond held with tweezers | Davidmimay | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Diamante_con_pinzas_sobre_fondo_oscuro.jpg |
-| D12 | Part of the Antwerp Diamond Exchange | agracier - NO VIEWS | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Part_of_the_Antwerp_Diamond_Exchange_-_panoramio.jpg |
-| D13 | Diamond cutter at work with a loupe, 1964 (not linked to the case) | Willem van de Poll | CC0 | https://commons.wikimedia.org/wiki/File:Diamantbewerker_met_een_loep_aan_het_werk_in_Natanya,_Bestanddeelnr_255-4361.jpg |
-| D14 | Charles de Gaulle Airport, terminal 2E | Syced | CC0 | https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_Airport_terminal_2E.jpg |
-| D15 | A bank vault door, 1967 (not the Antwerp vault) | Aldo Moisio | Public domain | https://commons.wikimedia.org/wiki/File:Porta_caveau_banca_-_Bank_vault_door_-_1967.png |
+| T01 | West Coast Main Line at the Great Train Robbery site, looking towards London, 2008 | Rob Farrow | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:West_Coast_Main_Line_-_Great_Train_Robbery_site_-_geograph.org.uk_-_895201.jpg |
+| T02 | Bridego Bridge, view eastwards, 2008 | Rob Farrow | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Bridego_Bridge_-_Great_Train_Robbery_Site_-_View_eastwards_-_geograph.org.uk_-_1058912.jpg |
+| T03 | Bridego Bridge, view westwards, 2008 | Rob Farrow | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Bridego_Bridge_-_Great_Train_Robbery_Site_-_View_westwards_-_geograph.org.uk_-_1058897.jpg |
+| T04 | Bridego Bridge (Bridge 127) close-up, 2008 | Rob Farrow | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Site_of_Great_Train_Robbery_-_Bridego_Bridge_close-up_-_geograph.org.uk_-_1058905.jpg |
+| T05 | Train Robbers' Bridge (Bridego Bridge) near Ledburn, 2013 | Spborthwick | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Train_Robbers%27_Bridge.jpg |
+| T06 | Jack Mills and David Whitby memorial plaque, Crewe station, 2019 | Iantresman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jack_Mills_and_David_Whitby_memorial_plaque.jpg |
+| T07 | Signal at Sears Crossing, 2003 | Nick Powell | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Red_Light_at_Sears_Crossing_-_geograph.org.uk_-_1302.jpg |
+| T08 | Ronnie Biggs, Buckinghamshire Constabulary mugshot, 1960s | Buckingham Constabulary | Public domain | https://commons.wikimedia.org/wiki/File:Ronnie_Biggs_Buckingham_Constabulary_mugshot_1960s.jpg |
+| T09 | Cheddington station on the West Coast Main Line, 1953 | Ben Brooksbank | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Cheddington_railway_station_geograph-2724102-by-Ben-Brooksbank.jpg |
+| T10 | Cheddington station, 1984 | Ben Brooksbank | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Cheddington_railway_station_geograph-3106045-by-Ben-Brooksbank.jpg |
+| T11 | An English Electric Type 4 (Class 40) diesel, the same class as the robbed train's engine, 1982 | Ingy The Wingy from Lancashire, England | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Bolton_East_Junction_(1670339837).jpg |
+| T12 | Winson Green prison, Birmingham, postcard c. 1920 | Pas d'auteur connu | Public domain | https://commons.wikimedia.org/wiki/File:HM_Prison_Birmingham_c1920.jpg |
+| T13 | HM Prison Birmingham, Winson Green, 2024 | Chris Allen | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:HM_Prison_Birmingham,_Winson_Green_-_geograph.org.uk_-_7717860.jpg |
