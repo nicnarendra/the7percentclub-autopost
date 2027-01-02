@@ -1,0 +1,18 @@
+sound check: short, 67 s, 8 sections, moods thoughtful, tracks Deliberate Thought
+note: a Short with one mood all through: check the script really has no turn
+FAIL: section at 0.0 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 3.9 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 15.0 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 33.4 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 43.6 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 50.7 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 55.2 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 62.4 s has mood 'thoughtful', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: 0 s 'hook: lose 6 of 10 and still profit?' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 4 s 'Van Tharp's book and the idea of expectancy' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 15 s 'the 10-trade example: 1R, six losses, four 2R wins' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 33 s 'the result: +1,000, 0.2R a trade' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 44 s 'the reverse: 70% wins, empty account' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 51 s 'write down 20 trades' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 55 s 'the lesson (music drops out for a beat)' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm
+FAIL: 62 s 'comment ask' is thoughtful, but 'Deliberate Thought' is curious/reflective/calm

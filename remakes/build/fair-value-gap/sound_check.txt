@@ -1,0 +1,16 @@
+sound check: short, 63 s, 7 sections, moods building, tracks Rising Tide
+note: a Short with one mood all through: check the script really has no turn
+FAIL: section at 0.0 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 5.6 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 9.4 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 24.8 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 40.0 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 50.8 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 57.6 s has mood 'building', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: 0 s 'hook: empty zones price comes back to fill' is building, but 'Rising Tide' is suspense/tense
+FAIL: 6 s 'named: Fair Value Gap' is building, but 'Rising Tide' is suspense/tense
+FAIL: 9 s 'the three candles and the gap between them' is building, but 'Rising Tide' is suspense/tense
+FAIL: 25 s 'price returns, buy zone, entry and stop' is building, but 'Rising Tide' is suspense/tense
+FAIL: 40 s 'when the gap fails, trade only with the trend' is building, but 'Rising Tide' is suspense/tense
+FAIL: 51 s 'the lesson (music drops out for a beat)' is building, but 'Rising Tide' is suspense/tense
+FAIL: 58 s 'comment ask' is building, but 'Rising Tide' is suspense/tense

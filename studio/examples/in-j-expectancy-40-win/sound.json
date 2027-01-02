@@ -1,0 +1,178 @@
+{
+ "kind": "short",
+ "duration": 67.23,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 3.88,
+   "story": "hook: lose 6 of 10 and still profit?",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 3.88,
+   "end": 15.0,
+   "story": "Van Tharp's book and the idea of expectancy",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 15.0,
+   "end": 33.4,
+   "story": "the 10-trade example: 1R, six losses, four 2R wins",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 33.4,
+   "end": 43.6,
+   "story": "the result: +1,000, 0.2R a trade",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 43.6,
+   "end": 50.72,
+   "story": "the reverse: 70% wins, empty account",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 50.72,
+   "end": 55.22,
+   "story": "write down 20 trades",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 55.22,
+   "end": 62.42,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  },
+  {
+   "start": 62.42,
+   "end": 67.23,
+   "story": "comment ask",
+   "mood": "thoughtful",
+   "music": "Deliberate Thought"
+  }
+ ],
+ "cues": [
+  {
+   "t": 2.79,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 14.364,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 21.691,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 23.734,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 23.954,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 24.174,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 24.394,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 24.614,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 24.834,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 31.72,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 31.97,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 32.22,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 32.47,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 38.602,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 42.406,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 50.295,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 54.852,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 55.59,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 64.523,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  55.59
+ ],
+ "bed": {
+  "track": "Deliberate Thought",
+  "start": 99.3,
+  "beat_fit": 0.6,
+  "why": "A calm, thinking piano groove: the lesson is simple arithmetic from a famous trading book, so the music stays clear and unhurried while the numbers add up",
+  "loudness_5s_spread_db": 4.1,
+  "credit": "\"Deliberate Thought\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -47.0
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.5
+ }
+}

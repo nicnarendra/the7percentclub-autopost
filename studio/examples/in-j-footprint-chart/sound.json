@@ -1,0 +1,143 @@
+{
+ "kind": "short",
+ "duration": 61.67,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.02,
+   "story": "hook: one green candle, winners or trapped?",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 5.02,
+   "end": 13.6,
+   "story": "what a footprint chart is",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 13.6,
+   "end": 26.5,
+   "story": "bid x ask numbers and delta",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 26.5,
+   "end": 34.2,
+   "story": "the real game: heavy buying at the top",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 34.2,
+   "end": 41.52,
+   "story": "absorption by a big seller",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 41.52,
+   "end": 49.66,
+   "story": "trapped buyers and the fast fall",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 49.66,
+   "end": 56.6,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "curious",
+   "music": "Hyperfun"
+  },
+  {
+   "start": 56.6,
+   "end": 61.67,
+   "story": "comment ask",
+   "mood": "curious",
+   "music": "Hyperfun"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.549,
+   "sfx": "slam",
+   "why": "hit"
+  },
+  {
+   "t": 6.765,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 12.981,
+   "sfx": "crack",
+   "why": "hit"
+  },
+  {
+   "t": 23.37,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 29.635,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 33.338,
+   "sfx": "bonk",
+   "why": "hit"
+  },
+  {
+   "t": 40.9,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 44.75,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 44.89,
+   "sfx": "slam",
+   "why": "hit"
+  },
+  {
+   "t": 48.879,
+   "sfx": "whoosh",
+   "why": "hit"
+  },
+  {
+   "t": 50.03,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 59.112,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  50.03
+ ],
+ "bed": {
+  "track": "Hyperfun",
+  "start": 145.24,
+  "beat_fit": 0.69,
+  "why": "A bright, inquisitive groove with a steady beat: the Short opens a candle to look inside, so the music feels like discovery, then holds level while the trap is explained",
+  "loudness_5s_spread_db": 1.8,
+  "credit": "\"Hyperfun\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -28.2,
+  "music_db": -46.8
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.4
+ }
+}

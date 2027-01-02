@@ -1,0 +1,153 @@
+{
+ "kind": "short",
+ "duration": 67.3,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 4.56,
+   "story": "hook: one man's stubbornness sank a 233-year-old bank",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 4.56,
+   "end": 25.33,
+   "story": "Singapore 1995, Nick Leeson and the hidden account",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 25.33,
+   "end": 30.74,
+   "story": "Kobe earthquake, Nikkei breaks",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 30.74,
+   "end": 39.8,
+   "story": "the right move vs what he did",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 39.8,
+   "end": 51.74,
+   "story": "losses pile up, Barings sinks, sold for one pound",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 51.74,
+   "end": 56.92,
+   "story": "same mistake by small traders: averaging down",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 56.92,
+   "end": 61.3,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "dark",
+   "music": "The Descent"
+  },
+  {
+   "start": 61.3,
+   "end": 67.3,
+   "story": "comment ask",
+   "mood": "dark",
+   "music": "The Descent"
+  }
+ ],
+ "cues": [
+  {
+   "t": 2.049,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 4.231,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 12.7,
+   "sfx": "page",
+   "why": "hit"
+  },
+  {
+   "t": 19.403,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 24.39,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 28.286,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 30.221,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 33.184,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 38.51,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 44.593,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 47.83,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 51.447,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 57.29,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 64.436,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  57.29
+ ],
+ "bed": {
+  "track": "The Descent",
+  "start": 9.2,
+  "beat_fit": 0.6,
+  "why": "A slow, heavy descending track: one trader's refusal to take a loss sinks a 233-year-old bank, and the music keeps falling with the Nikkei",
+  "loudness_5s_spread_db": 5.3,
+  "credit": "\"The Descent\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -28.3,
+  "music_db": -47.2
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.5
+ }
+}

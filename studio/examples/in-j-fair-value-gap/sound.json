@@ -1,0 +1,131 @@
+{
+ "kind": "short",
+ "duration": 63.0,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.6,
+   "story": "hook: empty zones price comes back to fill",
+   "mood": "building",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 5.6,
+   "end": 9.4,
+   "story": "named: Fair Value Gap",
+   "mood": "building",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 9.4,
+   "end": 24.8,
+   "story": "the three candles and the gap between them",
+   "mood": "building",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 24.8,
+   "end": 40.0,
+   "story": "price returns, buy zone, entry and stop",
+   "mood": "building",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 40.0,
+   "end": 50.82,
+   "story": "when the gap fails, trade only with the trend",
+   "mood": "building",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 50.82,
+   "end": 57.62,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "building",
+   "music": "Rising Tide"
+  },
+  {
+   "start": 57.62,
+   "end": 63.0,
+   "story": "comment ask",
+   "mood": "building",
+   "music": "Rising Tide"
+  }
+ ],
+ "cues": [
+  {
+   "t": 9.291,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 12.821,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 18.999,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 28.829,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 32.827,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 37.69,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 45.23,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 45.29,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 49.857,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 51.19,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 60.121,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  51.19
+ ],
+ "bed": {
+  "track": "Rising Tide",
+  "start": 133.42,
+  "beat_fit": 0.55,
+  "why": "A steady, rising pulse: a fast move leaves an empty zone behind, and the tide of price comes back to fill it before rising again",
+  "loudness_5s_spread_db": 1.5,
+  "credit": "\"Rising Tide\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.8,
+  "music_db": -47.5
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.8
+ }
+}

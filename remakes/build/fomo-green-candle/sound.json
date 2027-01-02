@@ -1,0 +1,132 @@
+{
+ "kind": "short",
+ "duration": 58.17,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 6.76,
+   "story": "hook: bought the big green candle, market turned",
+   "mood": "tense",
+   "music": "Hitman"
+  },
+  {
+   "start": 6.76,
+   "end": 15.58,
+   "story": "FOMO trap named",
+   "mood": "tense",
+   "music": "Hitman"
+  },
+  {
+   "start": 15.58,
+   "end": 25.5,
+   "story": "last buyer trapped, early buyers book profit",
+   "mood": "tense",
+   "music": "Hitman"
+  },
+  {
+   "start": 25.5,
+   "end": 40.51,
+   "story": "measure half the candle, entry and stop",
+   "mood": "tense",
+   "music": "Hitman"
+  },
+  {
+   "start": 40.51,
+   "end": 45.8,
+   "story": "the failed case: you were saved",
+   "mood": "tense",
+   "music": "Hitman"
+  },
+  {
+   "start": 45.8,
+   "end": 51.54,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "tense",
+   "music": "Hitman"
+  },
+  {
+   "start": 51.54,
+   "end": 58.17,
+   "story": "comment ask",
+   "mood": "tense",
+   "music": "Hitman"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.957,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 6.309,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 7.27,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 14.788,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 19.765,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 22.146,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 35.127,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 36.721,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 45.422,
+   "sfx": "bell",
+   "why": "hit"
+  },
+  {
+   "t": 46.17,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 55.377,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  4.957,
+  46.17
+ ],
+ "bed": {
+  "track": "Hitman",
+  "start": 59.4,
+  "beat_fit": 0.73,
+  "why": "A stalking, sneaky groove: the big green candle is bait, and the viewer learns to wait for the 50% pullback instead of chasing",
+  "loudness_5s_spread_db": 3.0,
+  "credit": "\"Hitman\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.9,
+  "music_db": -46.6
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.5
+ }
+}

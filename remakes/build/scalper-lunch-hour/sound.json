@@ -1,0 +1,116 @@
+{
+ "kind": "short",
+ "duration": 64.0,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "story": "hook: scalper, don't make this mistake between 12 and 2",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  },
+  {
+   "start": 5.2,
+   "end": 16.16,
+   "story": "fast morning and busy last hour",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  },
+  {
+   "start": 16.16,
+   "end": 28.18,
+   "story": "slow midday range and fake breakouts",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  },
+  {
+   "start": 28.18,
+   "end": 44.08,
+   "story": "overtrading and costs eat the morning profit",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  },
+  {
+   "start": 44.08,
+   "end": 53.82,
+   "story": "the rule: half size or no trades",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  },
+  {
+   "start": 53.82,
+   "end": 58.96,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  },
+  {
+   "start": 58.96,
+   "end": 64.0,
+   "story": "comment ask",
+   "mood": "light",
+   "music": "Local Forecast - Elevator"
+  }
+ ],
+ "cues": [
+  {
+   "t": 4.161,
+   "sfx": "error",
+   "why": "hit"
+  },
+  {
+   "t": 23.92,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 36.305,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 43.894,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 49.543,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 54.19,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 58.52,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 61.361,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  54.19
+ ],
+ "bed": {
+  "track": "Local Forecast - Elevator",
+  "start": 16.88,
+  "beat_fit": 0.76,
+  "why": "A relaxed, slightly sleepy lounge groove: the Short is about the slow midday market and a calm rule, so the bed stays easy and steady instead of tense",
+  "loudness_5s_spread_db": 6.2,
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -27.7,
+  "music_db": -47.7
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.6
+ }
+}

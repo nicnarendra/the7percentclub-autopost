@@ -1,0 +1,136 @@
+{
+ "kind": "short",
+ "duration": 62.67,
+ "sections": [
+  {
+   "start": 0.0,
+   "end": 11.1,
+   "story": "hook: buying more in a loser vs big traders doing the opposite",
+   "mood": "confident",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 11.1,
+   "end": 16.66,
+   "story": "Livermore's rule",
+   "mood": "confident",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 16.66,
+   "end": 33.24,
+   "story": "building the pyramid: 100, 50, 25",
+   "mood": "confident",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 33.24,
+   "end": 42.34,
+   "story": "trail the stop under each higher low",
+   "mood": "confident",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 42.34,
+   "end": 51.44,
+   "story": "the mistake: upside-down pyramid",
+   "mood": "confident",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 51.44,
+   "end": 56.94,
+   "story": "the lesson (music drops out for a beat)",
+   "mood": "confident",
+   "music": "Pamgaea"
+  },
+  {
+   "start": 56.94,
+   "end": 62.67,
+   "story": "comment ask",
+   "mood": "confident",
+   "music": "Pamgaea"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5.02,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 7.432,
+   "sfx": "coin",
+   "why": "hit"
+  },
+  {
+   "t": 10.578,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 16.364,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 17.691,
+   "sfx": "click",
+   "why": "hit"
+  },
+  {
+   "t": 22.852,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 32.142,
+   "sfx": "pop",
+   "why": "hit"
+  },
+  {
+   "t": 41.196,
+   "sfx": "bell",
+   "why": "hit"
+  },
+  {
+   "t": 42.85,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 49.36,
+   "sfx": "drop",
+   "why": "hit"
+  },
+  {
+   "t": 51.81,
+   "sfx": "drop",
+   "why": "turn"
+  },
+  {
+   "t": 59.93,
+   "sfx": "pop",
+   "why": "hit"
+  }
+ ],
+ "turns": [
+  51.81
+ ],
+ "bed": {
+  "track": "Pamgaea",
+  "start": 86.52,
+  "beat_fit": 0.59,
+  "why": "A steady, building world-music pulse: the Short is about adding step by step to a trend that keeps climbing, so the bed climbs with it and stays even",
+  "loudness_5s_spread_db": 1.7,
+  "credit": "\"Pamgaea\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+ },
+ "speech": {
+  "voice_db": -28.0,
+  "music_db": -46.7
+ },
+ "loudness": {
+  "I": -14.0,
+  "TP": -1.5
+ }
+}

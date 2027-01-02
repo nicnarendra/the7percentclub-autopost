@@ -1,0 +1,16 @@
+sound check: short, 64 s, 7 sections, moods light, tracks Local Forecast - Elevator
+note: a Short with one mood all through: check the script really has no turn
+FAIL: section at 0.0 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 5.2 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 16.2 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 28.2 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 44.1 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 53.8 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: section at 59.0 s has mood 'light', not one of ['action', 'calm', 'curious', 'dark', 'eerie', 'hopeful', 'playful', 'reflective', 'sad', 'silence', 'suspense', 'tense', 'triumphant', 'uplifting', 'urgent', 'warm']
+FAIL: 0 s 'hook: scalper, don't make this mistake between 12 ' is light, but 'Local Forecast - Elevator' is playful/calm
+FAIL: 5 s 'fast morning and busy last hour' is light, but 'Local Forecast - Elevator' is playful/calm
+FAIL: 16 s 'slow midday range and fake breakouts' is light, but 'Local Forecast - Elevator' is playful/calm
+FAIL: 28 s 'overtrading and costs eat the morning profit' is light, but 'Local Forecast - Elevator' is playful/calm
+FAIL: 44 s 'the rule: half size or no trades' is light, but 'Local Forecast - Elevator' is playful/calm
+FAIL: 54 s 'the lesson (music drops out for a beat)' is light, but 'Local Forecast - Elevator' is playful/calm
+FAIL: 59 s 'comment ask' is light, but 'Local Forecast - Elevator' is playful/calm
