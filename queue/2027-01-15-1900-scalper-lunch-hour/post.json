@@ -1,0 +1,45 @@
+{
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2027-01-15T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "Scalping Karte Ho? Dopahar 12 Se 2 Baje Ye Galti Mat Karna #Scalping #Shorts",
+  "description": "Scalper ho? To dopahar 12 se 2 baje ke beech ye galti mat karna.\n\n• Subah tez: khabrein, gap, bhaari volume. Aakhri ghante mein bade khilaadi phir active\n• Beech ka waqt aksar sust: volume kam, bhaav chhoti range mein, nakli breakout\n• Baar baar andar bahar: har trade par brokerage aur tax, chhote loss judte jaate hain\n• Niyam: sust ghanton mein size aadha ya trade band; diary dekho, kis ghante mein sabse zyada haarte ho\n\nConcept: the usual intraday volume pattern (busy open and close, quieter midday) and trading costs. Charts are illustrations.\n\nAap dopahar mein trade karte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Local Forecast - Elevator\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Scalping #Intraday #Overtrading #Trading #the7percentclub",
+  "tags": [
+   "scalping tips hindi",
+   "intraday trading time",
+   "best time for intraday",
+   "overtrading",
+   "scalping mistakes",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-lessons"
+ },
+ "caption": "Scalper ho? To dopahar 12 se 2 baje ke beech ye galti mat karna.\n\n• Subah tez: khabrein, gap, bhaari volume. Aakhri ghante mein bade khilaadi phir active\n• Beech ka waqt aksar sust: volume kam, bhaav chhoti range mein, nakli breakout\n• Baar baar andar bahar: har trade par brokerage aur tax, chhote loss judte jaate hain\n• Niyam: sust ghanton mein size aadha ya trade band; diary dekho, kis ghante mein sabse zyada haarte ho\n\nAap dopahar mein trade karte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: the usual intraday volume pattern (busy open and close, quieter midday) and trading costs. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Local Forecast - Elevator\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Scalping #Intraday #Overtrading #Trading #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_5.wav; speaker similarity 0.932)",
+ "question": "Aap dopahar mein trade karte ho? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Dec 2026 (searched 2 Jan 2027), own script and drawings",
+  "sound_check": "OK",
+  "length": "62.5 s voice"
+ },
+ "approved": true,
+ "hold": false,
+ "approved_note": "Owner said \"All okey for 7% club\" in the app on 2 Jan 2027, 5:43 PM IST, answering whether to schedule all seven 9 to 15 Jan Shorts at 7 PM (page \"7% Club: 7 Shorts for 9 to 15 Jan\")",
+ "source_build": "branch claude/project-thread-tznzbv remakes/build/scalper-lunch-hour"
+}

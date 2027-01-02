@@ -1,0 +1,45 @@
+{
+ "slot": "short",
+ "format": "short",
+ "publish_at": "2027-01-12T19:00:00+05:30",
+ "platforms": [
+  "youtube",
+  "facebook",
+  "instagram"
+ ],
+ "youtube": {
+  "title": "10 Mein Se 6 Trade Haarkar Bhi Munaafa Kaise? Expectancy Samjho #RiskReward #Shorts",
+  "description": "10 mein se 6 trade haarkar bhi koi trader munaafe mein kaise hai? Jawaab: expectancy.\n\n• Van Tharp (Trade Your Way to Financial Freedom): jeet ka percent nahi, expectancy dekho\n• Risk ₹500 har trade = 1R. 6 haar = ₹3,000 gaye; 4 jeet x ₹1,000 (2R) = ₹4,000\n• 40% jeet, phir bhi ₹1,000 munaafa: ausatan 0.2R har trade\n• Ulta bhi hota hai: 70% jeet par chhoti jeet aur bade loss se khaata khaali. Pichhle 20 trade likho aur expectancy nikaalo\n\nIdea: expectancy and R-multiples from Van K. Tharp, Trade Your Way to Financial Freedom. Numbers are an illustration.\n\nAapki win rate kitni hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Deliberate Thought\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#RiskReward #Expectancy #RiskManagement #Trading #the7percentclub",
+  "tags": [
+   "expectancy trading",
+   "win rate vs risk reward",
+   "risk reward ratio hindi",
+   "van tharp",
+   "trading psychology hindi",
+   "the 7% club"
+  ],
+  "categoryId": "27",
+  "privacy": "public",
+  "playlist": "trading-lessons"
+ },
+ "caption": "10 mein se 6 trade haarkar bhi koi trader munaafe mein kaise hai? Jawaab: expectancy.\n\n• Van Tharp (Trade Your Way to Financial Freedom): jeet ka percent nahi, expectancy dekho\n• Risk ₹500 har trade = 1R. 6 haar = ₹3,000 gaye; 4 jeet x ₹1,000 (2R) = ₹4,000\n• 40% jeet, phir bhi ₹1,000 munaafa: ausatan 0.2R har trade\n• Ulta bhi hota hai: 70% jeet par chhoti jeet aur bade loss se khaata khaali. Pichhle 20 trade likho aur expectancy nikaalo\n\nAapki win rate kitni hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nIdea: expectancy and R-multiples from Van K. Tharp, Trade Your Way to Financial Freedom. Numbers are an illustration.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Deliberate Thought\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#RiskReward #Expectancy #RiskManagement #Trading #the7percentclub",
+ "language": "hi",
+ "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_3.wav; speaker similarity 0.939)",
+ "question": "Aapki win rate kitni hai? Comment karo 👇",
+ "checks": {
+  "original_script": true,
+  "own_animation_every_line": true,
+  "facts_sourced_in_description": true,
+  "no_tips_or_calls": true,
+  "disclaimer": true,
+  "no_reused_clips": true,
+  "synthetic_realistic_people": false,
+  "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Dec 2026 (searched 2 Jan 2027), own script and drawings",
+  "sound_check": "OK",
+  "length": "65.5 s voice"
+ },
+ "approved": true,
+ "hold": false,
+ "approved_note": "Owner said \"All okey for 7% club\" in the app on 2 Jan 2027, 5:43 PM IST, answering whether to schedule all seven 9 to 15 Jan Shorts at 7 PM (page \"7% Club: 7 Shorts for 9 to 15 Jan\")",
+ "source_build": "branch claude/project-thread-tznzbv remakes/build/expectancy-40-win"
+}
