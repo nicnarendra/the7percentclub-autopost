@@ -1,52 +1,52 @@
 {
  "kind": "short",
- "duration": 58.17,
+ "duration": 60.87,
  "sections": [
   {
    "start": 0.0,
-   "end": 6.76,
+   "end": 6.96,
    "story": "hook: bought the big green candle, market turned",
    "mood": "tense",
    "music": "Hitman"
   },
   {
-   "start": 6.76,
-   "end": 15.58,
+   "start": 6.96,
+   "end": 15.92,
    "story": "FOMO trap named",
    "mood": "tense",
    "music": "Hitman"
   },
   {
-   "start": 15.58,
-   "end": 25.5,
+   "start": 15.92,
+   "end": 26.9,
    "story": "last buyer trapped, early buyers book profit",
    "mood": "tense",
    "music": "Hitman"
   },
   {
-   "start": 25.5,
-   "end": 40.51,
+   "start": 26.9,
+   "end": 40.82,
    "story": "measure half the candle, entry and stop",
    "mood": "tense",
    "music": "Hitman"
   },
   {
-   "start": 40.51,
-   "end": 45.8,
+   "start": 40.82,
+   "end": 47.2,
    "story": "the failed case: you were saved",
    "mood": "tense",
    "music": "Hitman"
   },
   {
-   "start": 45.8,
-   "end": 51.54,
+   "start": 47.2,
+   "end": 53.3,
    "story": "the lesson (music drops out for a beat)",
    "mood": "tense",
    "music": "Hitman"
   },
   {
-   "start": 51.54,
-   "end": 58.17,
+   "start": 53.3,
+   "end": 60.87,
    "story": "comment ask",
    "mood": "tense",
    "music": "Hitman"
@@ -54,79 +54,79 @@
  ],
  "cues": [
   {
-   "t": 4.957,
+   "t": 5.095,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 6.309,
+   "t": 6.487,
    "sfx": "drop",
    "why": "hit"
   },
   {
-   "t": 7.27,
+   "t": 7.47,
    "sfx": "drop",
    "why": "hit"
   },
   {
-   "t": 14.788,
+   "t": 15.1,
    "sfx": "coin",
    "why": "hit"
   },
   {
-   "t": 19.765,
+   "t": 20.389,
    "sfx": "error",
    "why": "hit"
   },
   {
-   "t": 22.146,
+   "t": 23.043,
    "sfx": "coin",
    "why": "hit"
   },
   {
-   "t": 35.127,
+   "t": 36.135,
    "sfx": "pop",
    "why": "hit"
   },
   {
-   "t": 36.721,
+   "t": 37.609,
    "sfx": "click",
    "why": "hit"
   },
   {
-   "t": 45.422,
+   "t": 46.681,
    "sfx": "bell",
    "why": "hit"
   },
   {
-   "t": 46.17,
+   "t": 47.57,
    "sfx": "drop",
    "why": "turn"
   },
   {
-   "t": 55.377,
+   "t": 57.85,
    "sfx": "pop",
    "why": "hit"
   }
  ],
  "turns": [
-  4.957,
-  46.17
+  5.095,
+  47.57
  ],
  "bed": {
   "track": "Hitman",
-  "start": 59.4,
-  "beat_fit": 0.73,
+  "start": 54.46,
+  "beat_fit": 0.77,
   "why": "A stalking, sneaky groove: the big green candle is bait, and the viewer learns to wait for the 50% pullback instead of chasing",
-  "loudness_5s_spread_db": 3.0,
+  "loudness_5s_spread_db": 2.9,
   "credit": "\"Hitman\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
  },
  "speech": {
-  "voice_db": -27.9,
-  "music_db": -46.6
+  "voice_db": -28.1,
+  "music_db": -46.3
  },
  "loudness": {
-  "I": -14.0,
+  "I": -13.9,
   "TP": -1.5
  }
 }
