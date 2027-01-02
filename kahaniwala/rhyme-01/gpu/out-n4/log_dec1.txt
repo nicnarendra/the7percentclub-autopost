@@ -1,0 +1,9 @@
+11:48:29 [dec1] 12_f06_sneeze_s11 saved 49 s untiled 70.73988363064615
+11:49:19 [dec1] 12_f06_sneeze_s12 saved 49 s untiled 68.91605864222834
+11:50:08 [dec1] 14_w04_ears_s11 saved 49 s untiled 79.64102046554856
+11:50:58 [dec1] 14_w04_ears_s12 saved 49 s untiled 79.98854717402385
+11:51:48 [dec1] 14_w06_sad_s11 saved 50 s untiled 84.29632782465885
+11:52:39 [dec1] 14_w06_sad_s12 saved 50 s untiled 85.13772773826742
+11:53:30 [dec1] 14_w07_sneeze_s11 saved 50 s untiled 80.1330654115549
+11:54:20 [dec1] 15_b06_books_s11 saved 50 s untiled 79.80563199697502
+11:54:20 [dec1] decoder done 8

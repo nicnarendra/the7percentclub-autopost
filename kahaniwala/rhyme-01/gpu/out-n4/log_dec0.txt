@@ -1,0 +1,3 @@
+11:53:59 [dec0] 14_w07_sneeze_s12 saved 45 s untiled 78.9229283639614
+11:54:44 [dec0] 15_b06_books_s12 saved 44 s untiled 82.6905415508884
+11:54:44 [dec0] decoder done 2

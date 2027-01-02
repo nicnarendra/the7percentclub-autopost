@@ -1,0 +1,89 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "12_f06_sneeze",
+     "img": "/kaggle/working/out/12_f06_sneeze_1.jpg",
+     "prompt": "the quilt ghost throws its horned head back and sneezes hard, the quilt flaps, a puff of mist bursts out, the fog swirls, the torch beam wobbles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "14_w04_ears",
+     "img": "/kaggle/working/out/14_w04_ears_1.jpg",
+     "prompt": "the two little bear ears twitch and wiggle on top of the tall sweater neck, the sweater sways a little.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "14_w06_sad",
+     "img": "/kaggle/working/out/14_w06_sad_1.jpg",
+     "prompt": "the grandma bear slowly lowers the long sweater and sighs, her face stays the same.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "14_w07_sneeze",
+     "img": "/kaggle/working/out/14_w07_sneeze_1.jpg",
+     "prompt": "the giraffe scrunches its face and sneezes once, a small puff of white mist, snow shakes off the pine branches.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "15_b06_books",
+     "img": "/kaggle/working/out/15_b06_books_1.jpg",
+     "prompt": "the squashed books puff their cheeks and gasp for air, their pages flutter, the toys on top wobble.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+11:46:53 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+11:47:39 [gpu0] 12_f06_sneeze_s11 latents 46 ok
+11:47:39 [gpu0] 12_f06_sneeze_s11 queued
+11:48:16 [gpu0] 12_f06_sneeze_s12 latents 37 ok
+11:48:16 [gpu0] 12_f06_sneeze_s12 queued
+11:48:49 [gpu0] 14_w04_ears_s11 latents 33 ok
+11:48:49 [gpu0] 14_w04_ears_s11 queued
+11:49:24 [gpu0] 14_w04_ears_s12 latents 35 ok
+11:49:24 [gpu0] 14_w04_ears_s12 queued
+11:49:56 [gpu0] 14_w06_sad_s11 latents 33 ok
+11:49:56 [gpu0] 14_w06_sad_s11 queued
+11:50:29 [gpu0] 14_w06_sad_s12 latents 33 ok
+11:50:29 [gpu0] 14_w06_sad_s12 queued
+11:51:03 [gpu0] 14_w07_sneeze_s11 latents 34 ok
+11:51:03 [gpu0] 14_w07_sneeze_s11 queued
+11:51:35 [gpu0] 14_w07_sneeze_s12 latents 33 ok
+11:51:35 [gpu0] 14_w07_sneeze_s12 queued
+11:52:08 [gpu0] 15_b06_books_s11 latents 32 ok
+11:52:08 [gpu0] 15_b06_books_s11 queued
+11:52:42 [gpu0] 15_b06_books_s12 latents 34 ok
+11:52:42 [gpu0] 15_b06_books_s12 queued
