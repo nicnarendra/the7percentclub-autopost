@@ -1,0 +1,26 @@
+name: Kahani Wala Kaggle status check
+on:
+  push:
+    branches: [claude/project-thread-mwqnmy]
+    paths: ["kahaniwala/rhyme-01/gpu/kwstat-go.txt"]
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-mwqnmy, sparse-checkout: "kahaniwala/rhyme-01/gpu/*.txt", sparse-checkout-cone-mode: false}
+      - run: pip install -q kaggle six
+      - run: |
+          U=$(echo "$KAGGLE_USERNAME" | tr -d '[:space:]')
+          for j in n3 n4 n5; do echo "$j $(kaggle kernels status "$U/kw-rhyme-$j" 2>&1 | tail -1)"; done > kahaniwala/rhyme-01/gpu/kwstat.txt
+          kaggle kernels list --mine --page-size 8 2>&1 | cut -c1-160 >> kahaniwala/rhyme-01/gpu/kwstat.txt || true
+          cat kahaniwala/rhyme-01/gpu/kwstat.txt
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/rhyme-01/gpu/kwstat.txt; git commit -qm "Kahani Wala: Kaggle status"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/project-thread-mwqnmy && git push -q origin HEAD:claude/project-thread-mwqnmy && break; sleep 10; done
