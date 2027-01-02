@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T13:33:30.131993+00:00",
+ "generated_at": "2027-01-02T11:34:29.408361+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
-   "2026-12-04",
-   "2027-01-01"
+   "2026-12-05",
+   "2027-01-02"
   ],
   "channel": {
-   "viewCount": "2398",
+   "viewCount": "2437",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
    "videoCount": "44"
@@ -45,10 +45,10 @@
    },
    {
     "video": "v_M2bSF92pE",
-    "views": 97,
-    "estimatedMinutesWatched": 30,
+    "views": 98,
+    "estimatedMinutesWatched": 31,
     "averageViewDuration": 44,
-    "averageViewPercentage": 60.83,
+    "averageViewPercentage": 61.38,
     "subscribersGained": 0,
     "likes": 1,
     "comments": 2,
@@ -89,6 +89,21 @@
     "publish_at": "2026-12-17T19:00:00+05:30"
    },
    {
+    "video": "42eqHPEd2_8",
+    "views": 82,
+    "estimatedMinutesWatched": 18,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 68.7,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 0,
+    "title": "Stop Loss Hit, Phir Share Upar? Yeh Hai Wyckoff Spring Trap #Trading #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-19T19:00:00+05:30"
+   },
+   {
     "video": "YF5Z38KLjrc",
     "views": 82,
     "estimatedMinutesWatched": 23,
@@ -102,21 +117,6 @@
     "format": "short",
     "playlist": "trading-lessons",
     "publish_at": "2026-12-21T19:00:00+05:30"
-   },
-   {
-    "video": "42eqHPEd2_8",
-    "views": 81,
-    "estimatedMinutesWatched": 18,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 68.43,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "title": "Stop Loss Hit, Phir Share Upar? Yeh Hai Wyckoff Spring Trap #Trading #Shorts",
-    "format": "short",
-    "playlist": "trading-lessons",
-    "publish_at": "2026-12-19T19:00:00+05:30"
    },
    {
     "video": "i2fugX2E_l0",
@@ -134,64 +134,49 @@
     "publish_at": "2026-12-13T19:00:00+05:30"
    },
    {
-    "video": "LzDHoKfWxao",
-    "views": 64,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 45.28,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "title": "₹60,000 Phone No-Cost EMI Pe, Phir ₹700 Extra Kyun? #Shorts",
-    "format": "short",
-    "playlist": "money-traps",
-    "publish_at": "2026-12-04T19:00:00+05:30"
-   },
-   {
     "video": "YlZ60TSCaGI",
-    "views": 64,
-    "estimatedMinutesWatched": 17,
+    "views": 66,
+    "estimatedMinutesWatched": 18,
     "averageViewDuration": 38,
-    "averageViewPercentage": 52.81,
+    "averageViewPercentage": 53.66,
     "subscribersGained": 0,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 2,
     "title": null,
     "format": null,
     "playlist": null,
     "publish_at": null
    },
    {
-    "video": "M0GZ9TWGDM0",
-    "views": 59,
-    "estimatedMinutesWatched": 17,
-    "averageViewDuration": 38,
-    "averageViewPercentage": 60.88,
-    "subscribersGained": 0,
-    "likes": 1,
-    "comments": 0,
-    "shares": 1,
-    "title": "Trend Mein Bhaav Kitna Peechhe Aayega? Fibonacci Retracement #Fibonacci #Shorts",
-    "format": "short",
-    "playlist": "trading-lessons",
-    "publish_at": "2026-12-28T19:00:00+05:30"
-   },
-   {
     "video": "wmV3-Uc2gsY",
-    "views": 56,
-    "estimatedMinutesWatched": 14,
-    "averageViewDuration": 42,
-    "averageViewPercentage": 61.85000000000001,
+    "views": 63,
+    "estimatedMinutesWatched": 16,
+    "averageViewDuration": 41,
+    "averageViewPercentage": 61.3,
     "subscribersGained": 1,
-    "likes": 2,
+    "likes": 1,
     "comments": 1,
     "shares": 0,
     "title": "Breakout Pe Khareeda, Agle Din Bhaav Neeche? Volume Dekha Tha? #Breakout #Shorts",
     "format": "short",
     "playlist": "trading-lessons",
     "publish_at": "2026-12-29T19:00:00+05:30"
+   },
+   {
+    "video": "M0GZ9TWGDM0",
+    "views": 59,
+    "estimatedMinutesWatched": 17,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 58.989999999999995,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 1,
+    "shares": 1,
+    "title": "Trend Mein Bhaav Kitna Peechhe Aayega? Fibonacci Retracement #Fibonacci #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-28T19:00:00+05:30"
    },
    {
     "video": "k9SVHdHbaXI",
@@ -239,6 +224,21 @@
     "publish_at": "2026-12-12T19:00:00+05:30"
    },
    {
+    "video": "F5FCpGgX6z4",
+    "views": 35,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 37.81,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": null,
+    "format": null,
+    "playlist": null,
+    "publish_at": null
+   },
+   {
     "video": "s5OIGHQqS2c",
     "views": 35,
     "estimatedMinutesWatched": 7,
@@ -254,19 +254,19 @@
     "publish_at": "2026-12-15T19:00:00+05:30"
    },
    {
-    "video": "F5FCpGgX6z4",
-    "views": 33,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 26,
-    "averageViewPercentage": 37.81,
+    "video": "LzDHoKfWxao",
+    "views": 31,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 39.72,
     "subscribersGained": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "title": null,
-    "format": null,
-    "playlist": null,
-    "publish_at": null
+    "title": "₹60,000 Phone No-Cost EMI Pe, Phir ₹700 Extra Kyun? #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-12-04T19:00:00+05:30"
    },
    {
     "video": "SLgtFDjZqPM",
@@ -297,21 +297,6 @@
     "format": "short",
     "playlist": "trading-psychology",
     "publish_at": "2026-12-11T19:00:00+05:30"
-   },
-   {
-    "video": "tKUve82iP7g",
-    "views": 20,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 37.15,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
-    "format": "short",
-    "playlist": "money-traps",
-    "publish_at": "2026-12-02T19:00:00+05:30"
    },
    {
     "video": "vX7UGKhP_x4",
@@ -374,6 +359,21 @@
     "publish_at": "2026-12-09T19:00:00+05:30"
    },
    {
+    "video": "tKUve82iP7g",
+    "views": 10,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 2,
+    "averageViewPercentage": 6.22,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "₹12 Lakh CTC, Haath Mein Kitna? Salary Slip Ka Asli Hisaab #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-12-02T19:00:00+05:30"
+   },
+   {
     "video": "THGXgQejgkk",
     "views": 9,
     "estimatedMinutesWatched": 2,
@@ -389,51 +389,6 @@
     "publish_at": "2026-12-22T19:00:00+05:30"
    },
    {
-    "video": "NQ3SbPlTn8g",
-    "views": 8,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-11-29T08:30:00+05:30"
-   },
-   {
-    "video": "akzZSGTSRsk",
-    "views": 7,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 7,
-    "averageViewPercentage": 12.879999999999999,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
-    "format": "short",
-    "playlist": "trading-psychology",
-    "publish_at": "2026-12-01T19:00:00+05:30"
-   },
-   {
-    "video": "ncW4qYTamhY",
-    "views": 6,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 81.62,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "₹5 Lakh Insurance, Phir Bhi ₹70,000 Jeb Se? Room Rent Trap #Shorts",
-    "format": "short",
-    "playlist": "money-traps",
-    "publish_at": "2026-12-03T19:00:00+05:30"
-   },
-   {
     "video": "8x-olZIY7NY",
     "views": 5,
     "estimatedMinutesWatched": 0,
@@ -447,6 +402,21 @@
     "format": "short",
     "playlist": "trading-lessons",
     "publish_at": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "video": "akzZSGTSRsk",
+    "views": 5,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 7,
+    "averageViewPercentage": 12.879999999999999,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Intraday Trading: SEBI Ne Kya Paaya? 10 Mein Se 7 Loss Mein #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-12-01T19:00:00+05:30"
    },
    {
     "video": "igkruz9QEVc",
@@ -479,6 +449,36 @@
     "publish_at": "2026-11-24T20:55:00+05:30"
    },
    {
+    "video": "NQ3SbPlTn8g",
+    "views": 3,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "Candlestick Chart Kaise Padhein? 45 Second Mein Seekho #Shorts",
+    "format": "short",
+    "playlist": "trading-psychology",
+    "publish_at": "2026-11-29T08:30:00+05:30"
+   },
+   {
+    "video": "YQTajGxoMjk",
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 6,
+    "averageViewPercentage": 8.42,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "title": "₹5,000 Se Big Bull Tak: Rakesh Jhunjhunwala Ka Asli Raaz #BigBull #Shorts",
+    "format": "short",
+    "playlist": "trading-lessons",
+    "publish_at": "2026-12-30T19:00:00+05:30"
+   },
+   {
     "video": "LGuXwMTNeqA",
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -509,6 +509,21 @@
     "publish_at": "2026-11-28T08:30:00+05:30"
    },
    {
+    "video": "ncW4qYTamhY",
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "title": "₹5 Lakh Insurance, Phir Bhi ₹70,000 Jeb Se? Room Rent Trap #Shorts",
+    "format": "short",
+    "playlist": "money-traps",
+    "publish_at": "2026-12-03T19:00:00+05:30"
+   },
+   {
     "video": "xr2HhTtVeWc",
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -527,11 +542,11 @@
   "traffic_sources": [
    [
     "SHORTS",
-    1005
+    968
    ],
    [
     "YT_SEARCH",
-    335
+    333
    ],
    [
     "NOTIFICATION",
@@ -1252,13 +1267,13 @@
     "title": "Intraday Mein Bade Khilaadi Ye Ek Line Dekhte Hain: VWAP #VWAP #Shorts",
     "id": "18097176191237662",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 2,
     "media_product_type": "REELS",
     "timestamp": "2027-01-01T13:33:17+0000",
     "insights": {
-     "reach": 0,
-     "views": 0,
-     "saved": 0,
+     "reach": 60,
+     "views": 73,
+     "saved": 1,
      "shares": 0
     }
    }
@@ -1583,6 +1598,12 @@
    {
     "dir": "2027-01-03-1900-fat-finger-2012",
     "title": "Ek Zero Ki Galti, Nifty 2 Minute Mein 900 Point Gira: 2012 Fat Finger Trade #Nifty #Shorts",
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "dir": "2027-01-04-1900-choch-bos",
+    "title": "BOS Aur CHoCH Kya Hai? Trend Badalne Ka Pehla Signal #SMC #Shorts",
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
    }
@@ -2393,9 +2414,9 @@
    "format": "short",
    "title": "BOS Aur CHoCH Kya Hai? Trend Badalne Ka Pehla Signal #SMC #Shorts",
    "publish_at": "2027-01-04T19:00:00+05:30",
-   "youtube_id": null,
+   "youtube_id": "P22dZRp3LvM",
    "instagram_id": null,
-   "facebook_id": null,
+   "facebook_id": "1656494036512865",
    "playlist": "trading-lessons"
   },
   {

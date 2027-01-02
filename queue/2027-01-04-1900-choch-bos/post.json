@@ -41,5 +41,24 @@
   "approved": true,
   "hold": false,
   "approved_note": "Owner said \"Schedule all six\" in the app on 28 Dec 2026, 4:08 PM IST, after watching the six previews (page \"7% Club: 7 Shorts for 2 to 8 Jan\")",
-  "source_build": "branch claude/project-thread-k81sto remakes/build/choch-bos"
+  "source_build": "branch claude/project-thread-k81sto remakes/build/choch-bos",
+  "results": {
+    "youtube": {
+      "id": "P22dZRp3LvM",
+      "url": "https://youtube.com/shorts/P22dZRp3LvM",
+      "privacy": "private",
+      "scheduled_for": "2027-01-04T19:00:00+05:30",
+      "posted_at": "2027-01-02T17:04:17.060712+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "trading-lessons"
+      }
+    },
+    "facebook": {
+      "id": "1656494036512865",
+      "url": "https://www.facebook.com/reel/1656494036512865",
+      "scheduled_for": "2027-01-04T19:00:00+05:30",
+      "posted_at": "2027-01-02T17:04:26.731522+05:30"
+    }
+  }
 }
