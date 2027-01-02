@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-14T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Footprint Chart Kya Hai? Candle Ke Andar Kaun Phansa, Kaise Dekhein #OrderFlow #Shorts",
+    "description": "Ek hi hari candle. Par andar khareedaar jeet rahe the, ya phans rahe the? Footprint chart batata hai.\n\n• Footprint chart candle ko har bhaav ki patti mein todta hai: baayein kitna becha, daayein kitna khareeda\n• Dono ka fark = delta; plus matlab khareedaar haavi\n• Top par bhaari khareedaari, par bhaav upar nahi gaya: ek bada seller maal sokh raha tha (absorption)\n• Top par ghuse khareedaar phanse; jab ghabraakar bechte hain to bhaav tezi se girta hai\n\nConcept: footprint (order-flow) charts, delta and absorption. Numbers are illustrations, not real market data.\n\nAapne kabhi footprint chart dekha hai? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hyperfun\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Footprint #OrderFlow #Scalping #Trading #the7percentclub",
+    "tags": [
+      "footprint chart hindi",
+      "order flow trading",
+      "delta trading",
+      "absorption trading",
+      "trapped buyers",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Ek hi hari candle. Par andar khareedaar jeet rahe the, ya phans rahe the? Footprint chart batata hai.\n\n• Footprint chart candle ko har bhaav ki patti mein todta hai: baayein kitna becha, daayein kitna khareeda\n• Dono ka fark = delta; plus matlab khareedaar haavi\n• Top par bhaari khareedaari, par bhaav upar nahi gaya: ek bada seller maal sokh raha tha (absorption)\n• Top par ghuse khareedaar phanse; jab ghabraakar bechte hain to bhaav tezi se girta hai\n\nAapne kabhi footprint chart dekha hai? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: footprint (order-flow) charts, delta and absorption. Numbers are illustrations, not real market data.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hyperfun\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Footprint #OrderFlow #Scalping #Trading #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_2.wav; speaker similarity 0.918)",
+  "question": "Aapne kabhi footprint chart dekha hai? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Dec 2026 (searched 2 Jan 2027), own script and drawings",
+    "sound_check": "OK",
+    "length": "60.2 s voice"
+  },
+  "approved": false,
+  "hold": true,
+  "approved_note": "",
+  "source_build": "branch claude/project-thread-tznzbv remakes/build/footprint-chart"
+}

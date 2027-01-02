@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-13T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Pyramiding Kya Hai? Jeette Trade Mein Kaise Jodein, Averaging Nahi #Trading #Shorts",
+    "description": "Ghaate waale share mein aur khareedte ho? Bade trader iska ulta karte hain: pyramiding.\n\n• Jesse Livermore ka niyam: pehla sauda munaafa dikhaaye, tabhi doosra\n• 100 share, phir naye higher low par 50, phir 25: neeche chauda, upar patla\n• Har baar poore saude ka stop loss naye higher low ke neeche\n• Badi galti: ulta pyramid, har baar zyada jodna; chhoti giraawat saara munaafa kha jaati hai\n\nIdea: Jesse Livermore, as told in Reminiscences of a Stock Operator and How to Trade in Stocks. Charts are illustrations.\n\nAap averaging karte ho, ya pyramiding? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Pamgaea\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Pyramiding #JesseLivermore #TrendFollowing #Trading #the7percentclub",
+    "tags": [
+      "pyramiding trading hindi",
+      "averaging vs pyramiding",
+      "jesse livermore rules",
+      "position sizing hindi",
+      "trend following hindi",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Ghaate waale share mein aur khareedte ho? Bade trader iska ulta karte hain: pyramiding.\n\n• Jesse Livermore ka niyam: pehla sauda munaafa dikhaaye, tabhi doosra\n• 100 share, phir naye higher low par 50, phir 25: neeche chauda, upar patla\n• Har baar poore saude ka stop loss naye higher low ke neeche\n• Badi galti: ulta pyramid, har baar zyada jodna; chhoti giraawat saara munaafa kha jaati hai\n\nAap averaging karte ho, ya pyramiding? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nIdea: Jesse Livermore, as told in Reminiscences of a Stock Operator and How to Trade in Stocks. Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Pamgaea\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#Pyramiding #JesseLivermore #TrendFollowing #Trading #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_6.wav; speaker similarity 0.945)",
+  "question": "Aap averaging karte ho, ya pyramiding? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Dec 2026 (searched 2 Jan 2027), own script and drawings",
+    "sound_check": "FAIL: 57 s 'comment ask' is confident, but 'Pamgaea' is uplifting/hopeful/warm",
+    "length": "61.1 s voice"
+  },
+  "approved": false,
+  "hold": true,
+  "approved_note": "",
+  "source_build": "branch claude/project-thread-tznzbv remakes/build/pyramiding"
+}

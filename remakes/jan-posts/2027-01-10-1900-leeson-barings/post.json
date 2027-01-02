@@ -1,0 +1,45 @@
+{
+  "slot": "short",
+  "format": "short",
+  "publish_at": "2027-01-10T19:00:00+05:30",
+  "platforms": [
+    "youtube",
+    "facebook",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Ek Trader Ne 233 Saal Purana Bank Kaise Duba Diya? Nick Leeson Aur Barings 1995 #Trading #Shorts",
+    "description": "Ek aadmi ki zid ne 233 saal puraana bank duba diya. Saal 1995, Singapore, trader Nick Leeson, umar 28.\n\n• Nuksaan ek chhipe khaate mein jaate the: number 88888\n• Daanv: Japan ka Nikkei nahi girega. 17 January 1995 ko Kobe mein bhookamp aaya, Nikkei toot gaya\n• Nuksaan kaatne ki jagah ghaate waale saude par aur bada daanv; February tak nuksaan kareeb £827 million\n• 26 February 1995 ko Barings doob gaya; baad mein ING ne use sirf £1 mein khareeda. Sabak: pehla nuksaan sabse sasta\n\nSources: National Library Board Singapore, Infopedia \"Nick Leeson and the collapse of Barings Bank\"; MoneyWeek, \"The collapse of Barings Bank\" (26 Feb 1995, ING bought it for £1). Drawn recreation; maps (c) OpenStreetMap contributors.\n\nAap loss waala trade kab kaatte ho? Comment karo 👇\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"The Descent\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#NickLeeson #Barings #StopLoss #Trading #the7percentclub",
+    "tags": [
+      "nick leeson",
+      "barings bank collapse",
+      "rogue trader",
+      "averaging down mistake",
+      "stop loss kyu zaroori hai",
+      "the 7% club"
+    ],
+    "categoryId": "27",
+    "privacy": "public",
+    "playlist": "trading-lessons"
+  },
+  "caption": "Ek aadmi ki zid ne 233 saal puraana bank duba diya. Saal 1995, Singapore, trader Nick Leeson, umar 28.\n\n• Nuksaan ek chhipe khaate mein jaate the: number 88888\n• Daanv: Japan ka Nikkei nahi girega. 17 January 1995 ko Kobe mein bhookamp aaya, Nikkei toot gaya\n• Nuksaan kaatne ki jagah ghaate waale saude par aur bada daanv; February tak nuksaan kareeb £827 million\n• 26 February 1995 ko Barings doob gaya; baad mein ING ne use sirf £1 mein khareeda. Sabak: pehla nuksaan sabse sasta\n\nAap loss waala trade kab kaatte ho? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nSources: National Library Board Singapore, Infopedia \"Nick Leeson and the collapse of Barings Bank\"; MoneyWeek, \"The collapse of Barings Bank\" (26 Feb 1995, ING bought it for £1). Drawn recreation; maps (c) OpenStreetMap contributors.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"The Descent\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#NickLeeson #Barings #StopLoss #Trading #the7percentclub",
+  "language": "hi",
+  "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_6.wav; speaker similarity 0.922)",
+  "question": "Aap loss waala trade kab kaatte ho? Comment karo 👇",
+  "checks": {
+    "original_script": true,
+    "own_animation_every_line": true,
+    "facts_sourced_in_description": true,
+    "no_tips_or_calls": true,
+    "disclaimer": true,
+    "no_reused_clips": true,
+    "synthetic_realistic_people": false,
+    "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Dec 2026 (searched 2 Jan 2027), own script and drawings",
+    "sound_check": "OK",
+    "length": "65.2 s voice"
+  },
+  "approved": false,
+  "hold": true,
+  "approved_note": "",
+  "source_build": "branch claude/project-thread-tznzbv remakes/build/leeson-barings"
+}
