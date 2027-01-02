@@ -1,0 +1,560 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f01_shout",
+     "img": "/kaggle/working/out/12_f01_shout_1.jpg",
+     "prompt": "the children run toward the camera shouting and pointing behind them, fog swirling.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "12_f02_window",
+     "img": "/kaggle/working/out/12_f02_window_1.jpg",
+     "prompt": "the boy slowly pushes the window open and peeks out, the blurry shape in the fog moves.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f03_horns",
+     "img": "/kaggle/working/out/12_f03_horns_1.jpg",
+     "prompt": "the quilt-covered shape walks slowly forward, the horns sway, fog drifts around it.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f04_hide",
+     "img": "/kaggle/working/out/12_f04_hide_1.jpg",
+     "prompt": "the children cling to the grandmother's shawl and peek out, trembling.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f05_torch",
+     "img": "/kaggle/working/out/12_f05_torch_1.jpg",
+     "prompt": "the boy tiptoes forward slowly, the torch beam shakes in the fog.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f06_sneeze",
+     "img": "/kaggle/working/out/12_f06_sneeze_1.jpg",
+     "prompt": "the quilt shape jerks in a big sneeze, the fog swirls, the boy jumps back.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "12_f07_reveal",
+     "img": "/kaggle/working/out/12_f07_reveal_1.jpg",
+     "prompt": "the quilt slides down, the buffalo blinks and smiles, the boy laughs.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f08_cold",
+     "img": "/kaggle/working/out/12_f08_cold_1.jpg",
+     "prompt": "the buffalo shivers, her breath steams, she looks up at the sky.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f09_dadi",
+     "img": "/kaggle/working/out/12_f09_dadi_1.jpg",
+     "prompt": "the grandmother laughs and shakes her head, the children giggle.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f10_fire",
+     "img": "/kaggle/working/out/12_f10_fire_1.jpg",
+     "prompt": "the flames rise and flicker, everyone holds out their hands to warm them.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f11_thanks",
+     "img": "/kaggle/working/out/12_f11_thanks_1.jpg",
+     "prompt": "the buffalo closes her eyes happily and nods, the boy hugs her, the fire crackles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "12_f12_friend",
+     "img": "/kaggle/working/out/12_f12_friend_1.jpg",
+     "prompt": "the fog lifts slowly, sunshine spreads, everyone sways and smiles by the fire.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "14_w01_knit",
+     "img": "/kaggle/working/out/14_w01_knit_1.jpg",
+     "prompt": "the bear grandma knits quickly, the needles click, the chair rocks gently.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "14_w02_long",
+     "img": "/kaggle/working/out/14_w02_long_1.jpg",
+     "prompt": "the knitting keeps pouring down from the needles and piling up, the grandma chats and knits on.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "14_w03_hidden",
+     "img": "/kaggle/working/out/14_w03_hidden_1.jpg",
+     "prompt": "the cub wobbles inside the huge sweater, the long neck sways from side to side.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "14_w04_ears",
+     "img": "/kaggle/working/out/14_w04_ears_1.jpg",
+     "prompt": "the two little ears twitch and wiggle on top of the sweater neck.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "14_w05_laugh",
+     "img": "/kaggle/working/out/14_w05_laugh_1.jpg",
+     "prompt": "the animals point and laugh, the cub sniffles inside the sweater.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "14_w06_sad",
+     "img": "/kaggle/working/out/14_w06_sad_1.jpg",
+     "prompt": "the grandma lowers the sweater sadly and sighs.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "14_w07_sneeze",
+     "img": "/kaggle/working/out/14_w07_sneeze_1.jpg",
+     "prompt": "the giraffe's head jerks in a big sneeze and snow falls off the branches.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "14_w08_lambu",
+     "img": "/kaggle/working/out/14_w08_lambu_1.jpg",
+     "prompt": "the giraffe shivers, his long neck trembles, he rubs his red nose.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "14_w09_throw",
+     "img": "/kaggle/working/out/14_w09_throw_1.jpg",
+     "prompt": "the cub throws the sweater up high, it flies through the air like a ribbon.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "14_w10_fit",
+     "img": "/kaggle/working/out/14_w10_fit_1.jpg",
+     "prompt": "the sweater slides down onto the giraffe's neck, he looks down amazed and smiles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "14_w11_dance",
+     "img": "/kaggle/working/out/14_w11_dance_1.jpg",
+     "prompt": "the giraffe dances and sways, everyone claps and cheers.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "14_w12_new",
+     "img": "/kaggle/working/out/14_w12_new_1.jpg",
+     "prompt": "the cub hugs the grandma and smiles, the giraffe's neck sways behind.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "15_b01_talk",
+     "img": "/kaggle/working/out/15_b01_talk_1.jpg",
+     "prompt": "the bag's eyes open and its zip mouth moves, the girl sits up in surprise.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b02_quit",
+     "img": "/kaggle/working/out/15_b02_quit_1.jpg",
+     "prompt": "the bag hops toward the door, huffing and waving its straps.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b03_why",
+     "img": "/kaggle/working/out/15_b03_why_1.jpg",
+     "prompt": "the girl kneels and holds out her hands, asking worriedly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b04_zip",
+     "img": "/kaggle/working/out/15_b04_zip_1.jpg",
+     "prompt": "the zip opens wide and toys bulge out, the girl's eyes widen.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "15_b05_toys",
+     "img": "/kaggle/working/out/15_b05_toys_1.jpg",
+     "prompt": "the toys tumble out one after another onto the floor.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b06_books",
+     "img": "/kaggle/working/out/15_b06_books_1.jpg",
+     "prompt": "the squashed books puff and gasp for air, their pages flutter.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b07_bookstalk",
+     "img": "/kaggle/working/out/15_b07_bookstalk_1.jpg",
+     "prompt": "the books put their tiny hands on their hips and talk, nodding.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b08_shelf",
+     "img": "/kaggle/working/out/15_b08_shelf_1.jpg",
+     "prompt": "the girl places the toys on the shelf one by one and smiles shyly.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b09_timetable",
+     "img": "/kaggle/working/out/15_b09_timetable_1.jpg",
+     "prompt": "the girl runs her finger along the timetable and picks a book.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b10_float",
+     "img": "/kaggle/working/out/15_b10_float_1.jpg",
+     "prompt": "the bag bounces up and floats in the air, the girl laughs.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "15_b11_school",
+     "img": "/kaggle/working/out/15_b11_school_1.jpg",
+     "prompt": "the girl runs down the lane with the bag bouncing, the teddy waves from the window.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "15_b12_ask",
+     "img": "/kaggle/working/out/15_b12_ask_1.jpg",
+     "prompt": "the bag winks, the girl smiles and gives a thumbs up.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}

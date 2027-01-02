@@ -1,0 +1,7 @@
+05:31:39 [dec0] 15_b04_zip_s1 saved 47 s untiled 88.45093439394874
+05:32:28 [dec0] 15_b05_toys_s2 saved 48 s untiled 73.20617605174455
+05:33:18 [dec0] 15_b07_bookstalk_s1 saved 50 s untiled 64.49895159328187
+05:34:11 [dec0] 15_b09_timetable_s1 saved 52 s untiled 80.41871111380105
+05:35:06 [dec0] 15_b11_school_s1 saved 54 s untiled 81.73369145568438
+05:35:58 [dec0] 15_b12_ask_s1 saved 51 s untiled 83.58554813180416
+05:35:58 [dec0] decoder done 6
