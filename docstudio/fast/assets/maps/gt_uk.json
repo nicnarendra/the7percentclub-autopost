@@ -1,0 +1,43 @@
+{
+ "id": "gt_uk",
+ "zoom": 7,
+ "center": [
+  53.3,
+  -2.4
+ ],
+ "pins_px": {
+  "glasgow": [
+   790.9,
+   137.8
+  ],
+  "euston": [
+   1166.3,
+   804.4
+  ],
+  "ledburn": [
+   1117.6,
+   752.9
+  ],
+  "crewe": [
+   957.0,
+   572.0
+  ],
+  "rugby": [
+   1064.7,
+   678.8
+  ],
+  "birmingham": [
+   1002.1,
+   661.2
+  ],
+  "torquay": [
+   857.6,
+   958.7
+  ],
+  "wandsworth": [
+   1162.3,
+   815.9
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

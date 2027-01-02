@@ -1,0 +1,15 @@
+{
+ "id": "gt_farm",
+ "zoom": 15,
+ "center": [
+  51.8062667,
+  -1.0524821
+ ],
+ "pins_px": {
+  "farm": [
+   960.0,
+   539.9
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

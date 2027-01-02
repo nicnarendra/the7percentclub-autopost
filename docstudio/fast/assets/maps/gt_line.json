@@ -1,0 +1,19 @@
+{
+ "id": "gt_line",
+ "zoom": 15,
+ "center": [
+  51.8855,
+  -0.672
+ ],
+ "pins_px": {
+  "bridge": [
+   1019.7,
+   783.5
+  ],
+  "sears": [
+   928.5,
+   373.1
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

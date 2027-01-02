@@ -1,0 +1,43 @@
+{
+ "id": "gt_bucks",
+ "zoom": 11,
+ "center": [
+  51.85,
+  -0.86
+ ],
+ "pins_px": {
+  "bridge": [
+   1237.5,
+   471.5
+  ],
+  "sears": [
+   1231.8,
+   445.8
+  ],
+  "farm": [
+   679.7,
+   643.0
+  ],
+  "aylesbury": [
+   1028.4,
+   619.9
+  ],
+  "cheddington": [
+   1248.1,
+   522.1
+  ],
+  "leighton": [
+   1226.5,
+   383.6
+  ],
+  "oakley": [
+   649.9,
+   663.2
+  ],
+  "brill": [
+   689.4,
+   594.7
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}

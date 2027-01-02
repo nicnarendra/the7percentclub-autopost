@@ -1,0 +1,27 @@
+{
+ "id": "gt_world",
+ "zoom": 3,
+ "center": [
+  10.0,
+  45.0
+ ],
+ "pins_px": {
+  "london": [
+   703.3,
+   254.2
+  ],
+  "paris": [
+   717.4,
+   277.8
+  ],
+  "melbourne": [
+   1528.7,
+   829.9
+  ],
+  "rio": [
+   458.4,
+   731.1
+  ]
+ },
+ "credit": "Map: \u00a9 OpenStreetMap contributors (ODbL), openstreetmap.org/copyright"
+}
