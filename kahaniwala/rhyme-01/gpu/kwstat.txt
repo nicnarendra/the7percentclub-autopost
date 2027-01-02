@@ -1,5 +1,5 @@
 n3 nicnarendrasingh/kw-rhyme-n3 has status "KernelWorkerStatus.COMPLETE"
-n4 To search for one, try 'kaggle search <query>'.
+n4 nicnarendrasingh/kw-rhyme-n4 has status "KernelWorkerStatus.QUEUED"
 n5 nicnarendrasingh/kw-rhyme-n5 has status "KernelWorkerStatus.QUEUED"
 ref                                      title                   author          lastRunTime                 totalVotes  
 ---------------------------------------  ----------------------  --------------  --------------------------  ----------  
