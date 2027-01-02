@@ -38,7 +38,8 @@ while time.time() - T0 < MAXH * 3600:
         if S.get(j, "new") == "new" and sum(1 for k in JOBS if S.get(k) == "running") < 2:
             ok, why = push(j)
             if ok: S[j] = "running"; S[j + "_started"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()); ch = True
-            elif "quota" in why.lower(): S["blocked"] = "Kaggle weekly GPU quota used up, last tried " + time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()); break
+            elif S.get(j + "_why") != why[-160:]: S[j + "_why"] = why[-160:]; ch = True
+            if not ok and "quota" in why.lower(): S["blocked"] = "Kaggle weekly GPU quota used up, last tried " + time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()); break
         elif S.get(j) == "running":
             s = status(j)
             if any(x in s for x in ("COMPLETE", "ERROR", "error", "CANCEL")):
