@@ -1,34 +1,9 @@
 {
- "checked_at": "2027-01-02T17:12:29.351657+05:30",
- "checked_at_ist": "02 Jan 17:12 IST",
+ "checked_at": "2027-01-02T18:15:15.746629+05:30",
+ "checked_at_ist": "02 Jan 18:15 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
-  {
-   "channel": "The Boring Rich Club",
-   "item": "2026-12-31-1900-short-lego-said-no",
-   "slot_ist": "01 Jan 05:30 IST",
-   "slot": "2026-12-31T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=01vwmMtEIQM",
-   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=01vwmMtEIQM&format=json"
-  },
-  {
-   "channel": "The Fileroom",
-   "item": "2026-12-31-1900-short-fortaleza-tunnel-v2",
-   "slot_ist": "01 Jan 05:30 IST",
-   "slot": "2026-12-31T19:00:00-05:00",
-   "slot_passed": true,
-   "state": "live",
-   "platforms": {
-    "youtube": "live"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=bj7JyYpXSbY"
-  },
   {
    "channel": "The 7% Club",
    "item": "2027-01-01-1900-bollinger-tags",
@@ -198,6 +173,17 @@
     "youtube": "scheduled",
     "facebook": "scheduled",
     "instagram": "posts_at_slot"
+   }
+  },
+  {
+   "channel": "Kahani Wala",
+   "item": "2027-01-04-1900-story-kohra-bhoot",
+   "slot_ist": "04 Jan 19:00 IST",
+   "slot": "2027-01-04T19:00:00+05:30",
+   "slot_passed": false,
+   "state": "scheduled",
+   "platforms": {
+    "youtube": "scheduled"
    }
   }
  ]
