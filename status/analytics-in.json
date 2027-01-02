@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:34:29.408361+00:00",
+ "generated_at": "2027-01-02T13:34:51.956913+00:00",
  "channel": "The 7% Club",
  "youtube": {
   "window": [
@@ -10,7 +10,7 @@
    "viewCount": "2437",
    "subscriberCount": "7",
    "hiddenSubscriberCount": false,
-   "videoCount": "44"
+   "videoCount": "45"
   },
   "videos": [
    {
@@ -1271,9 +1271,24 @@
     "media_product_type": "REELS",
     "timestamp": "2027-01-01T13:33:17+0000",
     "insights": {
-     "reach": 60,
-     "views": 73,
+     "reach": 73,
+     "views": 96,
      "saved": 1,
+     "shares": 0
+    }
+   },
+   {
+    "dir": "2027-01-02-1900-buyer-seller",
+    "title": "Har Khareed Ke Saamne Bikri, Phir Bhaav Upar Kyun Jaata Hai? #OrderBook #Shorts",
+    "id": "18670516222041257",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "timestamp": "2027-01-02T13:34:42+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
      "shares": 0
     }
    }
@@ -1593,6 +1608,7 @@
     "dir": "2027-01-02-1900-buyer-seller",
     "title": "Har Khareed Ke Saamne Bikri, Phir Bhaav Upar Kyun Jaata Hai? #OrderBook #Shorts",
     "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 0,
     "post_video_followers": 0
    },
    {
@@ -1609,13 +1625,13 @@
    }
   ],
   "facebook_page": {
-   "fan_count": 0,
-   "followers_count": 0
+   "followers_count": 0,
+   "fan_count": 0
   },
   "instagram_account": {
    "id": "17841424590391387",
    "followers_count": 2,
-   "media_count": 62
+   "media_count": 63
   }
  },
  "queue": [
@@ -2395,7 +2411,7 @@
    "title": "Har Khareed Ke Saamne Bikri, Phir Bhaav Upar Kyun Jaata Hai? #OrderBook #Shorts",
    "publish_at": "2027-01-02T19:00:00+05:30",
    "youtube_id": "Oi2qfYTckV0",
-   "instagram_id": null,
+   "instagram_id": "18670516222041257",
    "facebook_id": "2284172482478889",
    "playlist": "trading-lessons"
   },
@@ -2417,6 +2433,16 @@
    "youtube_id": "P22dZRp3LvM",
    "instagram_id": null,
    "facebook_id": "1656494036512865",
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-05-1900-inside-bar",
+   "format": "short",
+   "title": "Inside Bar Kya Hai? Badi Chaal Se Pehle Wali Candle #PriceAction #Shorts",
+   "publish_at": "2027-01-05T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
    "playlist": "trading-lessons"
   },
   {
@@ -2444,6 +2470,76 @@
    "format": "short",
    "title": "Trailing Stop Loss Kaise Lagaayein? Munaafe Ko Bhaagne Do #TrailingStop #Shorts",
    "publish_at": "2027-01-08T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-09-1900-fomo-green-candle",
+   "format": "short",
+   "title": "Badi Hari Candle Par Entry Li Aur Market Palat Gaya? FOMO Trap Se Kaise Bachein #Trading #Shorts",
+   "publish_at": "2027-01-09T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-10-1900-leeson-barings",
+   "format": "short",
+   "title": "Ek Trader Ne 233 Saal Purana Bank Kaise Duba Diya? Nick Leeson Aur Barings 1995 #Trading #Shorts",
+   "publish_at": "2027-01-10T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-11-1900-fair-value-gap",
+   "format": "short",
+   "title": "Fair Value Gap (FVG) Kya Hai? Chart Ki Khaali Jagah Jahan Bhaav Lautta Hai #SMC #Shorts",
+   "publish_at": "2027-01-11T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-12-1900-expectancy-40-win",
+   "format": "short",
+   "title": "10 Mein Se 6 Trade Haarkar Bhi Munaafa Kaise? Expectancy Samjho #RiskReward #Shorts",
+   "publish_at": "2027-01-12T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-13-1900-pyramiding",
+   "format": "short",
+   "title": "Pyramiding Kya Hai? Jeette Trade Mein Kaise Jodein, Averaging Nahi #Trading #Shorts",
+   "publish_at": "2027-01-13T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-14-1900-footprint-chart",
+   "format": "short",
+   "title": "Footprint Chart Kya Hai? Candle Ke Andar Kaun Phansa, Kaise Dekhein #OrderFlow #Shorts",
+   "publish_at": "2027-01-14T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "trading-lessons"
+  },
+  {
+   "dir": "2027-01-15-1900-scalper-lunch-hour",
+   "format": "short",
+   "title": "Scalping Karte Ho? Dopahar 12 Se 2 Baje Ye Galti Mat Karna #Scalping #Shorts",
+   "publish_at": "2027-01-15T19:00:00+05:30",
    "youtube_id": null,
    "instagram_id": null,
    "facebook_id": null,
