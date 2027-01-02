@@ -1,0 +1,223 @@
+{
+ "W": 576,
+ "H": 1024,
+ "NF": 81,
+ "whisper": true,
+ "style": "3D animated children's film, cute cartoon animals, smooth lively character animation, expressive faces, warm jungle light, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s01_drop",
+     "img": "out-st1a/s01_drop_2.jpg",
+     "prompt": "a brown cardboard parcel on a string swings and drops onto the jungle floor with a puff of dust, small animals peek out from the bushes and blink in surprise.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s02_cap",
+     "img": "out-st1a/s02_cap_1.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag proudly taps his red cap, puffs out his chest, grins and gives a little jump while holding the parcel under his arm.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s03_swing",
+     "img": "out-st1a/s03_swing_2.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag swings fast on a jungle vine from left to right holding the parcel, his tail swishing, leaves rustling.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s04_lion",
+     "img": "out-st1a/s04_lion_2.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag holds the parcel up to a big lion with a golden mane, the lion leans forward and sniffs the parcel slowly, his nose twitching.",
+     "nf": 81
+    },
+    {
+     "name": "s04_lionb",
+     "img": "@prev",
+     "prompt": "the lion opens his eyes and smiles, licking his lips at the smell of bananas, the monkey giggles.",
+     "nf": 57
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s05_lionno",
+     "img": "out-st1a/s05_lionno_2.jpg",
+     "prompt": "a big friendly lion laughs and shakes his head left and right, his mane bouncing, while a small cute brown cartoon monkey in a red postman cap and blue shoulder bag looks up and scratches his head.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s06_ele",
+     "img": "out-st1a/s06_ele_1.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag stands on tiptoe and lifts the tiny parcel high, a huge grey elephant with round spectacles bends down to look, his big ears flapping.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s07_elelaugh",
+     "img": "out-st1a/s07_elelaugh_1.jpg",
+     "prompt": "a huge grey elephant with spectacles chuckles, his body shaking, and gently pats a small cute brown cartoon monkey in a red postman cap and blue shoulder bag on the head with his trunk.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s08_parrot",
+     "img": "out-st1a/s08_parrot_2.jpg",
+     "prompt": "a bright green parrot flaps its wings and shakes its head fast on the branch, a small cute brown cartoon monkey in a red postman cap and blue shoulder bag sitting beside it looks hopeful and then droops.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s09_sad",
+     "img": "out-st1a/s09_sad_2.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag sits under a big tree, sighs, drops his chin into his hands and looks at the parcel beside him, his tail curling slowly.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s10_open",
+     "img": "out-st1a/s10_open_2.jpg",
+     "prompt": "the lid of the cardboard parcel flips open and a yellow banana cake with cream and a lit candle rises up out of the box, golden sparkles float in the air.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s11_surprise",
+     "img": "out-st1a/s11_surprise_1.jpg",
+     "prompt": "many cartoon animals in party hats jump out from behind the bushes cheering and throwing confetti, a small cute brown cartoon monkey in a red postman cap and blue shoulder bag in the middle jumps back in surprise with his mouth open.",
+     "nf": 81
+    },
+    {
+     "name": "s11_surpriseb",
+     "img": "@prev",
+     "prompt": "the animals dance and clap around the monkey, confetti keeps falling.",
+     "nf": 57
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s12_cream",
+     "img": "out-st1a/s12_cream_2.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag laughs with joy, wiggles his nose with white cream on it and takes a big bite of banana cake, confetti falling.",
+     "nf": 81
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s13_party",
+     "img": "out-st1a/s13_party_1.jpg",
+     "prompt": "a happy jungle party, a big elephant hugs a small cute brown cartoon monkey in a red postman cap and blue shoulder bag with his trunk, a lion and a parrot dance, balloons bob in the breeze.",
+     "nf": 81
+    },
+    {
+     "name": "s13_partyb",
+     "img": "@prev",
+     "prompt": "everyone dances and claps, the monkey is lifted high by the elephant's trunk.",
+     "nf": 57
+    }
+   ]
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "s14_second",
+     "img": "out-st1a/s14_second_2.jpg",
+     "prompt": "a small cute brown cartoon monkey in a red postman cap and blue shoulder bag hears a thud, turns around in surprise as a second brown parcel lands on the grass behind him with a puff of dust, his eyes go wide.",
+     "nf": 81
+    }
+   ]
+  }
+ ]
+}

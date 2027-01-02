@@ -1,0 +1,100 @@
+{
+ "W": 1024,
+ "H": 576,
+ "NF": 57,
+ "whisper": false,
+ "style": "3D animated preschool cartoon with human characters, smooth lively character animation, big expressive faces, bright saturated colours, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "v06_call",
+     "img": "out-img5c/v06_call_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt holds up a little spoon, smiles warmly and calls out, his mouth moving as he sings, in a bright dining room.",
+     "nf": 57
+    },
+    {
+     "name": "v06_intro2",
+     "img": "out-img5c/v06_intro_3.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt carries a little plate of carrot sticks and green peas to the table and sets it down, a chubby curly-haired toddler boy in small orange overalls in the high chair claps excitedly, in a bright dining room.",
+     "nf": 81
+    },
+    {
+     "name": "v07_q2",
+     "img": "out-img5c/v07_q2_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt folds his arms, tilts his head and gives a playful knowing smile, his mouth moving as he sings, in a cosy living room.",
+     "nf": 57
+    },
+    {
+     "name": "v08_q2",
+     "img": "out-img5c/v08_q2_3.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls kneel on the rug and put toys away into the red toy box together, smiling at each other, in a colourful playroom.",
+     "nf": 57
+    },
+    {
+     "name": "v10_call",
+     "img": "out-img5c/v10_call_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt stands in the kitchen doorway, raises one eyebrow, smiles knowingly and calls out, his mouth moving as he sings, in a sunny kitchen.",
+     "nf": 57
+    },
+    {
+     "name": "v11_call",
+     "img": "out-img5c/v11_call_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt stands at the front door under a big blue umbrella, smiles and calls out, his mouth moving as he sings, in a rainy front yard.",
+     "nf": 57
+    },
+    {
+     "name": "v11_laugh",
+     "img": "out-img5c/v11_laugh_2.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt holds the blue umbrella over a chubby curly-haired toddler boy in a yellow raincoat and red rain boots and they both laugh in the rain, in a rainy front yard.",
+     "nf": 81
+    },
+    {
+     "name": "v12_q2",
+     "img": "out-img5c/v12_q2_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in orange swim shorts pat wet sand into a sandcastle together, smiling, on a sunny beach.",
+     "nf": 57
+    },
+    {
+     "name": "v14_call",
+     "img": "out-img5c/v14_call_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt holds a big mixing bowl and a wooden spoon, smiles and calls out, his mouth moving as he sings, in a sunny kitchen.",
+     "nf": 57
+    },
+    {
+     "name": "v14_laugh",
+     "img": "out-img5c/v14_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls laugh at the counter in a little puff of white flour, in a sunny kitchen.",
+     "nf": 81
+    },
+    {
+     "name": "v15_laugh",
+     "img": "out-img5c/v15_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls laugh as sparkling water sprinkles over them in the sunny garden, in a sunny garden.",
+     "nf": 81
+    },
+    {
+     "name": "v15_q2",
+     "img": "out-img5c/v15_q2_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls water the flowers together and smile at each other, in a sunny garden.",
+     "nf": 57
+    },
+    {
+     "name": "v16_intro2",
+     "img": "out-img5c/v16_intro_3.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt carries a chubby curly-haired toddler boy in light blue star pyjamas into the bedroom, the sleepy toddler rubs his eyes and yawns, in a cosy bedroom at night.",
+     "nf": 81
+    },
+    {
+     "name": "v16_yes",
+     "img": "out-img5c/v16_yes_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas sits in bed and nods sleepily, then yawns, his mouth moving as he sings yes, in a cosy bedroom at night.",
+     "nf": 57
+    }
+   ]
+  }
+ ]
+}

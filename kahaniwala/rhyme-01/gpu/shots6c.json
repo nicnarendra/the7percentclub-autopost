@@ -1,0 +1,154 @@
+{
+ "W": 1024,
+ "H": 576,
+ "NF": 57,
+ "whisper": false,
+ "style": "3D animated preschool cartoon with human characters, smooth lively character animation, big expressive faces, bright saturated colours, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "v05_intro2",
+     "img": "out-img5a/v05_intro_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls runs to a park bench, grabs a little paper bag of colourful candies, looks around and grins cheekily, hiding the bag behind his back, in a sunny playground.",
+     "nf": 81
+    },
+    {
+     "name": "v05_q1",
+     "img": "out-img5a/v05_q1_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls sits on the bench, secretly licks a colourful lollipop, then quickly hides it and looks around, in a sunny playground.",
+     "nf": 57
+    },
+    {
+     "name": "v06_q1",
+     "img": "out-img5a/v06_q1_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls in the high chair picks up an orange carrot stick and crunches it happily, cheeks full, in a bright dining room.",
+     "nf": 57
+    },
+    {
+     "name": "v07_laugh",
+     "img": "out-img5a/v07_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt hugs a chubby curly-haired toddler boy in small orange overalls on the blue sofa and they both laugh, a crayon sun drawing on the wall behind them, in a cosy living room.",
+     "nf": 81
+    },
+    {
+     "name": "v07_reveal",
+     "img": "out-img5a/v07_reveal_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls opens both hands to show lots of colourful broken crayons, colourful marks on his cheeks, and giggles sheepishly, in a cosy living room.",
+     "nf": 57
+    },
+    {
+     "name": "v07_yes",
+     "img": "out-img5a/v07_yes_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls stands in front of the wall hiding his hands behind his back, blinks and smiles innocently, his mouth moving as he sings yes, in a cosy living room.",
+     "nf": 57
+    },
+    {
+     "name": "v08_laugh",
+     "img": "out-img5a/v08_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt gives a chubby curly-haired toddler boy in small orange overalls a big high five and they both laugh in the tidy playroom, in a colourful playroom.",
+     "nf": 81
+    },
+    {
+     "name": "v08_reveal",
+     "img": "out-img5a/v08_reveal_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls spreads his arms wide in the tidy playroom and spins around proudly, in a colourful playroom.",
+     "nf": 57
+    },
+    {
+     "name": "v09_laugh",
+     "img": "out-img5a/v09_laugh_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in a bubble bath puts a blob of bubble foam on the dad's nose and they both laugh, in a bright bathroom.",
+     "nf": 81
+    },
+    {
+     "name": "v09_q2",
+     "img": "out-img5a/v09_q2_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt gently washes the toddler's hair with white shampoo foam, the toddler squeezes his eyes shut and smiles, in a bright bathroom.",
+     "nf": 57
+    },
+    {
+     "name": "v10_ans",
+     "img": "out-img5a/v10_yes_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls shakes his head no quickly with puffed cheeks and big round eyes, in a sunny kitchen.",
+     "nf": 57
+    },
+    {
+     "name": "v10_intro1",
+     "img": "out-img5a/v10_intro_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls climbs onto a kitchen chair and reaches for a big chocolate cake on the table, grinning mischievously, in a sunny kitchen.",
+     "nf": 81
+    },
+    {
+     "name": "v11_intro2",
+     "img": "out-img5b/v11_intro_2.jpg",
+     "prompt": "a chubby curly-haired toddler boy in a yellow raincoat and red rain boots runs out of the front door into the light rain with his arms up, excited, in a rainy front yard.",
+     "nf": 81
+    },
+    {
+     "name": "v11_reveal",
+     "img": "out-img5b/v11_reveal_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in a yellow raincoat and red rain boots jumps into a puddle and makes a huge water splash all around him, delighted, in a rainy front yard.",
+     "nf": 57
+    },
+    {
+     "name": "v11_yes",
+     "img": "out-img5b/v11_yes_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in a yellow raincoat and red rain boots nods happily in the rain, raindrops on his hood, his mouth moving as he sings yes, in a rainy front yard.",
+     "nf": 57
+    },
+    {
+     "name": "v12_reveal",
+     "img": "out-img5b/v12_reveal_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in orange swim shorts stands beside a big sandcastle with a little flag and throws his arms up proudly, on a sunny beach.",
+     "nf": 57
+    },
+    {
+     "name": "v13_laugh",
+     "img": "out-img5b/v13_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt catches a chubby curly-haired toddler boy in small orange overalls at the bottom of the slide and lifts him up high, both laughing, in a sunny playground.",
+     "nf": 81
+    },
+    {
+     "name": "v13_q2",
+     "img": "out-img5b/v13_q2_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls swings high on the yellow swing, legs kicking, with a big joyful smile, in a sunny playground.",
+     "nf": 57
+    },
+    {
+     "name": "v14_intro1",
+     "img": "out-img5b/v14_intro_2.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt takes a tray of golden cookies out of the oven with oven mitts, warm steam rising, and smiles, in a sunny kitchen.",
+     "nf": 81
+    },
+    {
+     "name": "v14_q1",
+     "img": "out-img5b/v14_q1_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt and a chubby curly-haired toddler boy in small orange overalls crack an egg into a big mixing bowl together and smile, in a sunny kitchen.",
+     "nf": 57
+    },
+    {
+     "name": "v15_yes",
+     "img": "out-img5b/v15_yes_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in small orange overalls holds a small yellow watering can and nods happily, his mouth moving as he sings yes, in a sunny garden.",
+     "nf": 57
+    },
+    {
+     "name": "v16_laugh",
+     "img": "out-img5b/v16_laugh_1.jpg",
+     "prompt": "a young bearded dad in a green and white checked shirt gently kisses the toddler's forehead as he sleeps, the lamp glows softly and the moon smiles in the window, in a cosy bedroom at night.",
+     "nf": 81
+    },
+    {
+     "name": "v16_q2",
+     "img": "out-img5b/v16_q2_1.jpg",
+     "prompt": "a chubby curly-haired toddler boy in light blue star pyjamas lies in bed and hugs a soft brown teddy bear tightly, smiling sleepily, in a cosy bedroom at night.",
+     "nf": 57
+    }
+   ]
+  }
+ ]
+}

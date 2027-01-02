@@ -1,0 +1,22 @@
+name: Kahani Wala sung take check (Whisper, CPU)
+on:
+  push:
+    branches: [claude/project-thread-mwqnmy]
+    paths: ["kahaniwala/rhyme-01/gpu/swgo.txt"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-mwqnmy, sparse-checkout: "kahaniwala/rhyme-02\nkahaniwala/rhyme-03\nkahaniwala/rhyme-01/gpu/sw_local.py\nkahaniwala/rhyme-01/gpu/out-k3", sparse-checkout-cone-mode: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q faster-whisper soundfile scipy numpy
+      - run: python kahaniwala/rhyme-01/gpu/sw_local.py large-v3
+      - run: |
+          git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
+          git add -f kahaniwala/rhyme-01/gpu/out-k3/song_whisper.json; git commit -m "Kahani Wala: sung take Whisper check"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/project-thread-mwqnmy && git push -q origin HEAD:claude/project-thread-mwqnmy && break; sleep 15; done
