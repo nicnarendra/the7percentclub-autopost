@@ -56,7 +56,7 @@ for date, slug, bed, title, hook, bullets, concept, q, tags, hs in V:
                        'no_reused_clips': True, 'synthetic_realistic_people': False,
                        'trend_led': 'Topic and hook modelled on Hindi trading Shorts going viral in Nov-Dec 2026 (searched 24 Dec), own script and drawings',
                        'sound_check': sc, 'length': f"{pk.get('dur', '?')} s voice"},
-            'approved': False, 'hold': True, 'approved_note': '', 'source_build': f'branch claude/project-thread-k81sto remakes/build/{slug}'}
+            'approved': False, 'hold': True, 'approved_note': '', 'source_build': f'branch claude/project-thread-tznzbv remakes/build/{slug}'}
     d = f'{OUT}/{date}-1900-{slug}'; os.makedirs(d, exist_ok=True); json.dump(post, open(f'{d}/post.json', 'w'), indent=2, ensure_ascii=False)
     assert len(title) <= 100, title
 print('drafts written')

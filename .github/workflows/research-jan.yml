@@ -1,7 +1,7 @@
 name: Research for the 7% Club January Shorts (read-only)
 on:
   push:
-    branches: [claude/project-thread-k81sto]
+    branches: [claude/project-thread-tznzbv]
     paths: [research/go.txt, .github/workflows/research-top-shorts.yml]
 permissions:
   contents: write
@@ -22,4 +22,4 @@ jobs:
       - name: Save
         run: |
           git config user.name "7club-autopost"; git config user.email "actions@users.noreply.github.com"
-          git add -f research/out; git commit -m "Research output" && git push origin HEAD:claude/project-thread-k81sto
+          git add -f research/out; git commit -m "Research output" && git push origin HEAD:claude/project-thread-tznzbv

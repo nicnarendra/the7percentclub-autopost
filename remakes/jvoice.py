@@ -1,7 +1,7 @@
 # Waits for Kaggle GPU quota, pushes the 2-8 Jan Abhay voice kernel once, waits for it to finish,
 # then starts the January build workflow in reuse mode. State lives in remakes/jvoice-state.json on this branch.
 import json, os, subprocess, time, shutil
-BR = 'claude/project-thread-k81sto'; ST = 'remakes/jvoice-state.json'
+BR = 'claude/project-thread-tznzbv'; ST = 'remakes/jvoice-state.json'
 U = os.environ['KAGGLE_USERNAME'].strip(); KN = open('remakes/kernel.txt').read().strip(); KID = f'{U}/{KN}'
 END = time.time() + float(os.environ.get('MAXH', '5.4')) * 3600
 sh = lambda c: subprocess.run(c, shell=True, capture_output=True, text=True)
