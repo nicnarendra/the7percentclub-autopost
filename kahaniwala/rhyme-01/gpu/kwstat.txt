@@ -1,0 +1,13 @@
+n3 nicnarendrasingh/kw-rhyme-n3 has status "KernelWorkerStatus.COMPLETE"
+n4 To search for one, try 'kaggle search <query>'.
+n5 nicnarendrasingh/kw-rhyme-n5 has status "KernelWorkerStatus.QUEUED"
+ref                                      title                   author          lastRunTime                 totalVotes  
+---------------------------------------  ----------------------  --------------  --------------------------  ----------  
+nicnarendrasingh/kw-rhyme-vid6c          kw-rhyme-vid6c          Narendra Singh  2026-12-19 19:51:03.447000           0  
+nicnarendrasingh/kw-rhyme-st2e           kw-rhyme-st2e           Narendra Singh  2026-12-21 01:38:22.700000           0  
+nicnarendrasingh/kw-rhyme-vid6b          kw-rhyme-vid6b          Narendra Singh  2026-12-19 19:43:27.463000           0  
+nicnarendrasingh/seven-club-voice-bench  seven-club-voice-bench  Narendra Singh  2026-12-11 13:58:40.813000           0  
+nicnarendrasingh/kw-rhyme-en3            kw-rhyme-en3            Narendra Singh  2026-12-19 17:05:07.400000           0  
+nicnarendrasingh/kahani-wala-rhyme-01    kahani-wala-rhyme-01    Narendra Singh  2026-12-18 16:28:51.437000           0  
+nicnarendrasingh/kw-rhyme-song2          kw-rhyme-song2          Narendra Singh  2026-12-18 22:27:32.240000           0  
+nicnarendrasingh/kw-rhyme-st2c           kw-rhyme-st2c           Narendra Singh  2026-12-20 22:25:05.060000           0  
