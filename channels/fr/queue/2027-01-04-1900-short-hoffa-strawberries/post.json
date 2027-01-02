@@ -4,7 +4,7 @@
  "platforms": [
   "youtube"
  ],
- "approved": false,
+ "approved": true,
  "youtube": {
   "title": "How a truck of strawberries made Jimmy Hoffa #shorts",
   "description": "Jimmy Hoffa's power began with strawberries.\n\nDetroit, April 1931: an 18-year-old on the loading dock of a Kroger warehouse led the workers in refusing to touch a shipment of fresh strawberries until the company agreed to talk. It gave in. \"I joined the labor movement at Kroger's,\" Hoffa later wrote. By 1957 he was president of the Teamsters, the most powerful union boss in America. In 1975 he vanished from a restaurant parking lot.\n\nFull documentary: https://youtu.be/wmRc6fPIMnc\n\nSOURCES: Indiana Historical Bureau, marker \"James R. 'Jimmy' Hoffa\" (in.gov); Detroit Historical Society, Encyclopedia of Detroit, \"Hoffa, Jimmy\"; PBS American Experience, \"RFK: James R. 'Jimmy' Hoffa\".\n\nSome scenes are illustrations.\n\nMUSIC: \"Gathering Darkness\", \"Crypto\", \"Night Vigil\", \"Intended Force\", \"Dark Fog\", \"Ghost Story\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n\nIMAGES: Library of Congress, Prints & Photographs Division (U.S. News & World Report Magazine Collection, no known restrictions): Hoffa at the Senate Rackets Committee, Aug 1957; Wikimedia Commons: Jimmy Hoffa, 1965: John Bottega, New York World-Telegram & Sun, Public domain (File:Jimmy Hoffa.jpg)\n\nMaps: \u00a9 OpenStreetMap contributors\n\n#shorts #JimmyHoffa #Teamsters #TrueCrime #TheFileroom",
@@ -22,5 +22,6 @@
   "playlist": "shorts",
   "synthetic": false
  },
- "comment": "Case file question: would you have refused to unload the strawberries? Full documentary: https://youtu.be/wmRc6fPIMnc"
+ "comment": "Case file question: would you have refused to unload the strawberries? Full documentary: https://youtu.be/wmRc6fPIMnc",
+ "approved_note": "Narendra, 2 Jan 2027 in the production session: \"Approved\" (all three videos sent that day)."
 }
