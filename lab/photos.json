@@ -2,7 +2,7 @@
  "photos": [
   {
    "id": "T01",
-   "what": "West Coast Main Line at the Great Train Robbery site, looking towards London, 2008",
+   "what": "West Coast Main Line at the Great Train Robbery site, 2008",
    "commons": "File:West Coast Main Line - Great Train Robbery site - geograph.org.uk - 895201.jpg"
   },
   {
@@ -52,7 +52,7 @@
   },
   {
    "id": "T11",
-   "what": "An English Electric Type 4 (Class 40) diesel, the same class as the robbed train's engine, 1982",
+   "what": "English Electric Type 4 (Class 40) diesel, 1982",
    "commons": "File:Bolton East Junction (1670339837).jpg"
   },
   {
@@ -64,6 +64,16 @@
    "id": "T13",
    "what": "HM Prison Birmingham, Winson Green, 2024",
    "commons": "File:HM Prison Birmingham, Winson Green - geograph.org.uk - 7717860.jpg"
+  },
+  {
+   "id": "T14",
+   "what": "English Electric Type 4 D270, 1967",
+   "commons": "File:English Electric Type 4 D270 (8272182369).jpg"
+  },
+  {
+   "id": "T15",
+   "what": "Wandsworth Prison, 2008",
+   "commons": "File:Wandsworth Prison - geograph.org.uk - 1030498.jpg"
   }
  ]
 }
