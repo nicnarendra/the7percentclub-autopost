@@ -7,7 +7,16 @@
   "country": "IN",
   "defaultLanguage": "hi",
   "videoLanguage": "hi",
-  "playlists": {},
+  "playlists": {
+    "stories": {
+      "title": "Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi",
+      "description": "बच्चों के लिए मज़ेदार हिंदी कहानियाँ: जंगल की कहानियाँ, जानवरों की कहानियाँ और सीख वाली कहानियाँ। Hindi moral stories and cartoon kahaniyan for kids. नई कहानी हर दिन शाम 7 बजे।"
+    },
+    "rhymes": {
+      "title": "Hindi Nursery Rhymes | बच्चों की कविताएँ | Kids Songs",
+      "description": "बच्चों के लिए कविताएँ और गाने। Nursery rhymes and kids songs from Kahani Wala."
+    }
+  },
   "made_for_kids": true,
   "made_for_kids_note": "Kids channel: every upload is marked made for kids (YouTube COPPA rules). YouTube turns comments off on these, so the robot posts no first comment.",
   "require_approval": true,
