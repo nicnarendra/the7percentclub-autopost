@@ -1,0 +1,33 @@
+10:34:26 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+10:35:11 [gpu0] 13_c01_cry_s11 latents 44 ok
+10:35:11 [gpu0] 13_c01_cry_s11 queued
+10:35:46 [gpu0] 13_c01_cry_s12 latents 35 ok
+10:35:46 [gpu0] 13_c01_cry_s12 queued
+10:36:18 [gpu0] 13_c07_squirrel_s11 latents 32 ok
+10:36:18 [gpu0] 13_c07_squirrel_s11 queued
+10:36:50 [gpu0] 13_c07_squirrel_s12 latents 32 ok
+10:36:50 [gpu0] 13_c07_squirrel_s12 queued
+10:37:21 [gpu0] 13_c15_shadow_s11 latents 31 ok
+10:37:21 [gpu0] 13_c15_shadow_s11 queued
+10:37:51 [gpu0] 13_c15_shadow_s12 latents 31 ok
+10:37:51 [gpu0] 13_c15_shadow_s12 queued
+10:38:23 [gpu0] 13_c25_peacock_s11 latents 32 ok
+10:38:23 [gpu0] 13_c25_peacock_s11 queued
+10:38:54 [gpu0] 13_c25_peacock_s12 latents 31 ok
+10:38:54 [gpu0] 13_c25_peacock_s12 queued
+10:39:25 [gpu0] 16_p11_dadarun_s11 latents 31 ok
+10:39:25 [gpu0] 16_p11_dadarun_s11 queued
+10:39:56 [gpu0] 16_p11_dadarun_s12 latents 31 ok
+10:39:56 [gpu0] 16_p11_dadarun_s12 queued
+10:40:27 [gpu0] 16_p12_untie_s11 latents 31 ok
+10:40:27 [gpu0] 16_p12_untie_s11 queued
+10:40:58 [gpu0] 16_p12_untie_s12 latents 31 ok
+10:40:58 [gpu0] 16_p12_untie_s12 queued
+10:41:28 [gpu0] 16_p14_flyaway_s11 latents 31 ok
+10:41:28 [gpu0] 16_p14_flyaway_s11 queued
+10:41:59 [gpu0] 16_p14_flyaway_s12 latents 31 ok
+10:41:59 [gpu0] 16_p14_flyaway_s12 queued
+10:42:30 [gpu0] 16_p19_flock_s11 latents 31 ok
+10:42:30 [gpu0] 16_p19_flock_s11 queued
+10:43:01 [gpu0] 16_p19_flock_s12 latents 31 ok
+10:43:01 [gpu0] 16_p19_flock_s12 queued

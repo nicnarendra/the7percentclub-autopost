@@ -1,0 +1,137 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "13_c01_cry",
+     "img": "/kaggle/working/out/13_c01_cry_1.jpg",
+     "prompt": "the monkey sobs and holds out the banana peels, tears fall, the owl judge only blinks and stays the same owl.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "13_c07_squirrel",
+     "img": "/kaggle/working/out/13_c07_squirrel_1.jpg",
+     "prompt": "the squirrel scampers quickly along the branch, tail bouncing, the animals below turn their heads to follow her.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "13_c15_shadow",
+     "img": "/kaggle/working/out/13_c15_shadow_1.jpg",
+     "prompt": "the small monkey-shaped shadow creeps slowly on all fours toward the bananas, leaves rustle, the moon glows.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "13_c25_peacock",
+     "img": "/kaggle/working/out/13_c25_peacock_1.jpg",
+     "prompt": "the peacock runs in flapping its wings, its long tail sweeping behind, the owl judge raises his eyebrows.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "16_p11_dadarun",
+     "img": "/kaggle/working/out/16_p11_dadarun_1.jpg",
+     "prompt": "the grandfather walks steadily across the roof toward the boy, his face stays the same, the camera stays still.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "16_p12_untie",
+     "img": "/kaggle/working/out/16_p12_untie_1.jpg",
+     "prompt": "the old hands snip the string and slowly free the sparrow's wings, the sparrow blinks.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "16_p14_flyaway",
+     "img": "/kaggle/working/out/16_p14_flyaway_1.jpg",
+     "prompt": "the sparrow flaps and flies up into the sky, the boy jumps and waves, the grandfather smiles, faces stay the same.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    11,
+    12
+   ],
+   "shots": [
+    {
+     "name": "16_p19_flock",
+     "img": "/kaggle/working/out/16_p19_flock_1.jpg",
+     "prompt": "the sparrows circle around the flying kite, the kite sways gently, the camera stays on the sky.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  }
+ ]
+}

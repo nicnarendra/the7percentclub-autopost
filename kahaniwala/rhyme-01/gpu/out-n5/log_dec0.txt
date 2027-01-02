@@ -1,0 +1,4 @@
+10:44:11 [dec0] 16_p12_untie_s12 saved 42 s untiled 87.41029676349036
+10:44:55 [dec0] 16_p14_flyaway_s12 saved 43 s untiled 82.56739728326875
+10:45:39 [dec0] 16_p19_flock_s12 saved 44 s untiled 79.80240555824169
+10:45:39 [dec0] decoder done 3

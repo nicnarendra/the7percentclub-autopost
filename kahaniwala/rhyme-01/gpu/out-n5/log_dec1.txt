@@ -1,0 +1,14 @@
+10:35:59 [dec1] 13_c01_cry_s11 saved 46 s untiled 81.69071955775091
+10:36:47 [dec1] 13_c01_cry_s12 saved 47 s untiled 82.54775773465263
+10:37:35 [dec1] 13_c07_squirrel_s11 saved 47 s untiled 77.00554364126364
+10:38:23 [dec1] 13_c07_squirrel_s12 saved 47 s untiled 76.74115604977965
+10:39:11 [dec1] 13_c15_shadow_s11 saved 47 s untiled 60.040625487026034
+10:39:59 [dec1] 13_c15_shadow_s12 saved 47 s untiled 59.41101020715656
+10:40:47 [dec1] 13_c25_peacock_s11 saved 48 s untiled 80.52949822405478
+10:41:36 [dec1] 13_c25_peacock_s12 saved 48 s untiled 79.93091804889306
+10:42:24 [dec1] 16_p11_dadarun_s11 saved 48 s untiled 81.7525977975138
+10:43:12 [dec1] 16_p11_dadarun_s12 saved 47 s untiled 83.78825968454177
+10:43:59 [dec1] 16_p12_untie_s11 saved 47 s untiled 86.75937182564826
+10:44:47 [dec1] 16_p14_flyaway_s11 saved 47 s untiled 82.92326913949715
+10:45:35 [dec1] 16_p19_flock_s11 saved 48 s untiled 79.77241056394195
+10:45:35 [dec1] decoder done 13
