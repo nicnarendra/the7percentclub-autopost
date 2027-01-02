@@ -1,9 +1,6 @@
-mode=post channel=kw at 2027-01-02T13:31:03Z
+mode=post channel=kw at 2027-01-02T13:36:03Z
 Channel: Kahani Wala (kw)
-== 2027-01-09-1900-story-patang-gauraiya: scheduling now on youtube; they publish it themselves at 2027-01-09T19:00:00+05:30
-   youtube: OK https://youtube.com/watch?v=Y3lMlO65kLg
+== 2027-01-02-1900-story-court-sun: live on time (YouTube scheduled publish worked)
 Channel profile is managed by hand in Studio; skipped
-2027-01-09-1900-story-patang-gauraiya: title/description/tags updated
-2027-01-09-1900-story-patang-gauraiya: added to playlist 'Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi'
 Profile picture saved to status/kw-avatar.jpg; subscribers 28, videos 47, views 8179
 Analytics saved to status/analytics-kw.json: 4 videos with data

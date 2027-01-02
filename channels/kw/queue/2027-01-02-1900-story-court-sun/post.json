@@ -29,12 +29,13 @@
     "youtube": {
       "id": "ShgEKtrw57k",
       "url": "https://youtube.com/watch?v=ShgEKtrw57k",
-      "privacy": "private",
+      "privacy": "public",
       "scheduled_for": "2027-01-02T19:00:00+05:30",
       "posted_at": "2026-12-28T16:06:29.593833+05:30",
       "seo": {
         "metadata": true
-      }
+      },
+      "live_confirmed": "2027-01-02T19:06:03.347977+05:30"
     }
   }
 }
