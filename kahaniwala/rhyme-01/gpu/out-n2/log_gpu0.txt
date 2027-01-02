@@ -1,0 +1,139 @@
+05:07:12 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+05:08:07 [gpu0] 13_c01_cry_s1 latents 53 ok
+05:08:07 [gpu0] 13_c01_cry_s1 queued
+05:08:48 [gpu0] 13_c01_cry_s2 latents 41 ok
+05:08:48 [gpu0] 13_c01_cry_s2 queued
+05:09:26 [gpu0] 13_c02_gavel_s1 latents 38 ok
+05:09:26 [gpu0] 13_c02_gavel_s1 queued
+05:10:02 [gpu0] 13_c02_gavel_s2 latents 36 ok
+05:10:02 [gpu0] 13_c02_gavel_s2 queued
+05:10:39 [gpu0] 13_c03_peels_s1 latents 37 ok
+05:10:39 [gpu0] 13_c03_peels_s1 queued
+05:11:16 [gpu0] 13_c04_whisper_s1 latents 36 ok
+05:11:16 [gpu0] 13_c04_whisper_s1 queued
+05:11:52 [gpu0] 13_c05_elephant_s1 latents 36 ok
+05:11:52 [gpu0] 13_c05_elephant_s1 queued
+05:12:26 [gpu0] 13_c06_cane_s1 latents 34 ok
+05:12:26 [gpu0] 13_c06_cane_s1 queued
+05:13:02 [gpu0] 13_c06_cane_s2 latents 36 ok
+05:13:02 [gpu0] 13_c06_cane_s2 queued
+05:13:37 [gpu0] 13_c07_squirrel_s1 latents 34 ok
+05:13:37 [gpu0] 13_c07_squirrel_s1 queued
+05:14:11 [gpu0] 13_c08_peanuts_s1 latents 34 ok
+05:14:11 [gpu0] 13_c08_peanuts_s1 queued
+05:14:45 [gpu0] 13_c08_peanuts_s2 latents 34 ok
+05:14:45 [gpu0] 13_c08_peanuts_s2 queued
+05:15:20 [gpu0] 13_c09_bear_s1 latents 35 ok
+05:15:20 [gpu0] 13_c09_bear_s1 queued
+05:15:56 [gpu0] 13_c10_yawn_s1 latents 36 ok
+05:15:56 [gpu0] 13_c10_yawn_s1 queued
+05:16:30 [gpu0] 13_c11_puzzled_s1 latents 34 ok
+05:16:30 [gpu0] 13_c11_puzzled_s1 queued
+05:17:06 [gpu0] 13_c12_guard_s1 latents 36 ok
+05:17:06 [gpu0] 13_c12_guard_s1 queued
+05:17:40 [gpu0] 13_c12_guard_s2 latents 34 ok
+05:17:40 [gpu0] 13_c12_guard_s2 queued
+05:18:14 [gpu0] 13_c13_sleep_s1 latents 34 ok
+05:18:14 [gpu0] 13_c13_sleep_s1 queued
+05:18:48 [gpu0] 13_c14_watch_s1 latents 34 ok
+05:18:48 [gpu0] 13_c14_watch_s1 queued
+05:19:23 [gpu0] 13_c15_shadow_s1 latents 35 ok
+05:19:23 [gpu0] 13_c15_shadow_s1 queued
+05:20:00 [gpu0] 13_c16_lantern_s1 latents 36 ok
+05:20:00 [gpu0] 13_c16_lantern_s1 queued
+05:20:34 [gpu0] 13_c17_thief_s1 latents 34 ok
+05:20:34 [gpu0] 13_c17_thief_s1 queued
+05:21:11 [gpu0] 13_c17_thief_s2 latents 37 ok
+05:21:11 [gpu0] 13_c17_thief_s2 queued
+05:21:46 [gpu0] 13_c18_sleepwalk_s1 latents 35 ok
+05:21:46 [gpu0] 13_c18_sleepwalk_s1 queued
+05:22:21 [gpu0] 13_c19_shy_s1 latents 35 ok
+05:22:21 [gpu0] 13_c19_shy_s1 queued
+05:22:56 [gpu0] 13_c19_shy_s2 latents 35 ok
+05:22:56 [gpu0] 13_c19_shy_s2 queued
+05:23:32 [gpu0] 13_c20_laugh_s1 latents 36 ok
+05:23:32 [gpu0] 13_c20_laugh_s1 queued
+05:24:06 [gpu0] 13_c21_verdict_s1 latents 34 ok
+05:24:06 [gpu0] 13_c21_verdict_s1 queued
+05:24:40 [gpu0] 13_c21_verdict_s2 latents 34 ok
+05:24:40 [gpu0] 13_c21_verdict_s2 queued
+05:25:15 [gpu0] 13_c22_bell_s1 latents 35 ok
+05:25:15 [gpu0] 13_c22_bell_s1 queued
+05:25:49 [gpu0] 13_c22_bell_s2 latents 34 ok
+05:25:49 [gpu0] 13_c22_bell_s2 queued
+05:26:24 [gpu0] 13_c23_tinkle_s1 latents 34 ok
+05:26:24 [gpu0] 13_c23_tinkle_s1 queued
+05:26:58 [gpu0] 13_c23_tinkle_s2 latents 34 ok
+05:26:58 [gpu0] 13_c23_tinkle_s2 queued
+05:27:35 [gpu0] 13_c24_share_s1 latents 37 ok
+05:27:35 [gpu0] 13_c24_share_s1 queued
+05:28:09 [gpu0] 13_c24_share_s2 latents 34 ok
+05:28:09 [gpu0] 13_c24_share_s2 queued
+05:28:42 [gpu0] 13_c25_peacock_s1 latents 34 ok
+05:28:42 [gpu0] 13_c25_peacock_s1 queued
+05:29:17 [gpu0] 13_c25_peacock_s2 latents 34 ok
+05:29:17 [gpu0] 13_c25_peacock_s2 queued
+05:29:51 [gpu0] 16_p01_kites_s1 latents 34 ok
+05:29:51 [gpu0] 16_p01_kites_s1 queued
+05:30:27 [gpu0] 16_p02_make_s1 latents 36 ok
+05:30:27 [gpu0] 16_p02_make_s1 queued
+05:31:01 [gpu0] 16_p02_make_s2 latents 34 ok
+05:31:01 [gpu0] 16_p02_make_s2 queued
+05:31:36 [gpu0] 16_p03_dada_s1 latents 36 ok
+05:31:36 [gpu0] 16_p03_dada_s1 queued
+05:32:11 [gpu0] 16_p04_manjha_s1 latents 35 ok
+05:32:11 [gpu0] 16_p04_manjha_s1 queued
+05:32:46 [gpu0] 16_p05_fly_s1 latents 35 ok
+05:32:46 [gpu0] 16_p05_fly_s1 queued
+05:33:20 [gpu0] 16_p06_cut_s1 latents 34 ok
+05:33:20 [gpu0] 16_p06_cut_s1 queued
+05:33:54 [gpu0] 16_p06_cut_s2 latents 34 ok
+05:33:54 [gpu0] 16_p06_cut_s2 queued
+05:34:29 [gpu0] 16_p07_chirp_s1 latents 36 ok
+05:34:29 [gpu0] 16_p07_chirp_s1 queued
+05:35:03 [gpu0] 16_p07_chirp_s2 latents 34 ok
+05:35:03 [gpu0] 16_p07_chirp_s2 queued
+05:35:39 [gpu0] 16_p08_tangled_s1 latents 36 ok
+05:35:39 [gpu0] 16_p08_tangled_s1 queued
+05:36:13 [gpu0] 16_p08_tangled_s2 latents 34 ok
+05:36:13 [gpu0] 16_p08_tangled_s2 queued
+05:36:49 [gpu0] 16_p09_shock_s1 latents 36 ok
+05:36:49 [gpu0] 16_p09_shock_s1 queued
+05:37:22 [gpu0] 16_p10_lower_s1 latents 34 ok
+05:37:22 [gpu0] 16_p10_lower_s1 queued
+05:37:57 [gpu0] 16_p11_dadarun_s1 latents 35 ok
+05:37:57 [gpu0] 16_p11_dadarun_s1 queued
+05:38:32 [gpu0] 16_p12_untie_s1 latents 35 ok
+05:38:32 [gpu0] 16_p12_untie_s1 queued
+05:39:05 [gpu0] 16_p13_water_s1 latents 34 ok
+05:39:05 [gpu0] 16_p13_water_s1 queued
+05:39:42 [gpu0] 16_p13_water_s2 latents 37 ok
+05:39:42 [gpu0] 16_p13_water_s2 queued
+05:40:16 [gpu0] 16_p14_flyaway_s1 latents 34 ok
+05:40:16 [gpu0] 16_p14_flyaway_s1 queued
+05:40:51 [gpu0] 16_p14_flyaway_s2 latents 35 ok
+05:40:51 [gpu0] 16_p14_flyaway_s2 queued
+05:41:25 [gpu0] 16_p15_box_s1 latents 34 ok
+05:41:25 [gpu0] 16_p15_box_s1 queued
+05:42:00 [gpu0] 16_p16_pinky_s1 latents 35 ok
+05:42:00 [gpu0] 16_p16_pinky_s1 queued
+05:42:35 [gpu0] 16_p17_give_s1 latents 35 ok
+05:42:35 [gpu0] 16_p17_give_s1 queued
+05:43:09 [gpu0] 16_p17_give_s2 latents 33 ok
+05:43:09 [gpu0] 16_p17_give_s2 queued
+05:43:45 [gpu0] 16_p18_together_s1 latents 36 ok
+05:43:45 [gpu0] 16_p18_together_s1 queued
+05:44:19 [gpu0] 16_p19_flock_s1 latents 34 ok
+05:44:19 [gpu0] 16_p19_flock_s1 queued
+05:44:53 [gpu0] 16_p19_flock_s2 latents 34 ok
+05:44:53 [gpu0] 16_p19_flock_s2 queued
+05:45:26 [gpu0] 16_p20_family_s1 latents 33 ok
+05:45:26 [gpu0] 16_p20_family_s1 queued
+05:46:01 [gpu0] 16_p20_family_s2 latents 34 ok
+05:46:01 [gpu0] 16_p20_family_s2 queued
+05:46:38 [gpu0] 16_p21_wisdom_s1 latents 37 ok
+05:46:38 [gpu0] 16_p21_wisdom_s1 queued
+05:47:12 [gpu0] 16_p21_wisdom_s2 latents 34 ok
+05:47:12 [gpu0] 16_p21_wisdom_s2 queued
+05:47:49 [gpu0] 16_p22_end_s1 latents 37 ok
+05:47:49 [gpu0] 16_p22_end_s1 queued

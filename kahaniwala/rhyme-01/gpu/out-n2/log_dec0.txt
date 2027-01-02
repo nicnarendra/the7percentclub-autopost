@@ -1,0 +1,10 @@
+05:49:43 [dec0] 16_p11_dadarun_s1 saved 50 s untiled 86.81194802408814
+05:50:30 [dec0] 16_p13_water_s1 saved 47 s untiled 86.40160820251101
+05:51:19 [dec0] 16_p14_flyaway_s1 saved 48 s untiled 87.71025978501913
+05:52:07 [dec0] 16_p15_box_s1 saved 47 s untiled 88.01522714421822
+05:52:56 [dec0] 16_p17_give_s1 saved 48 s untiled 85.91441732415912
+05:53:45 [dec0] 16_p18_together_s1 saved 48 s untiled 90.13583185031102
+05:54:34 [dec0] 16_p19_flock_s2 saved 49 s untiled 89.53826594162518
+05:55:24 [dec0] 16_p20_family_s2 saved 49 s untiled 80.93616403796315
+05:56:13 [dec0] 16_p21_wisdom_s2 saved 49 s untiled 87.28516138244873
+05:56:13 [dec0] decoder done 9

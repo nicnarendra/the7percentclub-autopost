@@ -1,0 +1,736 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated children's film, cute cartoon characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c01_cry",
+     "img": "/kaggle/working/out/13_c01_cry_1.jpg",
+     "prompt": "the monkey sobs and holds out the banana peels, tears fall.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c02_gavel",
+     "img": "/kaggle/working/out/13_c02_gavel_1.jpg",
+     "prompt": "the owl taps the gavel twice and pushes up his spectacles.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c03_peels",
+     "img": "/kaggle/working/out/13_c03_peels_1.jpg",
+     "prompt": "morning light grows over the empty peels, the monkey wakes and rubs his eyes.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c04_whisper",
+     "img": "/kaggle/working/out/13_c04_whisper_1.jpg",
+     "prompt": "the animals lean together and whisper, eyes wide.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c05_elephant",
+     "img": "/kaggle/working/out/13_c05_elephant_1.jpg",
+     "prompt": "the owl points his wing, the elephant lifts his trunk up the tree.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c06_cane",
+     "img": "/kaggle/working/out/13_c06_cane_1.jpg",
+     "prompt": "the elephant waves the sugarcane bundle with his trunk and shakes his head.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c07_squirrel",
+     "img": "/kaggle/working/out/13_c07_squirrel_1.jpg",
+     "prompt": "the squirrel scampers quickly along the branch, tail bouncing.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c08_peanuts",
+     "img": "/kaggle/working/out/13_c08_peanuts_1.jpg",
+     "prompt": "the squirrel stamps her foot and waves the peanut crossly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c09_bear",
+     "img": "/kaggle/working/out/13_c09_bear_1.jpg",
+     "prompt": "the owl points, the bear looks up from his honey pot.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c10_yawn",
+     "img": "/kaggle/working/out/13_c10_yawn_1.jpg",
+     "prompt": "the bear opens his mouth in a huge yawn and snuggles into his blanket.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c11_puzzled",
+     "img": "/kaggle/working/out/13_c11_puzzled_1.jpg",
+     "prompt": "everyone scratches their heads and looks at each other.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c12_guard",
+     "img": "/kaggle/working/out/13_c12_guard_1.jpg",
+     "prompt": "the owl puffs up and spreads his wings proudly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c13_sleep",
+     "img": "/kaggle/working/out/13_c13_sleep_1.jpg",
+     "prompt": "the monkey puts down the bananas, curls up and closes his eyes, the moon rises.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c14_watch",
+     "img": "/kaggle/working/out/13_c14_watch_1.jpg",
+     "prompt": "the owl turns his head slowly, his big eyes blink and glow.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c15_shadow",
+     "img": "/kaggle/working/out/13_c15_shadow_1.jpg",
+     "prompt": "the shadow creeps slowly toward the bananas, leaves rustle.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c16_lantern",
+     "img": "/kaggle/working/out/13_c16_lantern_1.jpg",
+     "prompt": "the owl lifts the lantern, light spreads, his eyes go wide.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c17_thief",
+     "img": "/kaggle/working/out/13_c17_thief_1.jpg",
+     "prompt": "the monkey walks forward with eyes closed, chewing the banana.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c18_sleepwalk",
+     "img": "/kaggle/working/out/13_c18_sleepwalk_1.jpg",
+     "prompt": "the monkey wobbles along in his sleep, peeling a banana.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c19_shy",
+     "img": "/kaggle/working/out/13_c19_shy_1.jpg",
+     "prompt": "the monkey hides his face in his hands and peeks through his fingers.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "13_c20_laugh",
+     "img": "/kaggle/working/out/13_c20_laugh_1.jpg",
+     "prompt": "the animals roll around laughing and hold their bellies.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c21_verdict",
+     "img": "/kaggle/working/out/13_c21_verdict_1.jpg",
+     "prompt": "the owl smiles and raises the gavel, the monkey looks up.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c22_bell",
+     "img": "/kaggle/working/out/13_c22_bell_1.jpg",
+     "prompt": "the squirrel ties the bell on the tail, the bell swings and shines.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c23_tinkle",
+     "img": "/kaggle/working/out/13_c23_tinkle_1.jpg",
+     "prompt": "the bell jingles on the tail, the squirrel leads the sleepy monkey back to bed.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c24_share",
+     "img": "/kaggle/working/out/13_c24_share_1.jpg",
+     "prompt": "the monkey hands out bananas, the animals smile and take them.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "13_c25_peacock",
+     "img": "/kaggle/working/out/13_c25_peacock_1.jpg",
+     "prompt": "the peacock runs in flapping his wings, the owl raises his eyebrows.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p01_kites",
+     "img": "/kaggle/working/out/16_p01_kites_1.jpg",
+     "prompt": "many kites dance and flutter across the sky, children wave on the rooftops.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p02_make",
+     "img": "/kaggle/working/out/16_p02_make_1.jpg",
+     "prompt": "the boy lifts the kite proudly and smiles, paper scraps flutter.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p03_dada",
+     "img": "/kaggle/working/out/16_p03_dada_1.jpg",
+     "prompt": "the grandfather holds up the thread and gently wags his finger.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p04_manjha",
+     "img": "/kaggle/working/out/16_p04_manjha_1.jpg",
+     "prompt": "the boy grins cheekily and hides the spool behind his back.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p05_fly",
+     "img": "/kaggle/working/out/16_p05_fly_1.jpg",
+     "prompt": "the kite rises higher and higher, the boy pulls the string.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p06_cut",
+     "img": "/kaggle/working/out/16_p06_cut_1.jpg",
+     "prompt": "the strings cross, the yellow kite drifts away, the boy cheers.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p07_chirp",
+     "img": "/kaggle/working/out/16_p07_chirp_1.jpg",
+     "prompt": "the boy dances, then stops and turns his head up to listen.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p08_tangled",
+     "img": "/kaggle/working/out/16_p08_tangled_1.jpg",
+     "prompt": "the little sparrow flutters weakly in the string, frightened.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p09_shock",
+     "img": "/kaggle/working/out/16_p09_shock_1.jpg",
+     "prompt": "the boy gasps with his hands on his cheeks, the spool falls.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p10_lower",
+     "img": "/kaggle/working/out/16_p10_lower_1.jpg",
+     "prompt": "the boy pulls the string down slowly and carefully, the sparrow comes down.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p11_dadarun",
+     "img": "/kaggle/working/out/16_p11_dadarun_1.jpg",
+     "prompt": "the grandfather walks quickly across the roof, calm and kind.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p12_untie",
+     "img": "/kaggle/working/out/16_p12_untie_1.jpg",
+     "prompt": "the gentle hands snip the string and slowly free the wings.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p13_water",
+     "img": "/kaggle/working/out/16_p13_water_1.jpg",
+     "prompt": "the sparrow sips water and blinks its eyes open, the boy smiles.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p14_flyaway",
+     "img": "/kaggle/working/out/16_p14_flyaway_1.jpg",
+     "prompt": "the sparrow flaps and flies up, the boy jumps and waves.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p15_box",
+     "img": "/kaggle/working/out/16_p15_box_1.jpg",
+     "prompt": "the boy drops the spool into the box and shuts the lid firmly.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p16_pinky",
+     "img": "/kaggle/working/out/16_p16_pinky_1.jpg",
+     "prompt": "the girl sighs sadly and looks at the broken string.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p17_give",
+     "img": "/kaggle/working/out/16_p17_give_1.jpg",
+     "prompt": "the boy holds out the kite, the girl's face lights up.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p18_together",
+     "img": "/kaggle/working/out/16_p18_together_1.jpg",
+     "prompt": "the two children pull the string together and laugh, the kite climbs.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p19_flock",
+     "img": "/kaggle/working/out/16_p19_flock_1.jpg",
+     "prompt": "the sparrows circle around the flying kite, the kite sways.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p20_family",
+     "img": "/kaggle/working/out/16_p20_family_1.jpg",
+     "prompt": "the sparrow family flies alongside the kite, wings flapping.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "name": "16_p21_wisdom",
+     "img": "/kaggle/working/out/16_p21_wisdom_1.jpg",
+     "prompt": "the grandfather hugs the children and smiles, they look up.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "16_p22_end",
+     "img": "/kaggle/working/out/16_p22_end_1.jpg",
+     "prompt": "the children wave, the kite and sparrows fly across the sunset.",
+     "nf": 81
+    }
+   ],
+   "W": 832,
+   "H": 480
+  }
+ ]
+}

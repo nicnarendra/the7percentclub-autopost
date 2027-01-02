@@ -1,9 +1,10 @@
 {
  "n1": "done",
  "n1_started": "2027-01-02T03:43:36Z",
- "n2": "running",
+ "n2": "done",
  "n2_started": "2027-01-02T03:44:08Z",
  "n1_files": 203,
  "n3": "running",
- "n3_started": "2027-01-02T05:50:15Z"
+ "n3_started": "2027-01-02T05:50:15Z",
+ "n2_files": 282
 }
