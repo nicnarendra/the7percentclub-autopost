@@ -25,5 +25,18 @@
     "privacy": "public",
     "synthetic": true,
     "playlist": "stories"
+  },
+  "results": {
+    "youtube": {
+      "id": "Y3lMlO65kLg",
+      "url": "https://youtube.com/watch?v=Y3lMlO65kLg",
+      "privacy": "private",
+      "scheduled_for": "2027-01-09T19:00:00+05:30",
+      "posted_at": "2027-01-02T19:01:09.613501+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "stories"
+      }
+    }
   }
 }

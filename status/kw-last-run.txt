@@ -1,25 +1,9 @@
-mode=post channel=kw at 2027-01-02T12:36:37Z
+mode=post channel=kw at 2027-01-02T13:31:03Z
 Channel: Kahani Wala (kw)
-== 2027-01-04-1900-story-kohra-bhoot: scheduling now on youtube; they publish it themselves at 2027-01-04T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/pFEu_YkPLvY
-== 2027-01-05-1900-rhyme-moongfali: scheduling now on youtube; they publish it themselves at 2027-01-05T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/pQdAc0ZNqA8
-== 2027-01-06-1900-story-court-kele: scheduling now on youtube; they publish it themselves at 2027-01-06T19:00:00+05:30
-   youtube: OK https://youtube.com/watch?v=M9TTptjIkTg
-== 2027-01-07-1900-story-lamba-sweater: scheduling now on youtube; they publish it themselves at 2027-01-07T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/qh7o2qsz3gI
-== 2027-01-08-1900-story-bag-bhaga: scheduling now on youtube; they publish it themselves at 2027-01-08T19:00:00+05:30
-   youtube: OK https://youtube.com/shorts/8i2P9pY6CnU
+== 2027-01-09-1900-story-patang-gauraiya: scheduling now on youtube; they publish it themselves at 2027-01-09T19:00:00+05:30
+   youtube: OK https://youtube.com/watch?v=Y3lMlO65kLg
 Channel profile is managed by hand in Studio; skipped
-2027-01-04-1900-story-kohra-bhoot: title/description/tags updated
-2027-01-04-1900-story-kohra-bhoot: added to playlist 'Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi'
-2027-01-05-1900-rhyme-moongfali: title/description/tags updated
-2027-01-05-1900-rhyme-moongfali: added to playlist 'Hindi Nursery Rhymes | बच्चों की कविताएँ | Kids Songs'
-2027-01-06-1900-story-court-kele: title/description/tags updated
-2027-01-06-1900-story-court-kele: added to playlist 'Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi'
-2027-01-07-1900-story-lamba-sweater: title/description/tags updated
-2027-01-07-1900-story-lamba-sweater: added to playlist 'Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi'
-2027-01-08-1900-story-bag-bhaga: title/description/tags updated
-2027-01-08-1900-story-bag-bhaga: added to playlist 'Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi'
-Profile picture saved to status/kw-avatar.jpg; subscribers 27, videos 46, views 8179
+2027-01-09-1900-story-patang-gauraiya: title/description/tags updated
+2027-01-09-1900-story-patang-gauraiya: added to playlist 'Hindi Kahaniyan for Kids | बच्चों की हिंदी कहानियाँ | Moral Stories in Hindi'
+Profile picture saved to status/kw-avatar.jpg; subscribers 28, videos 47, views 8179
 Analytics saved to status/analytics-kw.json: 4 videos with data
