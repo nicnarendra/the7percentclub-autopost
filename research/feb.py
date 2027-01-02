@@ -10,10 +10,7 @@ H = {"Authorization": f"Bearer {tok}"}
 API = "https://www.googleapis.com/youtube/v3"
 now = datetime.now(timezone.utc)
 after = (now - timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z")
-queries = ["trading tips hindi #shorts", "stock market hindi #shorts", "share market #shorts", "option trading hindi #shorts", "trading rules #shorts", "trap trading #shorts", "liquidity sweep #shorts", "breakout trading #shorts", "trend trading #shorts", "support resistance #shorts", "ema strategy #shorts", "moving average #shorts", "trading book #shorts", "trader mindset #shorts", ""trading #shorts hindi", "price action #shorts", "intraday trading #shorts", "trading psychology #shorts hindi",
-           "scalping #shorts", "candlestick pattern #shorts", "trading strategy hindi #shorts", "option buying #shorts",
-           "chart pattern #shorts", "indicator trading #shorts", "nifty trading #shorts", "trader story #shorts",
-           "smart money concept #shorts", "swing trading #shorts"]
+queries = ['trading tips hindi #shorts', 'option trading hindi #shorts', 'trap trading #shorts', 'liquidity sweep #shorts', 'breakout trading #shorts', 'trend trading #shorts', 'support resistance #shorts', 'ema strategy #shorts', 'trading book #shorts', 'trader mindset #shorts', 'price action #shorts', 'intraday trading #shorts', 'trading psychology #shorts hindi', 'scalping #shorts', 'candlestick pattern #shorts', 'trading strategy hindi #shorts', 'chart pattern #shorts', 'indicator trading #shorts', 'nifty trading #shorts', 'trader story #shorts', 'smart money concept #shorts', 'swing trading #shorts']
 ids, src = [], {}
 for q in queries:
     r = requests.get(f"{API}/search", headers=H, params={"part": "id", "q": q, "type": "video", "videoDuration": "short",
