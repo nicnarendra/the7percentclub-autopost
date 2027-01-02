@@ -24,7 +24,7 @@
   },
   "caption": "Badi hari candle dekhkar khareeda, aur agle hi minute market palat gaya? Ye jaal hai: FOMO trap.\n\n• Badi candle tab banti hai jab sab ek saath khareedte hain; sabse aakhri khareedaar sabse oonche bhaav par phansta hai\n• Usi waqt pehle waale munaafa book karte hain, aur bhaav wapas aata hai\n• Candle ke peechhe mat bhaago: uska aadha hissa naapo\n• Bhaav aadhe tak lautkar tike to entry, stop loss badi candle ke neeche; aadhe se neeche gire to chaal thak chuki\n\nAap badi candle par entry lete ho, ya intezaar? Comment karo 👇\n\nFollow karo The 7% Club: trading ke asli sabak, roz shaam 7 baje.\n\nConcept: chasing a big momentum candle vs waiting for a pullback to its midpoint (50% retracement). Charts are illustrations.\n\n📌 Sirf educational content. SEBI-registered nahi. Investment advice nahi.\n\n🎵 Music: \"Hitman\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0\n\n#FOMO #PriceAction #Candlestick #Trading #the7percentclub",
   "language": "hi",
-  "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_5.wav; speaker similarity 0.947)",
+  "voice": "maya2-native Abhay (Kaggle, best of 6 takes per chunk: maya_Abhay_2.wav; speaker similarity 0.933)",
   "question": "Aap badi candle par entry lete ho, ya intezaar? Comment karo 👇",
   "checks": {
     "original_script": true,
@@ -36,7 +36,7 @@
     "synthetic_realistic_people": false,
     "trend_led": "Topic and hook modelled on Hindi trading Shorts going viral in Dec 2026 (searched 2 Jan 2027), own script and drawings",
     "sound_check": "OK",
-    "length": "56.6 s voice"
+    "length": "59.4 s voice"
   },
   "approved": false,
   "hold": true,
