@@ -1,0 +1,7 @@
+08:18:09 [dec0] r05_c2_bubbles_s1 saved 43 s untiled 84.45533074716447
+08:18:53 [dec0] r05_l06_warm_s1 saved 43 s untiled 83.34116722234806
+08:19:36 [dec0] r05_l08_steam_s1 saved 43 s untiled 85.72889641518563
+08:20:20 [dec0] r05_l10_laugh_s1 saved 43 s untiled 83.5299284185948
+08:21:03 [dec0] r05_l12_hug_s1 saved 43 s untiled 81.65064405574817
+08:21:47 [dec0] r05_l14_king_s1 saved 43 s untiled 74.87670768017175
+08:21:47 [dec0] decoder done 6

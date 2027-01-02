@@ -1,0 +1,519 @@
+{
+ "W": 480,
+ "H": 832,
+ "NF": 81,
+ "whisper": false,
+ "style": "3D animated preschool cartoon, cute human characters, smooth lively character animation, expressive faces, static camera. ",
+ "chains": [
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_i00_lane",
+     "img": "/kaggle/working/out/r04_i00_lane_1.jpg",
+     "prompt": "the smoke drifts up, pigeons flutter on the wires, leaves sway.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l01_cart",
+     "img": "/kaggle/working/out/r04_l01_cart_1.jpg",
+     "prompt": "the peanut seller pushes the cart along, smiling and waving.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l02_peanuts",
+     "img": "/kaggle/working/out/r04_l02_peanuts_1.jpg",
+     "prompt": "smoke and steam rise gently from the roasted peanuts, the coals glow.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l03_bell",
+     "img": "/kaggle/working/out/r04_l03_bell_1.jpg",
+     "prompt": "the brass bell swings back and forth as the hand rings it.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l04_run",
+     "img": "/kaggle/working/out/r04_l04_run_1.jpg",
+     "prompt": "the children run toward the cart cheering with their arms up.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l05_chorus1",
+     "img": "/kaggle/working/out/r04_l05_chorus1_1.jpg",
+     "prompt": "the children sway together and sing, holding their paper cones.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l06_crack",
+     "img": "/kaggle/working/out/r04_l06_crack_1.jpg",
+     "prompt": "the girl cracks the shell open, eats the peanut and smiles.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l07_shell",
+     "img": "/kaggle/working/out/r04_l07_shell_1.jpg",
+     "prompt": "the shell opens slowly in the palm, the peanuts roll a little.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l08_monkey",
+     "img": "/kaggle/working/out/r04_l08_monkey_1.jpg",
+     "prompt": "the monkey tiptoes along the wall and reaches out a paw.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l09_ask",
+     "img": "/kaggle/working/out/r04_l09_ask_1.jpg",
+     "prompt": "the monkey holds out his paw and blinks his big eyes.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l10_share",
+     "img": "/kaggle/working/out/r04_l10_share_1.jpg",
+     "prompt": "the girl pours peanuts into the monkey's paws, both smile.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l11_dustbin",
+     "img": "/kaggle/working/out/r04_l11_dustbin_1.jpg",
+     "prompt": "the girl drops the shells into the dustbin, the children follow.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l12_clean",
+     "img": "/kaggle/working/out/r04_l12_clean_1.jpg",
+     "prompt": "the children sweep the shells with the broom, the seller gives a thumbs up.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l13_sun",
+     "img": "/kaggle/working/out/r04_l13_sun_1.jpg",
+     "prompt": "the children and the monkey munch peanuts and swing their legs in the sun.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_l14_end",
+     "img": "/kaggle/working/out/r04_l14_end_1.jpg",
+     "prompt": "the seller pushes the cart away and waves, the children wave back.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_c2_dance",
+     "img": "/kaggle/working/out/r04_c2_dance_1.jpg",
+     "prompt": "the children and the monkey dance around the cart in a circle.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r04_c2_munch",
+     "img": "/kaggle/working/out/r04_c2_munch_1.jpg",
+     "prompt": "the girl and the monkey munch with full cheeks and laugh.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_i00_fog",
+     "img": "/kaggle/working/out/r05_i00_fog_1.jpg",
+     "prompt": "the fog drifts past the house, the cat's tail swishes.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l01_bath",
+     "img": "/kaggle/working/out/r05_l01_bath_1.jpg",
+     "prompt": "mummy holds up the towel and soap and calls with a smile.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l02_no",
+     "img": "/kaggle/working/out/r05_l02_no_1.jpg",
+     "prompt": "the boy shakes his head fast and waves his hands, no no no.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l03_run",
+     "img": "/kaggle/working/out/r05_l03_run_1.jpg",
+     "prompt": "the boy runs around in circles, mummy chases him laughing.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l04_quilt",
+     "img": "/kaggle/working/out/r05_l04_quilt_1.jpg",
+     "prompt": "the lump under the quilt wiggles, the little feet kick.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l05_cold",
+     "img": "/kaggle/working/out/r05_l05_cold_1.jpg",
+     "prompt": "the boy shivers and his teeth chatter, the icy water ripples.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l06_warm",
+     "img": "/kaggle/working/out/r05_l06_warm_1.jpg",
+     "prompt": "steam rises from the bucket, the boy smiles and nods.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l07_bucket",
+     "img": "/kaggle/working/out/r05_l07_bucket_1.jpg",
+     "prompt": "mummy walks in carrying the bucket, water sloshes.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l08_steam",
+     "img": "/kaggle/working/out/r05_l08_steam_1.jpg",
+     "prompt": "warm water pours from the mug, steam rises, the boy peeks in.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l09_bubbles",
+     "img": "/kaggle/working/out/r05_l09_bubbles_1.jpg",
+     "prompt": "soap bubbles float up around the boy, he looks at them in wonder.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l10_laugh",
+     "img": "/kaggle/working/out/r05_l10_laugh_1.jpg",
+     "prompt": "the boy laughs and pops a bubble with his finger.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l11_towel",
+     "img": "/kaggle/working/out/r05_l11_towel_1.jpg",
+     "prompt": "the boy walks out proudly, the towel cape flows behind him.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l12_hug",
+     "img": "/kaggle/working/out/r05_l12_hug_1.jpg",
+     "prompt": "the grandmother hugs the boy and kisses his cheek.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l13_clean",
+     "img": "/kaggle/working/out/r05_l13_clean_1.jpg",
+     "prompt": "the boy sniffs his sleeve and smiles, little sparkles twinkle.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_l14_king",
+     "img": "/kaggle/working/out/r05_l14_king_1.jpg",
+     "prompt": "the boy raises his arms on the bed, mummy and dadi clap.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_c2_dance",
+     "img": "/kaggle/working/out/r05_c2_dance_1.jpg",
+     "prompt": "everyone dances and sways, the cat jumps.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "shots": [
+    {
+     "name": "r05_c2_bubbles",
+     "img": "/kaggle/working/out/r05_c2_bubbles_1.jpg",
+     "prompt": "bubbles float out of the window, the boy waves.",
+     "nf": 81
+    }
+   ],
+   "W": 480,
+   "H": 832
+  }
+ ]
+}

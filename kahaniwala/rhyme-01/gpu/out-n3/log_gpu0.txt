@@ -1,0 +1,69 @@
+07:58:44 [gpu0] loaded 480 832 81 [1000, 757, 522] 0 MB
+07:59:30 [gpu0] r04_i00_lane_s1 latents 45 ok
+07:59:30 [gpu0] r04_i00_lane_s1 queued
+08:00:06 [gpu0] r04_l01_cart_s1 latents 36 ok
+08:00:06 [gpu0] r04_l01_cart_s1 queued
+08:00:38 [gpu0] r04_l02_peanuts_s1 latents 32 ok
+08:00:38 [gpu0] r04_l02_peanuts_s1 queued
+08:01:11 [gpu0] r04_l03_bell_s1 latents 33 ok
+08:01:11 [gpu0] r04_l03_bell_s1 queued
+08:01:43 [gpu0] r04_l04_run_s1 latents 32 ok
+08:01:43 [gpu0] r04_l04_run_s1 queued
+08:02:15 [gpu0] r04_l05_chorus1_s1 latents 32 ok
+08:02:15 [gpu0] r04_l05_chorus1_s1 queued
+08:02:46 [gpu0] r04_l06_crack_s1 latents 31 ok
+08:02:46 [gpu0] r04_l06_crack_s1 queued
+08:03:17 [gpu0] r04_l07_shell_s1 latents 31 ok
+08:03:18 [gpu0] r04_l07_shell_s1 queued
+08:03:49 [gpu0] r04_l08_monkey_s1 latents 32 ok
+08:03:49 [gpu0] r04_l08_monkey_s1 queued
+08:04:21 [gpu0] r04_l09_ask_s1 latents 31 ok
+08:04:21 [gpu0] r04_l09_ask_s1 queued
+08:04:52 [gpu0] r04_l10_share_s1 latents 31 ok
+08:04:52 [gpu0] r04_l10_share_s1 queued
+08:05:24 [gpu0] r04_l11_dustbin_s1 latents 32 ok
+08:05:24 [gpu0] r04_l11_dustbin_s1 queued
+08:05:55 [gpu0] r04_l12_clean_s1 latents 31 ok
+08:05:55 [gpu0] r04_l12_clean_s1 queued
+08:06:26 [gpu0] r04_l13_sun_s1 latents 31 ok
+08:06:26 [gpu0] r04_l13_sun_s1 queued
+08:06:58 [gpu0] r04_l14_end_s1 latents 31 ok
+08:06:58 [gpu0] r04_l14_end_s1 queued
+08:07:29 [gpu0] r04_c2_dance_s1 latents 31 ok
+08:07:29 [gpu0] r04_c2_dance_s1 queued
+08:08:00 [gpu0] r04_c2_munch_s1 latents 31 ok
+08:08:00 [gpu0] r04_c2_munch_s1 queued
+08:08:32 [gpu0] r05_i00_fog_s1 latents 32 ok
+08:08:32 [gpu0] r05_i00_fog_s1 queued
+08:09:03 [gpu0] r05_l01_bath_s1 latents 31 ok
+08:09:03 [gpu0] r05_l01_bath_s1 queued
+08:09:35 [gpu0] r05_l02_no_s1 latents 31 ok
+08:09:35 [gpu0] r05_l02_no_s1 queued
+08:10:07 [gpu0] r05_l03_run_s1 latents 32 ok
+08:10:07 [gpu0] r05_l03_run_s1 queued
+08:10:38 [gpu0] r05_l04_quilt_s1 latents 31 ok
+08:10:38 [gpu0] r05_l04_quilt_s1 queued
+08:11:09 [gpu0] r05_l05_cold_s1 latents 31 ok
+08:11:09 [gpu0] r05_l05_cold_s1 queued
+08:11:41 [gpu0] r05_l06_warm_s1 latents 32 ok
+08:11:41 [gpu0] r05_l06_warm_s1 queued
+08:12:13 [gpu0] r05_l07_bucket_s1 latents 31 ok
+08:12:13 [gpu0] r05_l07_bucket_s1 queued
+08:12:44 [gpu0] r05_l08_steam_s1 latents 31 ok
+08:12:44 [gpu0] r05_l08_steam_s1 queued
+08:13:17 [gpu0] r05_l09_bubbles_s1 latents 32 ok
+08:13:17 [gpu0] r05_l09_bubbles_s1 queued
+08:13:48 [gpu0] r05_l10_laugh_s1 latents 31 ok
+08:13:48 [gpu0] r05_l10_laugh_s1 queued
+08:14:19 [gpu0] r05_l11_towel_s1 latents 31 ok
+08:14:19 [gpu0] r05_l11_towel_s1 queued
+08:14:52 [gpu0] r05_l12_hug_s1 latents 32 ok
+08:14:52 [gpu0] r05_l12_hug_s1 queued
+08:15:23 [gpu0] r05_l13_clean_s1 latents 31 ok
+08:15:23 [gpu0] r05_l13_clean_s1 queued
+08:15:54 [gpu0] r05_l14_king_s1 latents 32 ok
+08:15:54 [gpu0] r05_l14_king_s1 queued
+08:16:27 [gpu0] r05_c2_dance_s1 latents 33 ok
+08:16:27 [gpu0] r05_c2_dance_s1 queued
+08:16:58 [gpu0] r05_c2_bubbles_s1 latents 31 ok
+08:16:58 [gpu0] r05_c2_bubbles_s1 queued
