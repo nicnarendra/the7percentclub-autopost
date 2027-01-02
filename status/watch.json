@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-02T04:45:38.220561+05:30",
- "checked_at_ist": "02 Jan 04:45 IST",
+ "checked_at": "2027-01-02T05:45:19.537430+05:30",
+ "checked_at_ist": "02 Jan 05:45 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
@@ -116,22 +116,25 @@
    "item": "2027-01-01-1900-short-planet-fitness-300",
    "slot_ist": "02 Jan 05:30 IST",
    "slot": "2027-01-01T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=gmcEsCKUXDw",
+   "youtube_check_url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=gmcEsCKUXDw&format=json"
   },
   {
    "channel": "The Fileroom",
    "item": "2027-01-01-1900-short-dunbar-inside-job-v2",
    "slot_ist": "02 Jan 05:30 IST",
    "slot": "2027-01-01T19:00:00-05:00",
-   "slot_passed": false,
-   "state": "scheduled",
+   "slot_passed": true,
+   "state": "live",
    "platforms": {
-    "youtube": "scheduled"
-   }
+    "youtube": "live"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=ywDxzSmqwJo"
   },
   {
    "channel": "The 7% Club",
