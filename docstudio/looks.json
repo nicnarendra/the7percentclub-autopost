@@ -42,6 +42,12 @@
    "case": "hoffa",
    "look": "sketch",
    "prefix": "h_"
+  },
+  {
+   "date": "2027-01-06",
+   "case": "train",
+   "look": "noir",
+   "prefix": "t_"
   }
  ]
 }
