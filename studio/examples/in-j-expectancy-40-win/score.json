@@ -1,0 +1,15 @@
+{
+ "bed": "Deliberate Thought",
+ "mood": "thoughtful",
+ "why": "A calm, thinking piano groove: the lesson is simple arithmetic from a famous trading book, so the music stays clear and unhurried while the numbers add up",
+ "sections": [
+  {"line": 0, "story": "hook: lose 6 of 10 and still profit?"},
+  {"line": 1, "story": "Van Tharp's book and the idea of expectancy"},
+  {"line": 3, "story": "the 10-trade example: 1R, six losses, four 2R wins"},
+  {"line": 6, "story": "the result: +1,000, 0.2R a trade"},
+  {"line": 8, "story": "the reverse: 70% wins, empty account"},
+  {"line": 9, "story": "write down 20 trades"},
+  {"line": 10, "story": "the lesson (music drops out for a beat)"},
+  {"line": 11, "story": "comment ask"}
+ ]
+}

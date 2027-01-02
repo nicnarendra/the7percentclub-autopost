@@ -1,7 +1,7 @@
-j02 studio/examples/in-j-buyer-seller buyer-seller
-j03 studio/examples/in-j-fat-finger-2012 fat-finger-2012
-j04 studio/examples/in-j-choch-bos choch-bos
-j05 studio/examples/in-j-inside-bar inside-bar
-j06 studio/examples/in-j-rsi-divergence rsi-divergence
-j07 studio/examples/in-j-atr-stop-loss atr-stop-loss
-j08 studio/examples/in-j-trailing-stop trailing-stop
+k09 studio/examples/in-j-fomo-green-candle fomo-green-candle
+k10 studio/examples/in-j-leeson-barings leeson-barings
+k11 studio/examples/in-j-fair-value-gap fair-value-gap
+k12 studio/examples/in-j-expectancy-40-win expectancy-40-win
+k13 studio/examples/in-j-pyramiding pyramiding
+k14 studio/examples/in-j-footprint-chart footprint-chart
+k15 studio/examples/in-j-scalper-lunch-hour scalper-lunch-hour

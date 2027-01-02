@@ -1,0 +1,14 @@
+{
+ "bed": "Rising Tide",
+ "mood": "building",
+ "why": "A steady, rising pulse: a fast move leaves an empty zone behind, and the tide of price comes back to fill it before rising again",
+ "sections": [
+  {"line": 0, "story": "hook: empty zones price comes back to fill"},
+  {"line": 1, "story": "named: Fair Value Gap"},
+  {"line": 2, "story": "the three candles and the gap between them"},
+  {"line": 5, "story": "price returns, buy zone, entry and stop"},
+  {"line": 8, "story": "when the gap fails, trade only with the trend"},
+  {"line": 10, "story": "the lesson (music drops out for a beat)"},
+  {"line": 11, "story": "comment ask"}
+ ]
+}

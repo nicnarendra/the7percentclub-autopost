@@ -1,0 +1,15 @@
+{
+ "bed": "The Descent",
+ "mood": "dark",
+ "why": "A slow, heavy descending track: one trader's refusal to take a loss sinks a 233-year-old bank, and the music keeps falling with the Nikkei",
+ "sections": [
+  {"line": 0, "story": "hook: one man's stubbornness sank a 233-year-old bank"},
+  {"line": 1, "story": "Singapore 1995, Nick Leeson and the hidden account"},
+  {"line": 4, "story": "Kobe earthquake, Nikkei breaks"},
+  {"line": 5, "story": "the right move vs what he did"},
+  {"line": 7, "story": "losses pile up, Barings sinks, sold for one pound"},
+  {"line": 9, "story": "same mistake by small traders: averaging down"},
+  {"line": 10, "story": "the lesson (music drops out for a beat)"},
+  {"line": 11, "story": "comment ask"}
+ ]
+}

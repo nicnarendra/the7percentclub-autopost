@@ -1,0 +1,14 @@
+{
+ "bed": "Local Forecast - Elevator",
+ "mood": "light",
+ "why": "A relaxed, slightly sleepy lounge groove: the Short is about the slow midday market and a calm rule, so the bed stays easy and steady instead of tense",
+ "sections": [
+  {"line": 0, "story": "hook: scalper, don't make this mistake between 12 and 2"},
+  {"line": 1, "story": "fast morning and busy last hour"},
+  {"line": 3, "story": "slow midday range and fake breakouts"},
+  {"line": 5, "story": "overtrading and costs eat the morning profit"},
+  {"line": 8, "story": "the rule: half size or no trades"},
+  {"line": 10, "story": "the lesson (music drops out for a beat)"},
+  {"line": 11, "story": "comment ask"}
+ ]
+}

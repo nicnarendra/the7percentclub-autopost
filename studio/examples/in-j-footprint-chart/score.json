@@ -1,0 +1,15 @@
+{
+ "bed": "Hyperfun",
+ "mood": "curious",
+ "why": "A bright, inquisitive groove with a steady beat: the Short opens a candle to look inside, so the music feels like discovery, then holds level while the trap is explained",
+ "sections": [
+  {"line": 0, "story": "hook: one green candle, winners or trapped?"},
+  {"line": 1, "story": "what a footprint chart is"},
+  {"line": 3, "story": "bid x ask numbers and delta"},
+  {"line": 5, "story": "the real game: heavy buying at the top"},
+  {"line": 7, "story": "absorption by a big seller"},
+  {"line": 8, "story": "trapped buyers and the fast fall"},
+  {"line": 10, "story": "the lesson (music drops out for a beat)"},
+  {"line": 11, "story": "comment ask"}
+ ]
+}
