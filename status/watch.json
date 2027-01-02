@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-02T05:45:19.537430+05:30",
- "checked_at_ist": "02 Jan 05:45 IST",
+ "checked_at": "2027-01-02T05:46:57.784253+05:30",
+ "checked_at_ist": "02 Jan 05:46 IST",
  "note": "Written by the posting watchdog after every posting run (at least every 3 hours). Older than 4 hours means the robots are not running. State 'confirming' means the slot passed under 20 minutes ago and the live check is still running: not a problem. 'not_confirmed' means 20+ minutes past the slot with no live check: a problem. Rows without youtube_check_url (embedding off) are confirmed by the robot's own YouTube API check.",
  "problems": [],
  "slots": [
