@@ -13,7 +13,7 @@ enc = VoiceEncoder("cpu")
 res = {}
 for f in sorted(glob.glob(f"{O}/maya_*.wav")):
     a, sr = sf.read(f, dtype="float32"); dur = len(a) / sr
-    segs, _ = w.transcribe(f, language="hi", beam_size=5, word_timestamps=True, vad_filter=False)
+    segs, _ = w.transcribe(librosa.resample(a if a.ndim == 1 else a.mean(1), orig_sr=sr, target_sr=16000).astype(np.float32), language="hi", beam_size=5, word_timestamps=True, vad_filter=False)
     words = [(x.word, x.start, x.end) for s in segs for x in s.words]
     heard = "".join(x[0] for x in words).strip()
     # sentence boundaries: char-share of the script, snapped to the nearest pause in the audio
