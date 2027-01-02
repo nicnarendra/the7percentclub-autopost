@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T13:32:40.849313+00:00",
+ "generated_at": "2027-01-02T12:36:55.776337+00:00",
  "channel": "Kahani Wala",
  "youtube": {
   "window": [
-   "2026-12-04",
-   "2027-01-01"
+   "2026-12-05",
+   "2027-01-02"
   ],
   "channel": {
-   "viewCount": "8176",
+   "viewCount": "8179",
    "subscriberCount": "27",
    "hiddenSubscriberCount": false,
    "videoCount": "46"
@@ -27,6 +27,21 @@
     "format": "short",
     "playlist": null,
     "publish_at": "2026-12-25T19:00:00+05:30"
+   },
+   {
+    "video": "WKdnrvY_DCM",
+    "views": 6,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 27.24,
+    "subscribersGained": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "title": "रोटी बन गई भारत का नक्शा! 🫓 Pinky ki Roti | Funny Hindi Kahani #shorts",
+    "format": "short",
+    "playlist": null,
+    "publish_at": "2026-12-28T19:00:00+05:30"
    },
    {
     "video": "4sWK-xgmaVI",
@@ -57,27 +72,12 @@
     "format": "short",
     "playlist": null,
     "publish_at": "2026-12-27T19:00:00+05:30"
-   },
-   {
-    "video": "WKdnrvY_DCM",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "title": "रोटी बन गई भारत का नक्शा! 🫓 Pinky ki Roti | Funny Hindi Kahani #shorts",
-    "format": "short",
-    "playlist": null,
-    "publish_at": "2026-12-28T19:00:00+05:30"
    }
   ],
   "traffic_sources": [
    [
     "YT_SEARCH",
-    25
+    30
    ],
    [
     "SHORTS",
@@ -230,6 +230,76 @@
    "instagram_id": null,
    "facebook_id": null,
    "playlist": null
+  },
+  {
+   "dir": "2027-01-04-1900-story-kohra-bhoot",
+   "format": "short",
+   "title": "कोहरे में भूत आया! 👻 सींग वाला भूत कौन? | Funny Hindi Kahani #shorts",
+   "publish_at": "2027-01-04T19:00:00+05:30",
+   "youtube_id": "pFEu_YkPLvY",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "stories"
+  },
+  {
+   "dir": "2027-01-05-1900-rhyme-moongfali",
+   "format": "short",
+   "title": "गरम गरम मूँगफली! 🥜 Garam Garam Moongfali | New Hindi Rhymes for Kids #shorts",
+   "publish_at": "2027-01-05T19:00:00+05:30",
+   "youtube_id": "pQdAc0ZNqA8",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "rhymes"
+  },
+  {
+   "dir": "2027-01-06-1900-story-court-kele",
+   "format": "long",
+   "title": "केले किसने चुराए? 🍌 जंगल की अदालत केस 3 | Hindi Moral Story for Kids",
+   "publish_at": "2027-01-06T19:00:00+05:30",
+   "youtube_id": "M9TTptjIkTg",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "stories"
+  },
+  {
+   "dir": "2027-01-07-1900-story-lamba-sweater",
+   "format": "short",
+   "title": "दादी का स्वेटर इतना लंबा! 🧶 किसके काम आया? | Funny Hindi Kahani #shorts",
+   "publish_at": "2027-01-07T19:00:00+05:30",
+   "youtube_id": "qh7o2qsz3gI",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "stories"
+  },
+  {
+   "dir": "2027-01-08-1900-story-bag-bhaga",
+   "format": "short",
+   "title": "स्कूल बैग घर छोड़कर भागा! 🎒 क्यों? | Funny Hindi Kahani #shorts",
+   "publish_at": "2027-01-08T19:00:00+05:30",
+   "youtube_id": "8i2P9pY6CnU",
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "stories"
+  },
+  {
+   "dir": "2027-01-09-1900-story-patang-gauraiya",
+   "format": "long",
+   "title": "पतंग और नन्ही गौरैया 🪁 मकर संक्रांति की कहानी | Hindi Moral Story for Kids",
+   "publish_at": "2027-01-09T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "stories"
+  },
+  {
+   "dir": "2027-01-10-1900-rhyme-thanda-pani",
+   "format": "short",
+   "title": "ठंडा पानी, ना बाबा ना! 🛁 Thanda Pani | New Hindi Rhymes for Kids #shorts",
+   "publish_at": "2027-01-10T19:00:00+05:30",
+   "youtube_id": null,
+   "instagram_id": null,
+   "facebook_id": null,
+   "playlist": "rhymes"
   }
  ]
 }

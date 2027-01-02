@@ -25,5 +25,18 @@
     "privacy": "public",
     "synthetic": true,
     "playlist": "rhymes"
+  },
+  "results": {
+    "youtube": {
+      "id": "pQdAc0ZNqA8",
+      "url": "https://youtube.com/shorts/pQdAc0ZNqA8",
+      "privacy": "private",
+      "scheduled_for": "2027-01-05T19:00:00+05:30",
+      "posted_at": "2027-01-02T18:06:42.548094+05:30",
+      "seo": {
+        "metadata": true,
+        "playlist": "rhymes"
+      }
+    }
   }
 }
